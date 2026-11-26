@@ -1,0 +1,161 @@
+{
+ "forma": [
+  1546,
+  2500
+ ],
+ "crs": "EPSG:32629",
+ "escala_filtros_m": 60.0,
+ "render_supuesto": false,
+ "carpetas": {
+  "gsw": "data/external/r32-agua/fuentes/sil-a-rua-2025",
+  "osm": "data/external/r32-agua/fuentes/sil-a-rua-2025"
+ },
+ "px_m": 10.0,
+ "cadena_s": 0.91,
+ "identidad": {
+  "cadena_vs_app_px": 0,
+  "identidad_vs_f1_px": 0
+ },
+ "referencia_ha": 14411.92,
+ "f1_acierta_ha": 11764.97,
+ "oe_vs_f1": {
+  "ha_base": 11932.38,
+  "ha": 11898.66,
+  "quitada_ha": 33.72,
+  "anadida_ha": 0.0,
+  "sobra_quitada_ha": 0.15,
+  "orilla_base_ha": 0.52,
+  "orilla_quitada_ha": 0.08,
+  "orilla_por_fuente": {
+   "scl": 0.04,
+   "worldcover": 0.08,
+   "gsw": 0.08
+  },
+  "real_perdido_ha": 33.2,
+  "perdida_pct": 0.2822,
+  "acierta_ha": 11764.97
+ },
+ "reglas": {
+  "gsw": {
+   "zona_ha": 327.63,
+   "quitable_ha": 327.63,
+   "zona_s": 0.13,
+   "guarda_protege_ha": 0.0,
+   "referencia_en_zona_ha": 1.75,
+   "referencia_en_zona_pct": 0.0121,
+   "local_1km": {
+    "acierta_ha": 1516.67
+   },
+   "sola": {
+    "ha_base": 11932.38,
+    "ha": 11931.82,
+    "quitada_ha": 0.56,
+    "anadida_ha": 0.0,
+    "sobra_quitada_ha": 0.19,
+    "orilla_base_ha": 0.52,
+    "orilla_quitada_ha": 0.19,
+    "orilla_por_fuente": {
+     "scl": 0.1,
+     "worldcover": 0.19,
+     "gsw": 0.19
+    },
+    "real_perdido_ha": 0.18,
+    "perdida_pct": 0.0015,
+    "acierta_ha": 11764.97,
+    "perdida_local_1km_pct": 0.012
+   },
+   "sumada": {
+    "ha_base": 11898.66,
+    "ha": 11898.28,
+    "quitada_ha": 0.38,
+    "anadida_ha": 0.0,
+    "sobra_quitada_ha": 0.12,
+    "orilla_base_ha": 0.44,
+    "orilla_quitada_ha": 0.12,
+    "orilla_por_fuente": {
+     "scl": 0.07,
+     "worldcover": 0.12,
+     "gsw": 0.12
+    },
+    "real_perdido_ha": 0.17,
+    "perdida_pct": 0.0014,
+    "acierta_ha": 11731.77,
+    "perdida_local_1km_pct": 0.011
+   },
+   "congelada": {
+    "zona_px_distintos": 0,
+    "zona_px": 32763,
+    "sola_px_distintos": 0,
+    "sumada_px_distintos": 0
+   }
+  },
+  "osm": {
+   "zona_ha": 453.84,
+   "quitable_ha": 453.84,
+   "zona_s": 0.07,
+   "guarda_protege_ha": 0.0,
+   "referencia_en_zona_ha": 0.0,
+   "referencia_en_zona_pct": 0.0,
+   "local_1km": {
+    "acierta_ha": 1807.68
+   },
+   "sola": {
+    "ha_base": 11932.38,
+    "ha": 11931.42,
+    "quitada_ha": 0.96,
+    "anadida_ha": 0.0,
+    "sobra_quitada_ha": 0.22,
+    "orilla_base_ha": 0.52,
+    "orilla_quitada_ha": 0.22,
+    "orilla_por_fuente": {
+     "scl": 0.07,
+     "worldcover": 0.22,
+     "gsw": 0.22
+    },
+    "real_perdido_ha": 0.07,
+    "perdida_pct": 0.0006,
+    "acierta_ha": 11764.97,
+    "perdida_local_1km_pct": 0.004
+   },
+   "sumada": {
+    "ha_base": 11898.66,
+    "ha": 11897.96,
+    "quitada_ha": 0.7,
+    "anadida_ha": 0.0,
+    "sobra_quitada_ha": 0.17,
+    "orilla_base_ha": 0.44,
+    "orilla_quitada_ha": 0.17,
+    "orilla_por_fuente": {
+     "scl": 0.05,
+     "worldcover": 0.17,
+     "gsw": 0.17
+    },
+    "real_perdido_ha": 0.05,
+    "perdida_pct": 0.0004,
+    "acierta_ha": 11731.77,
+    "perdida_local_1km_pct": 0.003
+   },
+   "congelada": {
+    "zona_px_distintos": 0,
+    "zona_px": 45384,
+    "sola_px_distintos": 0,
+    "sumada_px_distintos": 0
+   }
+  }
+ },
+ "bateria": "lagos",
+ "caso": "sil-a-rua-2025/2025-09-05/oficial-10m",
+ "escala": "sin",
+ "carga_s": 2.06,
+ "cobertura": [
+  [
+   1.0,
+   "data/external/r32-agua/fuentes/sil-a-rua-2025"
+  ]
+ ],
+ "fuentes_cerca": [
+  "scl",
+  "worldcover",
+  "gsw"
+ ]
+}

@@ -1,0 +1,182 @@
+[
+ {
+  "id": "EMSR719-AOI01_DEL_M0",
+  "ems": "EMSR719",
+  "producto": "AOI01_DEL_M0",
+  "aoi": "Tàrbena",
+  "evento": "2024-04-14",
+  "nombre": "Wildfire in Tàrbena, Alicante, Spain",
+  "pais": [
+   "Spain"
+  ],
+  "imagen": "2024-04-16",
+  "sensor": "PlanetScope",
+  "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR719/AOI01/DEL_PRODUCT/EMSR719_AOI01_DEL_PRODUCT_observedEventA_v2.json",
+  "zip": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR719/AOI01/DEL_PRODUCT/EMSR719_AOI01_DEL_PRODUCT_v2.zip",
+  "d_min": null
+ },
+ {
+  "id": "EMSR704-AOI01_DEL_M0",
+  "ems": "EMSR704",
+  "producto": "AOI01_DEL_M0",
+  "aoi": "Villalonga",
+  "evento": "2023-11-02",
+  "nombre": "Wildfire in Valencia region, Spain",
+  "pais": [
+   "Spain"
+  ],
+  "imagen": "2023-11-03",
+  "sensor": "SPOT-6-7",
+  "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR704/AOI01/DEL_PRODUCT/EMSR704_AOI01_DEL_PRODUCT_observedEventA_v1.json",
+  "zip": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR704/AOI01/DEL_PRODUCT/EMSR704_AOI01_DEL_PRODUCT_v2.zip",
+  "d_min": null
+ },
+ {
+  "id": "EMSR685-AOI01_DEL_M2",
+  "ems": "EMSR685",
+  "producto": "AOI01_DEL_M2",
+  "aoi": "Candelaria",
+  "evento": "2023-08-15",
+  "nombre": "Fire in Tenerife, Spain",
+  "pais": [
+   "Spain"
+  ],
+  "imagen": "2023-08-24",
+  "sensor": "WorldView-3",
+  "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR685/AOI01/DEL_MONIT02/EMSR685_AOI01_DEL_MONIT02_observedEventA_v1.json",
+  "zip": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR685/AOI01/DEL_MONIT02/EMSR685_AOI01_DEL_MONIT02_v1.zip",
+  "d_min": 398.2,
+  "ha_60": 0.0,
+  "ha_dentro": 0.0,
+  "ha_300": 0.0,
+  "ha_quemado": 10926.3,
+  "vaso_ha": 9578.9,
+  "vaso_caja": [
+   -16.6164,
+   28.3936,
+   -16.4486,
+   28.4746
+  ],
+  "contacto": [
+   -16.5093,
+   28.4162
+  ],
+  "caja": [
+   -16.63,
+   28.268,
+   -16.355,
+   28.493
+  ],
+  "cortes": [
+   "R16/R28 tenerife-2023"
+  ]
+ },
+ {
+  "id": "EMSR681-AOI01_DEL_M0",
+  "ems": "EMSR681",
+  "producto": "AOI01_DEL_M0",
+  "aoi": "Carrascal",
+  "evento": "2023-08-04",
+  "nombre": "Wildfire in Portugal",
+  "pais": [
+   "Portugal"
+  ],
+  "imagen": "2023-08-06",
+  "sensor": "SPOT-6-7",
+  "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR681/AOI01/DEL_PRODUCT/EMSR681_AOI01_DEL_PRODUCT_observedEventA_v1.json",
+  "zip": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR681/AOI01/DEL_PRODUCT/EMSR681_AOI01_DEL_PRODUCT_v1.zip",
+  "d_min": null
+ },
+ {
+  "id": "EMSR671-AOI01_DEL_M1",
+  "ems": "EMSR671",
+  "producto": "AOI01_DEL_M1",
+  "aoi": "Puntagorda",
+  "evento": "2023-07-15",
+  "nombre": "Wildfire in La Palma, Spain",
+  "pais": [
+   "Spain"
+  ],
+  "imagen": "2023-07-18",
+  "sensor": "Pleiades",
+  "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR671/AOI01/DEL_MONIT01/EMSR671_AOI01_DEL_MONIT01_observedEventA_v2.json",
+  "zip": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR671/AOI01/DEL_MONIT01/EMSR671_AOI01_DEL_MONIT01_v2.zip",
+  "d_min": 1463.0,
+  "ha_60": 0.0,
+  "ha_dentro": 0.0,
+  "ha_300": 0.0,
+  "ha_quemado": 2138.6,
+  "vaso_ha": 1160.8,
+  "vaso_caja": [
+   -17.9997,
+   28.6922,
+   -17.9674,
+   28.747
+  ],
+  "contacto": [
+   -17.9795,
+   28.7499
+  ],
+  "caja": [
+   -18.051,
+   28.643,
+   -17.846,
+   28.823
+  ],
+  "cortes": []
+ },
+ {
+  "id": "EMSR667-AOI01_DEL_M0",
+  "ems": "EMSR667",
+  "producto": "AOI01_DEL_M0",
+  "aoi": "Pinofranqueado",
+  "evento": "2023-05-17",
+  "nombre": "Wildfire in Caceres, Spain",
+  "pais": [
+   "Spain"
+  ],
+  "imagen": "2023-05-19",
+  "sensor": "Sentinel-2",
+  "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR667/AOI01/DEL_PRODUCT/EMSR667_AOI01_DEL_PRODUCT_observedEventA_v2.json",
+  "zip": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR667/AOI01/DEL_PRODUCT/EMSR667_AOI01_DEL_PRODUCT_v2.zip",
+  "d_min": null
+ },
+ {
+  "id": "EMSR656-AOI01_DEL_M2",
+  "ems": "EMSR656",
+  "producto": "AOI01_DEL_M2",
+  "aoi": "Villanueva de Viver",
+  "evento": "2023-03-23",
+  "nombre": "Fire in Castellon and Teruel provinces, Spain",
+  "pais": [
+   "Spain"
+  ],
+  "imagen": "2023-03-28",
+  "sensor": "SPOT-6-7",
+  "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR656/AOI01/DEL_MONIT02/EMSR656_AOI01_DEL_MONIT02_observedEventA_v1.json",
+  "zip": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR656/AOI01/DEL_MONIT02/EMSR656_AOI01_DEL_MONIT02_v1.zip",
+  "d_min": 138.2,
+  "ha_60": 0.0,
+  "ha_dentro": 0.0,
+  "ha_300": 5.7,
+  "ha_quemado": 4496.9,
+  "vaso_ha": 237.5,
+  "vaso_caja": [
+   -0.5989,
+   40.0851,
+   -0.5459,
+   40.1099
+  ],
+  "contacto": [
+   -0.5975,
+   40.1068
+  ],
+  "caja": [
+   -0.702,
+   39.981,
+   -0.468,
+   40.162
+  ],
+  "cortes": []
+ }
+]

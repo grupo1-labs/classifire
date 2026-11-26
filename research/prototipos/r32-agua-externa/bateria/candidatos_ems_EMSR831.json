@@ -1,0 +1,80 @@
+[
+ {
+  "id": "EMSR831-AOI01_DEL_M6",
+  "ems": "EMSR831",
+  "producto": "AOI01_DEL_M6",
+  "aoi": "Trancoso",
+  "evento": "2025-08-09",
+  "nombre": "Wildfire in Beiras e Serra da Estrela, Portugal",
+  "pais": [
+   "Portugal"
+  ],
+  "imagen": "2025-08-19",
+  "sensor": "SPOT-6-7",
+  "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR831/AOI01/DEL_MONIT06/EMSR831_AOI01_DEL_MONIT06_observedEventA_v1.json",
+  "zip": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR831/AOI01/DEL_MONIT06/EMSR831_AOI01_DEL_MONIT06_v1.zip",
+  "d_min": 0.0,
+  "ha_60": 23.5,
+  "ha_dentro": 0.3,
+  "ha_300": 246.2,
+  "ha_quemado": 66221.3,
+  "vaso_ha": 550.8,
+  "vaso_caja": [
+   -7.5484,
+   40.9248,
+   -7.5264,
+   40.9866
+  ],
+  "contacto": [
+   -7.3914,
+   40.8216
+  ],
+  "caja": [
+   -7.569,
+   40.686,
+   -7.213,
+   40.957
+  ],
+  "cortes": [
+   "R16/R28 trancoso-2025"
+  ]
+ },
+ {
+  "id": "EMSR831-AOI02_DEL_M10",
+  "ems": "EMSR831",
+  "producto": "AOI02_DEL_M10",
+  "aoi": "Barroca Grande",
+  "evento": "2025-08-09",
+  "nombre": "Wildfire in Beiras e Serra da Estrela, Portugal",
+  "pais": [
+   "Portugal"
+  ],
+  "imagen": "2025-08-25",
+  "sensor": "WorldView-2",
+  "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR831/AOI02/DEL_MONIT10/EMSR831_AOI02_DEL_MONIT10_observedEventA_v1.json",
+  "zip": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR831/AOI02/DEL_MONIT10/EMSR831_AOI02_DEL_MONIT10_v1.zip",
+  "d_min": 178.9,
+  "ha_60": 0.0,
+  "ha_dentro": 0.0,
+  "ha_300": 7.4,
+  "ha_quemado": 58073.5,
+  "vaso_ha": 159.9,
+  "vaso_caja": [
+   -7.8656,
+   40.0893,
+   -7.8284,
+   40.1233
+  ],
+  "contacto": [
+   -7.8264,
+   40.1214
+  ],
+  "caja": [
+   -8.003,
+   39.986,
+   -7.65,
+   40.257
+  ],
+  "cortes": []
+ }
+]

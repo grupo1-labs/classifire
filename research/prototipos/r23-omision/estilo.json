@@ -1,0 +1,20 @@
+{
+ "AOI02_DEL_M2": {
+  "ref_ha": 2700.2,
+  "iou": 0.8244,
+  "fp_ha": 225.3,
+  "fn_ha": 288.4,
+  "fp_franja_ha": 148.3,
+  "fn_franja_ha": 160.8,
+  "perimetro_km": 168.0
+ },
+ "AOI03_DEL_M2": {
+  "ref_ha": 15440.6,
+  "iou": 0.7997,
+  "fp_ha": 2412.9,
+  "fn_ha": 1164.0,
+  "fp_franja_ha": 2160.4,
+  "fn_franja_ha": 875.9,
+  "perimetro_km": 1718.2
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "par": "niebla-huelva",
+ "ambas": {
+  "ha": 196.0,
+  "manchas": 49,
+  "mayor_ha": 129.3,
+  "manchas_mayores_5ha": 3,
+  "real_ha": 0.13
+ },
+ "solo_gsw": {
+  "ha": 137.1,
+  "manchas": 342,
+  "mayor_ha": 11.7,
+  "manchas_mayores_5ha": 5,
+  "real_ha": 0.38
+ },
+ "solo_osm": {
+  "ha": 74.5,
+  "manchas": 290,
+  "mayor_ha": 13.0,
+  "manchas_mayores_5ha": 1,
+  "real_ha": 1.47
+ }
+}

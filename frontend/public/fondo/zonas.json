@@ -1,0 +1,72 @@
+{
+ "name": "Ortofoto PNOA",
+ "attribution": "© Instituto Geográfico Nacional (PNOA, CC-BY 4.0)",
+ "zonas": [
+  {
+   "zona": "la-mierla-2026",
+   "tiles": [
+    "/fondo/la-mierla-2026/{z}/{x}/{y}.webp"
+   ],
+   "minzoom": 9,
+   "maxzoom": 13,
+   "bounds": [
+    -3.57546,
+    40.80842,
+    -2.54114,
+    41.37958
+   ],
+   "correccion": {
+    "imagen": "/fondo/la-mierla-2026/correccion.webp",
+    "z": 14,
+    "x0": 8029,
+    "y0": 6119,
+    "px": 32,
+    "escala": 0.005
+   }
+  },
+  {
+   "zona": "niebla-2026",
+   "tiles": [
+    "/fondo/niebla-2026/{z}/{x}/{y}.webp"
+   ],
+   "minzoom": 9,
+   "maxzoom": 13,
+   "bounds": [
+    -6.98848,
+    37.28282,
+    -6.33182,
+    37.69418
+   ],
+   "correccion": {
+    "imagen": "/fondo/niebla-2026/correccion.webp",
+    "z": 14,
+    "x0": 7873,
+    "y0": 6337,
+    "px": 32,
+    "escala": 0.005
+   }
+  },
+  {
+   "zona": "sierra-oeste-2026",
+   "tiles": [
+    "/fondo/sierra-oeste-2026/{z}/{x}/{y}.webp"
+   ],
+   "minzoom": 9,
+   "maxzoom": 13,
+   "bounds": [
+    -5.10329,
+    40.03322,
+    -3.89671,
+    40.71678
+   ],
+   "correccion": {
+    "imagen": "/fondo/sierra-oeste-2026/correccion.webp",
+    "z": 14,
+    "x0": 7959,
+    "y0": 6159,
+    "px": 32,
+    "escala": 0.005
+   }
+  }
+ ]
+}

@@ -1,0 +1,219 @@
+{
+ "fondo sin quemar": {
+  "px_muestra": 340000,
+  "B02": 0.078,
+  "B03": 0.111,
+  "B04": 0.15,
+  "B8A": 0.296,
+  "B11": 0.353,
+  "B12": 0.238,
+  "NBR": 0.106,
+  "V": 0.113,
+  "nd(B04,B02)": 0.314,
+  "NBR2": 0.201
+ },
+ "quemado acertado": {
+  "px_muestra": 173129,
+  "B02": 0.054,
+  "B03": 0.064,
+  "B04": 0.079,
+  "B8A": 0.119,
+  "B11": 0.206,
+  "B12": 0.212,
+  "NBR": -0.28,
+  "V": 0.066,
+  "nd(B04,B02)": 0.192,
+  "NBR2": -0.006
+ },
+ "sobra: arbolado": {
+  "px_muestra": 306,
+  "B02": 0.028,
+  "B03": 0.049,
+  "B04": 0.046,
+  "B8A": 0.219,
+  "B11": 0.207,
+  "B12": 0.154,
+  "NBR": 0.09,
+  "V": 0.041,
+  "nd(B04,B02)": 0.278,
+  "NBR2": 0.162
+ },
+ "sobra: urbano": {
+  "px_muestra": 30541,
+  "B02": 0.125,
+  "B03": 0.155,
+  "B04": 0.205,
+  "B8A": 0.273,
+  "B11": 0.36,
+  "B12": 0.333,
+  "NBR": -0.107,
+  "V": 0.162,
+  "nd(B04,B02)": 0.227,
+  "NBR2": 0.034
+ },
+ "sobra: cultivo": {
+  "px_muestra": 47688,
+  "B02": 0.092,
+  "B03": 0.135,
+  "B04": 0.195,
+  "B8A": 0.266,
+  "B11": 0.404,
+  "B12": 0.337,
+  "NBR": -0.113,
+  "V": 0.141,
+  "nd(B04,B02)": 0.345,
+  "NBR2": 0.089
+ },
+ "sobra: orilla de agua": {
+  "px_muestra": 5785,
+  "B02": 0.039,
+  "B03": 0.064,
+  "B04": 0.059,
+  "B8A": 0.08,
+  "B11": 0.141,
+  "B12": 0.111,
+  "NBR": -0.134,
+  "V": 0.053,
+  "nd(B04,B02)": 0.242,
+  "NBR2": 0.115
+ },
+ "sobra: pasto": {
+  "px_muestra": 36350,
+  "B02": 0.081,
+  "B03": 0.115,
+  "B04": 0.16,
+  "B8A": 0.242,
+  "B11": 0.383,
+  "B12": 0.3,
+  "NBR": -0.11,
+  "V": 0.119,
+  "nd(B04,B02)": 0.319,
+  "NBR2": 0.122
+ },
+ "sobra: suelo desnudo": {
+  "px_muestra": 333,
+  "B02": 0.142,
+  "B03": 0.172,
+  "B04": 0.215,
+  "B8A": 0.275,
+  "B11": 0.366,
+  "B12": 0.339,
+  "NBR": -0.117,
+  "V": 0.175,
+  "nd(B04,B02)": 0.203,
+  "NBR2": 0.04
+ },
+ "sobra: arderá después (EFFIS)": {
+  "px_muestra": 8451,
+  "B02": 0.077,
+  "B03": 0.104,
+  "B04": 0.143,
+  "B8A": 0.223,
+  "B11": 0.368,
+  "B12": 0.273,
+  "NBR": -0.109,
+  "V": 0.108,
+  "nd(B04,B02)": 0.324,
+  "NBR2": 0.149
+ },
+ "sobra: matorral": {
+  "px_muestra": 22,
+  "B02": 0.056,
+  "B03": 0.08,
+  "B04": 0.087,
+  "B8A": 0.238,
+  "B11": 0.284,
+  "B12": 0.233,
+  "NBR": -0.038,
+  "V": 0.078,
+  "nd(B04,B02)": 0.311,
+  "NBR2": 0.126
+ },
+ "por_trozo": {
+  "trozos": 4521,
+  "acierto_ha": 33166.9,
+  "sobra_ha": 7583.8,
+  "curva": [
+   {
+    "brillo_mediano_mayor_que": 0.08,
+    "y_nbr_mediano_mayor_que_-0,2": false,
+    "quemado_en_trozos_ha": 18058.1,
+    "quemado_en_trozos_pct": 54.45,
+    "sobra_en_trozos_ha": 6740.2,
+    "sobra_en_trozos_pct": 88.9
+   },
+   {
+    "brillo_mediano_mayor_que": 0.08,
+    "y_nbr_mediano_mayor_que_-0,2": true,
+    "quemado_en_trozos_ha": 523.3,
+    "quemado_en_trozos_pct": 1.58,
+    "sobra_en_trozos_ha": 5524.8,
+    "sobra_en_trozos_pct": 72.8
+   },
+   {
+    "brillo_mediano_mayor_que": 0.09,
+    "y_nbr_mediano_mayor_que_-0,2": false,
+    "quemado_en_trozos_ha": 1223.9,
+    "quemado_en_trozos_pct": 3.69,
+    "sobra_en_trozos_ha": 5481.4,
+    "sobra_en_trozos_pct": 72.3
+   },
+   {
+    "brillo_mediano_mayor_que": 0.09,
+    "y_nbr_mediano_mayor_que_-0,2": true,
+    "quemado_en_trozos_ha": 478.2,
+    "quemado_en_trozos_pct": 1.44,
+    "sobra_en_trozos_ha": 5419.2,
+    "sobra_en_trozos_pct": 71.5
+   },
+   {
+    "brillo_mediano_mayor_que": 0.1,
+    "y_nbr_mediano_mayor_que_-0,2": false,
+    "quemado_en_trozos_ha": 1080.8,
+    "quemado_en_trozos_pct": 3.26,
+    "sobra_en_trozos_ha": 5131.2,
+    "sobra_en_trozos_pct": 67.7
+   },
+   {
+    "brillo_mediano_mayor_que": 0.1,
+    "y_nbr_mediano_mayor_que_-0,2": true,
+    "quemado_en_trozos_ha": 335.5,
+    "quemado_en_trozos_pct": 1.01,
+    "sobra_en_trozos_ha": 5069.1,
+    "sobra_en_trozos_pct": 66.8
+   },
+   {
+    "brillo_mediano_mayor_que": 0.11,
+    "y_nbr_mediano_mayor_que_-0,2": false,
+    "quemado_en_trozos_ha": 219.7,
+    "quemado_en_trozos_pct": 0.66,
+    "sobra_en_trozos_ha": 4415.2,
+    "sobra_en_trozos_pct": 58.2
+   },
+   {
+    "brillo_mediano_mayor_que": 0.11,
+    "y_nbr_mediano_mayor_que_-0,2": true,
+    "quemado_en_trozos_ha": 202.0,
+    "quemado_en_trozos_pct": 0.61,
+    "sobra_en_trozos_ha": 4413.8,
+    "sobra_en_trozos_pct": 58.2
+   },
+   {
+    "brillo_mediano_mayor_que": 0.12,
+    "y_nbr_mediano_mayor_que_-0,2": false,
+    "quemado_en_trozos_ha": 117.9,
+    "quemado_en_trozos_pct": 0.36,
+    "sobra_en_trozos_ha": 4132.8,
+    "sobra_en_trozos_pct": 54.5
+   },
+   {
+    "brillo_mediano_mayor_que": 0.12,
+    "y_nbr_mediano_mayor_que_-0,2": true,
+    "quemado_en_trozos_ha": 100.5,
+    "quemado_en_trozos_pct": 0.3,
+    "sobra_en_trozos_ha": 4131.4,
+    "sobra_en_trozos_pct": 54.5
+   }
+  ]
+ }
+}

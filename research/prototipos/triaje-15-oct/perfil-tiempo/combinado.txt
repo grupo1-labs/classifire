@@ -1,0 +1,9 @@
+load average: 1.99, 2.41, 1.65
+base timings: {'read': 1.04, 'scene': 8.31, 'detectors': 5.89, 'measures': 8.56, 'write': 0.1, 'total': 23.96}
+cand timings: {'read': 0.52, 'scene': 1.32, 'detectors': 2.46, 'measures': 4.69, 'write': 0.09, 'total': 9.1}
+load average: 2.80, 2.56, 1.73
+base timings: {'read': 0.54, 'scene': 1.8, 'detectors': 2.49, 'measures': 4.73, 'write': 0.13, 'total': 9.71}
+cand timings: {'read': 0.55, 'scene': 1.33, 'detectors': 2.45, 'measures': 4.67, 'write': 0.13, 'total': 9.15}
+load average: 3.14, 2.65, 1.78
+base timings: {'read': 0.52, 'scene': 1.62, 'detectors': 2.46, 'measures': 4.63, 'write': 0.15, 'total': 9.41}
+cand timings: {'read': 0.53, 'scene': 1.36, 'detectors': 2.48, 'measures': 4.66, 'write': 0.13, 'total': 9.18}

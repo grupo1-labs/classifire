@@ -1,0 +1,40 @@
+{
+  "fires": [
+    {
+      "slug": "la-mierla-2026-07-21",
+      "lon": -3.08192,
+      "lat": 41.08287,
+      "date": "2026-07-21",
+      "burned_ha": 19991.9,
+      "burned_range_ha": [
+        17748.6,
+        22290.8
+      ],
+      "image": "/fires/la-mierla-2026-07-21.jpg"
+    },
+    {
+      "slug": "avila-madrid-2026-07-26",
+      "lon": -4.48086,
+      "lat": 40.38016,
+      "date": "2026-07-26",
+      "burned_ha": 31525.3,
+      "burned_range_ha": [
+        29166.8,
+        33976.9
+      ],
+      "image": "/fires/avila-madrid-2026-07-26.jpg"
+    },
+    {
+      "slug": "niebla-2026-08-08",
+      "lon": -6.66548,
+      "lat": 37.49084,
+      "date": "2026-08-08",
+      "burned_ha": 2832.7,
+      "burned_range_ha": [
+        2573.4,
+        3101.8
+      ],
+      "image": "/fires/niebla-2026-08-08.jpg"
+    }
+  ]
+}

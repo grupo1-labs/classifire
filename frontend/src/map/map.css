@@ -1,0 +1,662 @@
+/* El mapa: a todo su hueco, con los
+   controles encima, en sus esquinas. La interfaz va con los tokens del tema (index.css); los colores de los datos, con
+   los de viewer/styles.ts. */
+.map-view {
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+}
+
+/* «Capas ▾» (y «Comparar») arriba a la izquierda. 2D | 3D van en la cabecera. */
+.map-bar {
+  position: absolute;
+  left: 14px;
+  top: 14px;
+  z-index: 8;
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+}
+.map-bar > div {
+  position: relative;
+}
+.map-ctrl {
+  background: var(--overlay-bg);
+  color: var(--overlay-ink);
+  border: 1px solid var(--rule-2);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 7px 14px;
+  cursor: pointer;
+}
+.map-ctrl:hover:not(:disabled) {
+  border-color: var(--accent);
+}
+.map-ctrl[aria-expanded='true'],
+.map-ctrl[aria-pressed='true'] {
+  border-color: var(--accent);
+  box-shadow: inset 0 -2px 0 var(--accent);
+}
+.map-ctrl:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+/* El desplegable de «Capas», agrupado: cada grupo con su rótulo. */
+.map-layers {
+  position: absolute;
+  left: 0;
+  top: calc(100% + 8px);
+  z-index: 9;
+  min-width: 290px;
+  max-height: calc(100svh - 230px);
+  overflow-y: auto;
+  padding: 10px 16px 14px;
+  background: var(--overlay-bg);
+  color: var(--overlay-ink);
+  box-shadow: 0 8px 28px rgb(0 0 0 / 0.35);
+}
+.map-layers .eyebrow {
+  display: block;
+  margin: 10px 0 3px;
+  color: var(--overlay-muted);
+}
+.map-layers > div:first-child .eyebrow {
+  margin-top: 0;
+}
+.map-layers label {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  padding: 3px 0;
+  cursor: pointer;
+  font-size: 14px;
+  white-space: nowrap;
+}
+.map-layers label:has(input:disabled) {
+  color: var(--overlay-muted);
+  cursor: default;
+}
+.map-layers .map-layers-sub {
+  margin-left: 29px;
+}
+.map-layers input {
+  accent-color: var(--accent);
+}
+.map-layers input[type='range'] {
+  width: 100%;
+}
+/* La leyenda, abajo a la izquierda, encima de la escala: solo lo encendido. */
+.map-legend {
+  position: absolute;
+  left: 14px;
+  bottom: 42px;
+  z-index: 5;
+  --c: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  max-width: calc(100% - 200px);
+  margin: 0;
+  padding: 6px 12px;
+  list-style: none;
+  background: var(--overlay-bg);
+  color: var(--overlay-ink);
+  font-size: 12.5px;
+}
+.map-legend li {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  white-space: nowrap;
+}
+.map-legend .map-legend-note {
+  color: var(--overlay-muted);
+  white-space: normal;
+}
+.map-line-mark {
+  display: inline-block;
+  flex: none;
+  width: 20px;
+  height: 0;
+}
+.map-diamond-mark {
+  display: inline-block;
+  flex: none;
+  width: 9px;
+  height: 9px;
+  margin: 0 5px;
+  transform: rotate(45deg);
+  background: var(--overlay-ink);
+}
+.map-tones-mark {
+  display: inline-flex;
+  flex: none;
+}
+.map-tones-mark i {
+  display: inline-block;
+  width: 11px;
+  height: 11px;
+}
+
+/* «Fondo», abajo a la derecha, a la izquierda de ⌂, el zoom y la brújula: la miniatura del fondo puesto, que abre las de
+   todos. */
+.map-basemap {
+  position: absolute;
+  right: 52px;
+  bottom: 20px;
+  z-index: 8;
+}
+.map-basemap > div {
+  position: relative;
+}
+.map-basemap-button {
+  position: relative;
+  display: block;
+  width: 96px;
+  height: 72px;
+  padding: 0;
+  border: 2px solid var(--overlay-ink);
+  background: #000 center / cover;
+  cursor: pointer;
+}
+.map-basemap-button:hover,
+.map-basemap-button[aria-expanded='true'] {
+  border-color: var(--accent);
+}
+.map-basemap-button span {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 2px 6px;
+  background: var(--overlay-bg);
+  color: var(--overlay-ink);
+  font-size: 11.5px;
+  font-weight: 600;
+  text-align: left;
+}
+.map-basemaps {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 8px);
+  z-index: 9;
+  display: flex;
+  /* Arriba: un botón centra su contenido, y las miniaturas con el pie en una línea bajaban. */
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px;
+  background: var(--overlay-bg);
+  color: var(--overlay-ink);
+  box-shadow: 0 8px 28px rgb(0 0 0 / 0.35);
+}
+.map-mini {
+  width: 132px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.map-mini img,
+.map-mini-empty {
+  display: block;
+  width: 132px;
+  height: 84px;
+  object-fit: cover;
+  border: 2px solid transparent;
+  background: #000;
+}
+.map-mini[aria-selected='true'] img,
+.map-mini[aria-selected='true'] .map-mini-empty,
+.map-mini:hover img {
+  border-color: var(--accent);
+}
+.map-mini b {
+  display: block;
+  margin-top: 4px;
+  font-size: 13px;
+}
+.map-mini small {
+  color: var(--overlay-muted);
+  font-size: 11.5px;
+}
+
+/* Lo que dice el mapa mientras llegan sus imágenes. */
+.map-note {
+  position: absolute;
+  top: 14px;
+  left: 50%;
+  z-index: 6;
+  transform: translateX(-50%);
+  margin: 0;
+  padding: 5px 12px;
+  background: var(--overlay-bg);
+  color: var(--overlay-muted);
+  font-size: 12.5px;
+}
+
+/* Los controles de MapLibre, rectos y con los colores de los paneles, como la maqueta. */
+.map-view .maplibregl-ctrl-group {
+  border-radius: 0;
+}
+.map-view .maplibregl-ctrl-scale {
+  background: var(--overlay-bg);
+  color: var(--overlay-ink);
+  border-color: var(--overlay-ink);
+  font-family: var(--font-mono);
+}
+
+/* ═════════ El mapa de la variante B de la maqueta del cliente final ═════════
+   La interfaz de B flota encima del mapa y dice lo que tapa en variables de `:root` (shell/chrome.ts):
+   `--cromo-*` (el área libre, el padding de la cámara), `--leyenda-derecha` y `--leyenda-abajo` (el bloque de abajo),
+   `--bajo-fichas` (debajo van Capas) y `--barra-abajo` (debajo va el carril). Sin ellas, cada control va en su esquina.
+   Sin `backdrop-filter`: con el mapa repintando cada fotograma, desenfocar lo de debajo de cada panel costaba ~17 ms por
+   fotograma a 2560×1340 en la maqueta; los paneles van algo más opacos. */
+.map-view {
+  --map-gap: 10px;
+  --map-dock: calc(var(--leyenda-derecha, 116px) - 96px - var(--map-gap));
+}
+
+/* El carril de la izquierda: Capas, Comparar y la ayuda; en el móvil, a la derecha, con Fondo, 2D | 3D y ⌂. */
+.map-rail {
+  position: absolute;
+  z-index: 6;
+  left: var(--map-gap);
+  top: calc(var(--barra-abajo, 0px) + 12px);
+  display: flex;
+  flex-direction: column;
+  width: 42px;
+  background: var(--overlay-bg);
+  border: 1px solid var(--rule);
+}
+.map-rail button,
+.map-nav button {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 0;
+  border-bottom: 1px solid var(--rule);
+  background: none;
+  color: var(--overlay-ink);
+  cursor: pointer;
+}
+.map-rail button:last-child,
+.map-nav button:last-child {
+  border-bottom: 0;
+}
+.map-rail button:hover:not(:disabled),
+.map-nav button:hover {
+  background: rgb(232 234 236 / 0.08);
+}
+.map-rail button[aria-expanded='true'] {
+  color: var(--accent);
+}
+.map-rail button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+.map-rail-text {
+  font: 600 13px/1 var(--font-label);
+  letter-spacing: 0.06em;
+}
+.map-rail .map-rail-mobile {
+  display: none;
+}
+
+/* Capas: opaco, a la derecha del carril y debajo de las fichas de estado, con la cabecera fija «Capas ✕». */
+.map-view .map-layers {
+  left: 60px;
+  top: var(--bajo-fichas, 12px);
+  z-index: 8;
+  width: 300px;
+  min-width: 0;
+  max-height: calc(100% - var(--bajo-fichas, 12px) - var(--leyenda-abajo, 10px) - 70px);
+}
+.map-layers {
+  padding: 0 14px 14px;
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  box-shadow: 0 14px 40px rgb(0 0 0 / 0.5);
+}
+.map-layers-head {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 -14px 2px;
+  padding: 6px 6px 6px 14px;
+  background: var(--paper);
+  border-bottom: 1px solid var(--rule);
+}
+.map-layers .map-layers-head .eyebrow {
+  margin: 0;
+  color: var(--overlay-ink);
+}
+.map-layers-head button {
+  width: 30px;
+  height: 30px;
+  border: 0;
+  background: none;
+  color: var(--overlay-ink);
+  cursor: pointer;
+}
+.map-layers-head button:hover {
+  color: var(--accent);
+}
+.map-layers > div:first-child .eyebrow {
+  margin-top: 0;
+}
+.map-layers [role='group'] > .eyebrow {
+  margin: 12px 0 6px;
+}
+.map-layers label {
+  font-size: 13.5px;
+  padding: 5px 0;
+}
+.map-layers label > span {
+  white-space: normal;
+  line-height: 1.25;
+}
+.map-layers .eyebrow,
+.map-sliders .eyebrow {
+  font: 600 11px/1.2 var(--font-label);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.map-layers label small {
+  margin-left: auto;
+  padding-left: 8px;
+  color: var(--overlay-muted);
+  font: 500 11px/1 var(--font-label);
+}
+.map-layers .map-layers-sub {
+  margin-left: 24px;
+  gap: 10px;
+  font-size: 12.5px;
+  color: var(--overlay-muted);
+}
+.map-layers .map-layers-sub input {
+  flex: 1;
+}
+.map-sliders label {
+  display: block;
+  padding: 0;
+}
+.map-sliders .eyebrow {
+  display: block;
+  margin: 12px 0 6px;
+  color: var(--overlay-muted);
+}
+.map-sliders input[type='range'] {
+  width: 100%;
+}
+.map-sliders button {
+  border: 0;
+  background: none;
+  color: var(--overlay-ink);
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+/* En el móvil, Capas va como una hoja con un velo detrás, que la cierra al tocarlo. */
+.map-veil {
+  display: none;
+}
+
+/* La leyenda, centrada en el bloque de abajo: del borde izquierdo del carril a la columna de los controles del mapa. */
+.map-bottom {
+  position: absolute;
+  z-index: 4;
+  left: var(--map-gap);
+  right: var(--leyenda-derecha, 116px);
+  bottom: var(--leyenda-abajo, 10px);
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+}
+.map-bottom .map-legend {
+  position: static;
+  max-width: 100%;
+  justify-content: center;
+  gap: 4px 18px;
+  padding: 7px 14px;
+  font-size: 12px;
+  pointer-events: auto;
+}
+.map-bottom .map-legend:empty {
+  display: none;
+}
+.map-rings-mark {
+  display: inline-block;
+  flex: none;
+  width: 14px;
+  height: 0;
+  border-top: 1.5px dashed rgb(232 234 236 / 0.85);
+}
+/* Las muestras de las capas nuevas, como las de la maqueta del cliente final. */
+.map-front-mark {
+  display: inline-block;
+  flex: none;
+  width: 20px;
+  height: 4px;
+  background: #ef1d1d;
+  box-shadow: 0 0 0 1px rgb(0 0 0 / 0.6);
+}
+.map-road-mark {
+  display: inline-block;
+  flex: none;
+  width: 20px;
+  height: 4px;
+  background: #ffd400;
+  box-shadow: 0 0 0 1px rgb(0 0 0 / 0.55);
+}
+.map-road-mark.dim {
+  opacity: 0.5;
+}
+/* Lo cortado, discontinuo; y el recorrido, gris y fino (los colores de RoadMarks.ts). */
+.map-road-mark.dashed {
+  background: repeating-linear-gradient(90deg, #ffd400 0 5px, transparent 5px 9px);
+  box-shadow: none;
+}
+.map-road-mark.course {
+  height: 2px;
+  background: #c9cfd4;
+}
+.map-wind-mark {
+  display: inline-block;
+  flex: none;
+  width: 26px;
+  height: 5px;
+  background: linear-gradient(to right, rgb(110 200 255), #fff);
+}
+.map-wind-mark.aloft {
+  background: linear-gradient(to right, rgb(175 140 255), rgb(220 200 255));
+}
+.map-bands-mark {
+  display: inline-block;
+  flex: none;
+  width: 30px;
+  height: 8px;
+  background: linear-gradient(
+    to right,
+    rgb(189 0 38 / 0.9),
+    rgb(240 59 32 / 0.85),
+    rgb(253 141 60 / 0.8),
+    rgb(254 204 92 / 0.75)
+  );
+}
+.map-reached-mark {
+  display: inline-block;
+  flex: none;
+  width: 9px;
+  height: 9px;
+  margin: 0 3px;
+  transform: rotate(45deg);
+  background: #ff7a1a;
+  box-shadow: 0 0 0 1.5px #fff;
+}
+.map-legend .smoke-icon {
+  width: 18px;
+  height: 14px;
+  flex: none;
+}
+.map-grid-mark {
+  display: inline-block;
+  flex: none;
+  width: 14px;
+  height: 10px;
+  background:
+    linear-gradient(rgb(232 234 236 / 0.6) 1px, transparent 1px) 0 0 / 5px 5px,
+    linear-gradient(90deg, rgb(232 234 236 / 0.6) 1px, transparent 1px) 0 0 / 5px 5px;
+}
+
+/* A la derecha del bloque de abajo: «Fondo» (96 × 72), alineado con él, y encima ⌂, el zoom y la brújula. Con la
+   línea de tiempo, a su altura, como la captura 04 de la maqueta: `--bloque-abajo` es donde empieza el bloque,
+   encima del pie; sin ella, es `--leyenda-abajo`. */
+.map-view .map-basemap {
+  right: var(--map-dock);
+  bottom: var(--bloque-abajo, var(--leyenda-abajo, 10px));
+}
+.map-view .map-basemap-button {
+  height: 72px;
+  border-color: rgb(232 234 236 / 0.85);
+  box-shadow: 0 2px 10px rgb(0 0 0 / 0.5);
+}
+.map-nav {
+  position: absolute;
+  z-index: 5;
+  right: var(--map-dock);
+  bottom: calc(var(--bloque-abajo, var(--leyenda-abajo, 10px)) + 72px + 8px);
+  display: flex;
+  flex-direction: column;
+  background: var(--overlay-bg);
+  border: 1px solid var(--rule);
+}
+.map-nav button {
+  width: 34px;
+  height: 34px;
+}
+.map-nav svg {
+  transition: transform 0.1s linear;
+}
+.map-view .maplibregl-ctrl-bottom-left {
+  left: var(--map-gap);
+  bottom: calc(var(--leyenda-abajo, 10px) + 44px);
+}
+.map-view .maplibregl-ctrl-bottom-right {
+  right: var(--map-dock);
+  bottom: calc(var(--bloque-abajo, var(--leyenda-abajo, 10px)) + 72px + 8px + 4 * 34px + 2px + 8px);
+}
+.map-view .maplibregl-ctrl-bottom-right .maplibregl-ctrl {
+  margin: 0;
+}
+
+/* La retícula de lo elegido: cuatro esquinas del acento, que se ven aunque el relieve tape lo elegido. */
+.map-reticle {
+  position: relative;
+  width: 34px;
+  height: 34px;
+  pointer-events: none;
+  animation: map-reticle 0.35s ease-out;
+}
+.map-reticle i {
+  position: absolute;
+  width: 9px;
+  height: 9px;
+  border: 0 solid var(--accent);
+}
+.map-reticle i:nth-child(1) {
+  top: 0;
+  left: 0;
+  border-width: 2px 0 0 2px;
+}
+.map-reticle i:nth-child(2) {
+  top: 0;
+  right: 0;
+  border-width: 2px 2px 0 0;
+}
+.map-reticle i:nth-child(3) {
+  bottom: 0;
+  right: 0;
+  border-width: 0 2px 2px 0;
+}
+.map-reticle i:nth-child(4) {
+  bottom: 0;
+  left: 0;
+  border-width: 0 0 2px 2px;
+}
+@keyframes map-reticle {
+  from {
+    transform: scale(2.4) rotate(45deg);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1) rotate(0);
+    opacity: 1;
+  }
+}
+
+/* El móvil (por debajo de 900 px): el carril a la derecha, por encima de la hoja de abajo; Capas y Fondo, como
+   hojas a todo el ancho; sin la leyenda, ⌂ y el zoom (⌂ va en el carril) ni la escala. */
+@media (max-width: 899px) {
+  .map-rail {
+    left: auto;
+    right: var(--map-gap);
+    top: auto;
+    bottom: calc(var(--leyenda-abajo, 10px) + 4px);
+  }
+  .map-rail button {
+    width: 42px;
+    height: 42px;
+  }
+  .map-rail .map-rail-mobile {
+    display: grid;
+  }
+  .map-rail .map-rail-desktop {
+    display: none;
+  }
+  .map-view .map-layers {
+    left: 8px;
+    right: 8px;
+    top: auto;
+    width: auto;
+    bottom: calc(var(--leyenda-abajo, 10px) + 4px);
+    max-height: 58%;
+  }
+  .map-veil {
+    display: block;
+    position: absolute;
+    inset: 0;
+    z-index: 7;
+    background: rgb(0 0 0 / 0.5);
+  }
+  .map-bottom,
+  .map-nav,
+  .map-view .maplibregl-ctrl-bottom-left,
+  .map-view .map-basemap-button {
+    display: none;
+  }
+  .map-view .map-basemap {
+    left: 8px;
+    right: 8px;
+    bottom: calc(var(--leyenda-abajo, 10px) + 4px);
+  }
+  /* Las atribuciones, arriba a la derecha del mapa: abajo van la hoja y el carril. */
+  .map-view .maplibregl-ctrl-bottom-right {
+    top: calc(var(--cromo-arriba, 0px) + 8px);
+    right: var(--map-gap);
+    bottom: auto;
+  }
+  .map-view .map-basemaps {
+    position: static;
+    overflow-x: auto;
+  }
+}

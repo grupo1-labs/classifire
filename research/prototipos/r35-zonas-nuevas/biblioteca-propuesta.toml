@@ -1,0 +1,511 @@
+# Camino A de R35: una escena de antes del fuego, a 60 m, por cada zona de incendios de 2026 de España y
+# Portugal (EFFIS ≥ 500 ha y Copernicus EMS). Generado por research/prototipos/r35-zonas-nuevas/propuesta_biblioteca.py.
+# `fire_dates`, `bbox` y `resolution` son campos nuevos (ver research/teledeteccion/situar-zonas-nuevas.md §7).
+
+# z01: Selaya (Cantabria, ES) 02-24; Soba (Cantabria, ES) 02-24
+[[scene]]
+name = "Selaya 28 dic"
+zone = "selaya"
+date = "2025-12-28"
+scene = "selaya-2026/2025-12-28_S2A"  # antes del fuego; nubes 25.4 %, cobertura 100%
+fire_dates = ["2026-02-24", "2026-02-24"]
+bbox = [-4.286, 42.92, -3.105, 43.491]
+resolution = 60
+
+# z02: Losar de la Vera (Cáceres, ES) 03-29
+[[scene]]
+name = "Losar de la Vera 16 mar"
+zone = "losar-de-la-vera"
+date = "2026-03-16"
+scene = "losar-de-la-vera-2026/2026-03-16_S2C"  # antes del fuego; nubes 0.8 %, cobertura 100%
+fire_dates = ["2026-03-29"]
+bbox = [-6.139, 39.9, -5.081, 40.439]
+resolution = 60
+
+# z03: Ponteareas (Pontevedra, ES) 04-06
+[[scene]]
+name = "Ponteareas 3 abr"
+zone = "ponteareas"
+date = "2026-04-03"
+scene = "ponteareas-2026/2026-04-03_S2A"  # antes del fuego; nubes 0.8 %, cobertura 100%
+fire_dates = ["2026-04-06"]
+bbox = [-9.102, 41.974, -8.01, 42.513]
+resolution = 60
+
+# z04: Allande (Asturias, ES) 04-06
+[[scene]]
+name = "Allande 3 abr"
+zone = "allande"
+date = "2026-04-03"
+scene = "allande-2026/2026-04-03_S2B"  # antes del fuego; nubes 2.2 %, cobertura 100%
+fire_dates = ["2026-04-06"]
+bbox = [-7.23, 43.077, -6.119, 43.616]
+resolution = 60
+
+# z05: Almonte (Huelva, ES) 05-24
+[[scene]]
+name = "Almonte 20 may"
+zone = "almonte"
+date = "2026-05-20"
+scene = "almonte-2026/2026-05-20_S2B"  # antes del fuego; nubes 0.2 %, cobertura 100%
+fire_dates = ["2026-05-24"]
+bbox = [-6.906, 36.597, -5.895, 37.136]
+resolution = 60
+
+# z06: Valencia de las Torres (Badajoz, ES) 05-28; Valencia de las Torres (Badajoz, ES) 05-30
+[[scene]]
+name = "Valencia de las Torres 20 may"
+zone = "valencia-de-las-torres"
+date = "2026-05-20"
+scene = "valencia-de-las-torres-2026/2026-05-20_S2B"  # antes del fuego; nubes 0.9 %, cobertura 100%
+fire_dates = ["2026-05-28", "2026-05-30"]
+bbox = [-6.502, 38.164, -5.365, 38.772]
+resolution = 60
+
+# z07: Montemolín (Badajoz, ES) 06-01
+[[scene]]
+name = "Montemolín 20 may"
+zone = "montemolin"
+date = "2026-05-20"
+scene = "montemolin-2026/2026-05-20_S2B"  # antes del fuego; nubes 0.8 %, cobertura 100%
+fire_dates = ["2026-06-01"]
+bbox = [-6.727, 37.935, -5.698, 38.474]
+resolution = 60
+
+# z08: Villanueva de los Castillejos (Huelva, ES) 06-05; San Bartolomé de la Torre (Huelva, ES) 06-08 EMSR881; Villanueva de las Cruces (Huelva, ES) 07-21; Wildfire in Huelva Province, Spain 09-15 EMSR932
+[[scene]]
+name = "Villanueva de los Castillejos 27 may"
+zone = "villanueva-de-los-castillejos"
+date = "2026-05-27"
+scene = "villanueva-de-los-castillejos-2026/2026-05-27_S2A"  # antes del fuego; nubes 1.4 %, cobertura 99%
+fire_dates = ["2026-06-05", "2026-06-08", "2026-07-21", "2026-09-15"]
+bbox = [-7.725, 37.184, -6.534, 38.059]
+resolution = 60
+
+# z09: Safara e Santo Aleixo da Restauração (Baixo Alentejo, PT) 06-07
+[[scene]]
+name = "Safara e Santo Aleixo da Restauração 15 may"
+zone = "safara-e-santo-aleixo-da-restauracao"
+date = "2026-05-15"
+scene = "safara-e-santo-aleixo-da-restauracao-2026/2026-05-15_S2C"  # antes del fuego; nubes 2.2 %, cobertura 97%
+fire_dates = ["2026-06-07"]
+bbox = [-7.69, 37.771, -6.664, 38.31]
+resolution = 60
+
+# z10: Obejo (Córdoba, ES) 06-13
+[[scene]]
+name = "Obejo 9 jun"
+zone = "obejo"
+date = "2026-06-09"
+scene = "obejo-2026/2026-06-09_S2B"  # antes del fuego; nubes 0.0 %, cobertura 100%
+fire_dates = ["2026-06-13"]
+bbox = [-5.281, 37.788, -4.255, 38.327]
+resolution = 60
+
+# z11: Ameixial (Algarve, PT) 06-23
+[[scene]]
+name = "Ameixial 19 jun"
+zone = "ameixial"
+date = "2026-06-19"
+scene = "ameixial-2026/2026-06-19_S2A"  # antes del fuego; nubes 3.4 %, cobertura 100%
+fire_dates = ["2026-06-23"]
+bbox = [-8.467, 37.096, -7.45, 37.635]
+resolution = 60
+
+# z12: Alcampell (Huesca, ES) 06-25 EMSR885
+[[scene]]
+name = "Alcampell 23 jun"
+zone = "alcampell"
+date = "2026-06-23"
+scene = "alcampell-2026/2026-06-23_S2B"  # antes del fuego; nubes 1.1 %, cobertura 100%
+fire_dates = ["2026-06-25"]
+bbox = [-0.202, 41.675, 0.884, 42.214]
+resolution = 60
+
+# z13: Congosto (León, ES) 06-25 EMSR887; Castropodame (León, ES) 07-22; Villafranca del Bierzo (León, ES) 07-30
+[[scene]]
+name = "Congosto 19 jun"
+zone = "congosto"
+date = "2026-06-19"
+scene = "congosto-2026/2026-06-19_S2A"  # antes del fuego; nubes 4.2 %, cobertura 100%
+fire_dates = ["2026-06-25", "2026-07-22", "2026-07-30"]
+bbox = [-7.306, 42.293, -5.884, 42.972]
+resolution = 60
+
+# z14: Oseja de Sajambre (León, ES) 06-26
+[[scene]]
+name = "Oseja de Sajambre 24 jun"
+zone = "oseja-de-sajambre"
+date = "2026-06-24"
+scene = "oseja-de-sajambre-2026/2026-06-24_S2C"  # antes del fuego; nubes 10.9 %, cobertura 100%
+fire_dates = ["2026-06-26"]
+bbox = [-5.631, 42.871, -4.523, 43.41]
+resolution = 60
+
+# z15: Leciñena (Zaragoza, ES) 06-30
+[[scene]]
+name = "Leciñena 23 jun"
+zone = "lecinena"
+date = "2026-06-23"
+scene = "lecinena-2026/2026-06-23_S2B"  # antes del fuego; nubes 0.2 %, cobertura 100%
+fire_dates = ["2026-06-30"]
+bbox = [-1.076, 41.584, 0.01, 42.123]
+resolution = 60
+
+# z16: Adeganha e Cardanha (Douro, PT) 07-01; Castedo (Douro, PT) 08-16
+[[scene]]
+name = "Adeganha e Cardanha 29 jun"
+zone = "adeganha-e-cardanha"
+date = "2026-06-29"
+scene = "adeganha-e-cardanha-2026/2026-06-29_S2A"  # antes del fuego; nubes 0.2 %, cobertura 100%
+fire_dates = ["2026-07-01", "2026-08-16"]
+bbox = [-7.746, 40.913, -6.468, 41.528]
+resolution = 60
+
+# z17: Cambra e Carvalhal de Vermilhas (Viseu Dão Lafões, PT) 07-02
+[[scene]]
+name = "Cambra e Carvalhal de Vermilhas 29 jun"
+zone = "cambra-e-carvalhal-de-vermilhas"
+date = "2026-06-29"
+scene = "cambra-e-carvalhal-de-vermilhas-2026/2026-06-29_S2A"  # antes del fuego; nubes 1.2 %, cobertura 100%
+fire_dates = ["2026-07-02"]
+bbox = [-8.807, 40.352, -7.742, 40.891]
+resolution = 60
+
+# z18: Cruïlles, Monells i Sant Sadurní de l'Heura (Girona, ES) 07-03 EMSR888
+[[scene]]
+name = "Cruïlles, Monells i Sant Sadurní de l'Heura 20 jun"
+zone = "cruilles"
+date = "2026-06-20"
+scene = "cruilles-2026/2026-06-20_S2B"  # antes del fuego; nubes 1.8 %, cobertura 100%
+fire_dates = ["2026-07-03"]
+bbox = [2.484, 41.623, 3.57, 42.162]
+resolution = 60
+
+# z19: Jerez de los Caballeros (Badajoz, ES) 07-06
+[[scene]]
+name = "Jerez de los Caballeros 4 jul"
+zone = "jerez-de-los-caballeros"
+date = "2026-07-04"
+scene = "jerez-de-los-caballeros-2026/2026-07-04_S2C"  # antes del fuego; nubes 0.1 %, cobertura 100%
+fire_dates = ["2026-07-06"]
+bbox = [-7.186, 38.02, -6.156, 38.559]
+resolution = 60
+
+# z20: Guardia, La (Toledo, ES) 07-08
+[[scene]]
+name = "Guardia, La 3 jul"
+zone = "la-guardia"
+date = "2026-07-03"
+scene = "la-guardia-2026/2026-07-03_S2A"  # antes del fuego; nubes 0.1 %, cobertura 100%
+fire_dates = ["2026-07-08"]
+bbox = [-4.297, 39.545, -3.245, 40.083]
+resolution = 60
+
+# z21: Gallardos, Los (Almería, ES) 07-09 EMSR892
+[[scene]]
+name = "Gallardos, Los 3 jul"
+zone = "los-gallardos"
+date = "2026-07-03"
+scene = "los-gallardos-2026/2026-07-03_S2B"  # antes del fuego; nubes 0.2 %, cobertura 100%
+fire_dates = ["2026-07-09"]
+bbox = [-2.505, 36.909, -1.491, 37.448]
+resolution = 60
+
+# z22: Luesia (Zaragoza, ES) 07-15 EMSR896
+[[scene]]
+name = "Luesia 11 jul"
+zone = "luesia"
+date = "2026-07-11"
+scene = "luesia-2026/2026-07-11_S2C"  # antes del fuego; nubes 0.5 %, cobertura 100%
+fire_dates = ["2026-07-15"]
+bbox = [-1.63, 42.054, -0.536, 42.593]
+resolution = 60
+
+# z23: Hinojosas de Calatrava (Ciudad Real, ES) 07-15
+[[scene]]
+name = "Hinojosas de Calatrava 13 jul"
+zone = "hinojosas-de-calatrava"
+date = "2026-07-13"
+scene = "hinojosas-de-calatrava-2026/2026-07-13_S2A"  # antes del fuego; nubes 0.0 %, cobertura 100%
+fire_dates = ["2026-07-15"]
+bbox = [-4.686, 38.33, -3.652, 38.869]
+resolution = 60
+
+# z24: Mierla, La (Guadalajara, ES) 07-16 EMSR898. Ya la cubre La Mierla 6 jul.
+
+# z25: Puentes Viejas (Madrid, ES) 07-16
+[[scene]]
+name = "Puentes Viejas 3 jul"
+zone = "puentes-viejas"
+date = "2026-07-03"
+scene = "puentes-viejas-2026/2026-07-03_S2A"  # antes del fuego; nubes 0.0 %, cobertura 100%
+fire_dates = ["2026-07-16"]
+bbox = [-4.153, 40.701, -3.082, 41.24]
+resolution = 60
+
+# z26: Pelayos del Arroyo (Segovia, ES) 07-20 EMSR900
+[[scene]]
+name = "Pelayos del Arroyo 16 jul"
+zone = "pelayos-del-arroyo"
+date = "2026-07-16"
+scene = "pelayos-del-arroyo-2026/2026-07-16_S2A"  # antes del fuego; nubes 1.8 %, cobertura 100%
+fire_dates = ["2026-07-20"]
+bbox = [-4.526, 40.794, -3.454, 41.333]
+resolution = 60
+
+# z27: Ejulve (Teruel, ES) 07-21
+[[scene]]
+name = "Ejulve 3 jul"
+zone = "ejulve"
+date = "2026-07-03"
+scene = "ejulve-2026/2026-07-03_S2B"  # antes del fuego; nubes 0.0 %, cobertura 100%
+fire_dates = ["2026-07-21"]
+bbox = [-1.043, 40.478, 0.024, 41.017]
+resolution = 60
+
+# z28: Corduente (Guadalajara, ES) 07-21
+[[scene]]
+name = "Corduente 13 jul"
+zone = "corduente"
+date = "2026-07-13"
+scene = "corduente-2026/2026-07-13_S2A"  # antes del fuego; nubes 4.1 %, cobertura 100%
+fire_dates = ["2026-07-21"]
+bbox = [-2.557, 40.691, -1.487, 41.23]
+resolution = 60
+
+# z29: Vila Verde (Douro, PT) 07-22
+[[scene]]
+name = "Vila Verde 2 jul"
+zone = "vila-verde"
+date = "2026-07-02"
+scene = "vila-verde-2026/2026-07-02_S2B"  # antes del fuego; nubes 0.0 %, cobertura 100%
+fire_dates = ["2026-07-22"]
+bbox = [-8.075, 41.083, -6.998, 41.622]
+resolution = 60
+
+# z30: Valdesamario (León, ES) 07-22 EMSR906
+[[scene]]
+name = "Valdesamario 9 jul"
+zone = "valdesamario"
+date = "2026-07-09"
+scene = "valdesamario-2026/2026-07-09_S2A"  # antes del fuego; nubes 5.0 %, cobertura 100%
+fire_dates = ["2026-07-22"]
+bbox = [-6.572, 42.469, -5.472, 43.008]
+resolution = 60
+
+# z31: Navaluenga (Ávila, ES) 07-22; Barraco, El (Ávila, ES) 07-24. Ya la cubre Sierra Oeste 16 jul (main).
+
+# z32: Retuerta del Bullaque (Ciudad Real, ES) 07-23
+[[scene]]
+name = "Retuerta del Bullaque 16 jul"
+zone = "retuerta-del-bullaque"
+date = "2026-07-16"
+scene = "retuerta-del-bullaque-2026/2026-07-16_S2B"  # antes del fuego; nubes 0.0 %, cobertura 100%
+fire_dates = ["2026-07-23"]
+bbox = [-4.582, 39.296, -3.533, 39.835]
+resolution = 60
+
+# z33: Navas del Rey (Madrid, ES) 07-23. Ya la cubre Sierra Oeste 16 jul (main).
+
+# z34: Nules (Castellón/Castelló, ES) 07-25 EMSR905
+[[scene]]
+name = "Nules 23 jul"
+zone = "nules"
+date = "2026-07-23"
+scene = "nules-2026/2026-07-23_S2B"  # antes del fuego; nubes 4.7 %, cobertura 100%
+fire_dates = ["2026-07-25"]
+bbox = [-0.783, 39.622, 0.271, 40.161]
+resolution = 60
+
+# z35: Cerdeira (Beiras e Serra da Estrela, PT) 07-27
+[[scene]]
+name = "Cerdeira 17 jul"
+zone = "cerdeira"
+date = "2026-07-17"
+scene = "cerdeira-2026/2026-07-17_S2C"  # antes del fuego; nubes 4.6 %, cobertura 100%
+fire_dates = ["2026-07-27"]
+bbox = [-7.569, 40.31, -6.504, 40.848]
+resolution = 60
+
+# z36: Vilarandelo (Alto Tâmega, PT) 07-28; Sonim e Barreiros (Alto Tâmega, PT) 07-30
+[[scene]]
+name = "Vilarandelo 2 jul"
+zone = "vilarandelo"
+date = "2026-07-02"
+scene = "vilarandelo-2026/2026-07-02_S2B"  # antes del fuego; nubes 0.0 %, cobertura 100%
+fire_dates = ["2026-07-28", "2026-07-30"]
+bbox = [-7.767, 41.393, -6.68, 41.988]
+resolution = 60
+
+# z37: Fermoselle (Zamora, ES) 07-29 EMSR908
+[[scene]]
+name = "Fermoselle 27 jul"
+zone = "fermoselle"
+date = "2026-07-27"
+scene = "fermoselle-2026/2026-07-27_S2C"  # antes del fuego; nubes 0.0 %, cobertura 100%
+fire_dates = ["2026-07-29"]
+bbox = [-6.839, 41.083, -5.762, 41.622]
+resolution = 60
+
+# z38: Vegas del Condado (León, ES) 07-29
+[[scene]]
+name = "Vegas del Condado 6 jul"
+zone = "vegas-del-condado"
+date = "2026-07-06"
+scene = "vegas-del-condado-2026/2026-07-06_S2A"  # antes del fuego; nubes 2.4 %, cobertura 100%
+fire_dates = ["2026-07-29"]
+bbox = [-5.954, 42.41, -4.854, 42.949]
+resolution = 60
+
+# z39: Redondelo (Alto Tâmega, PT) 07-30; Ardãos e Bobadela (Alto Tâmega, PT) 08-16
+[[scene]]
+name = "Redondelo 27 jul"
+zone = "redondelo"
+date = "2026-07-27"
+scene = "redondelo-2026/2026-07-27_S2C"  # antes del fuego; nubes 0.0 %, cobertura 100%
+fire_dates = ["2026-07-30", "2026-08-16"]
+bbox = [-8.132, 41.468, -7.011, 42.049]
+resolution = 60
+
+# z40: Casas de Millán (Cáceres, ES) 08-01
+[[scene]]
+name = "Casas de Millán 29 jul"
+zone = "casas-de-millan"
+date = "2026-07-29"
+scene = "casas-de-millan-2026/2026-07-29_S2B"  # antes del fuego; nubes 0.0 %, cobertura 100%
+fire_dates = ["2026-08-01"]
+bbox = [-6.846, 39.56, -5.793, 40.099]
+resolution = 60
+
+# z41: Niebla (Huelva, ES) 08-07 EMSR913. Ya la cubre Niebla 5 ago.
+
+# z42: Tírig (Castellón/Castelló, ES) 08-07
+[[scene]]
+name = "Tírig 30 jul"
+zone = "tirig"
+date = "2026-07-30"
+scene = "tirig-2026/2026-07-30_S2A"  # antes del fuego; nubes 0.6 %, cobertura 100%
+fire_dates = ["2026-08-07"]
+bbox = [-0.494, 40.175, 0.569, 40.714]
+resolution = 60
+
+# z43: Figueiró da Granja (Beiras e Serra da Estrela, PT) 08-08
+[[scene]]
+name = "Figueiró da Granja 6 ago"
+zone = "figueiro-da-granja"
+date = "2026-08-06"
+scene = "figueiro-da-granja-2026/2026-08-06_S2C"  # antes del fuego; nubes 0.0 %, cobertura 100%
+fire_dates = ["2026-08-08"]
+bbox = [-8.025, 40.38, -6.959, 40.919]
+resolution = 60
+
+# z44: Vegas de Matute (Segovia, ES) 08-08
+[[scene]]
+name = "Vegas de Matute 5 ago"
+zone = "vegas-de-matute"
+date = "2026-08-05"
+scene = "vegas-de-matute-2026/2026-08-05_S2A"  # antes del fuego; nubes 2.4 %, cobertura 100%
+fire_dates = ["2026-08-08"]
+bbox = [-4.811, 40.499, -3.743, 41.038]
+resolution = 60
+
+# z45: Peñas de Riglos, Las (Huesca, ES) 08-10 EMSR921
+[[scene]]
+name = "Peñas de Riglos, Las 2 ago"
+zone = "las-penas-de-riglos"
+date = "2026-08-02"
+scene = "las-penas-de-riglos-2026/2026-08-02_S2A"  # antes del fuego; nubes 4.5 %, cobertura 100%
+fire_dates = ["2026-08-10"]
+bbox = [-1.265, 42.203, -0.169, 42.742]
+resolution = 60
+
+# z46: Moimenta e Montouto (Terras de Trás-os-Montes, PT) 08-15
+[[scene]]
+name = "Moimenta e Montouto 11 ago"
+zone = "moimenta-e-montouto"
+date = "2026-08-11"
+scene = "moimenta-e-montouto-2026/2026-08-11_S2B"  # antes del fuego; nubes 0.5 %, cobertura 100%
+fire_dates = ["2026-08-15"]
+bbox = [-7.503, 41.654, -6.417, 42.193]
+resolution = 60
+
+# z47: Pinofranqueado (Cáceres, ES) 08-18
+[[scene]]
+name = "Pinofranqueado 13 ago"
+zone = "pinofranqueado"
+date = "2026-08-13"
+scene = "pinofranqueado-2026/2026-08-13_S2C"  # antes del fuego; nubes 0.0 %, cobertura 100%
+fire_dates = ["2026-08-18"]
+bbox = [-6.86, 40.116, -5.799, 40.655]
+resolution = 60
+
+# z48: Cabreiros e Albergaria da Serra (Área Metropolitana do Porto, PT) 08-18
+[[scene]]
+name = "Cabreiros e Albergaria da Serra 6 ago"
+zone = "cabreiros-e-albergaria-da-serra"
+date = "2026-08-06"
+scene = "cabreiros-e-albergaria-da-serra-2026/2026-08-06_S2C"  # antes del fuego; nubes 0.0 %, cobertura 100%
+fire_dates = ["2026-08-18"]
+bbox = [-8.723, 40.612, -7.654, 41.151]
+resolution = 60
+
+# z49: Segorbe (Castellón/Castelló, ES) 08-21 EMSR925
+[[scene]]
+name = "Segorbe 19 ago"
+zone = "segorbe"
+date = "2026-08-19"
+scene = "segorbe-2026/2026-08-19_S2A"  # antes del fuego; nubes 0.0 %, cobertura 100%
+fire_dates = ["2026-08-21"]
+bbox = [-1.037, 39.51, 0.015, 40.049]
+resolution = 60
+
+# z50: Sobreira Formosa e Alvito da Beira (Beira Baixa, PT) 09-14
+[[scene]]
+name = "Sobreira Formosa e Alvito da Beira 10 sep"
+zone = "sobreira-formosa-e-alvito-da-beira"
+date = "2026-09-10"
+scene = "sobreira-formosa-e-alvito-da-beira-2026/2026-09-10_S2B"  # antes del fuego; nubes 0.0 %, cobertura 100%
+fire_dates = ["2026-09-14"]
+bbox = [-8.3, 39.553, -7.247, 40.092]
+resolution = 60
+
+# z51: Portel (Alentejo Central, PT) 09-15
+[[scene]]
+name = "Portel 10 sep"
+zone = "portel"
+date = "2026-09-10"
+scene = "portel-2026/2026-09-10_S2B"  # antes del fuego; nubes 0.0 %, cobertura 100%
+fire_dates = ["2026-09-15"]
+bbox = [-8.209, 38.07, -7.178, 38.609]
+resolution = 60
+
+# z52: Tuéjar (Valencia/València, ES) 09-15
+[[scene]]
+name = "Tuéjar 11 sep"
+zone = "tuejar"
+date = "2026-09-11"
+scene = "tuejar-2026/2026-09-11_S2B"  # antes del fuego; nubes 1.1 %, cobertura 100%
+fire_dates = ["2026-09-15"]
+bbox = [-1.604, 39.49, -0.552, 40.029]
+resolution = 60
+
+# z53: Lavegadas (Região de Coimbra, PT) 09-19
+[[scene]]
+name = "Lavegadas 10 sep"
+zone = "lavegadas"
+date = "2026-09-10"
+scene = "lavegadas-2026/2026-09-10_S2B"  # antes del fuego; nubes 0.1 %, cobertura 100%
+fire_dates = ["2026-09-19"]
+bbox = [-8.709, 39.94, -7.651, 40.479]
+resolution = 60
+
+# z54: Igualeja (Málaga, ES) 09-27
+[[scene]]
+name = "Igualeja 18 ago"
+zone = "igualeja"
+date = "2026-08-18"
+scene = "igualeja-2026/2026-08-18_S2B"  # antes del fuego; nubes 2.3 %, cobertura 94%
+fire_dates = ["2026-09-27"]
+bbox = [-5.608, 36.377, -4.6, 36.916]
+resolution = 60

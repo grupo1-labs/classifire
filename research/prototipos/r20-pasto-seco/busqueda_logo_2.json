@@ -1,0 +1,37 @@
+{
+ "so-0716": {
+  "regla": "b8a_mean > 0.2",
+  "fp_quitado_ha": 50.0,
+  "peor_perdida_pct": 0.0
+ },
+ "so-0724": {
+  "regla": "b8a_mean > 0.2",
+  "fp_quitado_ha": 0.0,
+  "peor_perdida_pct": 0.0
+ },
+ "so-0726": {
+  "regla": "frac_high <= 0.1 ∧ v_mean > 0.09",
+  "fp_quitado_ha": 194.2,
+  "peor_perdida_pct": 6.716
+ },
+ "so-0729": {
+  "regla": "b8a_mean > 0.2",
+  "fp_quitado_ha": 257.4,
+  "peor_perdida_pct": 0.052
+ },
+ "so-0802": {
+  "regla": "b8a_mean > 0.2",
+  "fp_quitado_ha": 580.4,
+  "peor_perdida_pct": 0.414
+ },
+ "so-0808": {
+  "regla": "b8a_mean > 0.2",
+  "fp_quitado_ha": 1497.5,
+  "peor_perdida_pct": 0.105
+ },
+ "tc-0813": {
+  "regla": "b8a_mean > 0.2",
+  "fp_quitado_ha": 808.3,
+  "peor_perdida_pct": 0.0
+ }
+}

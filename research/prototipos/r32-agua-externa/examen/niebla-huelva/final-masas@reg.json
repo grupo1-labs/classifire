@@ -1,0 +1,909 @@
+{
+ "nota": "por masa de agua conocida y máscara: [ha a ≤ 60 m del agua, de ellas a > 100 m de EMS, ha sobre el agua]",
+ "masas": [
+  {
+   "id": 176,
+   "nombre": "sin nombre en OSM; municipio: Niebla",
+   "lat": 37.4992,
+   "lon": -6.6854,
+   "caja_px": [
+    1068,
+    673,
+    1083,
+    686
+   ],
+   "agua_ha": 1.31,
+   "f1": [
+    5.5,
+    0.0,
+    1.31
+   ],
+   "f1_oe": [
+    5.5,
+    0.0,
+    1.31
+   ],
+   "gsw_quitar@sola": [
+    5.35,
+    0.0,
+    1.16
+   ],
+   "gsw_quitar@sumada": [
+    5.35,
+    0.0,
+    1.16
+   ],
+   "osm_quitar@sola": [
+    5.45,
+    0.0,
+    1.28
+   ],
+   "osm_quitar@sumada": [
+    5.45,
+    0.0,
+    1.28
+   ],
+   "sam2-agua-oscura@sola": [
+    5.5,
+    0.0,
+    1.31
+   ],
+   "sam2-agua-oscura@sumada": [
+    5.5,
+    0.0,
+    1.31
+   ],
+   "sam2-agua-oscura-quitar60@sola": [
+    5.5,
+    0.0,
+    1.31
+   ],
+   "sam2-agua-oscura-quitar60@sumada": [
+    5.5,
+    0.0,
+    1.31
+   ],
+   "sam2-agua@sola": [
+    5.5,
+    0.0,
+    1.31
+   ],
+   "sam2-agua@sumada": [
+    5.5,
+    0.0,
+    1.31
+   ],
+   "clasif_vaso@sola": [
+    5.23,
+    0.0,
+    1.31
+   ],
+   "clasif_vaso@sumada": [
+    5.23,
+    0.0,
+    1.31
+   ],
+   "clasif_vaso_estricto@sola": [
+    5.48,
+    0.0,
+    1.31
+   ],
+   "clasif_vaso_estricto@sumada": [
+    5.48,
+    0.0,
+    1.31
+   ],
+   "clasif_trozo@sola": [
+    5.5,
+    0.0,
+    1.31
+   ],
+   "clasif_trozo@sumada": [
+    5.5,
+    0.0,
+    1.31
+   ],
+   "clasif_trozo_estricto@sola": [
+    5.5,
+    0.0,
+    1.31
+   ],
+   "clasif_trozo_estricto@sumada": [
+    5.5,
+    0.0,
+    1.31
+   ]
+  },
+  {
+   "id": 187,
+   "nombre": "sin nombre en OSM; municipio: Niebla",
+   "lat": 37.4931,
+   "lon": -6.6818,
+   "caja_px": [
+    1098,
+    731,
+    1103,
+    735
+   ],
+   "agua_ha": 0.18,
+   "f1": [
+    1.78,
+    0.0,
+    0.18
+   ],
+   "f1_oe": [
+    1.78,
+    0.0,
+    0.18
+   ],
+   "gsw_quitar@sola": [
+    1.78,
+    0.0,
+    0.18
+   ],
+   "gsw_quitar@sumada": [
+    1.78,
+    0.0,
+    0.18
+   ],
+   "osm_quitar@sola": [
+    1.78,
+    0.0,
+    0.18
+   ],
+   "osm_quitar@sumada": [
+    1.78,
+    0.0,
+    0.18
+   ],
+   "sam2-agua-oscura@sola": [
+    1.78,
+    0.0,
+    0.18
+   ],
+   "sam2-agua-oscura@sumada": [
+    1.78,
+    0.0,
+    0.18
+   ],
+   "sam2-agua-oscura-quitar60@sola": [
+    1.78,
+    0.0,
+    0.18
+   ],
+   "sam2-agua-oscura-quitar60@sumada": [
+    1.78,
+    0.0,
+    0.18
+   ],
+   "sam2-agua@sola": [
+    1.78,
+    0.0,
+    0.18
+   ],
+   "sam2-agua@sumada": [
+    1.78,
+    0.0,
+    0.18
+   ],
+   "clasif_vaso@sola": [
+    1.78,
+    0.0,
+    0.18
+   ],
+   "clasif_vaso@sumada": [
+    1.78,
+    0.0,
+    0.18
+   ],
+   "clasif_vaso_estricto@sola": [
+    1.78,
+    0.0,
+    0.18
+   ],
+   "clasif_vaso_estricto@sumada": [
+    1.78,
+    0.0,
+    0.18
+   ],
+   "clasif_trozo@sola": [
+    1.78,
+    0.0,
+    0.18
+   ],
+   "clasif_trozo@sumada": [
+    1.78,
+    0.0,
+    0.18
+   ],
+   "clasif_trozo_estricto@sola": [
+    1.78,
+    0.0,
+    0.18
+   ],
+   "clasif_trozo_estricto@sumada": [
+    1.78,
+    0.0,
+    0.18
+   ]
+  },
+  {
+   "id": 157,
+   "nombre": "sin nombre en OSM; municipio: Niebla",
+   "lat": 37.5054,
+   "lon": -6.6875,
+   "caja_px": [
+    1058,
+    623,
+    1064,
+    629
+   ],
+   "agua_ha": 0.52,
+   "f1": [
+    1.54,
+    0.0,
+    0.26
+   ],
+   "f1_oe": [
+    1.54,
+    0.0,
+    0.26
+   ],
+   "gsw_quitar@sola": [
+    1.54,
+    0.0,
+    0.26
+   ],
+   "gsw_quitar@sumada": [
+    1.54,
+    0.0,
+    0.26
+   ],
+   "osm_quitar@sola": [
+    1.54,
+    0.0,
+    0.26
+   ],
+   "osm_quitar@sumada": [
+    1.54,
+    0.0,
+    0.26
+   ],
+   "sam2-agua-oscura@sola": [
+    1.54,
+    0.0,
+    0.26
+   ],
+   "sam2-agua-oscura@sumada": [
+    1.54,
+    0.0,
+    0.26
+   ],
+   "sam2-agua-oscura-quitar60@sola": [
+    1.54,
+    0.0,
+    0.26
+   ],
+   "sam2-agua-oscura-quitar60@sumada": [
+    1.54,
+    0.0,
+    0.26
+   ],
+   "sam2-agua@sola": [
+    1.54,
+    0.0,
+    0.26
+   ],
+   "sam2-agua@sumada": [
+    1.54,
+    0.0,
+    0.26
+   ],
+   "clasif_vaso@sola": [
+    1.54,
+    0.0,
+    0.26
+   ],
+   "clasif_vaso@sumada": [
+    1.54,
+    0.0,
+    0.26
+   ],
+   "clasif_vaso_estricto@sola": [
+    1.54,
+    0.0,
+    0.26
+   ],
+   "clasif_vaso_estricto@sumada": [
+    1.54,
+    0.0,
+    0.26
+   ],
+   "clasif_trozo@sola": [
+    1.54,
+    0.0,
+    0.26
+   ],
+   "clasif_trozo@sumada": [
+    1.54,
+    0.0,
+    0.26
+   ],
+   "clasif_trozo_estricto@sola": [
+    1.54,
+    0.0,
+    0.26
+   ],
+   "clasif_trozo_estricto@sumada": [
+    1.54,
+    0.0,
+    0.26
+   ]
+  },
+  {
+   "id": 183,
+   "nombre": "sin nombre en OSM; municipio: Niebla",
+   "lat": 37.4948,
+   "lon": -6.6786,
+   "caja_px": [
+    1122,
+    717,
+    1123,
+    719
+   ],
+   "agua_ha": 0.03,
+   "f1": [
+    1.23,
+    0.0,
+    0.03
+   ],
+   "f1_oe": [
+    1.23,
+    0.0,
+    0.03
+   ],
+   "gsw_quitar@sola": [
+    1.23,
+    0.0,
+    0.03
+   ],
+   "gsw_quitar@sumada": [
+    1.23,
+    0.0,
+    0.03
+   ],
+   "osm_quitar@sola": [
+    1.23,
+    0.0,
+    0.03
+   ],
+   "osm_quitar@sumada": [
+    1.23,
+    0.0,
+    0.03
+   ],
+   "sam2-agua-oscura@sola": [
+    1.23,
+    0.0,
+    0.03
+   ],
+   "sam2-agua-oscura@sumada": [
+    1.23,
+    0.0,
+    0.03
+   ],
+   "sam2-agua-oscura-quitar60@sola": [
+    1.23,
+    0.0,
+    0.03
+   ],
+   "sam2-agua-oscura-quitar60@sumada": [
+    1.23,
+    0.0,
+    0.03
+   ],
+   "sam2-agua@sola": [
+    1.23,
+    0.0,
+    0.03
+   ],
+   "sam2-agua@sumada": [
+    1.23,
+    0.0,
+    0.03
+   ],
+   "clasif_vaso@sola": [
+    1.23,
+    0.0,
+    0.03
+   ],
+   "clasif_vaso@sumada": [
+    1.23,
+    0.0,
+    0.03
+   ],
+   "clasif_vaso_estricto@sola": [
+    1.23,
+    0.0,
+    0.03
+   ],
+   "clasif_vaso_estricto@sumada": [
+    1.23,
+    0.0,
+    0.03
+   ],
+   "clasif_trozo@sola": [
+    1.23,
+    0.0,
+    0.03
+   ],
+   "clasif_trozo@sumada": [
+    1.23,
+    0.0,
+    0.03
+   ],
+   "clasif_trozo_estricto@sola": [
+    1.23,
+    0.0,
+    0.03
+   ],
+   "clasif_trozo_estricto@sumada": [
+    1.23,
+    0.0,
+    0.03
+   ]
+  },
+  {
+   "id": 184,
+   "nombre": "sin nombre en OSM; municipio: Niebla",
+   "lat": 37.4944,
+   "lon": -6.6806,
+   "caja_px": [
+    1108,
+    721,
+    1109,
+    723
+   ],
+   "agua_ha": 0.03,
+   "f1": [
+    1.16,
+    0.0,
+    0.03
+   ],
+   "f1_oe": [
+    1.16,
+    0.0,
+    0.03
+   ],
+   "gsw_quitar@sola": [
+    1.13,
+    0.0,
+    0.0
+   ],
+   "gsw_quitar@sumada": [
+    1.13,
+    0.0,
+    0.0
+   ],
+   "osm_quitar@sola": [
+    1.16,
+    0.0,
+    0.03
+   ],
+   "osm_quitar@sumada": [
+    1.16,
+    0.0,
+    0.03
+   ],
+   "sam2-agua-oscura@sola": [
+    1.16,
+    0.0,
+    0.03
+   ],
+   "sam2-agua-oscura@sumada": [
+    1.16,
+    0.0,
+    0.03
+   ],
+   "sam2-agua-oscura-quitar60@sola": [
+    1.16,
+    0.0,
+    0.03
+   ],
+   "sam2-agua-oscura-quitar60@sumada": [
+    1.16,
+    0.0,
+    0.03
+   ],
+   "sam2-agua@sola": [
+    1.16,
+    0.0,
+    0.03
+   ],
+   "sam2-agua@sumada": [
+    1.16,
+    0.0,
+    0.03
+   ],
+   "clasif_vaso@sola": [
+    1.16,
+    0.0,
+    0.03
+   ],
+   "clasif_vaso@sumada": [
+    1.16,
+    0.0,
+    0.03
+   ],
+   "clasif_vaso_estricto@sola": [
+    1.16,
+    0.0,
+    0.03
+   ],
+   "clasif_vaso_estricto@sumada": [
+    1.16,
+    0.0,
+    0.03
+   ],
+   "clasif_trozo@sola": [
+    1.16,
+    0.0,
+    0.03
+   ],
+   "clasif_trozo@sumada": [
+    1.16,
+    0.0,
+    0.03
+   ],
+   "clasif_trozo_estricto@sola": [
+    1.16,
+    0.0,
+    0.03
+   ],
+   "clasif_trozo_estricto@sumada": [
+    1.16,
+    0.0,
+    0.03
+   ]
+  },
+  {
+   "id": 186,
+   "nombre": "sin nombre en OSM; municipio: Niebla",
+   "lat": 37.4937,
+   "lon": -6.6814,
+   "caja_px": [
+    1102,
+    727,
+    1104,
+    729
+   ],
+   "agua_ha": 0.07,
+   "f1": [
+    1.05,
+    0.0,
+    0.07
+   ],
+   "f1_oe": [
+    1.05,
+    0.0,
+    0.07
+   ],
+   "gsw_quitar@sola": [
+    0.98,
+    0.0,
+    0.0
+   ],
+   "gsw_quitar@sumada": [
+    0.98,
+    0.0,
+    0.0
+   ],
+   "osm_quitar@sola": [
+    1.05,
+    0.0,
+    0.07
+   ],
+   "osm_quitar@sumada": [
+    1.05,
+    0.0,
+    0.07
+   ],
+   "sam2-agua-oscura@sola": [
+    1.05,
+    0.0,
+    0.07
+   ],
+   "sam2-agua-oscura@sumada": [
+    1.05,
+    0.0,
+    0.07
+   ],
+   "sam2-agua-oscura-quitar60@sola": [
+    1.05,
+    0.0,
+    0.07
+   ],
+   "sam2-agua-oscura-quitar60@sumada": [
+    1.05,
+    0.0,
+    0.07
+   ],
+   "sam2-agua@sola": [
+    1.05,
+    0.0,
+    0.07
+   ],
+   "sam2-agua@sumada": [
+    1.05,
+    0.0,
+    0.07
+   ],
+   "clasif_vaso@sola": [
+    1.05,
+    0.0,
+    0.07
+   ],
+   "clasif_vaso@sumada": [
+    1.05,
+    0.0,
+    0.07
+   ],
+   "clasif_vaso_estricto@sola": [
+    1.05,
+    0.0,
+    0.07
+   ],
+   "clasif_vaso_estricto@sumada": [
+    1.05,
+    0.0,
+    0.07
+   ],
+   "clasif_trozo@sola": [
+    1.05,
+    0.0,
+    0.07
+   ],
+   "clasif_trozo@sumada": [
+    1.05,
+    0.0,
+    0.07
+   ],
+   "clasif_trozo_estricto@sola": [
+    1.05,
+    0.0,
+    0.07
+   ],
+   "clasif_trozo_estricto@sumada": [
+    1.05,
+    0.0,
+    0.07
+   ]
+  },
+  {
+   "id": 182,
+   "nombre": "sin nombre en OSM; municipio: Niebla",
+   "lat": 37.4946,
+   "lon": -6.696,
+   "caja_px": [
+    998,
+    715,
+    1007,
+    725
+   ],
+   "agua_ha": 0.82,
+   "f1": [
+    0.65,
+    0.0,
+    0.0
+   ],
+   "f1_oe": [
+    0.65,
+    0.0,
+    0.0
+   ],
+   "gsw_quitar@sola": [
+    0.65,
+    0.0,
+    0.0
+   ],
+   "gsw_quitar@sumada": [
+    0.65,
+    0.0,
+    0.0
+   ],
+   "osm_quitar@sola": [
+    0.65,
+    0.0,
+    0.0
+   ],
+   "osm_quitar@sumada": [
+    0.65,
+    0.0,
+    0.0
+   ],
+   "sam2-agua-oscura@sola": [
+    0.65,
+    0.0,
+    0.0
+   ],
+   "sam2-agua-oscura@sumada": [
+    0.65,
+    0.0,
+    0.0
+   ],
+   "sam2-agua-oscura-quitar60@sola": [
+    0.65,
+    0.0,
+    0.0
+   ],
+   "sam2-agua-oscura-quitar60@sumada": [
+    0.65,
+    0.0,
+    0.0
+   ],
+   "sam2-agua@sola": [
+    0.65,
+    0.0,
+    0.0
+   ],
+   "sam2-agua@sumada": [
+    0.65,
+    0.0,
+    0.0
+   ],
+   "clasif_vaso@sola": [
+    0.26,
+    0.0,
+    0.0
+   ],
+   "clasif_vaso@sumada": [
+    0.26,
+    0.0,
+    0.0
+   ],
+   "clasif_vaso_estricto@sola": [
+    0.64,
+    0.0,
+    0.0
+   ],
+   "clasif_vaso_estricto@sumada": [
+    0.64,
+    0.0,
+    0.0
+   ],
+   "clasif_trozo@sola": [
+    0.65,
+    0.0,
+    0.0
+   ],
+   "clasif_trozo@sumada": [
+    0.65,
+    0.0,
+    0.0
+   ],
+   "clasif_trozo_estricto@sola": [
+    0.65,
+    0.0,
+    0.0
+   ],
+   "clasif_trozo_estricto@sumada": [
+    0.65,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 179,
+   "nombre": "sin nombre en OSM; municipio: Niebla",
+   "lat": 37.4979,
+   "lon": -6.6892,
+   "caja_px": [
+    1045,
+    686,
+    1054,
+    697
+   ],
+   "agua_ha": 0.87,
+   "f1": [
+    0.57,
+    0.0,
+    0.03
+   ],
+   "f1_oe": [
+    0.57,
+    0.0,
+    0.03
+   ],
+   "gsw_quitar@sola": [
+    0.54,
+    0.0,
+    0.0
+   ],
+   "gsw_quitar@sumada": [
+    0.54,
+    0.0,
+    0.0
+   ],
+   "osm_quitar@sola": [
+    0.57,
+    0.0,
+    0.03
+   ],
+   "osm_quitar@sumada": [
+    0.57,
+    0.0,
+    0.03
+   ],
+   "sam2-agua-oscura@sola": [
+    0.57,
+    0.0,
+    0.03
+   ],
+   "sam2-agua-oscura@sumada": [
+    0.57,
+    0.0,
+    0.03
+   ],
+   "sam2-agua-oscura-quitar60@sola": [
+    0.57,
+    0.0,
+    0.03
+   ],
+   "sam2-agua-oscura-quitar60@sumada": [
+    0.57,
+    0.0,
+    0.03
+   ],
+   "sam2-agua@sola": [
+    0.57,
+    0.0,
+    0.03
+   ],
+   "sam2-agua@sumada": [
+    0.57,
+    0.0,
+    0.03
+   ],
+   "clasif_vaso@sola": [
+    0.57,
+    0.0,
+    0.03
+   ],
+   "clasif_vaso@sumada": [
+    0.57,
+    0.0,
+    0.03
+   ],
+   "clasif_vaso_estricto@sola": [
+    0.57,
+    0.0,
+    0.03
+   ],
+   "clasif_vaso_estricto@sumada": [
+    0.57,
+    0.0,
+    0.03
+   ],
+   "clasif_trozo@sola": [
+    0.51,
+    0.0,
+    0.03
+   ],
+   "clasif_trozo@sumada": [
+    0.51,
+    0.0,
+    0.03
+   ],
+   "clasif_trozo_estricto@sola": [
+    0.57,
+    0.0,
+    0.03
+   ],
+   "clasif_trozo_estricto@sumada": [
+    0.57,
+    0.0,
+    0.03
+   ]
+  }
+ ]
+}

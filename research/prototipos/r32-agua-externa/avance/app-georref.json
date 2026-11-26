@@ -1,0 +1,154 @@
+{
+ "par": "madrid-avila",
+ "sha256_candidatas": "1c7c5496f7eb81faf36648d4e314f7de7435cbd53892a737c5dc511603de8efd",
+ "carga_inicio": [
+  "2.38",
+  "2.53",
+  "3.50"
+ ],
+ "registro_app": {
+  "crs": "EPSG:4326",
+  "transform": [
+   0.00014590507704976166,
+   -1.297087167662089e-09,
+   -4.936957992849667,
+   -5.333029218046647e-10,
+   -0.00011099562888445604,
+   40.811709027837125
+  ],
+  "residuo_m": 10.92,
+  "inliers": 1456,
+  "referencia": "Sierra Oeste 16 jul",
+  "imagen": "swir",
+  "segundos": [
+   2.344,
+   2.563,
+   2.501
+  ],
+  "mediana_s": 2.501,
+  "px_m_x": 12.37,
+  "px_m_y": 12.322,
+  "px_m": 12.346,
+  "esquinas_lonlat": [
+   [
+    -4.93696,
+    40.81171
+   ],
+   [
+    -3.48812,
+    40.8117
+   ],
+   [
+    -3.48813,
+    40.13008
+   ],
+   [
+    -4.93697,
+    40.13008
+   ]
+  ]
+ },
+ "app_frente_a_examen_m": {
+  "mediana": 2.1,
+  "p90": 3.3,
+  "max": 3.9,
+  "centro": 1.8,
+  "px_m_examen": 12.346,
+  "residuo_examen_m": 9.1
+ },
+ "zonas": {
+  "gsw_quitar": {
+   "px_app": 345752,
+   "px_examen": 345759,
+   "px_distintos": 6947,
+   "distintos_pct_de_la_zona": 2.0
+  },
+  "osm_quitar": {
+   "px_app": 438617,
+   "px_examen": 438603,
+   "px_distintos": 12632,
+   "distintos_pct_de_la_zona": 2.9
+  }
+ },
+ "carga_par_y_detectores_s": 8.23,
+ "carga_antes_tiempos": [
+  "2.49",
+  "2.54",
+  "3.47"
+ ],
+ "f1": {
+  "igual_app": true,
+  "marcado_ha": 32876.94,
+  "acierta_ha": 24708.07,
+  "sobre_agua_conocida_ha": 114.5,
+  "orilla_lejos_ems_ha": 38.33,
+  "cadena_s": [
+   2.643,
+   2.698,
+   2.697
+  ],
+  "cadena_mediana_s": 2.697
+ },
+ "gsw_quitar": {
+  "perdida_pct": 0.0205,
+  "perdida_ha": 5.08,
+  "quitada_ha": 124.18,
+  "anadida_ha": 0.11,
+  "anadida_lejos_ems_ha": 0.11,
+  "queda_sobre_agua_conocida_ha": 15.46,
+  "queda_orilla_lejos_ems_ha": 6.98,
+  "leer_zona_s": [
+   0.559,
+   0.565,
+   0.56
+  ],
+  "leer_zona_mediana_s": 0.56,
+  "guarda_s": [
+   0.392,
+   0.391,
+   0.398
+  ],
+  "guarda_mediana_s": 0.392,
+  "cadena_s": [
+   3.118,
+   3.056,
+   2.998
+  ],
+  "cadena_mediana_s": 3.056,
+  "aplicar_mediana_s": 0.359
+ },
+ "osm_quitar": {
+  "perdida_pct": 0.0285,
+  "perdida_ha": 7.04,
+  "quitada_ha": 153.49,
+  "anadida_ha": 2.15,
+  "anadida_lejos_ems_ha": 0.55,
+  "queda_sobre_agua_conocida_ha": 7.04,
+  "queda_orilla_lejos_ems_ha": 5.17,
+  "leer_zona_s": [
+   0.311,
+   0.314,
+   0.308
+  ],
+  "leer_zona_mediana_s": 0.311,
+  "guarda_s": [
+   0.392,
+   0.442,
+   0.402
+  ],
+  "guarda_mediana_s": 0.402,
+  "cadena_s": [
+   3.099,
+   3.191,
+   3.105
+  ],
+  "cadena_mediana_s": 3.105,
+  "aplicar_mediana_s": 0.408
+ },
+ "carga_despues": [
+  "2.42",
+  "2.51",
+  "3.43"
+ ],
+ "escala_filtros_m": 12.346
+}

@@ -1,0 +1,1469 @@
+{
+ "nota": "por masa de agua conocida y máscara: [ha a ≤ 60 m del agua, de ellas a > 100 m de EMS, ha sobre el agua]",
+ "masas": [
+  {
+   "id": 479,
+   "nombre": "Embalse de El Burguillo",
+   "lat": 40.4333,
+   "lon": -4.5988,
+   "caja_px": [
+    1872,
+    3180,
+    2764,
+    3639
+   ],
+   "agua_ha": 779.68,
+   "f1": [
+    179.69,
+    15.88,
+    86.93
+   ],
+   "f1_oe": [
+    154.11,
+    14.13,
+    67.36
+   ],
+   "gsw_quitar@sola": [
+    77.19,
+    0.21,
+    6.75
+   ],
+   "gsw_quitar@sumada": [
+    74.65,
+    0.2,
+    5.88
+   ],
+   "osm_quitar@sola": [
+    55.55,
+    0.0,
+    0.64
+   ],
+   "osm_quitar@sumada": [
+    55.4,
+    0.0,
+    0.62
+   ],
+   "sam2-agua-oscura@sola": [
+    113.4,
+    0.09,
+    36.36
+   ],
+   "sam2-agua-oscura@sumada": [
+    105.96,
+    0.09,
+    31.02
+   ],
+   "sam2-agua-oscura-quitar60@sola": [
+    112.16,
+    0.05,
+    37.27
+   ],
+   "sam2-agua-oscura-quitar60@sumada": [
+    103.95,
+    0.05,
+    31.34
+   ],
+   "sam2-agua@sola": [
+    130.71,
+    8.95,
+    54.33
+   ],
+   "sam2-agua@sumada": [
+    121.11,
+    8.48,
+    46.58
+   ],
+   "clasif_vaso@sola": [
+    76.92,
+    6.91,
+    22.65
+   ],
+   "clasif_vaso@sumada": [
+    75.23,
+    6.91,
+    21.75
+   ],
+   "clasif_vaso_estricto@sola": [
+    99.78,
+    8.78,
+    32.97
+   ],
+   "clasif_vaso_estricto@sumada": [
+    95.99,
+    8.78,
+    30.5
+   ],
+   "clasif_trozo@sola": [
+    113.43,
+    8.78,
+    37.97
+   ],
+   "clasif_trozo@sumada": [
+    110.65,
+    8.78,
+    36.49
+   ],
+   "clasif_trozo_estricto@sola": [
+    119.74,
+    9.65,
+    43.14
+   ],
+   "clasif_trozo_estricto@sumada": [
+    114.81,
+    9.62,
+    39.86
+   ]
+  },
+  {
+   "id": 647,
+   "nombre": "Embalse de San Juan",
+   "lat": 40.393,
+   "lon": -4.3772,
+   "caja_px": [
+    3384,
+    3558,
+    4289,
+    3987
+   ],
+   "agua_ha": 568.43,
+   "f1": [
+    22.74,
+    1.55,
+    7.65
+   ],
+   "f1_oe": [
+    20.43,
+    1.02,
+    5.76
+   ],
+   "gsw_quitar@sola": [
+    20.3,
+    0.91,
+    5.52
+   ],
+   "gsw_quitar@sumada": [
+    19.76,
+    0.9,
+    5.29
+   ],
+   "osm_quitar@sola": [
+    19.56,
+    0.79,
+    5.14
+   ],
+   "osm_quitar@sumada": [
+    19.54,
+    0.79,
+    5.14
+   ],
+   "sam2-agua-oscura@sola": [
+    22.27,
+    1.52,
+    7.44
+   ],
+   "sam2-agua-oscura@sumada": [
+    20.14,
+    0.99,
+    5.67
+   ],
+   "sam2-agua-oscura-quitar60@sola": [
+    22.27,
+    1.52,
+    7.44
+   ],
+   "sam2-agua-oscura-quitar60@sumada": [
+    20.14,
+    0.99,
+    5.67
+   ],
+   "sam2-agua@sola": [
+    22.5,
+    1.52,
+    7.56
+   ],
+   "sam2-agua@sumada": [
+    20.29,
+    0.99,
+    5.72
+   ],
+   "clasif_vaso@sola": [
+    19.27,
+    0.79,
+    5.14
+   ],
+   "clasif_vaso@sumada": [
+    19.25,
+    0.79,
+    5.14
+   ],
+   "clasif_vaso_estricto@sola": [
+    19.53,
+    0.79,
+    5.17
+   ],
+   "clasif_vaso_estricto@sumada": [
+    19.51,
+    0.79,
+    5.17
+   ],
+   "clasif_trozo@sola": [
+    19.04,
+    0.79,
+    5.12
+   ],
+   "clasif_trozo@sumada": [
+    19.57,
+    0.79,
+    5.18
+   ],
+   "clasif_trozo_estricto@sola": [
+    19.13,
+    0.79,
+    5.14
+   ],
+   "clasif_trozo_estricto@sumada": [
+    19.62,
+    0.79,
+    5.18
+   ]
+  },
+  {
+   "id": 892,
+   "nombre": "Embalse de Picadas",
+   "lat": 40.3528,
+   "lon": -4.28,
+   "caja_px": [
+    4287,
+    3957,
+    4719,
+    4311
+   ],
+   "agua_ha": 80.49,
+   "f1": [
+    15.94,
+    0.02,
+    1.27
+   ],
+   "f1_oe": [
+    14.12,
+    0.02,
+    0.24
+   ],
+   "gsw_quitar@sola": [
+    15.03,
+    0.0,
+    0.61
+   ],
+   "gsw_quitar@sumada": [
+    13.95,
+    0.0,
+    0.12
+   ],
+   "osm_quitar@sola": [
+    13.93,
+    0.0,
+    0.11
+   ],
+   "osm_quitar@sumada": [
+    13.57,
+    0.0,
+    0.05
+   ],
+   "sam2-agua-oscura@sola": [
+    15.94,
+    0.02,
+    1.27
+   ],
+   "sam2-agua-oscura@sumada": [
+    14.12,
+    0.02,
+    0.24
+   ],
+   "sam2-agua-oscura-quitar60@sola": [
+    15.94,
+    0.02,
+    1.27
+   ],
+   "sam2-agua-oscura-quitar60@sumada": [
+    14.12,
+    0.02,
+    0.24
+   ],
+   "sam2-agua@sola": [
+    15.94,
+    0.02,
+    1.27
+   ],
+   "sam2-agua@sumada": [
+    14.12,
+    0.02,
+    0.24
+   ],
+   "clasif_vaso@sola": [
+    15.85,
+    0.0,
+    1.25
+   ],
+   "clasif_vaso@sumada": [
+    14.02,
+    0.0,
+    0.23
+   ],
+   "clasif_vaso_estricto@sola": [
+    15.93,
+    0.0,
+    1.25
+   ],
+   "clasif_vaso_estricto@sumada": [
+    14.1,
+    0.0,
+    0.23
+   ],
+   "clasif_trozo@sola": [
+    15.93,
+    0.0,
+    1.25
+   ],
+   "clasif_trozo@sumada": [
+    14.1,
+    0.0,
+    0.23
+   ],
+   "clasif_trozo_estricto@sola": [
+    15.93,
+    0.0,
+    1.25
+   ],
+   "clasif_trozo_estricto@sumada": [
+    14.1,
+    0.0,
+    0.23
+   ]
+  },
+  {
+   "id": 86,
+   "nombre": "Embalse del Castro de Las Cogotas",
+   "lat": 40.6963,
+   "lon": -4.6967,
+   "caja_px": [
+    1534,
+    768,
+    1760,
+    1311
+   ],
+   "agua_ha": 360.88,
+   "f1": [
+    11.23,
+    11.23,
+    11.19
+   ],
+   "f1_oe": [
+    2.2,
+    2.2,
+    2.2
+   ],
+   "gsw_quitar@sola": [
+    0.37,
+    0.37,
+    0.32
+   ],
+   "gsw_quitar@sumada": [
+    0.12,
+    0.12,
+    0.12
+   ],
+   "osm_quitar@sola": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "osm_quitar@sumada": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "sam2-agua-oscura@sola": [
+    11.23,
+    11.23,
+    11.19
+   ],
+   "sam2-agua-oscura@sumada": [
+    2.2,
+    2.2,
+    2.2
+   ],
+   "sam2-agua-oscura-quitar60@sola": [
+    11.23,
+    11.23,
+    11.19
+   ],
+   "sam2-agua-oscura-quitar60@sumada": [
+    2.2,
+    2.2,
+    2.2
+   ],
+   "sam2-agua@sola": [
+    11.23,
+    11.23,
+    11.19
+   ],
+   "sam2-agua@sumada": [
+    2.2,
+    2.2,
+    2.2
+   ],
+   "clasif_vaso@sola": [
+    0.06,
+    0.06,
+    0.06
+   ],
+   "clasif_vaso@sumada": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "clasif_vaso_estricto@sola": [
+    0.79,
+    0.79,
+    0.79
+   ],
+   "clasif_vaso_estricto@sumada": [
+    0.14,
+    0.14,
+    0.14
+   ],
+   "clasif_trozo@sola": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "clasif_trozo@sumada": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "clasif_trozo_estricto@sola": [
+    0.4,
+    0.4,
+    0.4
+   ],
+   "clasif_trozo_estricto@sumada": [
+    0.17,
+    0.17,
+    0.17
+   ]
+  },
+  {
+   "id": 573,
+   "nombre": "Embalse del Charco del Cura",
+   "lat": 40.425,
+   "lon": -4.5136,
+   "caja_px": [
+    2826,
+    3455,
+    2977,
+    3513
+   ],
+   "agua_ha": 30.35,
+   "f1": [
+    6.36,
+    0.08,
+    0.96
+   ],
+   "f1_oe": [
+    5.06,
+    0.05,
+    0.44
+   ],
+   "gsw_quitar@sola": [
+    5.58,
+    0.08,
+    0.38
+   ],
+   "gsw_quitar@sumada": [
+    4.83,
+    0.05,
+    0.27
+   ],
+   "osm_quitar@sola": [
+    4.45,
+    0.0,
+    0.02
+   ],
+   "osm_quitar@sumada": [
+    4.19,
+    0.0,
+    0.02
+   ],
+   "sam2-agua-oscura@sola": [
+    5.15,
+    0.08,
+    0.49
+   ],
+   "sam2-agua-oscura@sumada": [
+    4.41,
+    0.05,
+    0.37
+   ],
+   "sam2-agua-oscura-quitar60@sola": [
+    4.91,
+    0.08,
+    0.5
+   ],
+   "sam2-agua-oscura-quitar60@sumada": [
+    4.28,
+    0.05,
+    0.38
+   ],
+   "sam2-agua@sola": [
+    5.11,
+    0.08,
+    0.49
+   ],
+   "sam2-agua@sumada": [
+    4.37,
+    0.05,
+    0.37
+   ],
+   "clasif_vaso@sola": [
+    6.27,
+    0.0,
+    0.87
+   ],
+   "clasif_vaso@sumada": [
+    5.02,
+    0.0,
+    0.4
+   ],
+   "clasif_vaso_estricto@sola": [
+    6.28,
+    0.0,
+    0.88
+   ],
+   "clasif_vaso_estricto@sumada": [
+    5.02,
+    0.0,
+    0.4
+   ],
+   "clasif_trozo@sola": [
+    6.28,
+    0.0,
+    0.88
+   ],
+   "clasif_trozo@sumada": [
+    5.02,
+    0.0,
+    0.4
+   ],
+   "clasif_trozo_estricto@sola": [
+    6.28,
+    0.0,
+    0.88
+   ],
+   "clasif_trozo_estricto@sumada": [
+    5.02,
+    0.0,
+    0.4
+   ]
+  },
+  {
+   "id": 588,
+   "nombre": null,
+   "lat": 40.4257,
+   "lon": -4.2289,
+   "caja_px": [
+    4851,
+    3476,
+    4855,
+    3479
+   ],
+   "agua_ha": 0.12,
+   "f1": [
+    1.57,
+    0.0,
+    0.12
+   ],
+   "f1_oe": [
+    1.57,
+    0.0,
+    0.12
+   ],
+   "gsw_quitar@sola": [
+    1.57,
+    0.0,
+    0.12
+   ],
+   "gsw_quitar@sumada": [
+    1.57,
+    0.0,
+    0.12
+   ],
+   "osm_quitar@sola": [
+    1.31,
+    0.0,
+    0.02
+   ],
+   "osm_quitar@sumada": [
+    1.31,
+    0.0,
+    0.02
+   ],
+   "sam2-agua-oscura@sola": [
+    1.57,
+    0.0,
+    0.12
+   ],
+   "sam2-agua-oscura@sumada": [
+    1.57,
+    0.0,
+    0.12
+   ],
+   "sam2-agua-oscura-quitar60@sola": [
+    1.57,
+    0.0,
+    0.12
+   ],
+   "sam2-agua-oscura-quitar60@sumada": [
+    1.57,
+    0.0,
+    0.12
+   ],
+   "sam2-agua@sola": [
+    1.57,
+    0.0,
+    0.12
+   ],
+   "sam2-agua@sumada": [
+    1.57,
+    0.0,
+    0.12
+   ],
+   "clasif_vaso@sola": [
+    1.57,
+    0.0,
+    0.12
+   ],
+   "clasif_vaso@sumada": [
+    1.57,
+    0.0,
+    0.12
+   ],
+   "clasif_vaso_estricto@sola": [
+    1.57,
+    0.0,
+    0.12
+   ],
+   "clasif_vaso_estricto@sumada": [
+    1.57,
+    0.0,
+    0.12
+   ],
+   "clasif_trozo@sola": [
+    1.57,
+    0.0,
+    0.12
+   ],
+   "clasif_trozo@sumada": [
+    1.57,
+    0.0,
+    0.12
+   ],
+   "clasif_trozo_estricto@sola": [
+    1.57,
+    0.0,
+    0.12
+   ],
+   "clasif_trozo_estricto@sumada": [
+    1.57,
+    0.0,
+    0.12
+   ]
+  },
+  {
+   "id": 995,
+   "nombre": null,
+   "lat": null,
+   "lon": null,
+   "caja_px": null,
+   "agua_ha": null,
+   "f1": [
+    1.57,
+    0.0,
+    0.29
+   ],
+   "f1_oe": [
+    1.57,
+    0.0,
+    0.29
+   ],
+   "gsw_quitar@sola": [
+    1.22,
+    0.0,
+    0.0
+   ],
+   "gsw_quitar@sumada": [
+    1.22,
+    0.0,
+    0.0
+   ],
+   "osm_quitar@sola": [
+    1.19,
+    0.0,
+    0.05
+   ],
+   "osm_quitar@sumada": [
+    1.19,
+    0.0,
+    0.05
+   ],
+   "sam2-agua-oscura@sola": [
+    1.57,
+    0.0,
+    0.29
+   ],
+   "sam2-agua-oscura@sumada": [
+    1.57,
+    0.0,
+    0.29
+   ],
+   "sam2-agua-oscura-quitar60@sola": [
+    1.57,
+    0.0,
+    0.29
+   ],
+   "sam2-agua-oscura-quitar60@sumada": [
+    1.57,
+    0.0,
+    0.29
+   ],
+   "sam2-agua@sola": [
+    1.57,
+    0.0,
+    0.29
+   ],
+   "sam2-agua@sumada": [
+    1.57,
+    0.0,
+    0.29
+   ],
+   "clasif_vaso@sola": [
+    1.57,
+    0.0,
+    0.29
+   ],
+   "clasif_vaso@sumada": [
+    1.57,
+    0.0,
+    0.29
+   ],
+   "clasif_vaso_estricto@sola": [
+    1.57,
+    0.0,
+    0.29
+   ],
+   "clasif_vaso_estricto@sumada": [
+    1.57,
+    0.0,
+    0.29
+   ],
+   "clasif_trozo@sola": [
+    1.57,
+    0.0,
+    0.29
+   ],
+   "clasif_trozo@sumada": [
+    1.57,
+    0.0,
+    0.29
+   ],
+   "clasif_trozo_estricto@sola": [
+    1.57,
+    0.0,
+    0.29
+   ],
+   "clasif_trozo_estricto@sumada": [
+    1.57,
+    0.0,
+    0.29
+   ]
+  },
+  {
+   "id": 288,
+   "nombre": "Embalse de Ciudad Ducal",
+   "lat": 40.5721,
+   "lon": -4.3775,
+   "caja_px": [
+    3816,
+    2151,
+    3853,
+    2167
+   ],
+   "agua_ha": 3.77,
+   "f1": [
+    1.46,
+    1.46,
+    1.46
+   ],
+   "f1_oe": [
+    1.46,
+    1.46,
+    1.46
+   ],
+   "gsw_quitar@sola": [
+    0.05,
+    0.05,
+    0.05
+   ],
+   "gsw_quitar@sumada": [
+    0.05,
+    0.05,
+    0.05
+   ],
+   "osm_quitar@sola": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "osm_quitar@sumada": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "sam2-agua-oscura@sola": [
+    1.46,
+    1.46,
+    1.46
+   ],
+   "sam2-agua-oscura@sumada": [
+    1.46,
+    1.46,
+    1.46
+   ],
+   "sam2-agua-oscura-quitar60@sola": [
+    1.46,
+    1.46,
+    1.46
+   ],
+   "sam2-agua-oscura-quitar60@sumada": [
+    1.46,
+    1.46,
+    1.46
+   ],
+   "sam2-agua@sola": [
+    1.46,
+    1.46,
+    1.46
+   ],
+   "sam2-agua@sumada": [
+    1.46,
+    1.46,
+    1.46
+   ],
+   "clasif_vaso@sola": [
+    1.46,
+    1.46,
+    1.46
+   ],
+   "clasif_vaso@sumada": [
+    1.46,
+    1.46,
+    1.46
+   ],
+   "clasif_vaso_estricto@sola": [
+    1.46,
+    1.46,
+    1.46
+   ],
+   "clasif_vaso_estricto@sumada": [
+    1.46,
+    1.46,
+    1.46
+   ],
+   "clasif_trozo@sola": [
+    1.46,
+    1.46,
+    1.46
+   ],
+   "clasif_trozo@sumada": [
+    1.46,
+    1.46,
+    1.46
+   ],
+   "clasif_trozo_estricto@sola": [
+    1.46,
+    1.46,
+    1.46
+   ],
+   "clasif_trozo_estricto@sumada": [
+    1.46,
+    1.46,
+    1.46
+   ]
+  },
+  {
+   "id": 125,
+   "nombre": "Embalse de La Jarosa",
+   "lat": 40.6674,
+   "lon": -4.1232,
+   "caja_px": [
+    5537,
+    1263,
+    5618,
+    1338
+   ],
+   "agua_ha": 49.6,
+   "f1": [
+    1.23,
+    1.23,
+    1.23
+   ],
+   "f1_oe": [
+    0.41,
+    0.41,
+    0.41
+   ],
+   "gsw_quitar@sola": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "gsw_quitar@sumada": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "osm_quitar@sola": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "osm_quitar@sumada": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "sam2-agua-oscura@sola": [
+    1.23,
+    1.23,
+    1.23
+   ],
+   "sam2-agua-oscura@sumada": [
+    0.41,
+    0.41,
+    0.41
+   ],
+   "sam2-agua-oscura-quitar60@sola": [
+    1.23,
+    1.23,
+    1.23
+   ],
+   "sam2-agua-oscura-quitar60@sumada": [
+    0.41,
+    0.41,
+    0.41
+   ],
+   "sam2-agua@sola": [
+    1.23,
+    1.23,
+    1.23
+   ],
+   "sam2-agua@sumada": [
+    0.41,
+    0.41,
+    0.41
+   ],
+   "clasif_vaso@sola": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "clasif_vaso@sumada": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "clasif_vaso_estricto@sola": [
+    0.18,
+    0.18,
+    0.18
+   ],
+   "clasif_vaso_estricto@sumada": [
+    0.06,
+    0.06,
+    0.06
+   ],
+   "clasif_trozo@sola": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "clasif_trozo@sumada": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "clasif_trozo_estricto@sola": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "clasif_trozo_estricto@sumada": [
+    0.24,
+    0.24,
+    0.24
+   ]
+  },
+  {
+   "id": 1168,
+   "nombre": null,
+   "lat": 40.3152,
+   "lon": -4.4018,
+   "caja_px": [
+    3657,
+    4468,
+    3679,
+    4478
+   ],
+   "agua_ha": 1.49,
+   "f1": [
+    1.01,
+    1.01,
+    0.72
+   ],
+   "f1_oe": [
+    1.01,
+    1.01,
+    0.72
+   ],
+   "gsw_quitar@sola": [
+    0.98,
+    0.98,
+    0.69
+   ],
+   "gsw_quitar@sumada": [
+    0.98,
+    0.98,
+    0.69
+   ],
+   "osm_quitar@sola": [
+    0.09,
+    0.09,
+    0.05
+   ],
+   "osm_quitar@sumada": [
+    0.09,
+    0.09,
+    0.05
+   ],
+   "sam2-agua-oscura@sola": [
+    1.01,
+    1.01,
+    0.72
+   ],
+   "sam2-agua-oscura@sumada": [
+    1.01,
+    1.01,
+    0.72
+   ],
+   "sam2-agua-oscura-quitar60@sola": [
+    1.01,
+    1.01,
+    0.72
+   ],
+   "sam2-agua-oscura-quitar60@sumada": [
+    1.01,
+    1.01,
+    0.72
+   ],
+   "sam2-agua@sola": [
+    1.01,
+    1.01,
+    0.72
+   ],
+   "sam2-agua@sumada": [
+    1.01,
+    1.01,
+    0.72
+   ],
+   "clasif_vaso@sola": [
+    0.09,
+    0.09,
+    0.03
+   ],
+   "clasif_vaso@sumada": [
+    0.09,
+    0.09,
+    0.03
+   ],
+   "clasif_vaso_estricto@sola": [
+    0.96,
+    0.96,
+    0.67
+   ],
+   "clasif_vaso_estricto@sumada": [
+    0.96,
+    0.96,
+    0.67
+   ],
+   "clasif_trozo@sola": [
+    0.05,
+    0.05,
+    0.02
+   ],
+   "clasif_trozo@sumada": [
+    0.05,
+    0.05,
+    0.02
+   ],
+   "clasif_trozo_estricto@sola": [
+    1.01,
+    1.01,
+    0.72
+   ],
+   "clasif_trozo_estricto@sumada": [
+    1.01,
+    1.01,
+    0.72
+   ]
+  },
+  {
+   "id": 346,
+   "nombre": "Embalse Hoyo de Becedas II",
+   "lat": 40.5132,
+   "lon": -4.4464,
+   "caja_px": [
+    3349,
+    2675,
+    3375,
+    2703
+   ],
+   "agua_ha": 3.49,
+   "f1": [
+    0.76,
+    0.76,
+    0.7
+   ],
+   "f1_oe": [
+    0.76,
+    0.76,
+    0.7
+   ],
+   "gsw_quitar@sola": [
+    0.15,
+    0.15,
+    0.09
+   ],
+   "gsw_quitar@sumada": [
+    0.15,
+    0.15,
+    0.09
+   ],
+   "osm_quitar@sola": [
+    0.02,
+    0.02,
+    0.0
+   ],
+   "osm_quitar@sumada": [
+    0.02,
+    0.02,
+    0.0
+   ],
+   "sam2-agua-oscura@sola": [
+    0.76,
+    0.76,
+    0.7
+   ],
+   "sam2-agua-oscura@sumada": [
+    0.76,
+    0.76,
+    0.7
+   ],
+   "sam2-agua-oscura-quitar60@sola": [
+    0.76,
+    0.76,
+    0.7
+   ],
+   "sam2-agua-oscura-quitar60@sumada": [
+    0.76,
+    0.76,
+    0.7
+   ],
+   "sam2-agua@sola": [
+    0.76,
+    0.76,
+    0.7
+   ],
+   "sam2-agua@sumada": [
+    0.76,
+    0.76,
+    0.7
+   ],
+   "clasif_vaso@sola": [
+    0.06,
+    0.06,
+    0.06
+   ],
+   "clasif_vaso@sumada": [
+    0.06,
+    0.06,
+    0.06
+   ],
+   "clasif_vaso_estricto@sola": [
+    0.09,
+    0.09,
+    0.09
+   ],
+   "clasif_vaso_estricto@sumada": [
+    0.09,
+    0.09,
+    0.09
+   ],
+   "clasif_trozo@sola": [
+    0.08,
+    0.08,
+    0.08
+   ],
+   "clasif_trozo@sumada": [
+    0.08,
+    0.08,
+    0.08
+   ],
+   "clasif_trozo_estricto@sola": [
+    0.08,
+    0.08,
+    0.08
+   ],
+   "clasif_trozo_estricto@sumada": [
+    0.08,
+    0.08,
+    0.08
+   ]
+  },
+  {
+   "id": 264,
+   "nombre": "Pantano de Valmayor",
+   "lat": 40.555,
+   "lon": -4.0627,
+   "caja_px": [
+    5850,
+    2006,
+    6135,
+    2619
+   ],
+   "agua_ha": 660.72,
+   "f1": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "f1_oe": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "gsw_quitar@sola": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "gsw_quitar@sumada": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "osm_quitar@sola": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "osm_quitar@sumada": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "sam2-agua-oscura@sola": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "sam2-agua-oscura@sumada": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "sam2-agua-oscura-quitar60@sola": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "sam2-agua-oscura-quitar60@sumada": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "sam2-agua@sola": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "sam2-agua@sumada": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "clasif_vaso@sola": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "clasif_vaso@sumada": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "clasif_vaso_estricto@sola": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "clasif_vaso_estricto@sumada": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "clasif_trozo@sola": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "clasif_trozo@sumada": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "clasif_trozo_estricto@sola": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "clasif_trozo_estricto@sumada": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 177,
+   "nombre": "Embalse de la Aceña",
+   "lat": 40.6215,
+   "lon": -4.2204,
+   "caja_px": [
+    4842,
+    1626,
+    4980,
+    1802
+   ],
+   "agua_ha": 98.43,
+   "f1": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "f1_oe": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "gsw_quitar@sola": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "gsw_quitar@sumada": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "osm_quitar@sola": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "osm_quitar@sumada": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "sam2-agua-oscura@sola": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "sam2-agua-oscura@sumada": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "sam2-agua-oscura-quitar60@sola": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "sam2-agua-oscura-quitar60@sumada": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "sam2-agua@sola": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "sam2-agua@sumada": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "clasif_vaso@sola": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "clasif_vaso@sumada": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "clasif_vaso_estricto@sola": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "clasif_vaso_estricto@sumada": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "clasif_trozo@sola": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "clasif_trozo@sumada": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "clasif_trozo_estricto@sola": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "clasif_trozo_estricto@sumada": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ ]
+}

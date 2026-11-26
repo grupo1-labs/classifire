@@ -1,0 +1,135 @@
+{
+ "par": "niebla-huelva",
+ "sam2": {
+  "segundos": 11.73,
+  "factor": 2,
+  "masas": 1,
+  "carpeta": "data/external/r32-agua/examen/final/enlaces/niebla-huelva",
+  "forma": [
+   1546,
+   2500
+  ],
+  "lado": 1288,
+  "hilos": 3,
+  "hecho": "2026-10-15 14:50:51"
+ },
+ "escalas": {
+  "sin": {
+   "zona_oscura_ha": 87.97,
+   "franja_px": 1,
+   "f1_orilla_lejos_ems_ha": 1.41,
+   "dentro_de_la_zona_ha": 0.0,
+   "en_la_franja_ha": 0.0,
+   "fuera_ha": 1.41,
+   "f1_dentro_de_agua_sam2_ha": 0.0,
+   "f1_real_dentro_de_agua_sam2_ha": 0.0
+  },
+  "reg": {
+   "zona_oscura_ha": 87.97,
+   "franja_px": 5,
+   "f1_orilla_lejos_ems_ha": 2.11,
+   "dentro_de_la_zona_ha": 0.0,
+   "en_la_franja_ha": 0.0,
+   "fuera_ha": 2.11,
+   "f1_dentro_de_agua_sam2_ha": 0.0,
+   "f1_real_dentro_de_agua_sam2_ha": 0.0
+  }
+ },
+ "agua_sam2_por_masa_ha": {
+  "176": [
+   "sin nombre en OSM; municipio: Niebla",
+   1.31,
+   0.0,
+   {
+    "b12_mediana": 0.078,
+    "ndwi_mediana": -0.153,
+    "semilla_ha": 0.0
+   }
+  ],
+  "187": [
+   "sin nombre en OSM; municipio: Niebla",
+   0.18,
+   0.0,
+   {
+    "b12_mediana": 0.326,
+    "ndwi_mediana": -0.204,
+    "semilla_ha": 0.0
+   }
+  ],
+  "157": [
+   "sin nombre en OSM; municipio: Niebla",
+   0.52,
+   0.0,
+   {
+    "b12_mediana": 0.296,
+    "ndwi_mediana": -0.508,
+    "semilla_ha": 0.0
+   }
+  ],
+  "183": [
+   "sin nombre en OSM; municipio: Niebla",
+   0.03,
+   0.0,
+   {
+    "b12_mediana": 0.264,
+    "ndwi_mediana": -0.264,
+    "semilla_ha": 0.0
+   }
+  ],
+  "184": [
+   "sin nombre en OSM; municipio: Niebla",
+   0.03,
+   0.0,
+   {
+    "b12_mediana": 0.285,
+    "ndwi_mediana": -0.078,
+    "semilla_ha": 0.0
+   }
+  ],
+  "186": [
+   "sin nombre en OSM; municipio: Niebla",
+   0.07,
+   0.0,
+   {
+    "b12_mediana": 0.472,
+    "ndwi_mediana": -0.117,
+    "semilla_ha": 0.0
+   }
+  ],
+  "182": [
+   "sin nombre en OSM; municipio: Niebla",
+   0.82,
+   0.0,
+   {
+    "b12_mediana": 0.082,
+    "ndwi_mediana": -0.197,
+    "semilla_ha": 0.0
+   }
+  ],
+  "227": [
+   null,
+   null,
+   0.0,
+   {
+    "b12_mediana": 0.292,
+    "ndwi_mediana": -0.359,
+    "semilla_ha": 0.0
+   }
+  ],
+  "179": [
+   "sin nombre en OSM; municipio: Niebla",
+   0.87,
+   0.0,
+   {
+    "b12_mediana": 0.295,
+    "ndwi_mediana": -0.346,
+    "semilla_ha": 0.0
+   }
+  ]
+ },
+ "agua_sam2_ha": 97.73,
+ "agua_conocida_ha": 390.77,
+ "agua_sam2_en_conocida_ha": 94.22,
+ "agua_sam2_fuera_de_conocida_ha": 3.52,
+ "agua_sam2_sobre_ems_ha": 0.0
+}

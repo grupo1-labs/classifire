@@ -1,0 +1,54 @@
+{
+ "par": "madrid-avila",
+ "red_connect_ex": 101,
+ "proxies": {
+  "HTTP_PROXY": "http://127.0.0.1:9",
+  "HTTPS_PROXY": "http://127.0.0.1:9"
+ },
+ "uptime": [
+  "13.55",
+  "8.72",
+  "5.52"
+ ],
+ "gsw": {
+  "s_congelada": [
+   11.57,
+   6.57,
+   1.206
+  ],
+  "mediana_congelada": 6.57,
+  "s_mia": [
+   1.472,
+   1.608,
+   1.958
+  ],
+  "mediana_mia": 1.608,
+  "px": 345759,
+  "px_distintos_mia": 0,
+  "ha": 5270.2,
+  "bytes_fuente": 37799
+ },
+ "osm": {
+  "s_congelada": [
+   0.539,
+   0.502,
+   0.63
+  ],
+  "mediana_congelada": 0.539,
+  "s_mia": [
+   0.628,
+   0.614,
+   0.598
+  ],
+  "mediana_mia": 0.614,
+  "px": 438603,
+  "px_distintos_mia": 0,
+  "ha": 6685.3,
+  "bytes_fuente": 2957189
+ },
+ "uptime_despues": [
+  "14.33",
+  "9.42",
+  "5.86"
+ ]
+}

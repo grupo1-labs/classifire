@@ -1,0 +1,92 @@
+[
+ {
+  "nombre": "masa176",
+  "esc": "sin",
+  "caja_px": [
+   1068,
+   673,
+   1083,
+   686
+  ],
+  "png": "final-recorte-masa176@sin.png",
+  "kb": 20,
+  "ventana_px": [
+   1015,
+   619,
+   1135,
+   739
+  ]
+ },
+ {
+  "nombre": "masa187",
+  "esc": "sin",
+  "caja_px": [
+   1098,
+   731,
+   1103,
+   735
+  ],
+  "png": "final-recorte-masa187@sin.png",
+  "kb": 17,
+  "ventana_px": [
+   1040,
+   673,
+   1160,
+   793
+  ]
+ },
+ {
+  "nombre": "masa157",
+  "esc": "sin",
+  "caja_px": [
+   1058,
+   623,
+   1064,
+   629
+  ],
+  "png": "final-recorte-masa157@sin.png",
+  "kb": 23,
+  "ventana_px": [
+   1001,
+   566,
+   1121,
+   686
+  ]
+ },
+ {
+  "nombre": "balsas",
+  "esc": "sin",
+  "caja_px": [
+   985,
+   545,
+   1075,
+   635
+  ],
+  "png": "final-recorte-balsas@sin.png",
+  "kb": 41,
+  "ventana_px": [
+   945,
+   505,
+   1115,
+   675
+  ]
+ },
+ {
+  "nombre": "balsas",
+  "esc": "reg",
+  "caja_px": [
+   985,
+   545,
+   1075,
+   635
+  ],
+  "png": "final-recorte-balsas@reg.png",
+  "kb": 41,
+  "ventana_px": [
+   945,
+   505,
+   1115,
+   675
+  ]
+ }
+]

@@ -1,0 +1,106 @@
+{
+ "nota": "wildfire analyze --external reference_library, par oficial Ávila-Madrid (data/reto/madrid-avila), portátil, código de main 5960ee2 sin la regla; 3 pasadas",
+ "orden": "cd backend && uv run wildfire analyze --external reference_library -o <carpeta> <True_color.jpg> <SWIR.jpg>",
+ "cargas_loadavg": [
+  "2.14 2.44 3.38",
+  "2.05 2.36 3.29",
+  "2.05 2.36 3.29",
+  "2.70 2.51 3.29",
+  "2.70 2.51 3.29",
+  "2.82 2.59 3.28"
+ ],
+ "mediana": {
+  "resultado_basico_s": 14.45,
+  "detectores_s": 3.88,
+  "medidas_s": 7.01,
+  "extra_registration_s": 16.93,
+  "extra_map_images_s": 8.96,
+  "extra_smoke_free_s": 12.21
+ },
+ "pasadas": [
+  {
+   "timings": {
+    "read": 0.71,
+    "scene": 2.6,
+    "detectors": 3.88,
+    "measures": 7.01,
+    "write": 0.13,
+    "total": 14.44
+   },
+   "extras": {
+    "registration": 16.58,
+    "map_images": 8.55,
+    "nearby": "not_applicable",
+    "new_burned_area": "not_applicable",
+    "smoke_free": 13.14
+   }
+  },
+  {
+   "timings": {
+    "read": 0.7,
+    "scene": 2.84,
+    "detectors": 3.93,
+    "measures": 7.16,
+    "write": 0.13,
+    "total": 14.87
+   },
+   "extras": {
+    "registration": 16.93,
+    "map_images": 9.0,
+    "nearby": "not_applicable",
+    "new_burned_area": "not_applicable",
+    "smoke_free": 12.21
+   }
+  },
+  {
+   "timings": {
+    "read": 0.73,
+    "scene": 2.83,
+    "detectors": 3.76,
+    "measures": 6.88,
+    "write": 0.13,
+    "total": 14.45
+   },
+   "extras": {
+    "registration": 17.36,
+    "map_images": 8.96,
+    "nearby": "not_applicable",
+    "new_burned_area": "not_applicable",
+    "smoke_free": 11.97
+   }
+  }
+ ],
+ "georreferencia": {
+  "source": "registration",
+  "crs": "EPSG:4326",
+  "transform": [
+   0.00014590507704976166,
+   -1.297087167662089e-09,
+   -4.936957992849667,
+   -5.333029218046647e-10,
+   -0.00011099562888445604,
+   40.811709027837125
+  ],
+  "corners_lonlat": [
+   [
+    -4.936957992849667,
+    40.811709027837125
+   ],
+   [
+    -3.4881205777455335,
+    40.81170373213911
+   ],
+   [
+    -3.4881285431578304,
+    40.13007957515967
+   ],
+   [
+    -4.936965958261964,
+    40.13008487085768
+   ]
+  ],
+  "residual_m": 10.919872705635253,
+  "inliers": 1456,
+  "reference_scene": "Sierra Oeste 16 jul"
+ }
+}

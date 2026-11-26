@@ -1,0 +1,6 @@
+16jul png-lineal 20.0: El Barraco 166 ha; quitan de él: r17 0.00% v2 0.00% r18 0.00% peq 0.00% r17+r18 0.00% v2+peq 0.00%
+16jul png-lineal sin : El Barraco 159 ha; quitan de él: r17 0.00% v2 0.00% r18 0.00% peq 0.00% r17+r18 0.00% v2+peq 0.00%
+16jul jpg        20.0: El Barraco 480 ha; quitan de él: r17 0.00% v2 0.00% r18 0.00% peq 0.00% r17+r18 0.00% v2+peq 0.00%
+16jul jpg        sin : El Barraco 460 ha; quitan de él: r17 0.00% v2 0.00% r18 0.00% peq 0.00% r17+r18 0.00% v2+peq 0.00%
+16jul 60m        60.0: El Barraco 167 ha; quitan de él: r17 0.00% v2 0.00% r18 0.00% peq 0.00% r17+r18 0.00% v2+peq 0.00%
+16jul 60m        sin : El Barraco 167 ha; quitan de él: r17 0.00% v2 0.00% r18 0.00% peq 0.00% r17+r18 0.00% v2+peq 0.00%

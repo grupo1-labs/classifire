@@ -1,0 +1,41 @@
+Análisis 263802dbe4527b73 en ~/.cache/perfil-tiempo/out (13.07 s)
+
+wall main(): 13.20 s; timings: read 0.58, scene 1.78, detectors 3.09, measures 7.37, write 0.23, total 13.07
+
+Función (inclusivo, pared)                 llamadas   s
+  mask_to_polygons                                7   3.950
+  skimage.find_contours                           7   3.198
+  png_pair._with_bands                            1   1.350
+  measures.find_components                        4   1.298
+  png_pair.invert                                 2   1.254
+  png_pair.decode                                 2   1.039
+  burned_area._far_from_main_fire                 1   0.754
+  measures.area_range                           115   0.701
+  measures.to_coordinates                         7   0.467
+  png_pair.prepare_pair                           1   0.426
+  measures.perimeter                              3   0.373
+  burned_area._components                         1   0.286
+  pipeline.write_analysis                         2   0.212
+  measures._intensity                             1   0.195
+  burned_area._close                              1   0.184
+  vectorize._drop_collinear                       7   0.131
+  measures._zones                                 5   0.128
+  png_pair.clip_masks                             2   0.096
+  vectorize._polygons                             7   0.023
+  burned_area._without_char                       1   0.016
+  measures.bounding_box                           3   0.015
+  burned_area._fill_overlay                       1   0.000
+
+measure() por capa:
+  active_fire   1.331 s  {'crop': (5677, 9133), 'pixels': 12511, 'rings': 751, 'vertices': 9571, 'features': 3}
+  burned_area   5.079 s  {'crop': (5682, 9156), 'pixels': 1991039, 'rings': 28252, 'vertices': 494599, 'features': 3}
+  smoke         0.907 s  {'crop': (2585, 4881), 'pixels': 6994554, 'rings': 388, 'vertices': 17556, 'features': 1}
+
+find_contours por zona (capa, forma del recorte, anillos, s):
+  active_fire  (3609, 7429)         126  0.071
+  active_fire  (5677, 9133)         222  0.134
+  active_fire  (5677, 9133)         403  0.146
+  burned_area  (5680, 9144)        6891  0.673
+  burned_area  (5682, 9157)       11944  1.518
+  burned_area  (5671, 9153)        9417  0.433
+  smoke        (2585, 4881)         388  0.223

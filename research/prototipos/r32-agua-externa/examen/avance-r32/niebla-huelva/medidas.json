@@ -1,0 +1,818 @@
+{
+ "par": "niebla-huelva",
+ "sha256_candidatas": "1c7c5496f7eb81faf36648d4e314f7de7435cbd53892a737c5dc511603de8efd",
+ "px_m": 12.789,
+ "px_ha": 0.016354503,
+ "cobertura": {
+  "comunes": {
+   "gsw_max_extent": [
+    "oficial-niebla",
+    0.6772225832202129
+   ],
+   "osm": [
+    "oficial-niebla",
+    0.6772225832202129
+   ]
+  },
+  "avance": {
+   "gsw_max_extent": [
+    "niebla-huelva",
+    1.0
+   ],
+   "osm": [
+    "niebla-huelva",
+    1.0
+   ]
+  }
+ },
+ "zona_ha": {
+  "gsw_quitar": 333.06,
+  "osm_quitar": 270.42
+ },
+ "zona_sobre_ems_ha": {
+  "gsw_quitar": 0.51,
+  "osm_quitar": 1.6
+ },
+ "escalas": {
+  "sin": {
+   "filter_scale_m": 60.0,
+   "igual_temprano": {
+    "fuego": true,
+    "f1": true,
+    "oe": true
+   },
+   "f1": {
+    "marcado_ha": 2618.47,
+    "acierta_ha": 2049.17,
+    "en_agua_del_dia_ha": 0.0,
+    "en_vaso_ha": 1.65,
+    "cerca_agua_ha": 13.08,
+    "orilla_sobra_ha": 1.41
+   },
+   "f1_oe": {
+    "marcado_ha": 2618.27,
+    "acierta_ha": 2049.17,
+    "en_agua_del_dia_ha": 0.0,
+    "en_vaso_ha": 1.55,
+    "cerca_agua_ha": 12.89,
+    "orilla_sobra_ha": 1.34
+   },
+   "gsw_quitar@sola": {
+    "perdida_pct": 0.0048,
+    "pasa": true,
+    "perdida_pct_de_f1": 0.0048,
+    "perdida_ha": 0.1,
+    "quitada_ha": 0.95,
+    "anadida_ha": 0.0,
+    "sobra_quitada_ha": 0.54,
+    "agua_u_orilla_quitada_ha": 0.88,
+    "orilla_quitada_ha": 0.54,
+    "quitada_en_agua_del_dia_ha": 0.0,
+    "quitada_en_vaso_ha": 0.87,
+    "quitada_lejos_del_agua_ha": 0.07,
+    "queda": {
+     "marcado_ha": 2617.52,
+     "acierta_ha": 2049.07,
+     "en_agua_del_dia_ha": 0.0,
+     "en_vaso_ha": 0.79,
+     "cerca_agua_ha": 12.2,
+     "orilla_sobra_ha": 0.87
+    }
+   },
+   "gsw_quitar@sumada": {
+    "perdida_pct": 0.0048,
+    "pasa": true,
+    "perdida_pct_de_f1": 0.0048,
+    "perdida_ha": 0.1,
+    "quitada_ha": 0.88,
+    "anadida_ha": 0.0,
+    "sobra_quitada_ha": 0.51,
+    "agua_u_orilla_quitada_ha": 0.82,
+    "orilla_quitada_ha": 0.51,
+    "quitada_en_agua_del_dia_ha": 0.0,
+    "quitada_en_vaso_ha": 0.8,
+    "quitada_lejos_del_agua_ha": 0.07,
+    "queda": {
+     "marcado_ha": 2617.39,
+     "acierta_ha": 2049.07,
+     "en_agua_del_dia_ha": 0.0,
+     "en_vaso_ha": 0.75,
+     "cerca_agua_ha": 12.07,
+     "orilla_sobra_ha": 0.83
+    }
+   },
+   "osm_quitar@sola": {
+    "perdida_pct": 0.0136,
+    "pasa": true,
+    "perdida_pct_de_f1": 0.0136,
+    "perdida_ha": 0.28,
+    "quitada_ha": 1.39,
+    "anadida_ha": 0.0,
+    "sobra_quitada_ha": 0.85,
+    "agua_u_orilla_quitada_ha": 1.13,
+    "orilla_quitada_ha": 0.85,
+    "quitada_en_agua_del_dia_ha": 0.0,
+    "quitada_en_vaso_ha": 0.9,
+    "quitada_lejos_del_agua_ha": 0.26,
+    "queda": {
+     "marcado_ha": 2617.08,
+     "acierta_ha": 2048.89,
+     "en_agua_del_dia_ha": 0.0,
+     "en_vaso_ha": 0.75,
+     "cerca_agua_ha": 11.96,
+     "orilla_sobra_ha": 0.56
+    }
+   },
+   "osm_quitar@sumada": {
+    "perdida_pct": 0.0136,
+    "pasa": true,
+    "perdida_pct_de_f1": 0.0136,
+    "perdida_ha": 0.28,
+    "quitada_ha": 1.19,
+    "anadida_ha": 0.0,
+    "sobra_quitada_ha": 0.79,
+    "agua_u_orilla_quitada_ha": 0.93,
+    "orilla_quitada_ha": 0.79,
+    "quitada_en_agua_del_dia_ha": 0.0,
+    "quitada_en_vaso_ha": 0.8,
+    "quitada_lejos_del_agua_ha": 0.26,
+    "queda": {
+     "marcado_ha": 2617.08,
+     "acierta_ha": 2048.89,
+     "en_agua_del_dia_ha": 0.0,
+     "en_vaso_ha": 0.75,
+     "cerca_agua_ha": 11.96,
+     "orilla_sobra_ha": 0.56
+    }
+   }
+  },
+  "reg": {
+   "filter_scale_m": 12.789,
+   "igual_temprano": {
+    "fuego": true,
+    "f1": true,
+    "oe": true
+   },
+   "f1": {
+    "marcado_ha": 2899.36,
+    "acierta_ha": 2234.6,
+    "en_agua_del_dia_ha": 0.02,
+    "en_vaso_ha": 3.29,
+    "cerca_agua_ha": 16.63,
+    "orilla_sobra_ha": 2.11
+   },
+   "f1_oe": {
+    "marcado_ha": 2899.13,
+    "acierta_ha": 2234.6,
+    "en_agua_del_dia_ha": 0.0,
+    "en_vaso_ha": 3.19,
+    "cerca_agua_ha": 16.4,
+    "orilla_sobra_ha": 1.88
+   },
+   "gsw_quitar@sola": {
+    "perdida_pct": 0.0044,
+    "pasa": true,
+    "perdida_pct_de_f1": 0.0044,
+    "perdida_ha": 0.1,
+    "quitada_ha": 1.11,
+    "anadida_ha": 0.0,
+    "sobra_quitada_ha": 0.77,
+    "agua_u_orilla_quitada_ha": 1.05,
+    "orilla_quitada_ha": 0.77,
+    "quitada_en_agua_del_dia_ha": 0.02,
+    "quitada_en_vaso_ha": 1.03,
+    "quitada_lejos_del_agua_ha": 0.07,
+    "queda": {
+     "marcado_ha": 2898.25,
+     "acierta_ha": 2234.5,
+     "en_agua_del_dia_ha": 0.0,
+     "en_vaso_ha": 2.26,
+     "cerca_agua_ha": 15.59,
+     "orilla_sobra_ha": 1.34
+    }
+   },
+   "gsw_quitar@sumada": {
+    "perdida_pct": 0.0044,
+    "pasa": true,
+    "perdida_pct_de_f1": 0.0044,
+    "perdida_ha": 0.1,
+    "quitada_ha": 1.0,
+    "anadida_ha": 0.0,
+    "sobra_quitada_ha": 0.65,
+    "agua_u_orilla_quitada_ha": 0.93,
+    "orilla_quitada_ha": 0.65,
+    "quitada_en_agua_del_dia_ha": 0.0,
+    "quitada_en_vaso_ha": 0.93,
+    "quitada_lejos_del_agua_ha": 0.07,
+    "queda": {
+     "marcado_ha": 2898.13,
+     "acierta_ha": 2234.5,
+     "en_agua_del_dia_ha": 0.0,
+     "en_vaso_ha": 2.26,
+     "cerca_agua_ha": 15.47,
+     "orilla_sobra_ha": 1.23
+    }
+   },
+   "osm_quitar@sola": {
+    "perdida_pct": 0.0015,
+    "pasa": true,
+    "perdida_pct_de_f1": 0.0015,
+    "perdida_ha": 0.03,
+    "quitada_ha": 0.9,
+    "anadida_ha": 0.0,
+    "sobra_quitada_ha": 0.82,
+    "agua_u_orilla_quitada_ha": 0.88,
+    "orilla_quitada_ha": 0.82,
+    "quitada_en_agua_del_dia_ha": 0.02,
+    "quitada_en_vaso_ha": 0.82,
+    "quitada_lejos_del_agua_ha": 0.02,
+    "queda": {
+     "marcado_ha": 2898.46,
+     "acierta_ha": 2234.56,
+     "en_agua_del_dia_ha": 0.0,
+     "en_vaso_ha": 2.47,
+     "cerca_agua_ha": 15.75,
+     "orilla_sobra_ha": 1.29
+    }
+   },
+   "osm_quitar@sumada": {
+    "perdida_pct": 0.0015,
+    "pasa": true,
+    "perdida_pct_de_f1": 0.0015,
+    "perdida_ha": 0.03,
+    "quitada_ha": 0.88,
+    "anadida_ha": 0.0,
+    "sobra_quitada_ha": 0.8,
+    "agua_u_orilla_quitada_ha": 0.87,
+    "orilla_quitada_ha": 0.8,
+    "quitada_en_agua_del_dia_ha": 0.0,
+    "quitada_en_vaso_ha": 0.82,
+    "quitada_lejos_del_agua_ha": 0.02,
+    "queda": {
+     "marcado_ha": 2898.25,
+     "acierta_ha": 2234.56,
+     "en_agua_del_dia_ha": 0.0,
+     "en_vaso_ha": 2.37,
+     "cerca_agua_ha": 15.54,
+     "orilla_sobra_ha": 1.08
+    }
+   }
+  }
+ },
+ "masas": [
+  {
+   "id": 176,
+   "nombre_osm": null,
+   "nombre_temprano": "sin nombre en OSM; municipio: Niebla",
+   "lon": -6.6854,
+   "lat": 37.4992,
+   "caja_px": [
+    1068,
+    673,
+    1083,
+    686
+   ],
+   "agua_ha": 1.31,
+   "en_gsw_ha": 1.31,
+   "en_osm_ha": 0.93,
+   "f1@sin": [
+    2.8,
+    0.0
+   ],
+   "f1_oe@sin": [
+    2.67,
+    0.0
+   ],
+   "gsw_quitar@sola@sin": [
+    2.6,
+    0.0
+   ],
+   "gsw_quitar@sumada@sin": [
+    2.5,
+    0.0
+   ],
+   "osm_quitar@sola@sin": [
+    2.53,
+    0.0
+   ],
+   "osm_quitar@sumada@sin": [
+    2.53,
+    0.0
+   ],
+   "f1@reg": [
+    5.5,
+    0.0
+   ],
+   "f1_oe@reg": [
+    5.5,
+    0.0
+   ],
+   "gsw_quitar@sola@reg": [
+    5.35,
+    0.0
+   ],
+   "gsw_quitar@sumada@reg": [
+    5.35,
+    0.0
+   ],
+   "osm_quitar@sola@reg": [
+    5.45,
+    0.0
+   ],
+   "osm_quitar@sumada@reg": [
+    5.45,
+    0.0
+   ]
+  },
+  {
+   "id": 187,
+   "nombre_osm": null,
+   "nombre_temprano": "sin nombre en OSM; municipio: Niebla",
+   "lon": -6.6818,
+   "lat": 37.4931,
+   "caja_px": [
+    1098,
+    731,
+    1103,
+    735
+   ],
+   "agua_ha": 0.18,
+   "en_gsw_ha": 0.0,
+   "en_osm_ha": 0.0,
+   "f1@sin": [
+    1.78,
+    0.0
+   ],
+   "f1_oe@sin": [
+    1.78,
+    0.0
+   ],
+   "gsw_quitar@sola@sin": [
+    1.78,
+    0.0
+   ],
+   "gsw_quitar@sumada@sin": [
+    1.78,
+    0.0
+   ],
+   "osm_quitar@sola@sin": [
+    1.78,
+    0.0
+   ],
+   "osm_quitar@sumada@sin": [
+    1.78,
+    0.0
+   ],
+   "f1@reg": [
+    1.78,
+    0.0
+   ],
+   "f1_oe@reg": [
+    1.78,
+    0.0
+   ],
+   "gsw_quitar@sola@reg": [
+    1.78,
+    0.0
+   ],
+   "gsw_quitar@sumada@reg": [
+    1.78,
+    0.0
+   ],
+   "osm_quitar@sola@reg": [
+    1.78,
+    0.0
+   ],
+   "osm_quitar@sumada@reg": [
+    1.78,
+    0.0
+   ]
+  },
+  {
+   "id": 157,
+   "nombre_osm": null,
+   "nombre_temprano": "sin nombre en OSM; municipio: Niebla",
+   "lon": -6.6875,
+   "lat": 37.5054,
+   "caja_px": [
+    1058,
+    623,
+    1064,
+    629
+   ],
+   "agua_ha": 0.52,
+   "en_gsw_ha": 0.52,
+   "en_osm_ha": 0.08,
+   "f1@sin": [
+    1.54,
+    0.0
+   ],
+   "f1_oe@sin": [
+    1.54,
+    0.0
+   ],
+   "gsw_quitar@sola@sin": [
+    1.54,
+    0.0
+   ],
+   "gsw_quitar@sumada@sin": [
+    1.54,
+    0.0
+   ],
+   "osm_quitar@sola@sin": [
+    1.54,
+    0.0
+   ],
+   "osm_quitar@sumada@sin": [
+    1.54,
+    0.0
+   ],
+   "f1@reg": [
+    1.54,
+    0.0
+   ],
+   "f1_oe@reg": [
+    1.54,
+    0.0
+   ],
+   "gsw_quitar@sola@reg": [
+    1.54,
+    0.0
+   ],
+   "gsw_quitar@sumada@reg": [
+    1.54,
+    0.0
+   ],
+   "osm_quitar@sola@reg": [
+    1.54,
+    0.0
+   ],
+   "osm_quitar@sumada@reg": [
+    1.54,
+    0.0
+   ]
+  },
+  {
+   "id": 183,
+   "nombre_osm": null,
+   "nombre_temprano": "sin nombre en OSM; municipio: Niebla",
+   "lon": -6.6786,
+   "lat": 37.4948,
+   "caja_px": [
+    1122,
+    717,
+    1123,
+    719
+   ],
+   "agua_ha": 0.03,
+   "en_gsw_ha": 0.0,
+   "en_osm_ha": 0.0,
+   "f1@sin": [
+    1.23,
+    0.0
+   ],
+   "f1_oe@sin": [
+    1.23,
+    0.0
+   ],
+   "gsw_quitar@sola@sin": [
+    1.23,
+    0.0
+   ],
+   "gsw_quitar@sumada@sin": [
+    1.23,
+    0.0
+   ],
+   "osm_quitar@sola@sin": [
+    1.23,
+    0.0
+   ],
+   "osm_quitar@sumada@sin": [
+    1.23,
+    0.0
+   ],
+   "f1@reg": [
+    1.23,
+    0.0
+   ],
+   "f1_oe@reg": [
+    1.23,
+    0.0
+   ],
+   "gsw_quitar@sola@reg": [
+    1.23,
+    0.0
+   ],
+   "gsw_quitar@sumada@reg": [
+    1.23,
+    0.0
+   ],
+   "osm_quitar@sola@reg": [
+    1.23,
+    0.0
+   ],
+   "osm_quitar@sumada@reg": [
+    1.23,
+    0.0
+   ]
+  },
+  {
+   "id": 184,
+   "nombre_osm": null,
+   "nombre_temprano": "sin nombre en OSM; municipio: Niebla",
+   "lon": -6.6806,
+   "lat": 37.4944,
+   "caja_px": [
+    1108,
+    721,
+    1109,
+    723
+   ],
+   "agua_ha": 0.03,
+   "en_gsw_ha": 0.03,
+   "en_osm_ha": 0.0,
+   "f1@sin": [
+    1.16,
+    0.0
+   ],
+   "f1_oe@sin": [
+    1.16,
+    0.0
+   ],
+   "gsw_quitar@sola@sin": [
+    1.13,
+    0.0
+   ],
+   "gsw_quitar@sumada@sin": [
+    1.13,
+    0.0
+   ],
+   "osm_quitar@sola@sin": [
+    1.16,
+    0.0
+   ],
+   "osm_quitar@sumada@sin": [
+    1.16,
+    0.0
+   ],
+   "f1@reg": [
+    1.16,
+    0.0
+   ],
+   "f1_oe@reg": [
+    1.16,
+    0.0
+   ],
+   "gsw_quitar@sola@reg": [
+    1.13,
+    0.0
+   ],
+   "gsw_quitar@sumada@reg": [
+    1.13,
+    0.0
+   ],
+   "osm_quitar@sola@reg": [
+    1.16,
+    0.0
+   ],
+   "osm_quitar@sumada@reg": [
+    1.16,
+    0.0
+   ]
+  },
+  {
+   "id": 186,
+   "nombre_osm": null,
+   "nombre_temprano": "sin nombre en OSM; municipio: Niebla",
+   "lon": -6.6814,
+   "lat": 37.4937,
+   "caja_px": [
+    1102,
+    727,
+    1104,
+    729
+   ],
+   "agua_ha": 0.07,
+   "en_gsw_ha": 0.07,
+   "en_osm_ha": 0.0,
+   "f1@sin": [
+    1.05,
+    0.0
+   ],
+   "f1_oe@sin": [
+    1.05,
+    0.0
+   ],
+   "gsw_quitar@sola@sin": [
+    0.98,
+    0.0
+   ],
+   "gsw_quitar@sumada@sin": [
+    0.98,
+    0.0
+   ],
+   "osm_quitar@sola@sin": [
+    1.05,
+    0.0
+   ],
+   "osm_quitar@sumada@sin": [
+    1.05,
+    0.0
+   ],
+   "f1@reg": [
+    1.05,
+    0.0
+   ],
+   "f1_oe@reg": [
+    1.05,
+    0.0
+   ],
+   "gsw_quitar@sola@reg": [
+    0.98,
+    0.0
+   ],
+   "gsw_quitar@sumada@reg": [
+    0.98,
+    0.0
+   ],
+   "osm_quitar@sola@reg": [
+    1.05,
+    0.0
+   ],
+   "osm_quitar@sumada@reg": [
+    1.05,
+    0.0
+   ]
+  },
+  {
+   "id": 182,
+   "nombre_osm": null,
+   "nombre_temprano": "sin nombre en OSM; municipio: Niebla",
+   "lon": -6.696,
+   "lat": 37.4946,
+   "caja_px": [
+    998,
+    715,
+    1007,
+    725
+   ],
+   "agua_ha": 0.82,
+   "en_gsw_ha": 0.51,
+   "en_osm_ha": 0.75,
+   "f1@sin": [
+    0.65,
+    0.0
+   ],
+   "f1_oe@sin": [
+    0.65,
+    0.0
+   ],
+   "gsw_quitar@sola@sin": [
+    0.65,
+    0.0
+   ],
+   "gsw_quitar@sumada@sin": [
+    0.65,
+    0.0
+   ],
+   "osm_quitar@sola@sin": [
+    0.65,
+    0.0
+   ],
+   "osm_quitar@sumada@sin": [
+    0.65,
+    0.0
+   ],
+   "f1@reg": [
+    0.65,
+    0.0
+   ],
+   "f1_oe@reg": [
+    0.65,
+    0.0
+   ],
+   "gsw_quitar@sola@reg": [
+    0.65,
+    0.0
+   ],
+   "gsw_quitar@sumada@reg": [
+    0.65,
+    0.0
+   ],
+   "osm_quitar@sola@reg": [
+    0.65,
+    0.0
+   ],
+   "osm_quitar@sumada@reg": [
+    0.65,
+    0.0
+   ]
+  },
+  {
+   "id": 179,
+   "nombre_osm": null,
+   "nombre_temprano": "sin nombre en OSM; municipio: Niebla",
+   "lon": -6.6892,
+   "lat": 37.4979,
+   "caja_px": [
+    1045,
+    686,
+    1054,
+    697
+   ],
+   "agua_ha": 0.87,
+   "en_gsw_ha": 0.87,
+   "en_osm_ha": 0.0,
+   "f1@sin": [
+    0.51,
+    0.0
+   ],
+   "f1_oe@sin": [
+    0.51,
+    0.0
+   ],
+   "gsw_quitar@sola@sin": [
+    0.46,
+    0.0
+   ],
+   "gsw_quitar@sumada@sin": [
+    0.46,
+    0.0
+   ],
+   "osm_quitar@sola@sin": [
+    0.51,
+    0.0
+   ],
+   "osm_quitar@sumada@sin": [
+    0.51,
+    0.0
+   ],
+   "f1@reg": [
+    0.57,
+    0.0
+   ],
+   "f1_oe@reg": [
+    0.57,
+    0.0
+   ],
+   "gsw_quitar@sola@reg": [
+    0.54,
+    0.0
+   ],
+   "gsw_quitar@sumada@reg": [
+    0.54,
+    0.0
+   ],
+   "osm_quitar@sola@reg": [
+    0.57,
+    0.0
+   ],
+   "osm_quitar@sumada@reg": [
+    0.57,
+    0.0
+   ]
+  }
+ ],
+ "nota_masas": "por masa y escala: [ha marcadas a ≤ 60 m del agua conocida, de ellas a más de 100 m de EMS]",
+ "a_ojo": {
+  "1025,583": {
+   "ventana_px": 31,
+   "en_conocida_px": 73,
+   "en_ems_px": 0,
+   "gsw_px": 39,
+   "osm_px": 73,
+   "f1@sin_px": 55,
+   "f1_oe@sin_px": 55,
+   "gsw_quitar@sola@sin_px": 32,
+   "gsw_quitar@sumada@sin_px": 32,
+   "osm_quitar@sola@sin_px": 22,
+   "osm_quitar@sumada@sin_px": 22,
+   "f1@reg_px": 56,
+   "f1_oe@reg_px": 56,
+   "gsw_quitar@sola@reg_px": 36,
+   "gsw_quitar@sumada@reg_px": 36,
+   "osm_quitar@sola@reg_px": 27,
+   "osm_quitar@sumada@reg_px": 27
+  },
+  "1037,597": {
+   "ventana_px": 31,
+   "en_conocida_px": 69,
+   "en_ems_px": 0,
+   "gsw_px": 36,
+   "osm_px": 66,
+   "f1@sin_px": 34,
+   "f1_oe@sin_px": 34,
+   "gsw_quitar@sola@sin_px": 10,
+   "gsw_quitar@sumada@sin_px": 10,
+   "osm_quitar@sola@sin_px": 0,
+   "osm_quitar@sumada@sin_px": 0,
+   "f1@reg_px": 34,
+   "f1_oe@reg_px": 34,
+   "gsw_quitar@sola@reg_px": 15,
+   "gsw_quitar@sumada@reg_px": 15,
+   "osm_quitar@sola@reg_px": 10,
+   "osm_quitar@sumada@reg_px": 10
+  }
+ },
+ "segundos": 13.7
+}

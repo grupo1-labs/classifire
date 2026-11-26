@@ -1,0 +1,149 @@
+{
+ "forma": [
+  6141,
+  9930
+ ],
+ "crs": "EPSG:4326",
+ "escala_filtros_m": 12.346,
+ "render_supuesto": false,
+ "carpetas": {
+  "gsw": "data/external/r32-agua/examen/avance-r32/fuentes/madrid-avila",
+  "osm": "data/external/r32-agua/examen/avance-r32/fuentes/madrid-avila"
+ },
+ "px_m": 12.315,
+ "cadena_s": 2.47,
+ "identidad": {
+  "cadena_vs_app_px": 0,
+  "identidad_vs_f1_px": 0
+ },
+ "referencia_ha": 29633.98,
+ "f1_acierta_ha": 24582.29,
+ "oe_vs_f1": {
+  "ha_base": 32709.5681,
+  "ha": 32668.8658,
+  "quitada_ha": 40.7023,
+  "anadida_ha": 0.0,
+  "sobra_quitada_ha": 20.5483,
+  "real_perdido_ha": 1.4861,
+  "perdida_pct": 0.006,
+  "acierta_ha": 24582.2881
+ },
+ "reglas": {
+  "gsw": {
+   "zona_ha": 5243.26,
+   "quitable_ha": 5074.46,
+   "zona_s": 0.81,
+   "guarda_protege_ha": 168.799,
+   "referencia_en_zona_ha": 1.547,
+   "referencia_en_zona_pct": 0.0052,
+   "local_1km": {
+    "acierta_ha": 4554.76
+   },
+   "sola": {
+    "ha_base": 32709.5681,
+    "ha": 32586.1267,
+    "quitada_ha": 123.5475,
+    "anadida_ha": 0.1062,
+    "sobra_quitada_ha": 53.8047,
+    "real_perdido_ha": 5.0499,
+    "perdida_pct": 0.0205,
+    "acierta_ha": 24582.2881,
+    "perdida_local_1km_pct": 0.111
+   },
+   "sumada": {
+    "ha_base": 32668.8658,
+    "ha": 32581.5924,
+    "quitada_ha": 87.3795,
+    "anadida_ha": 0.1062,
+    "sobra_quitada_ha": 34.697,
+    "real_perdido_ha": 4.2613,
+    "perdida_pct": 0.0173,
+    "acierta_ha": 24580.8019,
+    "perdida_local_1km_pct": 0.094
+   },
+   "congelada": {
+    "zona_px_distintos": 0,
+    "zona_px": 345752,
+    "sola_px_distintos": 0,
+    "sumada_px_distintos": 0
+   }
+  },
+  "osm": {
+   "zona_ha": 6651.53,
+   "quitable_ha": 6457.27,
+   "zona_s": 0.27,
+   "guarda_protege_ha": 194.261,
+   "referencia_en_zona_ha": 1.092,
+   "referencia_en_zona_pct": 0.0037,
+   "local_1km": {
+    "acierta_ha": 8403.67
+   },
+   "sola": {
+    "ha_base": 32709.5681,
+    "ha": 32558.9969,
+    "quitada_ha": 152.7094,
+    "anadida_ha": 2.1382,
+    "sobra_quitada_ha": 61.569,
+    "real_perdido_ha": 7.0061,
+    "perdida_pct": 0.0285,
+    "acierta_ha": 24582.2881,
+    "perdida_local_1km_pct": 0.083
+   },
+   "sumada": {
+    "ha_base": 32668.8658,
+    "ha": 32558.178,
+    "quitada_ha": 112.826,
+    "anadida_ha": 2.1382,
+    "sobra_quitada_ha": 41.0208,
+    "real_perdido_ha": 5.8839,
+    "perdida_pct": 0.0239,
+    "acierta_ha": 24580.8019,
+    "perdida_local_1km_pct": 0.07
+   },
+   "congelada": {
+    "zona_px_distintos": 0,
+    "zona_px": 438617,
+    "sola_px_distintos": 0,
+    "sumada_px_distintos": 0
+   }
+  }
+ },
+ "par": "madrid-avila",
+ "escala": "reg",
+ "georref": "app",
+ "registro_examen": {
+  "px_m": 12.346,
+  "residuo_m": 9.1
+ },
+ "registro_app": {
+  "aceptado": true,
+  "crs": "EPSG:4326",
+  "transform": [
+   0.00014590507704976166,
+   -1.297087167662089e-09,
+   -4.936957992849667,
+   -5.333029218046647e-10,
+   -0.00011099562888445604,
+   40.811709027837125
+  ],
+  "residuo_m": 10.919872705635253,
+  "inliers": 1456,
+  "escena": "Sierra Oeste 16 jul",
+  "segundos": 2.11,
+  "intentos": [
+   {
+    "escena": "Sierra Oeste 16 jul",
+    "imagen": "swir",
+    "inliers": 849,
+    "aceptado": true
+   }
+  ]
+ },
+ "nota_sobra": "sobra = a más de 100 m de los dos productos del 26 jul (no de todo EMSR900)",
+ "carga_s": 6.79,
+ "cobertura_gsw": 1.0,
+ "dif_georref_m": {
+  "mediana_m": 2.11,
+  "max_m": 3.88
+ }
+}

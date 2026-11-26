@@ -1,0 +1,17 @@
+{
+ "_leeme": "Sierra Oeste 2026 y Tres Cantos 2025, con los casos que ya existen (enlazados en data/external/r25-madrid/<id>/casos), para medir una regla como R05: en muestra (16, 24 y 26 jul) y fuera de muestra (29 jul, 2 y 8 ago y Tres Cantos). En las fechas posteriores, la referencia es la unión de todas las delineaciones de EMS (el quemado final). Uso: bateria.py --lista incendios_sierra.json",
+ "incendios": [
+  {"id": "sierra-oeste-2026", "nombre": "Sierra Oeste 2026", "inicio": "2026-07-22", "effis": [592438, 562592, 572496],
+   "ems_activacion": "EMSR900", "paisaje": "el incendio del reto",
+   "escenas": [
+    {"fecha": "2026-07-16", "papel": "control", "muestra": "en muestra"},
+    {"fecha": "2026-07-24", "papel": "incendio", "ems": ["AOI03_DEL_M0"], "muestra": "en muestra"},
+    {"fecha": "2026-07-26", "papel": "incendio", "ems": ["AOI02_DEL_M2", "AOI03_DEL_M2"], "muestra": "en muestra"},
+    {"fecha": "2026-07-29", "papel": "incendio", "ems": ["AOI02_DEL_M0", "AOI02_DEL_M1", "AOI02_DEL_M2", "AOI03_DEL_M0", "AOI03_DEL_M1", "AOI03_DEL_M2", "AOI03_DEL_M3", "AOI03_DEL_M4"], "muestra": "fuera de muestra"},
+    {"fecha": "2026-08-02", "papel": "incendio", "ems": ["AOI02_DEL_M0", "AOI02_DEL_M1", "AOI02_DEL_M2", "AOI03_DEL_M0", "AOI03_DEL_M1", "AOI03_DEL_M2", "AOI03_DEL_M3", "AOI03_DEL_M4"], "muestra": "fuera de muestra"},
+    {"fecha": "2026-08-08", "papel": "incendio", "ems": ["AOI02_DEL_M0", "AOI02_DEL_M1", "AOI02_DEL_M2", "AOI03_DEL_M0", "AOI03_DEL_M1", "AOI03_DEL_M2", "AOI03_DEL_M3", "AOI03_DEL_M4"], "muestra": "fuera de muestra"}
+   ]},
+  {"id": "tres-cantos-2025", "nombre": "Tres Cantos 2025", "inicio": "2025-08-12", "effis": [278333], "paisaje": "pasto, dehesa y urbano del norte de Madrid",
+   "escenas": [{"fecha": "2025-08-13", "papel": "incendio", "muestra": "fuera de muestra"}]}
+ ]
+}

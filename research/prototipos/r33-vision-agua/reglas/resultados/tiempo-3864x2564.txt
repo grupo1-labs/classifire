@@ -1,0 +1,3 @@
+24jul/cb-por-defecto-jpg 3864×2564 sin escala, 4 hilos: F1 sin ganchos 0.5 s
+| sam2-agua-oscura | fábrica 19.77 s (SAM 2 17.8 s, 3 masas) | ganchos 1.33 s | total 21.11 s |
+| sam2-agua | fábrica 12.17 s (SAM 2 12.04 s, 3 masas) | ganchos 1.56 s | total 13.73 s |

@@ -1,0 +1,7 @@
+active_fire  recorte  51.8 Mpx ->   69 franjas  2.98 Mpx | measure entero 1.337 s, por franjas 0.144 s | cifras iguales=False
+   entero: (12511.0, (7122.0, 19378.0), 5069.235349, (('high', 5269.0, (2391.0, 9107.0)), ('low', 12511.0, (7122.0, 19378.0))), 164)
+   franjas: (12511.0, (7122.0, 19378.0), 5069.235349, (('low', 12511.0, (7122.0, 19378.0)), ('high', 5269.0, (2391.0, 9107.0))), 164)
+burned_area  recorte  52.0 Mpx ->   33 franjas 25.16 Mpx | measure entero 3.132 s, por franjas 2.631 s | cifras iguales=False
+   entero: (1991039.0, (1741209.0, 2251569.0), 219062.938547, (('high', 1089486.0, (836769.0, 1365055.0)), ('nominal', 1991039.0, (1741209.0, 2251569.0))), 2102)
+   franjas: (1991039.0, (1741209.0, 2251569.0), 219062.938547, (('nominal', 1991039.0, (1741209.0, 2251569.0)), ('high', 1089486.0, (836769.0, 1365055.0))), 2102)
+smoke        recorte  12.6 Mpx ->    1 franjas 12.62 Mpx | measure entero 0.427 s, por franjas 0.453 s | cifras iguales=True

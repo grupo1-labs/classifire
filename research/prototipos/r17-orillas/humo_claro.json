@@ -1,0 +1,66 @@
+{
+ "24jul:png-lineal": {
+  "orilla_de_agua": {
+   "quita_ha": 54.4,
+   "real_perdido_ha": 17.8,
+   "real_perdido_bajo_humo_ha": 0.3,
+   "orilla_falsa_quitada_ha": 36.5,
+   "bajo_humo_ha": 0.8
+  },
+  "sin_claro": {
+   "quita_ha": 43.6,
+   "real_perdido_ha": 13.4,
+   "real_perdido_bajo_humo_ha": 0.3,
+   "orilla_falsa_quitada_ha": 30.2,
+   "bajo_humo_ha": 0.8
+  }
+ },
+ "26jul:png-lineal": {
+  "orilla_de_agua": {
+   "quita_ha": 169.3,
+   "real_perdido_ha": 26.2,
+   "real_perdido_bajo_humo_ha": 1.2,
+   "orilla_falsa_quitada_ha": 143.1,
+   "bajo_humo_ha": 3.2
+  },
+  "sin_claro": {
+   "quita_ha": 168.4,
+   "real_perdido_ha": 25.9,
+   "real_perdido_bajo_humo_ha": 1.2,
+   "orilla_falsa_quitada_ha": 142.5,
+   "bajo_humo_ha": 2.9
+  }
+ },
+ "29jul:png-lineal": {
+  "orilla_de_agua": {
+   "quita_ha": 154.8,
+   "real_perdido_ha": 35.1,
+   "real_perdido_bajo_humo_ha": 0.0,
+   "orilla_falsa_quitada_ha": 119.7,
+   "bajo_humo_ha": 0.0
+  },
+  "sin_claro": {
+   "quita_ha": 128.0,
+   "real_perdido_ha": 29.5,
+   "real_perdido_bajo_humo_ha": 0.0,
+   "orilla_falsa_quitada_ha": 98.6,
+   "bajo_humo_ha": 0.0
+  }
+ },
+ "8ago:png-lineal": {
+  "orilla_de_agua": {
+   "quita_ha": 221.6,
+   "real_perdido_ha": 37.6,
+   "real_perdido_bajo_humo_ha": 0.0,
+   "orilla_falsa_quitada_ha": 184.0,
+   "bajo_humo_ha": 0.0
+  },
+  "sin_claro": {
+   "quita_ha": 165.4,
+   "real_perdido_ha": 30.3,
+   "real_perdido_bajo_humo_ha": 0.0,
+   "orilla_falsa_quitada_ha": 135.1,
+   "bajo_humo_ha": 0.0
+  }
+ }
+}

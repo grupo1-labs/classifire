@@ -1,0 +1,909 @@
+{
+ "nota": "por masa de agua conocida y máscara: [ha a ≤ 60 m del agua, de ellas a > 100 m de EMS, ha sobre el agua]",
+ "masas": [
+  {
+   "id": 33,
+   "nombre": "Embalse de Alcorlo",
+   "lat": 41.0337,
+   "lon": -3.0334,
+   "caja_px": [
+    1244,
+    931,
+    1428,
+    1167
+   ],
+   "agua_ha": 448.87,
+   "f1": [
+    75.23,
+    8.73,
+    26.96
+   ],
+   "f1_oe": [
+    55.17,
+    5.13,
+    14.75
+   ],
+   "gsw_quitar@sola": [
+    53.22,
+    2.54,
+    7.73
+   ],
+   "gsw_quitar@sumada": [
+    43.54,
+    1.59,
+    4.6
+   ],
+   "osm_quitar@sola": [
+    49.32,
+    4.43,
+    9.03
+   ],
+   "osm_quitar@sumada": [
+    41.71,
+    2.6,
+    5.66
+   ],
+   "sam2-agua-oscura@sola": [
+    75.23,
+    8.73,
+    26.96
+   ],
+   "sam2-agua-oscura@sumada": [
+    55.17,
+    5.13,
+    14.75
+   ],
+   "sam2-agua-oscura-quitar60@sola": [
+    75.23,
+    8.73,
+    26.96
+   ],
+   "sam2-agua-oscura-quitar60@sumada": [
+    55.17,
+    5.13,
+    14.75
+   ],
+   "sam2-agua@sola": [
+    75.23,
+    8.73,
+    26.96
+   ],
+   "sam2-agua@sumada": [
+    55.17,
+    5.13,
+    14.75
+   ],
+   "clasif_vaso@sola": [
+    46.85,
+    0.47,
+    11.21
+   ],
+   "clasif_vaso@sumada": [
+    37.47,
+    0.3,
+    6.14
+   ],
+   "clasif_vaso_estricto@sola": [
+    60.48,
+    2.48,
+    17.05
+   ],
+   "clasif_vaso_estricto@sumada": [
+    46.37,
+    1.65,
+    9.2
+   ],
+   "clasif_trozo@sola": [
+    56.7,
+    0.3,
+    15.52
+   ],
+   "clasif_trozo@sumada": [
+    44.55,
+    0.12,
+    8.44
+   ],
+   "clasif_trozo_estricto@sola": [
+    62.3,
+    2.71,
+    18.59
+   ],
+   "clasif_trozo_estricto@sumada": [
+    48.85,
+    1.59,
+    10.38
+   ]
+  },
+  {
+   "id": 60,
+   "nombre": "Embalse de Beleña",
+   "lat": 40.9514,
+   "lon": -3.2022,
+   "caja_px": [
+    721,
+    1344,
+    786,
+    1508
+   ],
+   "agua_ha": 197.47,
+   "f1": [
+    5.19,
+    0.06,
+    0.3
+   ],
+   "f1_oe": [
+    4.84,
+    0.06,
+    0.12
+   ],
+   "gsw_quitar@sola": [
+    4.78,
+    0.0,
+    0.06
+   ],
+   "gsw_quitar@sumada": [
+    4.6,
+    0.0,
+    0.0
+   ],
+   "osm_quitar@sola": [
+    4.6,
+    0.0,
+    0.0
+   ],
+   "osm_quitar@sumada": [
+    4.6,
+    0.0,
+    0.0
+   ],
+   "sam2-agua-oscura@sola": [
+    5.19,
+    0.06,
+    0.3
+   ],
+   "sam2-agua-oscura@sumada": [
+    4.84,
+    0.06,
+    0.12
+   ],
+   "sam2-agua-oscura-quitar60@sola": [
+    5.19,
+    0.06,
+    0.3
+   ],
+   "sam2-agua-oscura-quitar60@sumada": [
+    4.84,
+    0.06,
+    0.12
+   ],
+   "sam2-agua@sola": [
+    5.19,
+    0.06,
+    0.3
+   ],
+   "sam2-agua@sumada": [
+    4.84,
+    0.06,
+    0.12
+   ],
+   "clasif_vaso@sola": [
+    4.19,
+    0.0,
+    0.06
+   ],
+   "clasif_vaso@sumada": [
+    4.19,
+    0.0,
+    0.06
+   ],
+   "clasif_vaso_estricto@sola": [
+    4.78,
+    0.0,
+    0.18
+   ],
+   "clasif_vaso_estricto@sumada": [
+    4.6,
+    0.0,
+    0.06
+   ],
+   "clasif_trozo@sola": [
+    4.96,
+    0.0,
+    0.18
+   ],
+   "clasif_trozo@sumada": [
+    4.78,
+    0.0,
+    0.06
+   ],
+   "clasif_trozo_estricto@sola": [
+    4.96,
+    0.0,
+    0.18
+   ],
+   "clasif_trozo_estricto@sumada": [
+    4.78,
+    0.0,
+    0.06
+   ]
+  },
+  {
+   "id": 57,
+   "nombre": "Embalse de Beleña",
+   "lat": 40.9754,
+   "lon": -3.1964,
+   "caja_px": [
+    755,
+    1289,
+    792,
+    1343
+   ],
+   "agua_ha": 15.99,
+   "f1": [
+    3.07,
+    0.0,
+    0.24
+   ],
+   "f1_oe": [
+    2.83,
+    0.0,
+    0.12
+   ],
+   "gsw_quitar@sola": [
+    3.07,
+    0.0,
+    0.24
+   ],
+   "gsw_quitar@sumada": [
+    2.83,
+    0.0,
+    0.12
+   ],
+   "osm_quitar@sola": [
+    2.71,
+    0.0,
+    0.12
+   ],
+   "osm_quitar@sumada": [
+    2.48,
+    0.0,
+    0.0
+   ],
+   "sam2-agua-oscura@sola": [
+    3.07,
+    0.0,
+    0.24
+   ],
+   "sam2-agua-oscura@sumada": [
+    2.83,
+    0.0,
+    0.12
+   ],
+   "sam2-agua-oscura-quitar60@sola": [
+    3.07,
+    0.0,
+    0.24
+   ],
+   "sam2-agua-oscura-quitar60@sumada": [
+    2.83,
+    0.0,
+    0.12
+   ],
+   "sam2-agua@sola": [
+    3.07,
+    0.0,
+    0.24
+   ],
+   "sam2-agua@sumada": [
+    2.83,
+    0.0,
+    0.12
+   ],
+   "clasif_vaso@sola": [
+    2.77,
+    0.0,
+    0.18
+   ],
+   "clasif_vaso@sumada": [
+    2.54,
+    0.0,
+    0.06
+   ],
+   "clasif_vaso_estricto@sola": [
+    3.07,
+    0.0,
+    0.24
+   ],
+   "clasif_vaso_estricto@sumada": [
+    2.83,
+    0.0,
+    0.12
+   ],
+   "clasif_trozo@sola": [
+    2.77,
+    0.0,
+    0.18
+   ],
+   "clasif_trozo@sumada": [
+    2.54,
+    0.0,
+    0.06
+   ],
+   "clasif_trozo_estricto@sola": [
+    3.07,
+    0.0,
+    0.24
+   ],
+   "clasif_trozo_estricto@sumada": [
+    2.83,
+    0.0,
+    0.12
+   ]
+  },
+  {
+   "id": 30,
+   "nombre": "Embalse de Alcorlo",
+   "lat": 41.0622,
+   "lon": -3.0201,
+   "caja_px": [
+    1379,
+    911,
+    1385,
+    926
+   ],
+   "agua_ha": 1.83,
+   "f1": [
+    1.42,
+    0.0,
+    0.77
+   ],
+   "f1_oe": [
+    0.94,
+    0.0,
+    0.41
+   ],
+   "gsw_quitar@sola": [
+    1.06,
+    0.0,
+    0.41
+   ],
+   "gsw_quitar@sumada": [
+    0.65,
+    0.0,
+    0.12
+   ],
+   "osm_quitar@sola": [
+    0.71,
+    0.0,
+    0.12
+   ],
+   "osm_quitar@sumada": [
+    0.59,
+    0.0,
+    0.06
+   ],
+   "sam2-agua-oscura@sola": [
+    1.42,
+    0.0,
+    0.77
+   ],
+   "sam2-agua-oscura@sumada": [
+    0.94,
+    0.0,
+    0.41
+   ],
+   "sam2-agua-oscura-quitar60@sola": [
+    1.42,
+    0.0,
+    0.77
+   ],
+   "sam2-agua-oscura-quitar60@sumada": [
+    0.94,
+    0.0,
+    0.41
+   ],
+   "sam2-agua@sola": [
+    1.42,
+    0.0,
+    0.77
+   ],
+   "sam2-agua@sumada": [
+    0.94,
+    0.0,
+    0.41
+   ],
+   "clasif_vaso@sola": [
+    1.42,
+    0.0,
+    0.77
+   ],
+   "clasif_vaso@sumada": [
+    0.94,
+    0.0,
+    0.41
+   ],
+   "clasif_vaso_estricto@sola": [
+    1.42,
+    0.0,
+    0.77
+   ],
+   "clasif_vaso_estricto@sumada": [
+    0.94,
+    0.0,
+    0.41
+   ],
+   "clasif_trozo@sola": [
+    1.42,
+    0.0,
+    0.77
+   ],
+   "clasif_trozo@sumada": [
+    0.94,
+    0.0,
+    0.41
+   ],
+   "clasif_trozo_estricto@sola": [
+    1.42,
+    0.0,
+    0.77
+   ],
+   "clasif_trozo_estricto@sumada": [
+    0.94,
+    0.0,
+    0.41
+   ]
+  },
+  {
+   "id": 35,
+   "nombre": "sin nombre en OSM; municipio: Semillas",
+   "lat": 41.058,
+   "lon": -3.0984,
+   "caja_px": [
+    1110,
+    937,
+    1113,
+    939
+   ],
+   "agua_ha": 0.35,
+   "f1": [
+    0.47,
+    0.0,
+    0.0
+   ],
+   "f1_oe": [
+    0.47,
+    0.0,
+    0.0
+   ],
+   "gsw_quitar@sola": [
+    0.47,
+    0.0,
+    0.0
+   ],
+   "gsw_quitar@sumada": [
+    0.47,
+    0.0,
+    0.0
+   ],
+   "osm_quitar@sola": [
+    0.47,
+    0.0,
+    0.0
+   ],
+   "osm_quitar@sumada": [
+    0.47,
+    0.0,
+    0.0
+   ],
+   "sam2-agua-oscura@sola": [
+    0.47,
+    0.0,
+    0.0
+   ],
+   "sam2-agua-oscura@sumada": [
+    0.47,
+    0.0,
+    0.0
+   ],
+   "sam2-agua-oscura-quitar60@sola": [
+    0.47,
+    0.0,
+    0.0
+   ],
+   "sam2-agua-oscura-quitar60@sumada": [
+    0.47,
+    0.0,
+    0.0
+   ],
+   "sam2-agua@sola": [
+    0.47,
+    0.0,
+    0.0
+   ],
+   "sam2-agua@sumada": [
+    0.47,
+    0.0,
+    0.0
+   ],
+   "clasif_vaso@sola": [
+    0.47,
+    0.0,
+    0.0
+   ],
+   "clasif_vaso@sumada": [
+    0.47,
+    0.0,
+    0.0
+   ],
+   "clasif_vaso_estricto@sola": [
+    0.47,
+    0.0,
+    0.0
+   ],
+   "clasif_vaso_estricto@sumada": [
+    0.47,
+    0.0,
+    0.0
+   ],
+   "clasif_trozo@sola": [
+    0.47,
+    0.0,
+    0.0
+   ],
+   "clasif_trozo@sumada": [
+    0.47,
+    0.0,
+    0.0
+   ],
+   "clasif_trozo_estricto@sola": [
+    0.47,
+    0.0,
+    0.0
+   ],
+   "clasif_trozo_estricto@sumada": [
+    0.47,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 32,
+   "nombre": "Embalse de Alcorlo",
+   "lat": 41.0601,
+   "lon": -3.0192,
+   "caja_px": [
+    1384,
+    927,
+    1386,
+    930
+   ],
+   "agua_ha": 0.18,
+   "f1": [
+    0.3,
+    0.0,
+    0.12
+   ],
+   "f1_oe": [
+    0.12,
+    0.0,
+    0.06
+   ],
+   "gsw_quitar@sola": [
+    0.3,
+    0.0,
+    0.12
+   ],
+   "gsw_quitar@sumada": [
+    0.12,
+    0.0,
+    0.06
+   ],
+   "osm_quitar@sola": [
+    0.06,
+    0.0,
+    0.0
+   ],
+   "osm_quitar@sumada": [
+    0.06,
+    0.0,
+    0.0
+   ],
+   "sam2-agua-oscura@sola": [
+    0.3,
+    0.0,
+    0.12
+   ],
+   "sam2-agua-oscura@sumada": [
+    0.12,
+    0.0,
+    0.06
+   ],
+   "sam2-agua-oscura-quitar60@sola": [
+    0.3,
+    0.0,
+    0.12
+   ],
+   "sam2-agua-oscura-quitar60@sumada": [
+    0.12,
+    0.0,
+    0.06
+   ],
+   "sam2-agua@sola": [
+    0.3,
+    0.0,
+    0.12
+   ],
+   "sam2-agua@sumada": [
+    0.12,
+    0.0,
+    0.06
+   ],
+   "clasif_vaso@sola": [
+    0.18,
+    0.0,
+    0.06
+   ],
+   "clasif_vaso@sumada": [
+    0.06,
+    0.0,
+    0.0
+   ],
+   "clasif_vaso_estricto@sola": [
+    0.3,
+    0.0,
+    0.12
+   ],
+   "clasif_vaso_estricto@sumada": [
+    0.12,
+    0.0,
+    0.06
+   ],
+   "clasif_trozo@sola": [
+    0.3,
+    0.0,
+    0.12
+   ],
+   "clasif_trozo@sumada": [
+    0.06,
+    0.0,
+    0.0
+   ],
+   "clasif_trozo_estricto@sola": [
+    0.3,
+    0.0,
+    0.12
+   ],
+   "clasif_trozo_estricto@sumada": [
+    0.12,
+    0.0,
+    0.06
+   ]
+  },
+  {
+   "id": 49,
+   "nombre": "sin nombre en OSM; municipio: Zarzuela de Jadraque",
+   "lat": 41.0264,
+   "lon": -3.0558,
+   "caja_px": [
+    1258,
+    1082,
+    1259,
+    1083
+   ],
+   "agua_ha": 0.06,
+   "f1": [
+    0.3,
+    0.0,
+    0.0
+   ],
+   "f1_oe": [
+    0.3,
+    0.0,
+    0.0
+   ],
+   "gsw_quitar@sola": [
+    0.3,
+    0.0,
+    0.0
+   ],
+   "gsw_quitar@sumada": [
+    0.3,
+    0.0,
+    0.0
+   ],
+   "osm_quitar@sola": [
+    0.3,
+    0.0,
+    0.0
+   ],
+   "osm_quitar@sumada": [
+    0.3,
+    0.0,
+    0.0
+   ],
+   "sam2-agua-oscura@sola": [
+    0.3,
+    0.0,
+    0.0
+   ],
+   "sam2-agua-oscura@sumada": [
+    0.3,
+    0.0,
+    0.0
+   ],
+   "sam2-agua-oscura-quitar60@sola": [
+    0.3,
+    0.0,
+    0.0
+   ],
+   "sam2-agua-oscura-quitar60@sumada": [
+    0.3,
+    0.0,
+    0.0
+   ],
+   "sam2-agua@sola": [
+    0.3,
+    0.0,
+    0.0
+   ],
+   "sam2-agua@sumada": [
+    0.3,
+    0.0,
+    0.0
+   ],
+   "clasif_vaso@sola": [
+    0.3,
+    0.0,
+    0.0
+   ],
+   "clasif_vaso@sumada": [
+    0.3,
+    0.0,
+    0.0
+   ],
+   "clasif_vaso_estricto@sola": [
+    0.3,
+    0.0,
+    0.0
+   ],
+   "clasif_vaso_estricto@sumada": [
+    0.3,
+    0.0,
+    0.0
+   ],
+   "clasif_trozo@sola": [
+    0.3,
+    0.0,
+    0.0
+   ],
+   "clasif_trozo@sumada": [
+    0.3,
+    0.0,
+    0.0
+   ],
+   "clasif_trozo_estricto@sola": [
+    0.3,
+    0.0,
+    0.0
+   ],
+   "clasif_trozo_estricto@sumada": [
+    0.3,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": 50,
+   "nombre": "sin nombre en OSM; municipio: Zarzuela de Jadraque",
+   "lat": 41.0252,
+   "lon": -3.056,
+   "caja_px": [
+    1256,
+    1084,
+    1260,
+    1092
+   ],
+   "agua_ha": 0.65,
+   "f1": [
+    0.18,
+    0.0,
+    0.0
+   ],
+   "f1_oe": [
+    0.18,
+    0.0,
+    0.0
+   ],
+   "gsw_quitar@sola": [
+    0.18,
+    0.0,
+    0.0
+   ],
+   "gsw_quitar@sumada": [
+    0.18,
+    0.0,
+    0.0
+   ],
+   "osm_quitar@sola": [
+    0.18,
+    0.0,
+    0.0
+   ],
+   "osm_quitar@sumada": [
+    0.18,
+    0.0,
+    0.0
+   ],
+   "sam2-agua-oscura@sola": [
+    0.18,
+    0.0,
+    0.0
+   ],
+   "sam2-agua-oscura@sumada": [
+    0.18,
+    0.0,
+    0.0
+   ],
+   "sam2-agua-oscura-quitar60@sola": [
+    0.18,
+    0.0,
+    0.0
+   ],
+   "sam2-agua-oscura-quitar60@sumada": [
+    0.18,
+    0.0,
+    0.0
+   ],
+   "sam2-agua@sola": [
+    0.18,
+    0.0,
+    0.0
+   ],
+   "sam2-agua@sumada": [
+    0.18,
+    0.0,
+    0.0
+   ],
+   "clasif_vaso@sola": [
+    0.18,
+    0.0,
+    0.0
+   ],
+   "clasif_vaso@sumada": [
+    0.18,
+    0.0,
+    0.0
+   ],
+   "clasif_vaso_estricto@sola": [
+    0.18,
+    0.0,
+    0.0
+   ],
+   "clasif_vaso_estricto@sumada": [
+    0.18,
+    0.0,
+    0.0
+   ],
+   "clasif_trozo@sola": [
+    0.18,
+    0.0,
+    0.0
+   ],
+   "clasif_trozo@sumada": [
+    0.18,
+    0.0,
+    0.0
+   ],
+   "clasif_trozo_estricto@sola": [
+    0.18,
+    0.0,
+    0.0
+   ],
+   "clasif_trozo_estricto@sumada": [
+    0.18,
+    0.0,
+    0.0
+   ]
+  }
+ ]
+}

@@ -1,0 +1,340 @@
+{
+ "escenas": [
+  {
+   "sitio": "la-serena",
+   "tipo": "sequia",
+   "fecha": "2023-09-28",
+   "plataforma": "S2A",
+   "embalse": "la-serena",
+   "referencia": null,
+   "tipo_referencia": "ninguna",
+   "caja_lonlat": [
+    -5.39,
+    38.85,
+    -5.37,
+    38.87
+   ],
+   "notas": "entrenamiento R33; nubes de la tesela 0.590426"
+  },
+  {
+   "sitio": "la-serena",
+   "tipo": "sequia",
+   "fecha": "2025-09-22",
+   "plataforma": "S2B",
+   "embalse": "la-serena",
+   "referencia": null,
+   "tipo_referencia": "ninguna",
+   "caja_lonlat": [
+    -5.39,
+    38.85,
+    -5.37,
+    38.87
+   ],
+   "notas": "entrenamiento R33; nubes de la tesela 0.000176"
+  },
+  {
+   "sitio": "alcantara",
+   "tipo": "sequia",
+   "fecha": "2023-09-28",
+   "plataforma": "S2A",
+   "embalse": "alcantara",
+   "referencia": null,
+   "tipo_referencia": "ninguna",
+   "caja_lonlat": [
+    -6.63,
+    39.72,
+    -6.61,
+    39.74
+   ],
+   "notas": "entrenamiento R33; nubes de la tesela 0.128039"
+  },
+  {
+   "sitio": "alcantara",
+   "tipo": "sequia",
+   "fecha": "2025-09-30",
+   "plataforma": "S2C",
+   "embalse": "alcantara",
+   "referencia": null,
+   "tipo_referencia": "ninguna",
+   "caja_lonlat": [
+    -6.63,
+    39.72,
+    -6.61,
+    39.74
+   ],
+   "notas": "entrenamiento R33; nubes de la tesela 1.968923"
+  },
+  {
+   "sitio": "iznajar",
+   "tipo": "sequia",
+   "fecha": "2023-09-30",
+   "plataforma": "S2B",
+   "embalse": "iznajar",
+   "referencia": null,
+   "tipo_referencia": "ninguna",
+   "caja_lonlat": [
+    -4.28,
+    37.28,
+    -4.26,
+    37.3
+   ],
+   "notas": "entrenamiento R33; nubes de la tesela 0.05169"
+  },
+  {
+   "sitio": "iznajar",
+   "tipo": "sequia",
+   "fecha": "2025-09-26",
+   "plataforma": "S2A",
+   "embalse": "iznajar",
+   "referencia": null,
+   "tipo_referencia": "ninguna",
+   "caja_lonlat": [
+    -4.28,
+    37.28,
+    -4.26,
+    37.3
+   ],
+   "notas": "entrenamiento R33; nubes de la tesela 2.235886"
+  },
+  {
+   "sitio": "barrios-de-luna",
+   "tipo": "sequia",
+   "fecha": "2023-09-28",
+   "plataforma": "S2A",
+   "embalse": "barrios-de-luna",
+   "referencia": null,
+   "tipo_referencia": "ninguna",
+   "caja_lonlat": [
+    -5.87,
+    42.85,
+    -5.85,
+    42.87
+   ],
+   "notas": "entrenamiento R33; nubes de la tesela 0.000503"
+  },
+  {
+   "sitio": "barrios-de-luna",
+   "tipo": "sequia",
+   "fecha": "2025-09-25",
+   "plataforma": "S2B",
+   "embalse": "barrios-de-luna",
+   "referencia": null,
+   "tipo_referencia": "ninguna",
+   "caja_lonlat": [
+    -5.87,
+    42.85,
+    -5.85,
+    42.87
+   ],
+   "notas": "entrenamiento R33; nubes de la tesela 0.030401"
+  },
+  {
+   "sitio": "yesa",
+   "tipo": "sequia",
+   "fecha": "2023-09-30",
+   "plataforma": "S2B",
+   "embalse": "yesa",
+   "referencia": null,
+   "tipo_referencia": "ninguna",
+   "caja_lonlat": [
+    -1.18,
+    42.61,
+    -1.16,
+    42.63
+   ],
+   "notas": "entrenamiento R33; nubes de la tesela 0.000647"
+  },
+  {
+   "sitio": "yesa",
+   "tipo": "sequia",
+   "fecha": "2025-09-26",
+   "plataforma": "S2B",
+   "embalse": "yesa",
+   "referencia": null,
+   "tipo_referencia": "ninguna",
+   "caja_lonlat": [
+    -1.18,
+    42.61,
+    -1.16,
+    42.63
+   ],
+   "notas": "entrenamiento R33; nubes de la tesela 2.143491"
+  },
+  {
+   "sitio": "castelo-de-bode",
+   "tipo": "sequia",
+   "fecha": "2023-09-26",
+   "plataforma": "S2B",
+   "embalse": "castelo-de-bode",
+   "referencia": null,
+   "tipo_referencia": "ninguna",
+   "caja_lonlat": [
+    -8.25,
+    39.61,
+    -8.23,
+    39.63
+   ],
+   "notas": "entrenamiento R33; nubes de la tesela 0.000577"
+  },
+  {
+   "sitio": "castelo-de-bode",
+   "tipo": "sequia",
+   "fecha": "2025-09-30",
+   "plataforma": "S2C",
+   "embalse": "castelo-de-bode",
+   "referencia": null,
+   "tipo_referencia": "ninguna",
+   "caja_lonlat": [
+    -8.25,
+    39.61,
+    -8.23,
+    39.63
+   ],
+   "notas": "entrenamiento R33; nubes de la tesela 0.229608"
+  },
+  {
+   "sitio": "alqueva",
+   "tipo": "sequia",
+   "fecha": "2023-09-28",
+   "plataforma": "S2A",
+   "embalse": "alqueva",
+   "referencia": null,
+   "tipo_referencia": "ninguna",
+   "caja_lonlat": [
+    -7.46,
+    38.32,
+    -7.44,
+    38.34
+   ],
+   "notas": "entrenamiento R33; nubes de la tesela 0.011065"
+  },
+  {
+   "sitio": "alqueva",
+   "tipo": "sequia",
+   "fecha": "2025-09-30",
+   "plataforma": "S2C",
+   "embalse": "alqueva",
+   "referencia": null,
+   "tipo_referencia": "ninguna",
+   "caja_lonlat": [
+    -7.46,
+    38.32,
+    -7.44,
+    38.34
+   ],
+   "notas": "entrenamiento R33; nubes de la tesela 1.502951"
+  },
+  {
+   "sitio": "mequinenza",
+   "tipo": "sequia",
+   "fecha": "2023-09-27",
+   "plataforma": "S2B",
+   "embalse": "mequinenza",
+   "referencia": null,
+   "tipo_referencia": "ninguna",
+   "caja_lonlat": [
+    0.11,
+    41.29,
+    0.13,
+    41.31
+   ],
+   "notas": "entrenamiento R33; nubes de la tesela 1.595336"
+  },
+  {
+   "sitio": "mequinenza",
+   "tipo": "sequia",
+   "fecha": "2025-09-26",
+   "plataforma": "S2B",
+   "embalse": "mequinenza",
+   "referencia": null,
+   "tipo_referencia": "ninguna",
+   "caja_lonlat": [
+    0.11,
+    41.29,
+    0.13,
+    41.31
+   ],
+   "notas": "entrenamiento R33; nubes de la tesela 3.456485"
+  },
+  {
+   "sitio": "valdecanas",
+   "tipo": "sequia",
+   "fecha": "2023-09-28",
+   "plataforma": "S2A",
+   "embalse": "valdecanas",
+   "referencia": null,
+   "tipo_referencia": "ninguna",
+   "caja_lonlat": [
+    -5.46,
+    39.78,
+    -5.44,
+    39.8
+   ],
+   "notas": "entrenamiento R33; nubes de la tesela 0.455118"
+  },
+  {
+   "sitio": "valdecanas",
+   "tipo": "sequia",
+   "fecha": "2025-09-22",
+   "plataforma": "S2B",
+   "embalse": "valdecanas",
+   "referencia": null,
+   "tipo_referencia": "ninguna",
+   "caja_lonlat": [
+    -5.46,
+    39.78,
+    -5.44,
+    39.8
+   ],
+   "notas": "entrenamiento R33; nubes de la tesela 4.118905"
+  },
+  {
+   "sitio": "norte-centro-2024",
+   "tipo": "incendio",
+   "fecha": "2024-10-13",
+   "plataforma": "S2B",
+   "embalse": "",
+   "referencia": "data/external/r32-bateria/ems/EMSR760_AOI02_DEL_MONIT02_observedEventA_v1.json",
+   "tipo_referencia": "ems",
+   "caja_lonlat": [
+    -8.5921,
+    40.6831,
+    -7.8,
+    41.3617
+   ],
+   "notas": "entrenamiento R33; imagen de EMS 2024-09-29; nubes de la tesela 4.52403"
+  },
+  {
+   "sitio": "sever-do-vouga-2024",
+   "tipo": "incendio",
+   "fecha": "2024-09-23",
+   "plataforma": "S2B",
+   "embalse": "",
+   "referencia": "data/external/r32-bateria/ems/EMSR760_AOI01_DEL_MONIT03_observedEventA_v1.json",
+   "tipo_referencia": "ems",
+   "caja_lonlat": [
+    -8.5575,
+    40.5887,
+    -8.3025,
+    40.8379
+   ],
+   "notas": "entrenamiento R33; imagen de EMS 2024-09-23; nubes de la tesela 1.238347"
+  },
+  {
+   "sitio": "arouca-2025",
+   "tipo": "incendio",
+   "fecha": "2025-08-01",
+   "plataforma": "S2C",
+   "embalse": "",
+   "referencia": "data/external/r32-bateria/ems/EMSR824_AOI01_DEL_MONIT02_observedEventA_v1.json",
+   "tipo_referencia": "ems",
+   "caja_lonlat": [
+    -8.3368,
+    40.9411,
+    -8.1247,
+    41.0738
+   ],
+   "notas": "entrenamiento R33; imagen de EMS 2025-08-01; nubes de la tesela 0.04487"
+  }
+ ]
+}

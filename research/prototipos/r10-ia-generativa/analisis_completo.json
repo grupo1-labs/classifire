@@ -1,0 +1,956 @@
+{
+ "schema_version": "1.1.0",
+ "id": "r10-sintetico-completo",
+ "source": {
+  "true_color_name": "true_color.png",
+  "swir_name": "swir.png",
+  "input_variant": "png-lineal"
+ },
+ "grid": {
+  "width": 200,
+  "height": 150
+ },
+ "scale_m": 10.0,
+ "images": {
+  "true_color": {
+   "path": "true_color.png",
+   "width": 200,
+   "height": 150
+  },
+  "swir": {
+   "path": "swir.png",
+   "width": 200,
+   "height": 150
+  }
+ },
+ "input_quality": {
+  "size": {
+   "status": "known",
+   "value": "200×150 px",
+   "note": null
+  },
+  "format": {
+   "status": "known",
+   "value": "PNG",
+   "note": null
+  },
+  "render": {
+   "status": "known",
+   "value": "True Color: lineal ×2,5 · SWIR: lineal ×2,5",
+   "note": null
+  },
+  "scale": {
+   "status": "known",
+   "value": "10 m/px",
+   "note": null
+  },
+  "georeference": {
+   "status": "known",
+   "value": "lon/lat WGS 84 (desde UTM 30N)",
+   "note": "Residuo de 15 m (≈1 px)."
+  }
+ },
+ "layers": [
+  {
+   "id": "active_fire",
+   "kind": "active_fire",
+   "detector": "seed-growth",
+   "method": "Semilla B12 ≥ 0,35 con cociente B12/B8A ≥ 4; crecimiento por vecindad (R01).",
+   "status": "ok",
+   "reason": null,
+   "contours": {
+    "pixel": {
+     "type": "FeatureCollection",
+     "features": [
+      {
+       "type": "Feature",
+       "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+         [
+          [
+           [
+            40,
+            30
+           ],
+           [
+            60,
+            30
+           ],
+           [
+            60,
+            50
+           ],
+           [
+            40,
+            50
+           ],
+           [
+            40,
+            30
+           ]
+          ]
+         ]
+        ]
+       },
+       "properties": {
+        "level": "high",
+        "reasons": []
+       }
+      },
+      {
+       "type": "Feature",
+       "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+         [
+          [
+           [
+            60,
+            30
+           ],
+           [
+            80,
+            30
+           ],
+           [
+            80,
+            50
+           ],
+           [
+            60,
+            50
+           ],
+           [
+            60,
+            30
+           ]
+          ]
+         ]
+        ]
+       },
+       "properties": {
+        "level": "nominal",
+        "reasons": []
+       }
+      },
+      {
+       "type": "Feature",
+       "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+         [
+          [
+           [
+            42,
+            52
+           ],
+           [
+            58,
+            52
+           ],
+           [
+            58,
+            68
+           ],
+           [
+            42,
+            68
+           ],
+           [
+            42,
+            52
+           ]
+          ]
+         ]
+        ]
+       },
+       "properties": {
+        "level": "low",
+        "reasons": [
+         "clipped",
+         "jpeg"
+        ]
+       }
+      }
+     ]
+    },
+    "lonlat": {
+     "type": "FeatureCollection",
+     "features": [
+      {
+       "type": "Feature",
+       "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+         [
+          [
+           [
+            -4.177922,
+            40.642146
+           ],
+           [
+            -4.175557,
+            40.64217
+           ],
+           [
+            -4.175526,
+            40.640369
+           ],
+           [
+            -4.177891,
+            40.640345
+           ],
+           [
+            -4.177922,
+            40.642146
+           ]
+          ]
+         ]
+        ]
+       },
+       "properties": {
+        "level": "high",
+        "reasons": []
+       }
+      },
+      {
+       "type": "Feature",
+       "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+         [
+          [
+           [
+            -4.175557,
+            40.64217
+           ],
+           [
+            -4.173193,
+            40.642194
+           ],
+           [
+            -4.173161,
+            40.640393
+           ],
+           [
+            -4.175526,
+            40.640369
+           ],
+           [
+            -4.175557,
+            40.64217
+           ]
+          ]
+         ]
+        ]
+       },
+       "properties": {
+        "level": "nominal",
+        "reasons": []
+       }
+      },
+      {
+       "type": "Feature",
+       "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+         [
+          [
+           [
+            -4.177651,
+            40.640167
+           ],
+           [
+            -4.175759,
+            40.640186
+           ],
+           [
+            -4.175734,
+            40.638745
+           ],
+           [
+            -4.177626,
+            40.638726
+           ],
+           [
+            -4.177651,
+            40.640167
+           ]
+          ]
+         ]
+        ]
+       },
+       "properties": {
+        "level": "low",
+        "reasons": [
+         "clipped",
+         "jpeg"
+        ]
+       }
+      }
+     ]
+    }
+   },
+   "measures": {
+    "area": {
+     "value": 10.56,
+     "unit": "ha",
+     "range": [
+      8.44,
+      12.92
+     ],
+     "bound": null
+    },
+    "perimeter": {
+     "value": 2240.0,
+     "unit": "m",
+     "range": null,
+     "bound": null
+    },
+    "by_level": [
+     {
+      "level": "high",
+      "area": {
+       "value": 4.0,
+       "unit": "ha",
+       "range": [
+        3.24,
+        4.84
+       ],
+       "bound": null
+      }
+     },
+     {
+      "level": "nominal",
+      "area": {
+       "value": 4.0,
+       "unit": "ha",
+       "range": [
+        3.24,
+        4.84
+       ],
+       "bound": null
+      }
+     },
+     {
+      "level": "low",
+      "area": {
+       "value": 2.56,
+       "unit": "ha",
+       "range": null,
+       "bound": "lower"
+      }
+     }
+    ],
+    "component_count": 3,
+    "components": [
+     {
+      "area": {
+       "value": 4.0,
+       "unit": "ha",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       50.0,
+       40.0
+      ],
+      "centroid_lonlat": [
+       -4.176724,
+       40.641257
+      ],
+      "bbox_px": [
+       40.0,
+       30.0,
+       60.0,
+       50.0
+      ]
+     },
+     {
+      "area": {
+       "value": 4.0,
+       "unit": "ha",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       70.0,
+       40.0
+      ],
+      "centroid_lonlat": [
+       -4.174359,
+       40.641281
+      ],
+      "bbox_px": [
+       60.0,
+       30.0,
+       80.0,
+       50.0
+      ]
+     },
+     {
+      "area": {
+       "value": 2.56,
+       "unit": "ha",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       50.0,
+       60.0
+      ],
+      "centroid_lonlat": [
+       -4.176692,
+       40.639456
+      ],
+      "bbox_px": [
+       42.0,
+       52.0,
+       58.0,
+       68.0
+      ]
+     }
+    ]
+   },
+   "warnings": []
+  },
+  {
+   "id": "burned_area",
+   "kind": "burned_area",
+   "detector": "nbr-reference",
+   "method": "Línea base: NBR = (B8A − B12) / (B8A + B12) < −0,1 sobre los píxeles válidos (R09).",
+   "status": "ok",
+   "reason": null,
+   "contours": {
+    "pixel": {
+     "type": "FeatureCollection",
+     "features": [
+      {
+       "type": "Feature",
+       "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+         [
+          [
+           [
+            10,
+            80
+           ],
+           [
+            70,
+            80
+           ],
+           [
+            70,
+            120
+           ],
+           [
+            10,
+            120
+           ],
+           [
+            10,
+            80
+           ]
+          ]
+         ],
+         [
+          [
+           [
+            150,
+            110
+           ],
+           [
+            160,
+            110
+           ],
+           [
+            160,
+            115
+           ],
+           [
+            150,
+            115
+           ],
+           [
+            150,
+            110
+           ]
+          ]
+         ]
+        ]
+       },
+       "properties": {
+        "level": "high",
+        "reasons": []
+       }
+      },
+      {
+       "type": "Feature",
+       "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+         [
+          [
+           [
+            70,
+            80
+           ],
+           [
+            90,
+            80
+           ],
+           [
+            90,
+            120
+           ],
+           [
+            70,
+            120
+           ],
+           [
+            70,
+            80
+           ]
+          ]
+         ]
+        ]
+       },
+       "properties": {
+        "level": "nominal",
+        "reasons": []
+       }
+      }
+     ]
+    },
+    "lonlat": {
+     "type": "FeatureCollection",
+     "features": [
+      {
+       "type": "Feature",
+       "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+         [
+          [
+           [
+            -4.18139,
+            40.637606
+           ],
+           [
+            -4.174296,
+            40.637679
+           ],
+           [
+            -4.174233,
+            40.634076
+           ],
+           [
+            -4.181327,
+            40.634003
+           ],
+           [
+            -4.18139,
+            40.637606
+           ]
+          ]
+         ]
+        ]
+       },
+       "properties": {
+        "level": "high",
+        "reasons": []
+       }
+      },
+      {
+       "type": "Feature",
+       "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+         [
+          [
+           [
+            -4.16479,
+            40.635072
+           ],
+           [
+            -4.163608,
+            40.635084
+           ],
+           [
+            -4.1636,
+            40.634634
+           ],
+           [
+            -4.164783,
+            40.634622
+           ],
+           [
+            -4.16479,
+            40.635072
+           ]
+          ]
+         ]
+        ]
+       },
+       "properties": {
+        "level": "high",
+        "reasons": []
+       }
+      },
+      {
+       "type": "Feature",
+       "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+         [
+          [
+           [
+            -4.174296,
+            40.637679
+           ],
+           [
+            -4.171931,
+            40.637703
+           ],
+           [
+            -4.171868,
+            40.6341
+           ],
+           [
+            -4.174233,
+            40.634076
+           ],
+           [
+            -4.174296,
+            40.637679
+           ]
+          ]
+         ]
+        ]
+       },
+       "properties": {
+        "level": "nominal",
+        "reasons": []
+       }
+      }
+     ]
+    }
+   },
+   "measures": {
+    "area": {
+     "value": 32.5,
+     "unit": "ha",
+     "range": [
+      21.45,
+      48.75
+     ],
+     "bound": null
+    },
+    "perimeter": {
+     "value": 3500.0,
+     "unit": "m",
+     "range": null,
+     "bound": null
+    },
+    "by_level": [
+     {
+      "level": "high",
+      "area": {
+       "value": 24.5,
+       "unit": "ha",
+       "range": [
+        22.28,
+        26.88
+       ],
+       "bound": null
+      }
+     },
+     {
+      "level": "nominal",
+      "area": {
+       "value": 8.0,
+       "unit": "ha",
+       "range": [
+        6.84,
+        9.24
+       ],
+       "bound": null
+      }
+     }
+    ],
+    "component_count": 3,
+    "components": [
+     {
+      "area": {
+       "value": 24.0,
+       "unit": "ha",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       40.0,
+       100.0
+      ],
+      "centroid_lonlat": [
+       -4.177811,
+       40.635841
+      ],
+      "bbox_px": [
+       10.0,
+       80.0,
+       70.0,
+       120.0
+      ]
+     },
+     {
+      "area": {
+       "value": 8.0,
+       "unit": "ha",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       80.0,
+       100.0
+      ],
+      "centroid_lonlat": [
+       -4.173082,
+       40.635889
+      ],
+      "bbox_px": [
+       70.0,
+       80.0,
+       90.0,
+       120.0
+      ]
+     },
+     {
+      "area": {
+       "value": 0.5,
+       "unit": "ha",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       155.0,
+       112.5
+      ],
+      "centroid_lonlat": [
+       -4.164195,
+       40.634853
+      ],
+      "bbox_px": [
+       150.0,
+       110.0,
+       160.0,
+       115.0
+      ]
+     }
+    ]
+   },
+   "warnings": [
+    "Línea base con umbral optimista: −0,1 se eligió sobre la misma verdad de EMS con la que se compara (R09).",
+    "Delimitación fragmentada: el área cambia más de un 30 % al mover el borde 1 px (horquilla de R11)."
+   ]
+  },
+  {
+   "id": "smoke",
+   "kind": "smoke",
+   "detector": "blue-residual",
+   "method": "Residuo azul: el humo no tiene el residuo azul de la vegetación sana (R06).",
+   "status": "ok",
+   "reason": null,
+   "contours": {
+    "pixel": {
+     "type": "FeatureCollection",
+     "features": [
+      {
+       "type": "Feature",
+       "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+         [
+          [
+           [
+            0,
+            0
+           ],
+           [
+            200,
+            0
+           ],
+           [
+            200,
+            25
+           ],
+           [
+            0,
+            25
+           ],
+           [
+            0,
+            0
+           ]
+          ]
+         ]
+        ]
+       },
+       "properties": {
+        "level": "high",
+        "reasons": []
+       }
+      }
+     ]
+    },
+    "lonlat": {
+     "type": "FeatureCollection",
+     "features": [
+      {
+       "type": "Feature",
+       "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+         [
+          [
+           [
+            -4.1827,
+            40.6448
+           ],
+           [
+            -4.15905,
+            40.645039
+           ],
+           [
+            -4.159011,
+            40.642788
+           ],
+           [
+            -4.18266,
+            40.642548
+           ],
+           [
+            -4.1827,
+            40.6448
+           ]
+          ]
+         ]
+        ]
+       },
+       "properties": {
+        "level": "high",
+        "reasons": []
+       }
+      }
+     ]
+    }
+   },
+   "measures": {
+    "area": {
+     "value": 50.0,
+     "unit": "ha",
+     "range": [
+      45.54,
+      54.54
+     ],
+     "bound": null
+    },
+    "perimeter": {
+     "value": 4500.0,
+     "unit": "m",
+     "range": null,
+     "bound": null
+    },
+    "by_level": [
+     {
+      "level": "high",
+      "area": {
+       "value": 50.0,
+       "unit": "ha",
+       "range": [
+        45.54,
+        54.54
+       ],
+       "bound": null
+      }
+     }
+    ],
+    "component_count": 1,
+    "components": [
+     {
+      "area": {
+       "value": 50.0,
+       "unit": "ha",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       100.0,
+       12.5
+      ],
+      "centroid_lonlat": [
+       -4.170855,
+       40.643794
+      ],
+      "bbox_px": [
+       0.0,
+       0.0,
+       200.0,
+       25.0
+      ]
+     }
+    ]
+   },
+   "warnings": []
+  }
+ ],
+ "timings": {
+  "read": 0.05,
+  "scene": 0.02,
+  "detectors": 0.04,
+  "measures": 0.03,
+  "write": 0.02,
+  "total": 0.16
+ },
+ "extras": [
+  {
+   "name": "pendiente",
+   "status": "pending",
+   "reason": "Estimación de la pendiente, pendiente de F3."
+  }
+ ],
+ "warnings": [],
+ "assumed_scale_m": null,
+ "smoke_direction": {
+  "toward_deg": 120.0,
+  "uncertainty_deg": 35.0,
+  "reference": "true_north",
+  "plumes": [
+   {
+    "toward_deg": 115.0,
+    "uncertainty_deg": 35.0,
+    "source_px": [
+     50.0,
+     40.0
+    ],
+    "smoke_px": [
+     70.0,
+     20.0
+    ]
+   },
+   {
+    "toward_deg": 128.0,
+    "uncertainty_deg": 40.0,
+    "source_px": [
+     70.0,
+     40.0
+    ],
+    "smoke_px": [
+     95.0,
+     15.0
+    ]
+   }
+  ]
+ }
+}

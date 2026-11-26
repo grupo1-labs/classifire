@@ -1,0 +1,26 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "installCommand": "npm ci",
+  "buildCommand": "npm run build:static && bash ../scripts/pitch_en_la_web.sh",
+  "outputDirectory": "dist",
+  "rewrites": [
+    { "source": "/pitch", "destination": "/pitch/index.html" },
+    { "source": "/app", "destination": "/index.html" },
+    { "source": "/app/", "destination": "/index.html" },
+    { "source": "/app/:path+", "destination": "/:path+" }
+  ],
+  "headers": [
+    {
+      "source": "/results/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=300, must-revalidate" }]
+    },
+    {
+      "source": "/__app-health",
+      "headers": [
+        { "key": "Content-Type", "value": "application/json" },
+        { "key": "Cache-Control", "value": "no-store" }
+      ]
+    }
+  ]
+}

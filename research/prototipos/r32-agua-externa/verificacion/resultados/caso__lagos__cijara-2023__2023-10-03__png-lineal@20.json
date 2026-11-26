@@ -1,0 +1,130 @@
+{
+ "forma": [
+  1280,
+  1276
+ ],
+ "crs": "EPSG:32630",
+ "escala_filtros_m": 20.0,
+ "render_supuesto": true,
+ "carpetas": {
+  "gsw": "data/external/r32-agua/fuentes/cijara-2023",
+  "osm": "data/external/r32-agua/fuentes/cijara-2023"
+ },
+ "px_m": 20.0,
+ "cadena_s": 0.18,
+ "identidad": {
+  "cadena_vs_app_px": 0,
+  "identidad_vs_f1_px": 0
+ },
+ "oe_vs_f1": {
+  "ha_base": 13307.28,
+  "ha": 13307.28,
+  "quitada_ha": 0.0,
+  "anadida_ha": 0.0,
+  "sobra_quitada_ha": 0.0,
+  "orilla_base_ha": 1600.4,
+  "orilla_quitada_ha": 0.0,
+  "orilla_por_fuente": {
+   "scl": 0.0,
+   "worldcover": 0.0,
+   "gsw": 0.0
+  }
+ },
+ "reglas": {
+  "gsw": {
+   "zona_ha": 4557.04,
+   "quitable_ha": 4557.04,
+   "zona_s": 0.03,
+   "guarda_protege_ha": 0.0,
+   "sola": {
+    "ha_base": 13307.28,
+    "ha": 12021.08,
+    "quitada_ha": 1286.2,
+    "anadida_ha": 0.0,
+    "sobra_quitada_ha": 1286.2,
+    "orilla_base_ha": 1600.4,
+    "orilla_quitada_ha": 1259.72,
+    "orilla_por_fuente": {
+     "scl": 253.32,
+     "worldcover": 673.16,
+     "gsw": 1258.8
+    }
+   },
+   "sumada": {
+    "ha_base": 13307.28,
+    "ha": 12021.08,
+    "quitada_ha": 1286.2,
+    "anadida_ha": 0.0,
+    "sobra_quitada_ha": 1286.2,
+    "orilla_base_ha": 1600.4,
+    "orilla_quitada_ha": 1259.72,
+    "orilla_por_fuente": {
+     "scl": 253.32,
+     "worldcover": 673.16,
+     "gsw": 1258.8
+    }
+   },
+   "congelada": {
+    "zona_px_distintos": 0,
+    "zona_px": 113926,
+    "sola_px_distintos": 0,
+    "sumada_px_distintos": 0
+   }
+  },
+  "osm": {
+   "zona_ha": 4195.56,
+   "quitable_ha": 4195.56,
+   "zona_s": 0.02,
+   "guarda_protege_ha": 0.0,
+   "sola": {
+    "ha_base": 13307.28,
+    "ha": 12220.96,
+    "quitada_ha": 1086.32,
+    "anadida_ha": 0.0,
+    "sobra_quitada_ha": 1086.32,
+    "orilla_base_ha": 1600.4,
+    "orilla_quitada_ha": 1057.28,
+    "orilla_por_fuente": {
+     "scl": 248.52,
+     "worldcover": 643.64,
+     "gsw": 1054.76
+    }
+   },
+   "sumada": {
+    "ha_base": 13307.28,
+    "ha": 12220.96,
+    "quitada_ha": 1086.32,
+    "anadida_ha": 0.0,
+    "sobra_quitada_ha": 1086.32,
+    "orilla_base_ha": 1600.4,
+    "orilla_quitada_ha": 1057.28,
+    "orilla_por_fuente": {
+     "scl": 248.52,
+     "worldcover": 643.64,
+     "gsw": 1054.76
+    }
+   },
+   "congelada": {
+    "zona_px_distintos": 0,
+    "zona_px": 104889,
+    "sola_px_distintos": 0,
+    "sumada_px_distintos": 0
+   }
+  }
+ },
+ "bateria": "lagos",
+ "caso": "cijara-2023/2023-10-03/png-lineal",
+ "escala": "20",
+ "carga_s": 0.46,
+ "cobertura": [
+  [
+   1.0,
+   "data/external/r32-agua/fuentes/cijara-2023"
+  ]
+ ],
+ "fuentes_cerca": [
+  "scl",
+  "worldcover",
+  "gsw"
+ ]
+}

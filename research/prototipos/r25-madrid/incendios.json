@@ -1,0 +1,227 @@
+{
+ "_leeme": "Incendios de R25. effis: ids de la API REST de EFFIS (burntareas/current), la referencia. ems_activacion y escenas[].ems: productos de Copernicus EMS de la misma adquisición que la escena. escenas: papel 'incendio' (≤ 10 días tras el inicio) o 'control' (antes). aparte: 'nubes' (nubes de evolución sobre el incendio: fuera de los agregados y del criterio de las reglas) o 'durante' (el día del inicio o el siguiente, con el incendio activo: fuera de los agregados de área, porque EFFIS es el perímetro final, pero dentro del fuego activo y del criterio). 'inicio' (control del día del inicio: a la hora de la pasada el incendio aún no se ve; fuera de los agregados de los controles). reserva: buscado pero no medido. paisaje: por qué está en la muestra.",
+ "incendios": [
+  {
+   "id": "valmojado-2025",
+   "nombre": "Valmojado (Toledo)",
+   "inicio": "2025-07-17",
+   "effis": [
+    274755
+   ],
+   "paisaje": "secano y urbanizaciones en el borde de Madrid",
+   "escenas": [
+    {
+     "fecha": "2025-07-21",
+     "papel": "incendio"
+    },
+    {
+     "fecha": "2025-07-16",
+     "papel": "control"
+    },
+    {
+     "fecha": "2025-07-18",
+     "papel": "incendio",
+     "aparte": "durante"
+    }
+   ]
+  },
+  {
+   "id": "loeches-2024",
+   "nombre": "Loeches (Madrid)",
+   "inicio": "2024-07-31",
+   "effis": [
+    236151
+   ],
+   "paisaje": "secano y urbano-industrial del Henares",
+   "escenas": [
+    {
+     "fecha": "2024-08-05",
+     "papel": "incendio"
+    },
+    {
+     "fecha": "2024-07-26",
+     "papel": "control"
+    },
+    {
+     "fecha": "2024-07-31",
+     "papel": "control",
+     "aparte": "inicio"
+    }
+   ]
+  },
+  {
+   "id": "zarzalejo-2020",
+   "nombre": "Zarzalejo (Madrid)",
+   "inicio": "2020-08-02",
+   "effis": [
+    41051
+   ],
+   "paisaje": "Guadarrama sur: pinar, granito y pasto",
+   "escenas": [
+    {
+     "fecha": "2020-08-04",
+     "papel": "incendio"
+    },
+    {
+     "fecha": "2020-07-25",
+     "papel": "control"
+    }
+   ]
+  },
+  {
+   "id": "vegas-de-matute-2026",
+   "nombre": "Vegas de Matute (Segovia)",
+   "inicio": "2026-08-08",
+   "effis": [
+    616225
+   ],
+   "paisaje": "Guadarrama norte: pasto, cultivo y pinar",
+   "escenas": [
+    {
+     "fecha": "2026-08-18",
+     "papel": "incendio"
+    },
+    {
+     "fecha": "2026-08-13",
+     "papel": "incendio",
+     "aparte": "nubes"
+    },
+    {
+     "fecha": "2026-08-05",
+     "papel": "control"
+    }
+   ]
+  },
+  {
+   "id": "puentes-viejas-2026",
+   "nombre": "Puentes Viejas (Madrid)",
+   "inicio": "2026-07-16",
+   "effis": [
+    562521
+   ],
+   "paisaje": "Sierra Norte con embalses",
+   "escenas": [
+    {
+     "fecha": "2026-07-21",
+     "papel": "incendio"
+    },
+    {
+     "fecha": "2026-07-03",
+     "papel": "control"
+    }
+   ]
+  },
+  {
+   "id": "la-mierla-2026",
+   "nombre": "La Mierla (Guadalajara)",
+   "inicio": "2026-07-16",
+   "effis": [
+    561620
+   ],
+   "ems_activacion": "EMSR898",
+   "paisaje": "sierra de Guadalajara, gran incendio",
+   "escenas": [
+    {
+     "fecha": "2026-07-21",
+     "papel": "incendio",
+     "ems": [
+      "AOI01_DEL_M1"
+     ]
+    },
+    {
+     "fecha": "2026-07-03",
+     "papel": "control"
+    },
+    {
+     "fecha": "2026-07-16",
+     "papel": "control",
+     "aparte": "inicio"
+    }
+   ]
+  },
+  {
+   "id": "brieva-2026",
+   "nombre": "Brieva / Pelayos del Arroyo (Segovia)",
+   "inicio": "2026-07-20",
+   "effis": [
+    562090
+   ],
+   "ems_activacion": "EMSR900",
+   "paisaje": "secano y dehesa de Segovia",
+   "escenas": [
+    {
+     "fecha": "2026-07-24",
+     "papel": "incendio"
+    },
+    {
+     "fecha": "2026-07-23",
+     "papel": "incendio",
+     "ems": [
+      "AOI01_DEL_M0"
+     ]
+    },
+    {
+     "fecha": "2026-07-16",
+     "papel": "control"
+    },
+    {
+     "fecha": "2026-07-21",
+     "papel": "incendio",
+     "ems": [
+      "AOI01_FEP_M0"
+     ],
+     "aparte": "durante"
+    }
+   ]
+  },
+  {
+   "id": "toledo-2019",
+   "nombre": "Toledo (Toledo)",
+   "inicio": "2019-06-29",
+   "effis": [
+    18799
+   ],
+   "paisaje": "urbano y vega del Tajo",
+   "escenas": [
+    {
+     "fecha": "2019-07-01",
+     "papel": "incendio"
+    },
+    {
+     "fecha": "2019-06-26",
+     "papel": "control"
+    }
+   ]
+  },
+  {
+   "id": "cadalso-2019",
+   "nombre": "Cadalso de los Vidrios (Madrid)",
+   "inicio": "2019-06-29",
+   "effis": [
+    18335
+   ],
+   "paisaje": "Sierra Oeste en 2019: pinar y embalses",
+   "reserva": true
+  },
+  {
+   "id": "valdepenas-2022",
+   "nombre": "Valdepeñas de la Sierra (Guadalajara)",
+   "inicio": "2022-07-19",
+   "effis": [
+    206322
+   ],
+   "paisaje": "sierra y embalses del Sorbe y el Jarama",
+   "reserva": true
+  },
+  {
+   "id": "colmenar-viejo-2024",
+   "nombre": "Colmenar Viejo (Madrid)",
+   "inicio": "2024-08-22",
+   "effis": [
+    238960
+   ],
+   "paisaje": "pasto y urbano del norte de Madrid",
+   "reserva": true
+  }
+ ]
+}

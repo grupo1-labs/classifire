@@ -1,0 +1,35 @@
+{
+  "escena_equivalente": "data/external/sentinel2/sierra-oeste-2026/2026-07-24_S2C",
+  "fuente": "Copernicus Browser, Sentinel-2 L2A del 2026-07-24: descarga analítica en PNG, resolución por defecto (MEDIUM, 1250 × 767 px, EPSG:4326)",
+  "formato": "PNG",
+  "ganancia": 2.5,
+  "true_color": "B04-B03-B02 L2A optimized de Copernicus Browser",
+  "swir": "B12-B8A-B04 HighlightCompressVisualizer(0, 0.4): lineal x2,5 hasta 0,368 y comprimido hasta 0,8",
+  "resolucion_m": 68.5,
+  "crs": "+proj=eqc +a=6378137 +b=6378137 +lat_ts=40.3746 +lon_0=0 +x_0=0 +y_0=0 +units=m +nadgrids=@null +no_defs",
+  "transform": [
+    68.48045726676983,
+    0.0,
+    -424450.7253550044,
+    0.0,
+    -68.55646508834246,
+    4520776.350740655
+  ],
+  "crs_nativo": "EPSG:4326",
+  "transform_nativo": [
+    0.0008074951171875004,
+    0.0,
+    -5.004959106445313,
+    0.0,
+    -0.0006158532041406515,
+    40.61082491956405
+  ],
+  "caja_crs84": [
+    -5.004959,
+    40.138466,
+    -3.99559,
+    40.610825
+  ],
+  "caja_origen": "exacta, del GeoTIFF float32 de la misma descarga (2026-07-24_<capa>_analitica_f32.tif); la escena S2C la confirma a ≤ 0,073 px",
+  "barra_superior_filas": 0
+}

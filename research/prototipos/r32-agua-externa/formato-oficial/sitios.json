@@ -1,0 +1,378 @@
+{
+ "escenas": [
+  {
+   "sitio": "sierra-oeste-2026",
+   "bateria_origen": "sierra (diseño)",
+   "tipo": "incendio",
+   "fecha": "2026-07-26",
+   "plataforma": "S2A",
+   "embalse": "El Burguillo",
+   "caja_lonlat": [
+    -4.95,
+    40.15,
+    -4.05,
+    40.6
+   ],
+   "ancla": {
+    "lonlat": [
+     -4.6134,
+     40.4439
+    ],
+    "radio_km": 10
+   },
+   "referencia": "data/external/r32-agua/oficial/referencias/sierra-oeste-2026__2026-07-26.geojson",
+   "tipo_referencia": "ems",
+   "fuente": {
+    "ems_dir": "data/external/ems-emsr900",
+    "productos": "todos",
+    "recortar_a_caja": true
+   },
+   "notas": "De diseño (cuenta para el beneficio, no como prueba). Referencia: todo el quemado de EMSR900 (los 18 productos), como la batería «sierra» del arnés y R29/R31, recortado a la caja de Sierra Oeste y a la ventana. 26 jul: S2A, como R17 y el arnés (la S2B, la de EMS, no llega al Burguillo)."
+  },
+  {
+   "sitio": "sierra-oeste-2026",
+   "bateria_origen": "sierra (diseño)",
+   "tipo": "sequia",
+   "fecha": "2026-07-16",
+   "plataforma": "S2A",
+   "embalse": "El Burguillo",
+   "caja_lonlat": [
+    -4.95,
+    40.15,
+    -4.05,
+    40.6
+   ],
+   "ancla": {
+    "lonlat": [
+     -4.6134,
+     40.4439
+    ],
+    "radio_km": 10
+   },
+   "referencia": null,
+   "tipo_referencia": "ninguna",
+   "notas": "Control del 16 jul, de diseño: sin el incendio principal. El Barraco sí arde (pequeño y sin referencia de EMS): con «sequia» el arnés lo cuenta como sobra.",
+   "ventana_de": "sierra-oeste-2026/2026-07-26"
+  },
+  {
+   "sitio": "sierra-oeste-2026",
+   "bateria_origen": "sierra (diseño)",
+   "tipo": "incendio",
+   "fecha": "2026-08-08",
+   "plataforma": "S2B",
+   "embalse": "El Burguillo",
+   "caja_lonlat": [
+    -4.95,
+    40.15,
+    -4.05,
+    40.6
+   ],
+   "ancla": {
+    "lonlat": [
+     -4.6134,
+     40.4439
+    ],
+    "radio_km": 10
+   },
+   "referencia": "data/external/r32-agua/oficial/referencias/sierra-oeste-2026__2026-08-08.geojson",
+   "tipo_referencia": "ems",
+   "fuente": {
+    "ems_dir": "data/external/ems-emsr900",
+    "productos": "todos",
+    "recortar_a_caja": true
+   },
+   "notas": "De diseño (cuenta para el beneficio, no como prueba). Referencia: todo el quemado de EMSR900 (los 18 productos), como la batería «sierra» del arnés y R29/R31, recortado a la caja de Sierra Oeste y a la ventana. 26 jul: S2A, como R17 y el arnés (la S2B, la de EMS, no llega al Burguillo).",
+   "ventana_de": "sierra-oeste-2026/2026-07-26"
+  },
+  {
+   "sitio": "huelva-2026",
+   "bateria_origen": "r16",
+   "tipo": "incendio",
+   "fecha": "2026-06-09",
+   "plataforma": "S2B",
+   "embalse": null,
+   "referencia": "data/external/r32-agua/oficial/referencias/huelva-2026__2026-06-09.geojson",
+   "tipo_referencia": "ems",
+   "fuente": {
+    "ems_dir": "data/external/r16-generalizacion/ems/EMSR881",
+    "productos": [
+     "AOI01_DEL_M0"
+    ],
+    "simplificar_grados": 1.8e-05
+   },
+   "notas": "EMSR881 AOI01_DEL_M0 (observedEventA, la última versión, simplificada a 2 m como R16). llanura costera: eucalipto, pinar y cultivos. La referencia solo cubre el AOI de EMS."
+  },
+  {
+   "sitio": "aragon-2026",
+   "bateria_origen": "r16",
+   "tipo": "incendio",
+   "fecha": "2026-07-18",
+   "plataforma": "S2C",
+   "embalse": null,
+   "referencia": "data/external/r32-agua/oficial/referencias/aragon-2026__2026-07-18.geojson",
+   "tipo_referencia": "ems",
+   "fuente": {
+    "ems_dir": "data/external/r16-generalizacion/ems/EMSR896",
+    "productos": [
+     "AOI01_DEL_M1"
+    ],
+    "simplificar_grados": 1.8e-05
+   },
+   "notas": "EMSR896 AOI01_DEL_M1 (observedEventA, la última versión, simplificada a 2 m como R16). secano cerealista y matorral (Cinco Villas). La referencia solo cubre el AOI de EMS."
+  },
+  {
+   "sitio": "castellon-2026",
+   "bateria_origen": "r16",
+   "tipo": "incendio",
+   "fecha": "2026-07-30",
+   "plataforma": "S2A",
+   "embalse": null,
+   "referencia": "data/external/r32-agua/oficial/referencias/castellon-2026__2026-07-30.geojson",
+   "tipo_referencia": "ems",
+   "fuente": {
+    "ems_dir": "data/external/r16-generalizacion/ems/EMSR905",
+    "productos": [
+     "AOI01_DEL_M4"
+    ],
+    "simplificar_grados": 1.8e-05
+   },
+   "notas": "EMSR905 AOI01_DEL_M4 (observedEventA, la última versión, simplificada a 2 m como R16). sierra mediterránea costera: alcornoque, pinar y matorral. La referencia solo cubre el AOI de EMS."
+  },
+  {
+   "sitio": "trancoso-2025",
+   "bateria_origen": "r16",
+   "tipo": "incendio",
+   "fecha": "2025-08-11",
+   "plataforma": "S2C",
+   "embalse": null,
+   "referencia": "data/external/r32-agua/oficial/referencias/trancoso-2025__2025-08-11.geojson",
+   "tipo_referencia": "ems",
+   "fuente": {
+    "ems_dir": "data/external/r16-generalizacion/ems/EMSR831",
+    "productos": [
+     "AOI01_DEL_M0"
+    ],
+    "simplificar_grados": 1.8e-05
+   },
+   "notas": "EMSR831 AOI01_DEL_M0 (observedEventA, la última versión, simplificada a 2 m como R16). meseta granítica: pinar, matorral y pasto (Portugal). La referencia solo cubre el AOI de EMS."
+  },
+  {
+   "sitio": "ferreruela-2025",
+   "bateria_origen": "r16",
+   "tipo": "incendio",
+   "fecha": "2025-08-16",
+   "plataforma": "S2B",
+   "embalse": null,
+   "referencia": "data/external/r32-agua/oficial/referencias/ferreruela-2025__2025-08-16.geojson",
+   "tipo_referencia": "ems",
+   "fuente": {
+    "ems_dir": "data/external/r16-generalizacion/ems/EMSR837",
+    "productos": [
+     "AOI06_DEL_M0"
+    ],
+    "simplificar_grados": 1.8e-05
+   },
+   "notas": "EMSR837 AOI06_DEL_M0 (observedEventA, la última versión, simplificada a 2 m como R16). secano y matorral de la meseta (Zamora). La referencia solo cubre el AOI de EMS."
+  },
+  {
+   "sitio": "varnavas-2024",
+   "bateria_origen": "r16",
+   "tipo": "incendio",
+   "fecha": "2024-08-12",
+   "plataforma": "S2B",
+   "embalse": null,
+   "referencia": "data/external/r32-agua/oficial/referencias/varnavas-2024__2024-08-12.geojson",
+   "tipo_referencia": "ems",
+   "fuente": {
+    "ems_dir": "data/external/r16-generalizacion/ems/EMSR746",
+    "productos": [
+     "AOI01_DEL_M0"
+    ],
+    "simplificar_grados": 1.8e-05
+   },
+   "notas": "EMSR746 AOI01_DEL_M0 (observedEventA, la última versión, simplificada a 2 m como R16). pinar periurbano del Ática (Grecia). La referencia solo cubre el AOI de EMS."
+  },
+  {
+   "sitio": "evros-2023",
+   "bateria_origen": "r16",
+   "tipo": "incendio",
+   "fecha": "2023-08-20",
+   "plataforma": "S2A",
+   "embalse": null,
+   "referencia": "data/external/r32-agua/oficial/referencias/evros-2023__2023-08-20.geojson",
+   "tipo_referencia": "ems",
+   "fuente": {
+    "ems_dir": "data/external/r16-generalizacion/ems/EMSR686",
+    "productos": [
+     "AOI01_DEL_M0"
+    ],
+    "simplificar_grados": 1.8e-05
+   },
+   "notas": "EMSR686 AOI01_DEL_M0 (observedEventA, la última versión, simplificada a 2 m como R16). pinar y encinar de montaña baja, costa (Grecia). La referencia solo cubre el AOI de EMS."
+  },
+  {
+   "sitio": "tenerife-2023",
+   "bateria_origen": "r16",
+   "tipo": "incendio",
+   "fecha": "2023-08-18",
+   "plataforma": "S2A",
+   "embalse": null,
+   "referencia": "data/external/r32-agua/oficial/referencias/tenerife-2023__2023-08-18.geojson",
+   "tipo_referencia": "ems",
+   "fuente": {
+    "ems_dir": "data/external/r16-generalizacion/ems/EMSR685",
+    "productos": [
+     "AOI01_DEL_M0"
+    ],
+    "simplificar_grados": 1.8e-05
+   },
+   "notas": "EMSR685 AOI01_DEL_M0 (observedEventA, la última versión, simplificada a 2 m como R16). pinar canario sobre suelo volcánico, montaña. La referencia solo cubre el AOI de EMS."
+  },
+  {
+   "sitio": "valmojado-2025",
+   "bateria_origen": "madrid (R25)",
+   "tipo": "incendio",
+   "fecha": "2025-07-21",
+   "plataforma": "S2B",
+   "embalse": null,
+   "referencia": "data/external/r32-agua/oficial/referencias/valmojado-2025__2025-07-21.geojson",
+   "tipo_referencia": "effis",
+   "fuente": {
+    "effis_ids": [
+     274755
+    ]
+   },
+   "notas": "Valmojado (Toledo). EFFIS [274755], como R25 (que además quita lo que está a ≤ 100 m de otros incendios de EFFIS anteriores; aquí no)."
+  },
+  {
+   "sitio": "loeches-2024",
+   "bateria_origen": "madrid (R25)",
+   "tipo": "incendio",
+   "fecha": "2024-08-05",
+   "plataforma": "S2B",
+   "embalse": null,
+   "referencia": "data/external/r32-agua/oficial/referencias/loeches-2024__2024-08-05.geojson",
+   "tipo_referencia": "effis",
+   "fuente": {
+    "effis_ids": [
+     236151
+    ]
+   },
+   "notas": "Loeches (Madrid). EFFIS [236151], como R25 (que además quita lo que está a ≤ 100 m de otros incendios de EFFIS anteriores; aquí no)."
+  },
+  {
+   "sitio": "zarzalejo-2020",
+   "bateria_origen": "madrid (R25)",
+   "tipo": "incendio",
+   "fecha": "2020-08-04",
+   "plataforma": "S2A",
+   "embalse": null,
+   "referencia": "data/external/r32-agua/oficial/referencias/zarzalejo-2020__2020-08-04.geojson",
+   "tipo_referencia": "effis",
+   "fuente": {
+    "effis_ids": [
+     41051
+    ]
+   },
+   "notas": "Zarzalejo (Madrid). EFFIS [41051], como R25 (que además quita lo que está a ≤ 100 m de otros incendios de EFFIS anteriores; aquí no)."
+  },
+  {
+   "sitio": "vegas-de-matute-2026",
+   "bateria_origen": "madrid (R25)",
+   "tipo": "incendio",
+   "fecha": "2026-08-18",
+   "plataforma": "S2B",
+   "embalse": null,
+   "referencia": "data/external/r32-agua/oficial/referencias/vegas-de-matute-2026__2026-08-18.geojson",
+   "tipo_referencia": "effis",
+   "fuente": {
+    "effis_ids": [
+     616225
+    ]
+   },
+   "notas": "Vegas de Matute (Segovia). EFFIS [616225], como R25 (que además quita lo que está a ≤ 100 m de otros incendios de EFFIS anteriores; aquí no)."
+  },
+  {
+   "sitio": "puentes-viejas-2026",
+   "bateria_origen": "madrid (R25)",
+   "tipo": "incendio",
+   "fecha": "2026-07-21",
+   "plataforma": "S2C",
+   "embalse": "Puentes Viejas",
+   "referencia": "data/external/r32-agua/oficial/referencias/puentes-viejas-2026__2026-07-21.geojson",
+   "tipo_referencia": "effis",
+   "fuente": {
+    "effis_ids": [
+     562521
+    ]
+   },
+   "notas": "Puentes Viejas (Madrid). EFFIS [562521], como R25 (que además quita lo que está a ≤ 100 m de otros incendios de EFFIS anteriores; aquí no)."
+  },
+  {
+   "sitio": "la-mierla-2026",
+   "bateria_origen": "madrid (R25)",
+   "tipo": "incendio",
+   "fecha": "2026-07-21",
+   "plataforma": "S2C",
+   "embalse": null,
+   "referencia": "data/external/r32-agua/oficial/referencias/la-mierla-2026__2026-07-21.geojson",
+   "tipo_referencia": "ems",
+   "fuente": {
+    "ems_dir": "data/external/r25-madrid/ems-emsr898",
+    "productos": [
+     "AOI01_DEL_M1"
+    ]
+   },
+   "notas": "La Mierla (Guadalajara). EMS EMSR898 AOI01_DEL_M1, como R25. Misma escena que el par oficial de desarrollo de La Mierla (21 jul): el oficial no se usa; este es nuestro propio recorte."
+  },
+  {
+   "sitio": "brieva-2026",
+   "bateria_origen": "madrid (R25)",
+   "tipo": "incendio",
+   "fecha": "2026-07-24",
+   "plataforma": "S2C",
+   "embalse": null,
+   "referencia": "data/external/r32-agua/oficial/referencias/brieva-2026__2026-07-24.geojson",
+   "tipo_referencia": "effis",
+   "fuente": {
+    "effis_ids": [
+     562090
+    ]
+   },
+   "notas": "Brieva / Pelayos del Arroyo (Segovia). EFFIS [562090], como R25 (que además quita lo que está a ≤ 100 m de otros incendios de EFFIS anteriores; aquí no)."
+  },
+  {
+   "sitio": "brieva-2026",
+   "bateria_origen": "madrid (R25)",
+   "tipo": "incendio",
+   "fecha": "2026-07-23",
+   "plataforma": "S2A",
+   "embalse": null,
+   "referencia": "data/external/r32-agua/oficial/referencias/brieva-2026__2026-07-23.geojson",
+   "tipo_referencia": "ems",
+   "fuente": {
+    "ems_dir": "data/external/ems-emsr900",
+    "productos": [
+     "AOI01_DEL_M0"
+    ]
+   },
+   "notas": "Brieva / Pelayos del Arroyo (Segovia). EMS EMSR900 AOI01_DEL_M0, como R25."
+  },
+  {
+   "sitio": "toledo-2019",
+   "bateria_origen": "madrid (R25)",
+   "tipo": "incendio",
+   "fecha": "2019-07-01",
+   "plataforma": "S2A",
+   "embalse": null,
+   "referencia": "data/external/r32-agua/oficial/referencias/toledo-2019__2019-07-01.geojson",
+   "tipo_referencia": "effis",
+   "fuente": {
+    "effis_ids": [
+     18799
+    ]
+   },
+   "notas": "Toledo (Toledo). EFFIS [18799], como R25 (que además quita lo que está a ≤ 100 m de otros incendios de EFFIS anteriores; aquí no)."
+  }
+ ]
+}

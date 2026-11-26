@@ -1,0 +1,89 @@
+#!/bin/sh
+# Comprobaciones rápidas antes de cada push: estilo, tipos, pruebas rápidas y contrato.
+# Se activa con `make setup` (git config core.hooksPath scripts/hooks).
+# Saltarlo en una emergencia: git push --no-verify (la CI lo comprobará igual).
+# Pasa solo las pruebas que puede cambiar lo que se sube; la CI pasa make test entero.
+
+repo=$(git rev-parse --show-toplevel)
+cd "$repo" || exit 1
+# git pasa GIT_DIR a los hooks, y desde un worktree es absoluto. make test no lo necesita, y las pruebas que
+# montan sus propios repos (scripts/test_*.py) lo heredarían y escribirían en este (githooks(5); pasó el 13 oct).
+unset GIT_DIR GIT_WORK_TREE GIT_INDEX_FILE
+
+# Sin la aplicación (p. ej., en una rama antigua) no hay nada que comprobar.
+[ -f Makefile ] && [ -d backend ] && [ -d frontend ] || exit 0
+
+# Qué pruebas puede cambiar una ruta, como código de salida y de menos a más. Lo que se sube pasa las de la ruta
+# que más pide:
+#   0: ninguna. La documentación: docs/, research/ y los .md de fuera de backend/, frontend/ y scripts/.
+#      Y pitch/: ni make test ni la CI miran la presentación.
+#   1: test-backend y test-frontend. Ninguna prueba de scripts/ lee frontend/.
+#   2: además test-scripts-backend, con backend/: las pruebas de scripts/test_preflight.py lo ejecutan de verdad.
+#   3: make test entero. Con lo que leen las pruebas de scripts/: scripts/ y .gitignore. Y con cualquier otra cosa (Makefile, pyproject.toml, .github/…): ante la duda, todo.
+level_of() {
+  case $1 in
+    docs/* | research/* | pitch/*) return 0 ;;
+    frontend/*) return 1 ;;
+    backend/*) return 2 ;;
+    scripts/*) return 3 ;;
+    *.md) return 0 ;;
+    *) return 3 ;;
+  esac
+}
+
+# Los archivos que cambia lo que se sube. git da una línea por rama en la entrada estándar:
+# <ref local> <sha local> <ref remota> <sha remota>. Una rama nueva (sha remoto a ceros) se compara con
+# origin/main. Falla si no se puede calcular. Sin --no-renames, mover código a docs/ solo enseñaría docs/;
+# sin core.quotePath=false, una ruta con tildes saldría entre comillas y no se reconocería.
+changed_files() {
+  while read -r _ local_sha _ remote_sha; do
+    case $remote_sha in
+      *[!0]*) range=$remote_sha..$local_sha ;;
+      *) range=origin/main...$local_sha ;;
+    esac
+    git -c core.quotePath=false diff --no-renames --name-only "$range" 2>/dev/null || return 1
+  done
+}
+
+# El nivel más alto de las rutas de la entrada estándar, como código de salida. Con return y no con exit: en zsh o
+# ksh, el último comando de una tubería corre en este mismo shell, y exit cortaría el hook.
+max_level() {
+  max=0
+  while IFS= read -r file; do
+    level_of "$file"
+    n=$?
+    [ "$n" -gt "$max" ] && max=$n
+  done
+  return "$max"
+}
+
+if ! files=$(changed_files); then
+  echo "pre-push: no puedo calcular qué cambia lo que se sube (¿se ha movido main?)."
+  level=3
+elif [ -z "$files" ]; then
+  exit 0   # no cambia ningún archivo (p. ej., todo al día): no hay nada que probar
+else
+  printf '%s\n' "$files" | max_level
+  level=$?
+fi
+
+# Los objetivos de make, en los argumentos del shell: así es una lista también en zsh. Los que pasa git (el remoto
+# y su URL) no se usan.
+case $level in
+  0) echo "pre-push: no se sube código que mire make test, solo documentación o pitch/; no ejecuto make test."
+     exit 0 ;;
+  1) set -- test-backend test-frontend
+     echo "pre-push: me salto las pruebas de scripts/: lo que se sube no las puede cambiar." ;;
+  2) set -- test-backend test-frontend test-scripts-backend
+     echo "pre-push: de las pruebas de scripts/, paso solo las que usan el backend: lo que se sube no puede cambiar las demás." ;;
+  *) set -- test ;;
+esac
+
+echo "pre-push: make $* (para saltarlo: git push --no-verify)"
+start=$(date +%s)
+if ! make --no-print-directory "$@"; then
+  echo ""
+  echo "pre-push: ❌ make $* ha fallado; el push se ha cortado."
+  exit 1
+fi
+echo "pre-push: ✅ make $* en $(( $(date +%s) - start )) s"

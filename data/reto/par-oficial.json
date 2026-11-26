@@ -1,0 +1,38 @@
+[
+  {
+    "slug": "avila-madrid-2026-07-26",
+    "true_color": "madrid-avila/2026-07-26-00_00_2026-07-26-23_59_Sentinel-2_L2A_True_color.jpg",
+    "swir": "madrid-avila/2026-07-26-00_00_2026-07-26-23_59_Sentinel-2_L2A_SWIR.jpg",
+    "scale_m": null,
+    "swir_composite": "B12-B8A-B04",
+    "date": "2026-07-26",
+    "external_sources": ["all"],
+    "main_fire_only": true,
+    "title": "Ávila-Madrid, 26 jul 2026",
+    "description": "El par oficial principal: los JPEG de Indra, sin coordenadas ni escala, analizados con datos externos."
+  },
+  {
+    "slug": "niebla-2026-08-08",
+    "true_color": "niebla-huelva/2026-08-08-00_00_2026-08-08-23_59_Sentinel-2_L2A_True_color.jpg",
+    "swir": "niebla-huelva/2026-08-08-00_00_2026-08-08-23_59_Sentinel-2_L2A_SWIR.jpg",
+    "scale_m": null,
+    "swir_composite": "B12-B8A-B04",
+    "date": "2026-08-08",
+    "external_sources": ["all"],
+    "main_fire_only": true,
+    "title": "Niebla (Huelva), 8 ago 2026",
+    "description": "Par oficial: los JPEG de Indra, sin coordenadas ni escala, analizados con datos externos."
+  },
+  {
+    "slug": "la-mierla-2026-07-21",
+    "true_color": "la-mierla-guadalajara/2026-07-21-00_00_2026-07-21-23_59_Sentinel-2_L2A_True_color.jpg",
+    "swir": "la-mierla-guadalajara/2026-07-21-00_00_2026-07-21-23_59_Sentinel-2_L2A_SWIR.jpg",
+    "scale_m": null,
+    "swir_composite": "B12-B8A-B04",
+    "date": "2026-07-21",
+    "external_sources": ["all"],
+    "main_fire_only": true,
+    "title": "La Mierla (Guadalajara), 21 jul 2026",
+    "description": "Par oficial: los JPEG de Indra, sin coordenadas ni escala, analizados con datos externos."
+  }
+]

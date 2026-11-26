@@ -1,0 +1,89 @@
+{
+ "24jul": {
+  "png-lineal": {
+   "agua_propia_ha": 1122.1,
+   "lejos_de_worldcover_ha": 4.6,
+   "bajo_humo_ha": 13.4,
+   "en_quemado_ems_ha": 6.6,
+   "en_quemado_ems_lejos_de_wc_ha": 3.6,
+   "worldcover_agua_ha": 2083.0,
+   "ndwi_b03_lejos_de_wc_ha": 2661.9
+  },
+  "cb-por-defecto": {
+   "agua_propia_ha": 1122.2,
+   "lejos_de_worldcover_ha": 4.7,
+   "bajo_humo_ha": 14.2,
+   "en_quemado_ems_ha": 6.6,
+   "en_quemado_ems_lejos_de_wc_ha": 3.6,
+   "worldcover_agua_ha": 2083.0,
+   "ndwi_b03_lejos_de_wc_ha": 2824.9
+  },
+  "jpg": {
+   "agua_propia_ha": 1104.6,
+   "lejos_de_worldcover_ha": 9.6,
+   "bajo_humo_ha": 13.6,
+   "en_quemado_ems_ha": 10.8,
+   "en_quemado_ems_lejos_de_wc_ha": 8.6,
+   "worldcover_agua_ha": 2083.0,
+   "ndwi_b03_lejos_de_wc_ha": 2798.2
+  },
+  "60m": {
+   "agua_propia_ha": 1035.7,
+   "lejos_de_worldcover_ha": 6.5,
+   "bajo_humo_ha": 11.5,
+   "en_quemado_ems_ha": 6.5,
+   "en_quemado_ems_lejos_de_wc_ha": 5.8,
+   "worldcover_agua_ha": 2098.1,
+   "ndwi_b03_lejos_de_wc_ha": 2623.3
+  }
+ },
+ "26jul": {
+  "png-lineal": {
+   "agua_propia_ha": 1386.9,
+   "lejos_de_worldcover_ha": 1.7,
+   "bajo_humo_ha": 135.9,
+   "en_quemado_ems_ha": 0.6,
+   "en_quemado_ems_lejos_de_wc_ha": 0.0,
+   "worldcover_agua_ha": 2083.0,
+   "ndwi_b03_lejos_de_wc_ha": 10519.8
+  },
+  "cb-por-defecto": {
+   "agua_propia_ha": 1389.5,
+   "lejos_de_worldcover_ha": 1.7,
+   "bajo_humo_ha": 135.9,
+   "en_quemado_ems_ha": 0.6,
+   "en_quemado_ems_lejos_de_wc_ha": 0.0,
+   "worldcover_agua_ha": 2083.0,
+   "ndwi_b03_lejos_de_wc_ha": 10851.6
+  },
+  "jpg": {
+   "agua_propia_ha": 1458.9,
+   "lejos_de_worldcover_ha": 1.8,
+   "bajo_humo_ha": 133.5,
+   "en_quemado_ems_ha": 0.7,
+   "en_quemado_ems_lejos_de_wc_ha": 0.0,
+   "worldcover_agua_ha": 2083.0,
+   "ndwi_b03_lejos_de_wc_ha": 10707.3
+  },
+  "60m": {
+   "agua_propia_ha": 1346.0,
+   "lejos_de_worldcover_ha": 2.2,
+   "bajo_humo_ha": 138.2,
+   "en_quemado_ems_ha": 0.0,
+   "en_quemado_ems_lejos_de_wc_ha": 0.0,
+   "worldcover_agua_ha": 2098.1,
+   "ndwi_b03_lejos_de_wc_ha": 10528.2
+  }
+ },
+ "29jul": {
+  "png-lineal": {
+   "agua_propia_ha": 1680.3,
+   "lejos_de_worldcover_ha": 2.6,
+   "bajo_humo_ha": 0.0,
+   "en_quemado_ems_ha": 1.7,
+   "en_quemado_ems_lejos_de_wc_ha": 0.0,
+   "worldcover_agua_ha": 2083.0,
+   "ndwi_b03_lejos_de_wc_ha": 47.7
+  }
+ }
+}

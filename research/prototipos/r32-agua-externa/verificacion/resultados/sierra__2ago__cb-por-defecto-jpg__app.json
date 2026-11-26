@@ -1,0 +1,88 @@
+{
+ "sierra": "2ago",
+ "formato": "cb-por-defecto-jpg",
+ "registro_app": {
+  "aceptado": true,
+  "crs": "EPSG:32630",
+  "transform": [
+   20.00067245156875,
+   0.0003128490653466541,
+   333896.81744205725,
+   0.0003441832484104726,
+   -20.00003098039651,
+   4496201.060713182
+  ],
+  "residuo_m": 5.933714513339154,
+  "inliers": 2750,
+  "escena": "Sierra Oeste 16 jul",
+  "segundos": 1.06,
+  "intentos": [
+   {
+    "escena": "Sierra Oeste 16 jul",
+    "imagen": "swir",
+    "inliers": 2697,
+    "aceptado": true
+   }
+  ],
+  "carpeta": "../data/external/r32-agua/cache/r17-casos/2026-08-02_S2A/cb-por-defecto-jpg",
+  "dif_georref_m": {
+   "mediana_m": 2.4,
+   "max_m": 3.35
+  }
+ },
+ "dif_georref_m": {
+  "mediana_m": 2.4,
+  "max_m": 3.35
+ },
+ "reglas": {
+  "gsw": {
+   "verdad": {
+    "ha_base": 19581.8,
+    "ha": 19563.52,
+    "quitada_ha": 18.44,
+    "anadida_ha": 0.16,
+    "sobra_quitada_ha": 1.24,
+    "real_perdido_ha": 6.24,
+    "perdida_pct": 0.0346,
+    "acierta_ha": 18028.2
+   },
+   "app": {
+    "ha_base": 19581.8,
+    "ha": 19564.52,
+    "quitada_ha": 17.44,
+    "anadida_ha": 0.16,
+    "sobra_quitada_ha": 1.24,
+    "real_perdido_ha": 5.72,
+    "perdida_pct": 0.0317,
+    "acierta_ha": 18028.2
+   },
+   "zona_px_distintos": 897,
+   "zona_px": 50802
+  },
+  "osm": {
+   "verdad": {
+    "ha_base": 19581.8,
+    "ha": 19545.96,
+    "quitada_ha": 35.84,
+    "anadida_ha": 0.0,
+    "sobra_quitada_ha": 1.68,
+    "real_perdido_ha": 12.96,
+    "perdida_pct": 0.0719,
+    "acierta_ha": 18028.2
+   },
+   "app": {
+    "ha_base": 19581.8,
+    "ha": 19546.64,
+    "quitada_ha": 35.16,
+    "anadida_ha": 0.0,
+    "sobra_quitada_ha": 1.72,
+    "real_perdido_ha": 12.52,
+    "perdida_pct": 0.0694,
+    "acierta_ha": 18028.2
+   },
+   "zona_px_distintos": 1489,
+   "zona_px": 63986
+  }
+ },
+ "identidad_px": 0
+}

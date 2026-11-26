@@ -1,0 +1,42 @@
+{
+ "all": {
+  "area_ha": 32877,
+  "perim_km": 1940,
+  "rings": 2119,
+  "clean_area_ha": 42185,
+  "clean_perim_km": 638,
+  "clean_rings": 12,
+  "clean_parts": 12
+ },
+ "none": {
+  "area_ha": 30348,
+  "perim_km": 2686,
+  "rings": 3677,
+  "clean_area_ha": 42174,
+  "clean_perim_km": 638,
+  "clean_rings": 12,
+  "clean_parts": 12
+ },
+ "ems": {
+  "area_ha": 29789,
+  "perim_km": 4935,
+  "rings": 16627,
+  "clean_area_ha": 41067,
+  "clean_perim_km": 466,
+  "clean_rings": 3,
+  "clean_parts": 3
+ },
+ "clean_iou_in_aoi": 0.771,
+ "clean_all_outside_aoi_ha": 1008,
+ "af_high_east_x5500_comps": 2,
+ "af_high_east_x5500_px": 2,
+ "af_low_east_x5500_comps": 64,
+ "af_low_east_x5500_px": 204,
+ "af_low_clip_east_x5500_comps": 45,
+ "af_low_clip_east_x5500_px": 131,
+ "af_east_x5500_comps_union": 41,
+ "ba_east_comps": 475,
+ "ba_east_ha": 962,
+ "ba_east_comps_with_af": 32,
+ "ba_east_ha_in_comps_with_af": 716
+}

@@ -1,0 +1,202 @@
+{
+ "sigma_giro_deg": 25.0,
+ "sigma_lnv": 0.3,
+ "sigma_lnk": 0.0,
+ "radio_evaluacion_m": 10000,
+ "casos": [
+  {
+   "intervalo": "24→25",
+   "horizonte_h": 23.133333333333333,
+   "k": 0.8888,
+   "k_solo_distancia": 0.8888,
+   "pronostico": {
+    "ha_obs": 8767.0,
+    "ha_sim": 16691.0,
+    "jaccard": 0.3138934764657308,
+    "precision": 0.364387993529447,
+    "recall": 0.6937378806889472,
+    "razon_area": 1.9038439603056918,
+    "dist_media_m": 799.2844146710772,
+    "dist_p95_m": 2401.0407640085655
+   },
+   "pronostico_solo_distancia": {
+    "ha_obs": 8767.0,
+    "ha_sim": 2634.0,
+    "jaccard": 0.10357177427160971,
+    "precision": 0.4062262718299165,
+    "recall": 0.12204859130831527,
+    "razon_area": 0.3004448500057032,
+    "dist_media_m": 2432.957607963193,
+    "dist_p95_m": 10421.180334534907
+   },
+   "celdas_evaluadas": 30332,
+   "frecuencia_base": 0.27815508373994463,
+   "brier": {
+    "climatologia": 0.20078483312956905,
+    "determinista": 0.41573255967295264,
+    "probabilista (27 miembros)": 0.31773155881495807,
+    "solo distancia": 0.29444151391269946
+   },
+   "brier_skill": {
+    "climatologia": 0.0,
+    "determinista": -1.0705376655849053,
+    "probabilista (27 miembros)": -0.5824480059702606,
+    "solo distancia": -0.46645296521322677
+   },
+   "auc": {
+    "tiempo de llegada": 0.6533148703433692,
+    "probabilidad": 0.6426347662346904,
+    "tiempo de llegada, solo distancia": 0.5287817910121586,
+    "distancia al perímetro inicial": 0.4556839926613228
+   },
+   "fiabilidad": [
+    {
+     "desde": 0,
+     "hasta": 0.05,
+     "celdas": 5156,
+     "p_media": 0.004002887682096371,
+     "frecuencia": 0.08475562451512801
+    },
+    {
+     "desde": 0.05,
+     "hasta": 0.2,
+     "celdas": 6642,
+     "p_media": 0.1369400113754224,
+     "frecuencia": 0.27431496537187594
+    },
+    {
+     "desde": 0.2,
+     "hasta": 0.4,
+     "celdas": 2172,
+     "p_media": 0.26602465725393903,
+     "frecuencia": 0.04419889502762431
+    },
+    {
+     "desde": 0.4,
+     "hasta": 0.6,
+     "celdas": 198,
+     "p_media": 0.5631313131313131,
+     "frecuencia": 0.26262626262626265
+    },
+    {
+     "desde": 0.6,
+     "hasta": 0.8,
+     "celdas": 6292,
+     "p_media": 0.6858488733488733,
+     "frecuencia": 0.3293070565797839
+    },
+    {
+     "desde": 0.8,
+     "hasta": 0.95,
+     "celdas": 4164,
+     "p_media": 0.8532260646813962,
+     "frecuencia": 0.4109029779058597
+    },
+    {
+     "desde": 0.95,
+     "hasta": 1.0,
+     "celdas": 5708,
+     "p_media": 0.9947490851047263,
+     "frecuencia": 0.39365802382620885
+    }
+   ]
+  },
+  {
+   "intervalo": "26→27",
+   "horizonte_h": 24.200000000000003,
+   "k": 0.8888,
+   "k_solo_distancia": 10.0,
+   "pronostico": {
+    "ha_obs": 6817.0,
+    "ha_sim": 18504.0,
+    "jaccard": 0.16258034894398532,
+    "precision": 0.19136402939904884,
+    "recall": 0.5194367023617427,
+    "razon_area": 2.7143904943523545,
+    "dist_media_m": 657.4286524207889,
+    "dist_p95_m": 2740.793948169309
+   },
+   "pronostico_solo_distancia": {
+    "ha_obs": 6817.0,
+    "ha_sim": 62807.0,
+    "jaccard": 0.09594043665097829,
+    "precision": 0.09704332319645899,
+    "recall": 0.8940883086401643,
+    "razon_area": 9.213290303652633,
+    "dist_media_m": 1077.5103152353474,
+    "dist_p95_m": 4721.221051666729
+   },
+   "celdas_evaluadas": 63862,
+   "frecuencia_base": 0.10674579562180952,
+   "brier": {
+    "climatologia": 0.09535113073887641,
+    "determinista": 0.28560020043218187,
+    "probabilista (27 miembros)": 0.26170614656757957,
+    "solo distancia": 0.8585543828881025
+   },
+   "brier_skill": {
+    "climatologia": 0.0,
+    "determinista": -1.9952471273184118,
+    "probabilista (27 miembros)": -1.7446569803589878,
+    "solo distancia": -8.004134258662274
+   },
+   "auc": {
+    "tiempo de llegada": 0.6311243926450392,
+    "probabilidad": 0.6280684783738066,
+    "tiempo de llegada, solo distancia": 0.7019102488940138,
+    "distancia al perímetro inicial": 0.7748207901307503
+   },
+   "fiabilidad": [
+    {
+     "desde": 0,
+     "hasta": 0.05,
+     "celdas": 30397,
+     "p_media": 0.005622813654856291,
+     "frecuencia": 0.07504030002960818
+    },
+    {
+     "desde": 0.05,
+     "hasta": 0.2,
+     "celdas": 11561,
+     "p_media": 0.14806245134503937,
+     "frecuencia": 0.05129314073177061
+    },
+    {
+     "desde": 0.2,
+     "hasta": 0.4,
+     "celdas": 3366,
+     "p_media": 0.2747986399947184,
+     "frecuencia": 0.11497326203208556
+    },
+    {
+     "desde": 0.4,
+     "hasta": 0.6,
+     "celdas": 34,
+     "p_media": 0.45588235294117646,
+     "frecuencia": 0.4411764705882353
+    },
+    {
+     "desde": 0.6,
+     "hasta": 0.8,
+     "celdas": 2238,
+     "p_media": 0.7163762287756926,
+     "frecuencia": 0.1193029490616622
+    },
+    {
+     "desde": 0.8,
+     "hasta": 0.95,
+     "celdas": 2736,
+     "p_media": 0.8463490903183887,
+     "frecuencia": 0.15935672514619884
+    },
+    {
+     "desde": 0.95,
+     "hasta": 1.0,
+     "celdas": 13530,
+     "p_media": 0.9982117927239877,
+     "frecuencia": 0.2097560975609756
+    }
+   ]
+  }
+ ]
+}

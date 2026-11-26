@@ -1,0 +1,118 @@
+{
+ "bateria": "oficial",
+ "caso": "toledo-2019/2019-07-01/oficial-10m",
+ "escala": "10",
+ "regla": "osm",
+ "r": 45.0,
+ "peor": {
+  "ang": 347.0,
+  "perdida_pct": 1.0765
+ },
+ "sobre_1": 15,
+ "filas": [
+  {
+   "ang": 325.0,
+   "perdida_pct": 0.8887
+  },
+  {
+   "ang": 326.0,
+   "perdida_pct": 0.896
+  },
+  {
+   "ang": 327.0,
+   "perdida_pct": 0.9005
+  },
+  {
+   "ang": 328.0,
+   "perdida_pct": 0.9033
+  },
+  {
+   "ang": 329.0,
+   "perdida_pct": 0.906
+  },
+  {
+   "ang": 330.0,
+   "perdida_pct": 0.9443
+  },
+  {
+   "ang": 331.0,
+   "perdida_pct": 0.9416
+  },
+  {
+   "ang": 332.0,
+   "perdida_pct": 1.0637
+  },
+  {
+   "ang": 333.0,
+   "perdida_pct": 1.0591
+  },
+  {
+   "ang": 334.0,
+   "perdida_pct": 1.0555
+  },
+  {
+   "ang": 335.0,
+   "perdida_pct": 0.9324
+  },
+  {
+   "ang": 336.0,
+   "perdida_pct": 0.9297
+  },
+  {
+   "ang": 337.0,
+   "perdida_pct": 1.0491
+  },
+  {
+   "ang": 338.0,
+   "perdida_pct": 0.9315
+  },
+  {
+   "ang": 339.0,
+   "perdida_pct": 1.0546
+  },
+  {
+   "ang": 340.0,
+   "perdida_pct": 1.0591
+  },
+  {
+   "ang": 341.0,
+   "perdida_pct": 1.0628
+  },
+  {
+   "ang": 342.0,
+   "perdida_pct": 1.0646
+  },
+  {
+   "ang": 343.0,
+   "perdida_pct": 1.0628
+  },
+  {
+   "ang": 344.0,
+   "perdida_pct": 1.061
+  },
+  {
+   "ang": 345.0,
+   "perdida_pct": 1.071
+  },
+  {
+   "ang": 346.0,
+   "perdida_pct": 1.0756
+  },
+  {
+   "ang": 347.0,
+   "perdida_pct": 1.0765
+  },
+  {
+   "ang": 348.0,
+   "perdida_pct": 1.0692
+  },
+  {
+   "ang": 349.0,
+   "perdida_pct": 0.9461
+  },
+  {
+   "ang": 350.0,
+   "perdida_pct": 1.071
+  }
+ ]
+}

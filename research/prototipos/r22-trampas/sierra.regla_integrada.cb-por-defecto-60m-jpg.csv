@@ -1,0 +1,17 @@
+regla,fecha,muestra,caso,escala,fuego_px,quemado_ha,ref_detectado_ha,ref_perdido_ha,ref_perdido_pct,fp_ha,fp_quitado_ha,gris_quitado_ha,fuego_quitado_px
+regla_integrada,16jul,en,cb-por-defecto-60m-jpg,,49,569.9,110.9,0.0,0.0,403.2,290.9,0.0,0
+regla_integrada,16jul,en,cb-por-defecto-60m-jpg,60.0,49,569.9,110.9,0.0,0.0,403.2,290.9,0.0,0
+regla_integrada,24jul,en,cb-por-defecto-60m-jpg,,1536,12690.4,12035.9,3.96,0.033,76.7,0.0,2.2,0
+regla_integrada,24jul,en,cb-por-defecto-60m-jpg,60.0,1536,12690.4,12035.9,3.96,0.033,76.7,0.0,2.2,0
+regla_integrada,26jul,en,cb-por-defecto-60m-jpg,,212,29192.8,28194.8,10.44,0.037,16.2,0.0,4.7,0
+regla_integrada,26jul,en,cb-por-defecto-60m-jpg,60.0,212,29192.8,28194.8,10.44,0.037,16.2,0.0,4.7,0
+regla_integrada,29jul,fuera,cb-por-defecto-60m-jpg,,3,36429.5,34990.2,10.8,0.031,23.0,4.7,2.9,0
+regla_integrada,29jul,fuera,cb-por-defecto-60m-jpg,60.0,3,36429.5,34990.2,10.8,0.031,23.0,4.7,2.9,0
+regla_integrada,2ago,fuera,cb-por-defecto-60m-jpg,,2,17540.3,16763.4,139.32,0.831,3.6,3.6,22.7,0
+regla_integrada,2ago,fuera,cb-por-defecto-60m-jpg,60.0,2,17540.3,16763.4,139.32,0.831,3.6,3.6,22.7,0
+regla_integrada,8ago,fuera,cb-por-defecto-60m-jpg,,0,36785.9,34998.8,125.28,0.358,204.1,182.5,63.7,0
+regla_integrada,8ago,fuera,cb-por-defecto-60m-jpg,60.0,0,36785.9,34998.8,125.28,0.358,204.1,182.5,63.7,0
+regla_integrada,tc13ago,fuera,cb-por-defecto-60m-jpg,,0,1861.6,1759.0,0.0,0.0,83.5,82.8,0.7,0
+regla_integrada,tc13ago,fuera,cb-por-defecto-60m-jpg,60.0,0,1861.6,1759.0,0.0,0.0,83.5,82.8,0.7,0
+regla_integrada,tc15ago,fuera,cb-por-defecto-60m-jpg,,3,1760.4,1741.7,0.0,0.0,1.8,1.1,0.0,0
+regla_integrada,tc15ago,fuera,cb-por-defecto-60m-jpg,60.0,3,1760.4,1741.7,0.0,0.0,1.8,1.1,0.0,0

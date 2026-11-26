@@ -1,0 +1,197 @@
+@import 'tailwindcss';
+
+/* El estilo de mando. Los tokens tienen los nombres
+   de la maqueta y cada tema los define todos (src/shell/theme.ts).
+   - La app va fija en Grafito de mando, el de `:root`, sin selector ni `data-theme` (como la maqueta v23).
+     Indra claro y Oliva se guardan como alternativos.
+   - El texto pasa WCAG AA (≥ 4,5:1) en los tres: lo mide src/shell/contrast.test.ts.
+   - El acento es solo de la interfaz. Los colores de los datos (fuego, quemado, humo) no son tokens: viven en
+     src/viewer/styles.ts y no cambian con el tema. */
+:root,
+[data-theme='grafito'] {
+  --paper: #121417;
+  --card: #1c2024;
+  --card-2: #252a30;
+  --ink: #e8eaec;
+  --muted: #9ca5ae;
+  --rule: rgba(232, 234, 236, 0.09);
+  --rule-2: rgba(232, 234, 236, 0.28);
+  --accent: #2fc4cf;
+  --accent-fill: #00b0bd;
+  --on-accent: #0b0d0f;
+  --accent-tint: rgba(0, 176, 189, 0.14);
+  --warning: #fbbf24;
+  --danger: #f87171;
+  --ok: #4ade80;
+  --head-bg: #0d0f11;
+  --head-ink: #e8eaec;
+  --head-muted: #9ca5ae;
+  --head-accent: #2fc4cf;
+  --head-warning: #fbbf24;
+  --head-card: #1c2024;
+  --head-rule: rgba(232, 234, 236, 0.09);
+  --overlay-bg: rgba(18, 20, 23, 0.94);
+  --overlay-ink: #e8eaec;
+  --overlay-muted: #9ca5ae;
+  --estado-bg: #0b0d0f;
+  --estado-ink: #9ca5ae;
+  --mapa-bg: #121417;
+  --mapa-niebla: #3d434a;
+  --mapa-suelo: #3d434a;
+  --mapa-cielo: #121417;
+  --glass: rgba(13, 15, 17, 0.88);
+  --glass-2: rgba(13, 15, 17, 0.94);
+  --dim: #848d96;
+  color-scheme: dark;
+}
+
+[data-theme='indra-claro'] {
+  --paper: #ffffff;
+  --card: #f1f1ed;
+  --card-2: #e3e2da;
+  --ink: #002532;
+  --muted: #5b5b52;
+  --rule: rgba(0, 37, 50, 0.1);
+  --rule-2: rgba(0, 37, 50, 0.3);
+  --accent: #006c75;
+  --accent-fill: #00b0bd;
+  --on-accent: #002532;
+  --accent-tint: rgba(0, 176, 189, 0.14);
+  --warning: #a14d00;
+  --danger: #b91c1c;
+  --ok: #166534;
+  --head-bg: #002532;
+  --head-ink: #ffffff;
+  --head-muted: #aaaa9f;
+  --head-accent: #00b0bd;
+  --head-warning: #fbbf24;
+  --head-card: #00394a;
+  --head-rule: rgba(227, 226, 218, 0.14);
+  --overlay-bg: rgba(255, 255, 255, 0.95);
+  --overlay-ink: #002532;
+  --overlay-muted: #5b5b52;
+  --estado-bg: #002532;
+  --estado-ink: #c9cfc9;
+  --mapa-bg: #e3e2da;
+  --mapa-niebla: #cfcec6;
+  --mapa-suelo: #cfcec6;
+  --mapa-cielo: #e3e2da;
+  --glass: rgba(255, 255, 255, 0.9);
+  --glass-2: rgba(255, 255, 255, 0.96);
+  --dim: #63635a;
+  color-scheme: light;
+}
+
+[data-theme='oliva'] {
+  --paper: #1a1c16;
+  --card: #25281f;
+  --card-2: #2e3227;
+  --ink: #e6e2cc;
+  --muted: #aaa58b;
+  --rule: rgba(230, 226, 204, 0.1);
+  --rule-2: rgba(230, 226, 204, 0.28);
+  --accent: #d4b25c;
+  --accent-fill: #c9a54a;
+  --on-accent: #1a1c16;
+  --accent-tint: rgba(201, 165, 74, 0.14);
+  --warning: #fbbf24;
+  --danger: #f87171;
+  --ok: #4ade80;
+  --head-bg: #141610;
+  --head-ink: #e6e2cc;
+  --head-muted: #aaa58b;
+  --head-accent: #d4b25c;
+  --head-warning: #fbbf24;
+  --head-card: #25281f;
+  --head-rule: rgba(230, 226, 204, 0.1);
+  --overlay-bg: rgba(26, 28, 22, 0.94);
+  --overlay-ink: #e6e2cc;
+  --overlay-muted: #aaa58b;
+  --estado-bg: #11130e;
+  --estado-ink: #aaa58b;
+  --mapa-bg: #1a1c16;
+  --mapa-niebla: #3e4234;
+  --mapa-suelo: #3e4234;
+  --mapa-cielo: #1a1c16;
+  --glass: rgba(20, 22, 16, 0.88);
+  --glass-2: rgba(20, 22, 16, 0.94);
+  --dim: #94907a;
+  color-scheme: dark;
+}
+
+/* Las fuentes van dentro de la compilación (@fontsource, importadas en main.tsx): sin red. Barlow para la
+   interfaz, Barlow Semi Condensed para las etiquetas e IBM Plex Mono para la fecha, la hora, las coordenadas y
+   los identificadores. Sin redondeos: las esquinas son rectas o cortadas (`chamfer`). */
+@theme {
+  --font-sans: 'Barlow', system-ui, sans-serif;
+  --font-label: 'Barlow Semi Condensed', 'Barlow', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+  --radius-xs: 0;
+  --radius-sm: 0;
+  --radius-md: 0;
+  --radius-lg: 0;
+  --radius-xl: 0;
+}
+
+/* Los nombres de shadcn/ui apuntan a los tokens del tema. `muted` es en shadcn un fondo y en la maqueta un texto:
+   `bg-muted` es `--card-2` y `text-muted-foreground`, `--muted`. */
+@theme inline {
+  --color-background: var(--paper);
+  --color-foreground: var(--ink);
+  --color-card: var(--card);
+  --color-card-foreground: var(--ink);
+  --color-muted: var(--card-2);
+  --color-muted-foreground: var(--muted);
+  --color-primary: var(--accent-fill);
+  --color-primary-foreground: var(--on-accent);
+  --color-accent: var(--accent);
+  --color-border: var(--rule-2);
+  --color-ring: var(--accent);
+  --color-warning: var(--warning);
+  --color-danger: var(--danger);
+  --color-ok: var(--ok);
+}
+
+/* Las etiquetas: el nombre de una tarjeta y la línea sobre el título. */
+@utility eyebrow {
+  font-family: var(--font-label);
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+/* Esquinas cortadas a 45°, como la maqueta. `--c` es el corte. */
+@utility chamfer {
+  --c: 12px;
+  clip-path: polygon(
+    var(--c) 0,
+    calc(100% - var(--c)) 0,
+    100% var(--c),
+    100% calc(100% - var(--c)),
+    calc(100% - var(--c)) 100%,
+    var(--c) 100%,
+    0 calc(100% - var(--c)),
+    0 var(--c)
+  );
+}
+
+body {
+  @apply bg-background text-foreground antialiased;
+}
+
+/* La pantalla de B. Los paneles flotan sobre el mapa con un fondo casi opaco, sin desenfoque (`--glass`, en
+   cada tema), y las muestras de los datos llevan los colores de src/viewer/styles.ts, que App pone en
+   `--data-burned` y `--data-fire`. */
+:root {
+  /* Lo que la interfaz tapa del mapa por cada lado, en px desde el borde del mapa: el padding de la cámara y dónde van
+     los controles del mapa. La pantalla los mide y los cambia (src/shell/chrome.ts), y avisa con el evento
+     `cromo` en `window`. Estos son los del ordenador antes de medir. */
+  --cromo-arriba: 96px;
+  --cromo-derecha: 388px;
+  --cromo-abajo: 76px;
+  --cromo-izquierda: 56px;
+  --leyenda-derecha: 494px;
+  --leyenda-abajo: 36px;
+  --bajo-fichas: 96px;
+  --barra-abajo: 46px;
+}

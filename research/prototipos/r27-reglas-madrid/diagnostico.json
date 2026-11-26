@@ -1,0 +1,165 @@
+{
+ "nubes": {
+  "agua_propia_ha": 1482.64,
+  "agua_propia_en_agua_de_worldcover_ha": 0.0,
+  "agua_propia_dentro_de_effis_ha": 335.88,
+  "nbr_agua_propia_p10_p50_p90": [
+   -0.088,
+   0.216,
+   0.347
+  ],
+  "agua_propia_con_nbr_mayor_que_menos_0_2_pct": 97.3,
+  "perdido_ha": 63.36,
+  "nbr_perdido_p50": -0.138
+ },
+ "brieva_jpeg": {
+  "jpg@20m": {
+   "agua_propia_ha": 130.68,
+   "agua_propia_en_agua_de_worldcover_ha": 0.0,
+   "agua_propia_dentro_de_la_ref_ha": 16.88,
+   "perdido_ha": 26.96,
+   "perdido_b8a_b12_nbr_p50": [
+    0.031,
+    0.086,
+    -0.446
+   ]
+  },
+  "cb-por-defecto-jpg@20m": {
+   "agua_propia_ha": 142.52,
+   "agua_propia_en_agua_de_worldcover_ha": 0.0,
+   "agua_propia_dentro_de_la_ref_ha": 18.16,
+   "perdido_ha": 22.6,
+   "perdido_b8a_b12_nbr_p50": [
+    0.033,
+    0.086,
+    -0.418
+   ]
+  },
+  "png-lineal@20m": {
+   "agua_propia_ha": 60.32,
+   "agua_propia_en_agua_de_worldcover_ha": 0.0,
+   "agua_propia_dentro_de_la_ref_ha": 4.96,
+   "perdido_ha": 10.8,
+   "perdido_b8a_b12_nbr_p50": [
+    0.033,
+    0.082,
+    -0.429
+   ]
+  }
+ },
+ "fuera_del_dominio": {
+  "la-mierla-2026/2026-07-21/png-lineal@20.0": {
+   "quitado_fuera_del_dominio_ha": 133.48,
+   "de_ello_dentro_de_effis_ha": 30.76,
+   "pct_del_acierto_frente_a_effis": 0.147
+  },
+  "la-mierla-2026/2026-07-21/png-lineal@sin-escala": {
+   "quitado_fuera_del_dominio_ha": 36.52,
+   "de_ello_dentro_de_effis_ha": 28.08,
+   "pct_del_acierto_frente_a_effis": 0.145
+  },
+  "la-mierla-2026/2026-07-21/cb-por-defecto-jpg@sin-escala": {
+   "quitado_fuera_del_dominio_ha": 29.52,
+   "de_ello_dentro_de_effis_ha": 23.84,
+   "pct_del_acierto_frente_a_effis": 0.134
+  },
+  "brieva-2026/2026-07-23/png-lineal@20.0": {
+   "quitado_fuera_del_dominio_ha": 16.2,
+   "de_ello_dentro_de_effis_ha": 0.04,
+   "pct_del_acierto_frente_a_effis": 0.001
+  },
+  "brieva-2026/2026-07-23/png-lineal@sin-escala": {
+   "quitado_fuera_del_dominio_ha": 9.52,
+   "de_ello_dentro_de_effis_ha": 0.04,
+   "pct_del_acierto_frente_a_effis": 0.001
+  },
+  "brieva-2026/2026-07-23/cb-por-defecto-jpg@sin-escala": {
+   "quitado_fuera_del_dominio_ha": 0.0,
+   "de_ello_dentro_de_effis_ha": 0.0,
+   "pct_del_acierto_frente_a_effis": 0.0
+  }
+ },
+ "queda": {
+  "total": {
+   "queda_ha": 487.1,
+   "pegado_al_quemado_ha": 359.2,
+   "a_100m_del_agua_ha": 131.5
+  },
+  "por_worldcover_ha": {
+   "cultivo": 176.2,
+   "pasto": 175.9,
+   "agua": 98.4,
+   "arbolado": 17.5,
+   "urbano": 12.3,
+   "suelo desnudo": 5.1,
+   "matorral": 1.8
+  },
+  "por_escena": {
+   "valmojado-2025/2025-07-21": {
+    "queda_ha": 16.32,
+    "pegado_al_quemado_ha": 9.0,
+    "a_100m_del_agua_ha": 0.04
+   },
+   "valmojado-2025/2025-07-18": {
+    "queda_ha": 13.36,
+    "pegado_al_quemado_ha": 7.6,
+    "a_100m_del_agua_ha": 0.04
+   },
+   "loeches-2024/2024-08-05": {
+    "queda_ha": 27.72,
+    "pegado_al_quemado_ha": 27.68,
+    "a_100m_del_agua_ha": 0.0
+   },
+   "zarzalejo-2020/2020-08-04": {
+    "queda_ha": 17.48,
+    "pegado_al_quemado_ha": 15.48,
+    "a_100m_del_agua_ha": 0.52
+   },
+   "vegas-de-matute-2026/2026-08-18": {
+    "queda_ha": 10.12,
+    "pegado_al_quemado_ha": 8.8,
+    "a_100m_del_agua_ha": 0.52
+   },
+   "puentes-viejas-2026/2026-07-21": {
+    "queda_ha": 81.24,
+    "pegado_al_quemado_ha": 27.52,
+    "a_100m_del_agua_ha": 78.52,
+    "orilla_b8a_b12_p50_bai_p90": [
+     0.05,
+     0.078,
+     426
+    ]
+   },
+   "la-mierla-2026/2026-07-21": {
+    "queda_ha": 201.52,
+    "pegado_al_quemado_ha": 179.0,
+    "a_100m_del_agua_ha": 48.48,
+    "orilla_b8a_b12_p50_bai_p90": [
+     0.077,
+     0.097,
+     397
+    ]
+   },
+   "brieva-2026/2026-07-24": {
+    "queda_ha": 19.24,
+    "pegado_al_quemado_ha": 8.6,
+    "a_100m_del_agua_ha": 0.0
+   },
+   "brieva-2026/2026-07-23": {
+    "queda_ha": 8.08,
+    "pegado_al_quemado_ha": 7.8,
+    "a_100m_del_agua_ha": 0.04
+   },
+   "brieva-2026/2026-07-21": {
+    "queda_ha": 3.64,
+    "pegado_al_quemado_ha": 3.6,
+    "a_100m_del_agua_ha": 0.04
+   },
+   "toledo-2019/2019-07-01": {
+    "queda_ha": 88.4,
+    "pegado_al_quemado_ha": 64.08,
+    "a_100m_del_agua_ha": 3.32
+   }
+  }
+ }
+}

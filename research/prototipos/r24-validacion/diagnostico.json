@@ -1,0 +1,207 @@
+{
+ "tenerife-2023:png-lineal:20.0:R19": {
+  "perdido": {
+   "ha": 96.2,
+   "dnbr_mediana": 0.69,
+   "dnbr_ge_027": 0.796,
+   "dnbr_lt_01": 0.077,
+   "b8a": 0.22,
+   "b12": 0.4,
+   "worldcover": {
+    "arbolado": 0.42,
+    "matorral": 0.35,
+    "pasto": 0.16
+   }
+  },
+  "conservado": {
+   "ha": 173.3,
+   "dnbr_mediana": 0.549,
+   "dnbr_ge_027": 0.852,
+   "dnbr_lt_01": 0.067,
+   "b8a": 0.127,
+   "b12": 0.197,
+   "worldcover": {
+    "arbolado": 0.65,
+    "matorral": 0.22,
+    "pasto": 0.13
+   }
+  },
+  "fp_quitado": {
+   "ha": 84.9,
+   "dnbr_mediana": -0.016,
+   "dnbr_ge_027": 0.006,
+   "dnbr_lt_01": 0.894,
+   "b8a": 0.201,
+   "b12": 0.279,
+   "worldcover": {
+    "pasto": 0.52,
+    "matorral": 0.27,
+    "suelo desnudo": 0.19
+   }
+  }
+ },
+ "tenerife-2023:png-lineal:20.0:R22": {
+  "perdido": {
+   "ha": 42.6,
+   "dnbr_mediana": 0.866,
+   "dnbr_ge_027": 0.917,
+   "dnbr_lt_01": 0.033,
+   "b8a": 0.204,
+   "b12": 0.4,
+   "worldcover": {
+    "arbolado": 0.86,
+    "matorral": 0.09,
+    "pasto": 0.06
+   }
+  },
+  "conservado": {
+   "ha": 226.8,
+   "dnbr_mediana": 0.543,
+   "dnbr_ge_027": 0.816,
+   "dnbr_lt_01": 0.077,
+   "b8a": 0.162,
+   "b12": 0.253,
+   "worldcover": {
+    "arbolado": 0.51,
+    "matorral": 0.3,
+    "pasto": 0.15
+   }
+  },
+  "fp_quitado": {
+   "ha": 135.0,
+   "dnbr_mediana": -0.02,
+   "dnbr_ge_027": 0.002,
+   "dnbr_lt_01": 0.995,
+   "b8a": 0.198,
+   "b12": 0.275,
+   "worldcover": {
+    "pasto": 0.53,
+    "suelo desnudo": 0.28,
+    "matorral": 0.18
+   }
+  }
+ },
+ "trancoso-2025:png-lineal:20.0:R18l": {
+  "perdido": {
+   "ha": 18.8,
+   "dnbr_mediana": 0.182,
+   "dnbr_ge_027": 0.151,
+   "dnbr_lt_01": 0.1,
+   "b8a": 0.132,
+   "b12": 0.165,
+   "worldcover": {
+    "pasto": 0.98,
+    "cultivo": 0.02,
+    "urbano": 0.0
+   }
+  },
+  "conservado": {
+   "ha": 3165.9,
+   "dnbr_mediana": 0.272,
+   "dnbr_ge_027": 0.506,
+   "dnbr_lt_01": 0.061,
+   "b8a": 0.115,
+   "b12": 0.147,
+   "worldcover": {
+    "pasto": 0.91,
+    "arbolado": 0.06,
+    "cultivo": 0.02
+   }
+  },
+  "fp_quitado": {
+   "ha": 7.4,
+   "dnbr_mediana": 0.071,
+   "dnbr_ge_027": 0.027,
+   "dnbr_lt_01": 0.638,
+   "b8a": 0.149,
+   "b12": 0.187,
+   "worldcover": {
+    "pasto": 0.98,
+    "cultivo": 0.01,
+    "urbano": 0.01
+   }
+  }
+ },
+ "trancoso-2025:png-lineal:20.0:R20": {
+  "perdido": {
+   "ha": 241.6,
+   "dnbr_mediana": 0.2,
+   "dnbr_ge_027": 0.324,
+   "dnbr_lt_01": 0.172,
+   "b8a": 0.127,
+   "b12": 0.155,
+   "worldcover": {
+    "pasto": 0.93,
+    "arbolado": 0.05,
+    "matorral": 0.01
+   }
+  },
+  "conservado": {
+   "ha": 2943.1,
+   "dnbr_mediana": 0.276,
+   "dnbr_ge_027": 0.519,
+   "dnbr_lt_01": 0.052,
+   "b8a": 0.113,
+   "b12": 0.146,
+   "worldcover": {
+    "pasto": 0.91,
+    "arbolado": 0.06,
+    "cultivo": 0.02
+   }
+  },
+  "fp_quitado": {
+   "ha": 6.4,
+   "dnbr_mediana": 0.07,
+   "dnbr_ge_027": 0.025,
+   "dnbr_lt_01": 0.629,
+   "b8a": 0.149,
+   "b12": 0.188,
+   "worldcover": {
+    "pasto": 0.84,
+    "cultivo": 0.13,
+    "urbano": 0.03
+   }
+  }
+ },
+ "aragon-2026:png-lineal:20.0:R17": {
+  "perdido": {
+   "ha": 146.9,
+   "dnbr_mediana": 0.559,
+   "dnbr_ge_027": 0.91,
+   "dnbr_lt_01": 0.016,
+   "b8a": 0.052,
+   "b12": 0.082,
+   "worldcover": {
+    "matorral": 0.37,
+    "pasto": 0.27,
+    "arbolado": 0.25
+   }
+  },
+  "conservado": {
+   "ha": 10073.8,
+   "dnbr_mediana": 0.479,
+   "dnbr_ge_027": 0.916,
+   "dnbr_lt_01": 0.011,
+   "b8a": 0.154,
+   "b12": 0.251,
+   "worldcover": {
+    "matorral": 0.33,
+    "pasto": 0.29,
+    "cultivo": 0.19
+   }
+  },
+  "fp_quitado": {
+   "ha": 6.8,
+   "dnbr_mediana": 0.429,
+   "dnbr_ge_027": 0.8,
+   "dnbr_lt_01": 0.106,
+   "b8a": 0.071,
+   "b12": 0.094,
+   "worldcover": {
+    "pasto": 0.49,
+    "agua": 0.16,
+    "matorral": 0.12
+   }
+  }
+ }
+}

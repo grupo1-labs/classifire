@@ -1,0 +1,18 @@
+# Datos descargados (productos Sentinel-2, bandas, intermedios): demasiado grandes para git
+data/external/
+
+.env
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+# Caché de Firecrawl (investigación web)
+.firecrawl/
+
+# Aplicación: entornos, compilados y análisis hechos en directo
+backend/results/
+backend/.pytest_cache/
+backend/.ruff_cache/
+frontend/node_modules/
+frontend/dist/

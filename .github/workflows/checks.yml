@@ -1,0 +1,40 @@
+# Las mismas comprobaciones rápidas que el hook pre-push (make test), en cada push y PR.
+# Sin data/external/: las pruebas `slow` (EMS y tiempo) solo se pasan en local con make check-full.
+name: checks
+
+on:
+  push:
+    branches: ["**"]
+    # La documentación y la investigación no cambian el código.
+    paths-ignore: ["docs/**", "research/**", "**/*.md"]
+  pull_request:
+
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+          cache-dependency-glob: backend/uv.lock
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: frontend/.nvmrc
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+
+      - name: Dependencias
+        run: |
+          cd backend && uv sync --locked
+          cd ../frontend && npm ci
+
+      - name: make test
+        run: make test

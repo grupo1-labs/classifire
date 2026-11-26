@@ -1,0 +1,82 @@
+{
+ "madrid-avila_9930x6141": {
+  "carga_antes": "2.28",
+  "cargar_y_detectar_s": 6.5,
+  "forma": [
+   6141,
+   9930
+  ],
+  "cadena_f1_s": [
+   2.14,
+   2.28,
+   2.38
+  ],
+  "gsw": {
+   "leer_zona_s": [
+    0.47,
+    0.45,
+    0.46
+   ],
+   "cadena_con_regla_s": [
+    2.52,
+    2.52,
+    2.58
+   ],
+   "anade_mediana_s": 0.71
+  },
+  "osm": {
+   "leer_zona_s": [
+    0.26,
+    0.26,
+    0.27
+   ],
+   "cadena_con_regla_s": [
+    2.56,
+    2.57,
+    2.55
+   ],
+   "anade_mediana_s": 0.54
+  },
+  "carga_despues": "1.98"
+ },
+ "sierra-29jul-20m": {
+  "carga_antes": "1.98",
+  "cargar_y_detectar_s": 1.31,
+  "forma": [
+   2564,
+   3864
+  ],
+  "cadena_f1_s": [
+   0.59,
+   0.59,
+   0.59
+  ],
+  "gsw": {
+   "leer_zona_s": [
+    0.1,
+    0.1,
+    0.09
+   ],
+   "cadena_con_regla_s": [
+    0.66,
+    0.65,
+    0.68
+   ],
+   "anade_mediana_s": 0.17
+  },
+  "osm": {
+   "leer_zona_s": [
+    0.06,
+    0.06,
+    0.08
+   ],
+   "cadena_con_regla_s": [
+    0.68,
+    0.66,
+    0.66
+   ],
+   "anade_mediana_s": 0.13
+  },
+  "carga_despues": "1.90"
+ }
+}

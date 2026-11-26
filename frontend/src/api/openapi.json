@@ -1,0 +1,2177 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "wildfire",
+    "description": "Detecta y caracteriza un incendio a partir de dos imágenes Sentinel-2.",
+    "version": "0.1.0"
+  },
+  "paths": {
+    "/api/analyses": {
+      "post": {
+        "summary": "Create Analysis",
+        "operationId": "create_analysis",
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "$ref": "#/components/schemas/Body_create_analysis"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Analysis"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/analyses/{analysis_id}": {
+      "get": {
+        "summary": "Get Analysis",
+        "operationId": "get_analysis",
+        "parameters": [
+          {
+            "name": "analysis_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Analysis Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Analysis"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/health": {
+      "get": {
+        "summary": "Health",
+        "operationId": "health",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": {
+                    "type": "string"
+                  },
+                  "type": "object",
+                  "title": "Response Health"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "AcquisitionDate": {
+        "properties": {
+          "value": {
+            "type": "string",
+            "format": "date",
+            "title": "Value"
+          },
+          "source": {
+            "type": "string",
+            "enum": [
+              "declared",
+              "file"
+            ],
+            "title": "Source"
+          },
+          "time": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/AcquisitionTime"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Su hora; nula si no se sabe"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "value",
+          "source"
+        ],
+        "title": "AcquisitionDate",
+        "description": "La fecha de la imagen: declarada por quien la sube o leída de los metadatos de adquisición."
+      },
+      "AcquisitionTime": {
+        "properties": {
+          "utc": {
+            "type": "string",
+            "format": "time",
+            "title": "Utc",
+            "description": "La hora UTC de la toma"
+          },
+          "source": {
+            "type": "string",
+            "enum": [
+              "file",
+              "declared",
+              "approximate"
+            ],
+            "title": "Source",
+            "description": "'file': de los metadatos; 'declared': la declarada; 'approximate': la de paso de Sentinel-2 por la zona, redondeada al cuarto de hora"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "utc",
+          "source"
+        ],
+        "title": "AcquisitionTime",
+        "description": "La hora de la imagen (1.4.0), con su origen, que puede no ser el de la fecha: con un par en PNG y la\nfecha declarada, es la de paso de Sentinel-2 por la zona."
+      },
+      "Analysis": {
+        "properties": {
+          "schema_version": {
+            "type": "string",
+            "title": "Schema Version"
+          },
+          "id": {
+            "type": "string",
+            "title": "Id"
+          },
+          "source": {
+            "$ref": "#/components/schemas/Source"
+          },
+          "grid": {
+            "$ref": "#/components/schemas/Grid"
+          },
+          "scale_m": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Scale M"
+          },
+          "images": {
+            "$ref": "#/components/schemas/Images"
+          },
+          "input_quality": {
+            "$ref": "#/components/schemas/InputQuality"
+          },
+          "layers": {
+            "items": {
+              "$ref": "#/components/schemas/Layer"
+            },
+            "type": "array",
+            "title": "Layers"
+          },
+          "timings": {
+            "$ref": "#/components/schemas/Timings"
+          },
+          "extras": {
+            "items": {
+              "$ref": "#/components/schemas/Extra"
+            },
+            "type": "array",
+            "title": "Extras"
+          },
+          "warnings": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Warnings"
+          },
+          "assumed_scale_m": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Assumed Scale M",
+            "description": "Escala supuesta (m/px) solo para los filtros, si nadie dio la escala. Nunca convierte las medidas, que siguen en píxeles. Nula si hay escala"
+          },
+          "smoke_direction": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/SmokeDirection"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Hacia dónde va el humo, con sus plumas. Nula si no hay pluma clara"
+          },
+          "georeference": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Georeference"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Nula sin georreferencia"
+          },
+          "external_sources": {
+            "items": {
+              "type": "string",
+              "enum": [
+                "reference_library",
+                "ems",
+                "basemap",
+                "settlements",
+                "previous_scene"
+              ]
+            },
+            "type": "array",
+            "title": "External Sources",
+            "description": "Las fuentes externas permitidas"
+          },
+          "acquisition_date": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/AcquisitionDate"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Nula si nadie la sabe"
+          },
+          "map_images": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/MapImages"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Nula hasta que la prepara su extra"
+          },
+          "nearby": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Nearby"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Nula hasta que la prepara su extra"
+          },
+          "new_burned_area": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/NewBurnedArea"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Nula hasta que la prepara su extra"
+          },
+          "context_layers": {
+            "items": {
+              "$ref": "#/components/schemas/ContextLayer"
+            },
+            "type": "array",
+            "title": "Context Layers",
+            "description": "Las capas de contexto, una por tipo: se dibujan con su trama y no cuentan en las medidas del incendio"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "schema_version",
+          "id",
+          "source",
+          "grid",
+          "scale_m",
+          "images",
+          "input_quality",
+          "layers",
+          "timings",
+          "extras",
+          "warnings"
+        ],
+        "title": "Analysis"
+      },
+      "Body_create_analysis": {
+        "properties": {
+          "external_sources": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "External Sources",
+            "description": "Fuentes externas permitidas, una por campo: reference_library, ems, basemap, settlements y previous_scene, o los atajos all y none. Por defecto, ninguna"
+          },
+          "true_color": {
+            "anyOf": [
+              {
+                "type": "string",
+                "contentMediaType": "application/octet-stream"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "True Color",
+            "description": "Imagen True Color (B04-B03-B02), con `swir`"
+          },
+          "swir": {
+            "anyOf": [
+              {
+                "type": "string",
+                "contentMediaType": "application/octet-stream"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Swir",
+            "description": "Imagen SWIR (B12-B8A-B04), con `true_color`"
+          },
+          "files": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "string",
+                  "contentMediaType": "application/octet-stream"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Files",
+            "description": "En vez del par: las bandas en bruto, un GeoTIFF multibanda o un TIFF o JP2 por banda, uno por campo"
+          },
+          "scale_m": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "maximum": 1000.0,
+            "minimum": 1.0,
+            "title": "Scale M",
+            "description": "Metros por píxel, si se conocen"
+          },
+          "swir_composite": {
+            "type": "string",
+            "title": "Swir Composite",
+            "description": "Composición de la SWIR; de momento solo se admite B12-B8A-B04",
+            "default": "B12-B8A-B04"
+          },
+          "main_fire_only": {
+            "type": "boolean",
+            "title": "Main Fire Only",
+            "description": "Solo el incendio principal: lo quemado a más de 5 km se excluye y se cuenta en un aviso. Con false no se excluye nada",
+            "default": true
+          },
+          "date": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Date",
+            "description": "Fecha de la imagen (AAAA-MM-DD), si se conoce"
+          },
+          "time": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Time",
+            "description": "Hora UTC de la imagen (HH:MM), si se conoce; va con la fecha. Sin ella, la de los metadatos o la de paso de Sentinel-2 por la zona, aproximada"
+          },
+          "window": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Window",
+            "description": "Leer solo una caja (GeoTIFF y bandas). Va como px:x0,y0,x1,y1 (columnas y filas) o lonlat:lon0,lat0,lon1,lat1 (grados)."
+          },
+          "reflectance_offset": {
+            "type": "number",
+            "title": "Reflectance Offset",
+            "description": "Offset de L2A que se suma a los DN de las bandas: −1000 en un .SAFE de baseline ≥ 04.00",
+            "default": 0.0
+          }
+        },
+        "type": "object",
+        "title": "Body_create_analysis"
+      },
+      "Component": {
+        "properties": {
+          "area": {
+            "$ref": "#/components/schemas/Measure"
+          },
+          "centroid_px": {
+            "prefixItems": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "number"
+              }
+            ],
+            "type": "array",
+            "maxItems": 2,
+            "minItems": 2,
+            "title": "Centroid Px",
+            "description": "Centro en píxeles (x, y)"
+          },
+          "centroid_lonlat": {
+            "anyOf": [
+              {
+                "prefixItems": [
+                  {
+                    "type": "number"
+                  },
+                  {
+                    "type": "number"
+                  }
+                ],
+                "type": "array",
+                "maxItems": 2,
+                "minItems": 2
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Centroid Lonlat"
+          },
+          "bbox_px": {
+            "prefixItems": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "number"
+              },
+              {
+                "type": "number"
+              },
+              {
+                "type": "number"
+              }
+            ],
+            "type": "array",
+            "maxItems": 4,
+            "minItems": 4,
+            "title": "Bbox Px",
+            "description": "x0, y0, x1, y1 en píxeles"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "area",
+          "centroid_px",
+          "centroid_lonlat",
+          "bbox_px"
+        ],
+        "title": "Component",
+        "description": "Un trozo de la mancha (componente conexo, 8-vecindad)."
+      },
+      "ContextLayer": {
+        "properties": {
+          "kind": {
+            "type": "string",
+            "enum": [
+              "water",
+              "urban"
+            ],
+            "title": "Kind"
+          },
+          "method": {
+            "type": "string",
+            "title": "Method"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "ok",
+              "not_applicable"
+            ],
+            "title": "Status"
+          },
+          "reason": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Reason",
+            "description": "Motivo de 'not_applicable', en castellano"
+          },
+          "pixel": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/MultiPolygon"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Su contorno en píxeles de la imagen (x = columna, y = fila), como el de las capas; nulo si no aplica"
+          },
+          "lonlat": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/MultiPolygon"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Lo mismo en lon/lat; nulo sin georreferencia o si no aplica"
+          },
+          "area": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Measure"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Su área, con su horquilla; nula si no aplica"
+          },
+          "warnings": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Warnings"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "kind",
+          "method",
+          "status",
+          "reason",
+          "pixel",
+          "lonlat",
+          "area",
+          "warnings"
+        ],
+        "title": "ContextLayer",
+        "description": "Una capa de contexto: algo de la imagen que no es el incendio y explica lo que no marcamos, como el\nagua o la ciudad. Se dibuja con su trama; no cuenta en las medidas del incendio ni cambia sus capas."
+      },
+      "Contours": {
+        "properties": {
+          "pixel": {
+            "$ref": "#/components/schemas/FeatureCollection"
+          },
+          "lonlat": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/FeatureCollection"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "pixel",
+          "lonlat"
+        ],
+        "title": "Contours",
+        "description": "Uno o más polígonos por nivel, cada uno con sus motivos. `pixel` está siempre (x = columna,\ny = fila, origen arriba a la izquierda) y es la fuente del dibujo; `lonlat`, solo si hay\ngeorreferencia."
+      },
+      "Extra": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "pending",
+              "done",
+              "not_applicable",
+              "failed"
+            ],
+            "title": "Status"
+          },
+          "reason": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Reason",
+            "description": "Por qué no aplica o por qué ha fallado, en castellano. En uno hecho, nulo o el aviso de que pasó de su presupuesto"
+          },
+          "seconds": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Seconds",
+            "description": "Lo que tardó; nulo si no llegó a ejecutarse"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "name",
+          "status",
+          "reason"
+        ],
+        "title": "Extra",
+        "description": "Un resultado opcional que llega después del básico (ADR 0007 y 0008)."
+      },
+      "Feature": {
+        "properties": {
+          "type": {
+            "type": "string",
+            "const": "Feature",
+            "title": "Type",
+            "default": "Feature"
+          },
+          "geometry": {
+            "$ref": "#/components/schemas/MultiPolygon"
+          },
+          "properties": {
+            "$ref": "#/components/schemas/FeatureProperties"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "geometry",
+          "properties"
+        ],
+        "title": "Feature"
+      },
+      "FeatureCollection": {
+        "properties": {
+          "type": {
+            "type": "string",
+            "const": "FeatureCollection",
+            "title": "Type",
+            "default": "FeatureCollection"
+          },
+          "features": {
+            "items": {
+              "$ref": "#/components/schemas/Feature"
+            },
+            "type": "array",
+            "title": "Features"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "features"
+        ],
+        "title": "FeatureCollection"
+      },
+      "FeatureProperties": {
+        "properties": {
+          "level": {
+            "type": "string",
+            "enum": [
+              "high",
+              "nominal",
+              "low"
+            ],
+            "title": "Level"
+          },
+          "reasons": {
+            "items": {
+              "type": "string",
+              "enum": [
+                "clipped",
+                "jpeg",
+                "edge",
+                "under_smoke",
+                "growth_only",
+                "gap_filled"
+              ]
+            },
+            "type": "array",
+            "title": "Reasons"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "level",
+          "reasons"
+        ],
+        "title": "FeatureProperties"
+      },
+      "FirePerimeter": {
+        "properties": {
+          "pixel": {
+            "$ref": "#/components/schemas/MultiPolygon",
+            "description": "Las partes en píxeles de la imagen (x = columna, y = fila): su exterior y los huecos que quedan"
+          },
+          "lonlat": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/MultiPolygon"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Lo mismo en lon/lat; nulo sin georreferencia"
+          },
+          "length": {
+            "$ref": "#/components/schemas/Measure",
+            "description": "Su longitud, en m (en px sin escala), con la horquilla de mover la línea 1 px hacia dentro y hacia fuera. Sin cota: la línea está definida, no es un borde natural"
+          },
+          "parts": {
+            "type": "integer",
+            "title": "Parts",
+            "description": "Las partes que rodea: las de 50 ha o más"
+          },
+          "outside": {
+            "$ref": "#/components/schemas/Measure",
+            "description": "El área quemada que queda fuera de la línea, con su horquilla"
+          },
+          "method": {
+            "type": "string",
+            "title": "Method",
+            "description": "Cómo sale, en castellano: el cierre, los huecos y las partes"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "pixel",
+          "lonlat",
+          "length",
+          "parts",
+          "outside",
+          "method"
+        ],
+        "title": "FirePerimeter",
+        "description": "El perímetro del incendio: la línea que rodea el incendio principal, sin los trozos pequeños y con\nlos huecos pequeños rellenos, salvo el agua. Es la que se dibuja y se mide; las hectáreas salen siempre\ndel área quemada, no de lo que encierra."
+      },
+      "Georeference": {
+        "properties": {
+          "source": {
+            "type": "string",
+            "enum": [
+              "file",
+              "declared",
+              "registration"
+            ],
+            "title": "Source"
+          },
+          "crs": {
+            "type": "string",
+            "title": "Crs"
+          },
+          "transform": {
+            "prefixItems": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "number"
+              },
+              {
+                "type": "number"
+              },
+              {
+                "type": "number"
+              },
+              {
+                "type": "number"
+              },
+              {
+                "type": "number"
+              }
+            ],
+            "type": "array",
+            "maxItems": 6,
+            "minItems": 6,
+            "title": "Transform",
+            "description": "La afín en el orden de rasterio (a, b, c, d, e, f), de píxeles de la cuadrícula a `crs`"
+          },
+          "corners_lonlat": {
+            "prefixItems": [
+              {
+                "prefixItems": [
+                  {
+                    "type": "number"
+                  },
+                  {
+                    "type": "number"
+                  }
+                ],
+                "type": "array",
+                "maxItems": 2,
+                "minItems": 2
+              },
+              {
+                "prefixItems": [
+                  {
+                    "type": "number"
+                  },
+                  {
+                    "type": "number"
+                  }
+                ],
+                "type": "array",
+                "maxItems": 2,
+                "minItems": 2
+              },
+              {
+                "prefixItems": [
+                  {
+                    "type": "number"
+                  },
+                  {
+                    "type": "number"
+                  }
+                ],
+                "type": "array",
+                "maxItems": 2,
+                "minItems": 2
+              },
+              {
+                "prefixItems": [
+                  {
+                    "type": "number"
+                  },
+                  {
+                    "type": "number"
+                  }
+                ],
+                "type": "array",
+                "maxItems": 2,
+                "minItems": 2
+              }
+            ],
+            "type": "array",
+            "maxItems": 4,
+            "minItems": 4,
+            "title": "Corners Lonlat",
+            "description": "Las cuatro esquinas de la imagen: sup. izq., sup. der., inf. der. e inf. izq."
+          },
+          "residual_m": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Residual M",
+            "description": "Solo con 'registration': el RMS de los inliers en metros. No es el error absoluto"
+          },
+          "inliers": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Inliers",
+            "description": "Solo con 'registration'"
+          },
+          "reference_scene": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Reference Scene",
+            "description": "Solo con 'registration': la escena de referencia"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "source",
+          "crs",
+          "transform",
+          "corners_lonlat",
+          "residual_m",
+          "inliers",
+          "reference_scene"
+        ],
+        "title": "Georeference",
+        "description": "Dónde está la imagen: el CRS, la afín y de dónde salen (ADR 0009)."
+      },
+      "Grid": {
+        "properties": {
+          "width": {
+            "type": "integer",
+            "title": "Width"
+          },
+          "height": {
+            "type": "integer",
+            "title": "Height"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "width",
+          "height"
+        ],
+        "title": "Grid",
+        "description": "La cuadrícula de la escena (la de la SWIR): el sistema de coordenadas de los contornos."
+      },
+      "HTTPValidationError": {
+        "properties": {
+          "detail": {
+            "items": {
+              "$ref": "#/components/schemas/ValidationError"
+            },
+            "type": "array",
+            "title": "Detail"
+          }
+        },
+        "type": "object",
+        "title": "HTTPValidationError"
+      },
+      "ImageRef": {
+        "properties": {
+          "path": {
+            "type": "string",
+            "title": "Path",
+            "description": "Ruta relativa a la carpeta del análisis"
+          },
+          "width": {
+            "type": "integer",
+            "title": "Width"
+          },
+          "height": {
+            "type": "integer",
+            "title": "Height"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "path",
+          "width",
+          "height"
+        ],
+        "title": "ImageRef"
+      },
+      "Images": {
+        "properties": {
+          "true_color": {
+            "$ref": "#/components/schemas/ImageRef"
+          },
+          "swir": {
+            "$ref": "#/components/schemas/ImageRef"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "true_color",
+          "swir"
+        ],
+        "title": "Images"
+      },
+      "InputQuality": {
+        "properties": {
+          "size": {
+            "$ref": "#/components/schemas/QualityItem"
+          },
+          "format": {
+            "$ref": "#/components/schemas/QualityItem"
+          },
+          "render": {
+            "$ref": "#/components/schemas/QualityItem"
+          },
+          "scale": {
+            "$ref": "#/components/schemas/QualityItem"
+          },
+          "georeference": {
+            "$ref": "#/components/schemas/QualityItem"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "size",
+          "format",
+          "render",
+          "scale",
+          "georeference"
+        ],
+        "title": "InputQuality"
+      },
+      "IntenseComponent": {
+        "properties": {
+          "area": {
+            "$ref": "#/components/schemas/Measure"
+          },
+          "centroid_px": {
+            "prefixItems": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "number"
+              }
+            ],
+            "type": "array",
+            "maxItems": 2,
+            "minItems": 2,
+            "title": "Centroid Px",
+            "description": "Centro en píxeles (x, y)"
+          },
+          "centroid_lonlat": {
+            "anyOf": [
+              {
+                "prefixItems": [
+                  {
+                    "type": "number"
+                  },
+                  {
+                    "type": "number"
+                  }
+                ],
+                "type": "array",
+                "maxItems": 2,
+                "minItems": 2
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Centroid Lonlat"
+          },
+          "bbox_px": {
+            "prefixItems": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "number"
+              },
+              {
+                "type": "number"
+              },
+              {
+                "type": "number"
+              }
+            ],
+            "type": "array",
+            "maxItems": 4,
+            "minItems": 4,
+            "title": "Bbox Px",
+            "description": "x0, y0, x1, y1 en píxeles"
+          },
+          "high_pixels": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "High Pixels",
+            "description": "Sus píxeles de clase alta (ρ ≥ 0,79: el 255 de la SWIR por defecto): por esto se ordenan. Nulo sin clases"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "area",
+          "centroid_px",
+          "centroid_lonlat",
+          "bbox_px",
+          "high_pixels"
+        ],
+        "title": "IntenseComponent",
+        "description": "Un trozo de fuego activo entre los más intensos."
+      },
+      "Intensity": {
+        "properties": {
+          "method": {
+            "type": "string",
+            "title": "Method"
+          },
+          "reason": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Reason",
+            "description": "Por qué no hay clases, en castellano; nulo si las hay"
+          },
+          "by_class": {
+            "items": {
+              "$ref": "#/components/schemas/IntensityArea"
+            },
+            "type": "array",
+            "title": "By Class",
+            "description": "De la clase más intensa a la menos; vacío sin clases"
+          },
+          "most_intense": {
+            "items": {
+              "$ref": "#/components/schemas/IntenseComponent"
+            },
+            "type": "array",
+            "title": "Most Intense",
+            "description": "Hasta 5 trozos, por su número de píxeles de clase alta y, a igualdad, por tamaño. Sin clases, solo por tamaño"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "method",
+          "reason",
+          "by_class",
+          "most_intense"
+        ],
+        "title": "Intensity",
+        "description": "Intensidad relativa del fuego activo (R03 §6): tres clases por el B12 de la SWIR y los trozos más\nintensos. Ordena el fuego de la imagen; no es temperatura ni potencia (MW).\n\nLas clases van sin contornos: el panel solo enseña su área, y vectorizarlas costaba hasta 0,7 s con\nmucho fuego repartido."
+      },
+      "IntensityArea": {
+        "properties": {
+          "intensity": {
+            "type": "string",
+            "enum": [
+              "high",
+              "medium",
+              "low"
+            ],
+            "title": "Intensity"
+          },
+          "area": {
+            "$ref": "#/components/schemas/Measure"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "intensity",
+          "area"
+        ],
+        "title": "IntensityArea",
+        "description": "El área acumulada de una clase: la de esa clase y las más intensas, con la horquilla de esa máscara,\ncomo `LevelArea`. La de la clase baja es la de la capa."
+      },
+      "Layer": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "title": "Id"
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "active_fire",
+              "burned_area",
+              "smoke"
+            ],
+            "title": "Kind"
+          },
+          "detector": {
+            "type": "string",
+            "title": "Detector"
+          },
+          "method": {
+            "type": "string",
+            "title": "Method"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "ok",
+              "not_applicable"
+            ],
+            "title": "Status"
+          },
+          "reason": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Reason",
+            "description": "Motivo de 'not_applicable', en castellano"
+          },
+          "contours": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Contours"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "measures": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/LayerMeasures"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "warnings": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Warnings"
+          },
+          "intensity": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Intensity"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "La intensidad relativa: solo en el fuego activo que aplica"
+          },
+          "fire_perimeter": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/FirePerimeter"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "El perímetro del incendio: solo en el área quemada, y nulo sin ninguna parte de 50 ha o más"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "id",
+          "kind",
+          "detector",
+          "method",
+          "status",
+          "reason",
+          "contours",
+          "measures",
+          "warnings"
+        ],
+        "title": "Layer"
+      },
+      "LayerMeasures": {
+        "properties": {
+          "area": {
+            "$ref": "#/components/schemas/Measure"
+          },
+          "perimeter": {
+            "$ref": "#/components/schemas/Measure"
+          },
+          "by_level": {
+            "items": {
+              "$ref": "#/components/schemas/LevelArea"
+            },
+            "type": "array",
+            "title": "By Level"
+          },
+          "component_count": {
+            "type": "integer",
+            "title": "Component Count"
+          },
+          "components": {
+            "items": {
+              "$ref": "#/components/schemas/Component"
+            },
+            "type": "array",
+            "title": "Components",
+            "description": "Los trozos más grandes, de mayor a menor"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "area",
+          "perimeter",
+          "by_level",
+          "component_count",
+          "components"
+        ],
+        "title": "LayerMeasures"
+      },
+      "LevelArea": {
+        "properties": {
+          "level": {
+            "type": "string",
+            "enum": [
+              "high",
+              "nominal",
+              "low"
+            ],
+            "title": "Level"
+          },
+          "area": {
+            "$ref": "#/components/schemas/Measure"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "level",
+          "area"
+        ],
+        "title": "LevelArea",
+        "description": "El área acumulada de un nivel: la de ese nivel y los más seguros, con la horquilla de esa máscara. La\ndel nivel más bajo es la de la capa: los niveles no se suman."
+      },
+      "MapImage": {
+        "properties": {
+          "path": {
+            "type": "string",
+            "title": "Path",
+            "description": "Ruta relativa a la carpeta del análisis; la imagen va en EPSG:3857"
+          },
+          "corners_lonlat": {
+            "prefixItems": [
+              {
+                "prefixItems": [
+                  {
+                    "type": "number"
+                  },
+                  {
+                    "type": "number"
+                  }
+                ],
+                "type": "array",
+                "maxItems": 2,
+                "minItems": 2
+              },
+              {
+                "prefixItems": [
+                  {
+                    "type": "number"
+                  },
+                  {
+                    "type": "number"
+                  }
+                ],
+                "type": "array",
+                "maxItems": 2,
+                "minItems": 2
+              },
+              {
+                "prefixItems": [
+                  {
+                    "type": "number"
+                  },
+                  {
+                    "type": "number"
+                  }
+                ],
+                "type": "array",
+                "maxItems": 2,
+                "minItems": 2
+              },
+              {
+                "prefixItems": [
+                  {
+                    "type": "number"
+                  },
+                  {
+                    "type": "number"
+                  }
+                ],
+                "type": "array",
+                "maxItems": 2,
+                "minItems": 2
+              }
+            ],
+            "type": "array",
+            "maxItems": 4,
+            "minItems": 4,
+            "title": "Corners Lonlat",
+            "description": "Sus cuatro esquinas, en el orden de la fuente `image` de MapLibre: sup. izq., sup. der., inf. der. e inf. izq."
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "path",
+          "corners_lonlat"
+        ],
+        "title": "MapImage"
+      },
+      "MapImages": {
+        "properties": {
+          "true_color": {
+            "$ref": "#/components/schemas/MapImage"
+          },
+          "swir": {
+            "$ref": "#/components/schemas/MapImage"
+          },
+          "previous_true_color": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/MapImage"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "La True Color de la escena anterior en la cuadrícula de la imagen: el «Antes» de Comparar. Nula hasta que la prepara el extra del área nueva"
+          },
+          "smoke_free": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/MapImage"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "La imagen sin humo: la True Color con el suelo de debajo del humo reconstruido desde el SWIR. Reconstruida, no es una foto, y nunca se analiza. Nula hasta que la prepara su extra"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "true_color",
+          "swir"
+        ],
+        "title": "MapImages",
+        "description": "Las imágenes reproyectadas para el mapa, con sus esquinas en lon/lat: las dos de la imagen y las que\nañaden otros extras."
+      },
+      "Measure": {
+        "properties": {
+          "value": {
+            "type": "number",
+            "title": "Value"
+          },
+          "unit": {
+            "type": "string",
+            "enum": [
+              "px",
+              "px2",
+              "m",
+              "ha"
+            ],
+            "title": "Unit"
+          },
+          "range": {
+            "anyOf": [
+              {
+                "prefixItems": [
+                  {
+                    "type": "number"
+                  },
+                  {
+                    "type": "number"
+                  }
+                ],
+                "type": "array",
+                "maxItems": 2,
+                "minItems": 2
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Range",
+            "description": "Mínimo y máximo al mover el borde 1 px hacia dentro y hacia fuera"
+          },
+          "bound": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "lower",
+                  "upper"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Bound",
+            "description": "'lower': la cifra es un mínimo (≥); 'upper': un máximo (≤)"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "value",
+          "unit",
+          "range",
+          "bound"
+        ],
+        "title": "Measure",
+        "description": "Una cifra con su unidad y su horquilla (`range`), su cota (`bound`) o las dos. Nunca un número suelto:\nsin ninguna de las dos, no valida."
+      },
+      "MultiPolygon": {
+        "properties": {
+          "type": {
+            "type": "string",
+            "const": "MultiPolygon",
+            "title": "Type",
+            "default": "MultiPolygon"
+          },
+          "coordinates": {
+            "items": {
+              "items": {
+                "items": {
+                  "prefixItems": [
+                    {
+                      "type": "number"
+                    },
+                    {
+                      "type": "number"
+                    }
+                  ],
+                  "type": "array",
+                  "maxItems": 2,
+                  "minItems": 2
+                },
+                "type": "array"
+              },
+              "type": "array"
+            },
+            "type": "array",
+            "title": "Coordinates"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "coordinates"
+        ],
+        "title": "MultiPolygon"
+      },
+      "Nearby": {
+        "properties": {
+          "radius_m": {
+            "type": "number",
+            "title": "Radius M",
+            "description": "Hasta dónde se mira desde el frente activo, en m"
+          },
+          "attribution": {
+            "type": "string",
+            "title": "Attribution",
+            "description": "La cita de la fuente de los núcleos y de sus habitantes"
+          },
+          "settlements": {
+            "items": {
+              "$ref": "#/components/schemas/NearbySettlement"
+            },
+            "type": "array",
+            "title": "Settlements"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "radius_m",
+          "attribution",
+          "settlements"
+        ],
+        "title": "Nearby",
+        "description": "Qué hay cerca del frente activo: los núcleos cercanos, del más próximo al más lejano."
+      },
+      "NearbySettlement": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "lonlat": {
+            "prefixItems": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "number"
+              }
+            ],
+            "type": "array",
+            "maxItems": 2,
+            "minItems": 2,
+            "title": "Lonlat",
+            "description": "Su punto, el que da la fuente"
+          },
+          "distance": {
+            "$ref": "#/components/schemas/Measure",
+            "description": "Del punto más próximo del frente activo al suyo, en m, con la horquilla de mover el frente 1 px"
+          },
+          "bearing_deg": {
+            "type": "number",
+            "exclusiveMaximum": 360.0,
+            "minimum": 0.0,
+            "title": "Bearing Deg",
+            "description": "Hacia dónde queda desde ese punto del frente: 0 = norte geográfico, en grados"
+          },
+          "front_lonlat": {
+            "prefixItems": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "number"
+              }
+            ],
+            "type": "array",
+            "maxItems": 2,
+            "minItems": 2,
+            "title": "Front Lonlat",
+            "description": "El punto más próximo del frente activo"
+          },
+          "population": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Population",
+            "description": "Sus habitantes según la fuente, aproximados; nulo si no los da"
+          },
+          "population_year": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Population Year",
+            "description": "El año de esos habitantes"
+          },
+          "in_burned_area": {
+            "type": "boolean",
+            "title": "In Burned Area",
+            "description": "Si su punto cae dentro del área quemada"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "name",
+          "lonlat",
+          "distance",
+          "bearing_deg",
+          "front_lonlat",
+          "population",
+          "population_year",
+          "in_burned_area"
+        ],
+        "title": "NearbySettlement",
+        "description": "Un núcleo cercano: un núcleo de población a ≤ 10 km del frente activo. Su distancia y su rumbo salen\ndel punto más próximo del frente: son un dato de la imagen, no una predicción."
+      },
+      "NewAreaDirection": {
+        "properties": {
+          "toward_deg": {
+            "type": "number",
+            "exclusiveMaximum": 360.0,
+            "minimum": 0.0,
+            "title": "Toward Deg",
+            "description": "Hacia dónde: 0 = norte geográfico, en grados"
+          },
+          "from_lonlat": {
+            "prefixItems": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "number"
+              }
+            ],
+            "type": "array",
+            "maxItems": 2,
+            "minItems": 2,
+            "title": "From Lonlat",
+            "description": "El centro de lo que ya estaba quemado entonces en ese incendio"
+          },
+          "to_lonlat": {
+            "prefixItems": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "number"
+              }
+            ],
+            "type": "array",
+            "maxItems": 2,
+            "minItems": 2,
+            "title": "To Lonlat",
+            "description": "El centro de su área nueva"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "toward_deg",
+          "from_lonlat",
+          "to_lonlat"
+        ],
+        "title": "NewAreaDirection",
+        "description": "Hacia dónde ha crecido el incendio que ya ardía con más área nueva: del centro de lo que ya estaba\nquemado en él al de lo nuevo. Así no se mezclan los centros de dos incendios."
+      },
+      "NewBurnedArea": {
+        "properties": {
+          "previous_scene": {
+            "$ref": "#/components/schemas/PreviousScene"
+          },
+          "method": {
+            "type": "string",
+            "title": "Method"
+          },
+          "contours": {
+            "$ref": "#/components/schemas/Contours"
+          },
+          "measures": {
+            "$ref": "#/components/schemas/LayerMeasures"
+          },
+          "unseen": {
+            "$ref": "#/components/schemas/Unseen"
+          },
+          "direction": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/NewAreaDirection"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Nula sin un incendio que ya ardiera (≥ 30 ha y ≥ 5 % de lo que se compara en él) y haya crecido, o si ha crecido hacia todos lados"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "previous_scene",
+          "method",
+          "contours",
+          "measures",
+          "unseen",
+          "direction"
+        ],
+        "title": "NewBurnedArea",
+        "description": "El área nueva: lo que ha ardido entre la escena anterior y la imagen. Nuestro detector de área quemada\npasa por la escena anterior en la cuadrícula de la imagen, y lo que veía quemado se resta del área quemada\nde la imagen. Sus contornos y sus medidas son los de una capa, con los niveles del área quemada."
+      },
+      "Plume": {
+        "properties": {
+          "toward_deg": {
+            "type": "number",
+            "exclusiveMaximum": 360.0,
+            "minimum": 0.0,
+            "title": "Toward Deg",
+            "description": "Hacia dónde va su humo, en grados"
+          },
+          "uncertainty_deg": {
+            "type": "number",
+            "maximum": 90.0,
+            "minimum": 30.0,
+            "title": "Uncertainty Deg",
+            "description": "Mínimo 30°; no es un intervalo de confianza"
+          },
+          "source_px": {
+            "prefixItems": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "number"
+              }
+            ],
+            "type": "array",
+            "maxItems": 2,
+            "minItems": 2,
+            "title": "Source Px",
+            "description": "Centro de su frente activo (x, y)"
+          },
+          "smoke_px": {
+            "prefixItems": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "number"
+              }
+            ],
+            "type": "array",
+            "maxItems": 2,
+            "minItems": 2,
+            "title": "Smoke Px",
+            "description": "Centro de masas de su humo (x, y)"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "toward_deg",
+          "uncertainty_deg",
+          "source_px",
+          "smoke_px"
+        ],
+        "title": "Plume",
+        "description": "Una pluma, con el frente activo del que sale. Centros en píxeles (x = columna, y = fila)."
+      },
+      "PreviousScene": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "title": "Name",
+            "description": "Su carpeta en data/external/sentinel2/, p. ej., 'sierra-oeste-2026/2026-07-23_S2A'"
+          },
+          "acquisition_date": {
+            "$ref": "#/components/schemas/AcquisitionDate",
+            "description": "Su fecha y su hora, de sus metadatos"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "name",
+          "acquisition_date"
+        ],
+        "title": "PreviousScene",
+        "description": "La escena anterior de la zona: la Sentinel-2 más reciente de antes del día de la imagen, de las bajadas\na data/external/sentinel2/."
+      },
+      "QualityItem": {
+        "properties": {
+          "status": {
+            "type": "string",
+            "enum": [
+              "known",
+              "approximate",
+              "missing"
+            ],
+            "title": "Status"
+          },
+          "value": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Value",
+            "description": "Lo que sabemos, en castellano (p. ej., 'PNG', '20 m/px')"
+          },
+          "note": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Note",
+            "description": "Por qué tiene ese estado"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "status",
+          "value",
+          "note"
+        ],
+        "title": "QualityItem",
+        "description": "Un dato de la entrada con su estado: conocido, aproximado o ausente."
+      },
+      "SmokeDirection": {
+        "properties": {
+          "toward_deg": {
+            "type": "number",
+            "exclusiveMaximum": 360.0,
+            "minimum": 0.0,
+            "title": "Toward Deg",
+            "description": "Hacia dónde va el humo, en grados"
+          },
+          "uncertainty_deg": {
+            "type": "number",
+            "maximum": 90.0,
+            "minimum": 30.0,
+            "title": "Uncertainty Deg",
+            "description": "Mínimo 30°; no es un intervalo de confianza"
+          },
+          "reference": {
+            "type": "string",
+            "enum": [
+              "image",
+              "true_north"
+            ],
+            "title": "Reference",
+            "description": "'image': 0° es arriba de la imagen (escenario 1); 'true_north': 0° es el norte"
+          },
+          "plumes": {
+            "items": {
+              "$ref": "#/components/schemas/Plume"
+            },
+            "type": "array",
+            "title": "Plumes"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "toward_deg",
+          "uncertainty_deg",
+          "reference",
+          "plumes"
+        ],
+        "title": "SmokeDirection",
+        "description": "Dirección del humo: el consenso de las plumas (media circular ponderada) y cada pluma."
+      },
+      "Source": {
+        "properties": {
+          "true_color_name": {
+            "type": "string",
+            "title": "True Color Name"
+          },
+          "swir_name": {
+            "type": "string",
+            "title": "Swir Name"
+          },
+          "input_variant": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Input Variant"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "true_color_name",
+          "swir_name",
+          "input_variant"
+        ],
+        "title": "Source"
+      },
+      "Timings": {
+        "properties": {
+          "read": {
+            "type": "number",
+            "title": "Read"
+          },
+          "scene": {
+            "type": "number",
+            "title": "Scene"
+          },
+          "detectors": {
+            "type": "number",
+            "title": "Detectors"
+          },
+          "measures": {
+            "type": "number",
+            "title": "Measures"
+          },
+          "write": {
+            "type": "number",
+            "title": "Write"
+          },
+          "total": {
+            "type": "number",
+            "title": "Total"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "read",
+          "scene",
+          "detectors",
+          "measures",
+          "write",
+          "total"
+        ],
+        "title": "Timings",
+        "description": "Segundos de cada etapa del resultado básico y el total."
+      },
+      "Unseen": {
+        "properties": {
+          "contours": {
+            "$ref": "#/components/schemas/Contours"
+          },
+          "area": {
+            "$ref": "#/components/schemas/Measure"
+          },
+          "no_data_area": {
+            "$ref": "#/components/schemas/Measure",
+            "description": "La parte sin dato entonces"
+          },
+          "cloud_area": {
+            "$ref": "#/components/schemas/Measure",
+            "description": "La parte bajo nubes entonces"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "contours",
+          "area",
+          "no_data_area",
+          "cloud_area"
+        ],
+        "title": "Unseen",
+        "description": "Lo que la escena anterior no vio dentro del área quemada de ahora, y no veía quemado: puede ser nuevo o\nno. Cada parte, por su SCL: sin dato (fuera de su pasada, sin dato o defectuoso) o bajo nubes (nube, su\nsombra o cirro; sobre un incendio, a menudo humo)."
+      },
+      "ValidationError": {
+        "properties": {
+          "loc": {
+            "items": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ]
+            },
+            "type": "array",
+            "title": "Location"
+          },
+          "msg": {
+            "type": "string",
+            "title": "Message"
+          },
+          "type": {
+            "type": "string",
+            "title": "Error Type"
+          },
+          "input": {
+            "title": "Input"
+          },
+          "ctx": {
+            "type": "object",
+            "title": "Context"
+          }
+        },
+        "type": "object",
+        "required": [
+          "loc",
+          "msg",
+          "type"
+        ],
+        "title": "ValidationError"
+      }
+    }
+  }
+}

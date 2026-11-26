@@ -1,0 +1,785 @@
+[
+ {
+  "id": "vinuela-2023",
+  "punto": [
+   -4.17,
+   36.88
+  ],
+  "anio": 2023,
+  "caja": [
+   -4.31,
+   36.767,
+   -4.03,
+   36.993
+  ],
+  "cortes": [],
+  "effis_anio": [],
+  "effis_antes": [
+   {
+    "fecha": "2022-01-31",
+    "ha": 3.0
+   }
+  ],
+  "escenas": [
+   {
+    "fecha": "2023-10-15",
+    "sat": "sentinel-2a",
+    "ids": [
+     "S2A_T30SUF_20231015T110621_L2A",
+     "S2A_T30SVF_20231015T110621_L2A",
+     "S2A_T30SUG_20231015T110621_L2A",
+     "S2A_T30SVG_20231015T110621_L2A"
+    ],
+    "nubes": 4.89,
+    "sin_dato": 0.0,
+    "vaso_ha": 543.0,
+    "vaso_visto_pct": 100.0,
+    "vaso_seco_pct": 74.5,
+    "pasa": true
+   }
+  ]
+ },
+ {
+  "id": "vinuela-2024",
+  "punto": [
+   -4.17,
+   36.88
+  ],
+  "anio": 2024,
+  "caja": [
+   -4.31,
+   36.767,
+   -4.03,
+   36.993
+  ],
+  "cortes": [],
+  "effis_anio": [
+   {
+    "fecha": "2024-05-11",
+    "ha": 4.0,
+    "municipio": "Canillas de Aceituno"
+   },
+   {
+    "fecha": "2024-09-19",
+    "ha": 6.0,
+    "municipio": "Alhama de Granada"
+   },
+   {
+    "fecha": "2024-09-19",
+    "ha": 47.0,
+    "municipio": "Alcaucín"
+   }
+  ],
+  "effis_antes": [],
+  "escenas": [
+   {
+    "fecha": "2024-10-14",
+    "sat": "sentinel-2b",
+    "nubes_tesela": 64.125782
+   },
+   {
+    "fecha": "2024-10-09",
+    "sat": "sentinel-2a",
+    "nubes_tesela": 73.726892
+   },
+   {
+    "fecha": "2024-10-04",
+    "sat": "sentinel-2b",
+    "ids": [
+     "S2B_T30SUF_20241004T110011_L2A",
+     "S2B_T30SVF_20241004T110011_L2A",
+     "S2B_T30SUG_20241004T110011_L2A",
+     "S2B_T30SVG_20241004T110011_L2A"
+    ],
+    "nubes": 4.92,
+    "sin_dato": 0.0,
+    "vaso_ha": 543.0,
+    "vaso_visto_pct": 99.8,
+    "vaso_seco_pct": 66.7,
+    "pasa": true
+   }
+  ]
+ },
+ {
+  "id": "sau-2023",
+  "punto": [
+   2.4,
+   41.975
+  ],
+  "anio": 2023,
+  "caja": [
+   2.249,
+   41.862,
+   2.551,
+   42.088
+  ],
+  "cortes": [],
+  "effis_anio": [],
+  "effis_antes": [],
+  "escenas": [
+   {
+    "fecha": "2023-10-14",
+    "sat": "sentinel-2b",
+    "nubes_tesela": 81.896824
+   },
+   {
+    "fecha": "2023-10-12",
+    "sat": "sentinel-2a",
+    "ids": [
+     "S2A_T31TDG_20231012T105229_L2A"
+    ],
+    "nubes": 0.0,
+    "sin_dato": 97.04,
+    "vaso_ha": 459.0,
+    "vaso_visto_pct": 0.0,
+    "vaso_seco_pct": 0.0,
+    "pasa": false
+   },
+   {
+    "fecha": "2023-10-09",
+    "sat": "sentinel-2a",
+    "ids": [
+     "S2A_T31TDG_20231009T104805_L2A"
+    ],
+    "nubes": 0.0,
+    "sin_dato": 0.0,
+    "vaso_ha": 459.0,
+    "vaso_visto_pct": 100.0,
+    "vaso_seco_pct": 53.8,
+    "pasa": true
+   }
+  ]
+ },
+ {
+  "id": "iznajar-2023",
+  "punto": [
+   -4.33,
+   37.26
+  ],
+  "anio": 2023,
+  "caja": [
+   -4.471,
+   37.147,
+   -4.189,
+   37.373
+  ],
+  "cortes": [],
+  "effis_anio": [],
+  "effis_antes": [
+   {
+    "fecha": "2022-06-20",
+    "ha": 76.0
+   },
+   {
+    "fecha": "2022-06-16",
+    "ha": 5.0
+   },
+   {
+    "fecha": "2022-06-27",
+    "ha": 6.0
+   }
+  ],
+  "escenas": [
+   {
+    "fecha": "2023-10-15",
+    "sat": "sentinel-2a",
+    "nubes_tesela": 66.030163
+   },
+   {
+    "fecha": "2023-10-13",
+    "sat": "sentinel-2b",
+    "nubes_tesela": 83.934689
+   },
+   {
+    "fecha": "2023-10-10",
+    "sat": "sentinel-2b",
+    "ids": [
+     "S2B_T30SUG_20231010T110442_L2A"
+    ],
+    "nubes": 0.01,
+    "sin_dato": 0.0,
+    "vaso_ha": 2201.3,
+    "vaso_visto_pct": 99.8,
+    "vaso_seco_pct": 60.2,
+    "pasa": true
+   }
+  ]
+ },
+ {
+  "id": "la-serena-2023",
+  "punto": [
+   -5.3,
+   38.9
+  ],
+  "anio": 2023,
+  "caja": [
+   -5.444,
+   38.787,
+   -5.156,
+   39.013
+  ],
+  "cortes": [],
+  "effis_anio": [],
+  "effis_antes": [
+   {
+    "fecha": "2022-06-14",
+    "ha": 332.0
+   }
+  ],
+  "escenas": [
+   {
+    "fecha": "2023-10-13",
+    "sat": "sentinel-2b",
+    "nubes_tesela": 72.988766
+   },
+   {
+    "fecha": "2023-10-08",
+    "sat": "sentinel-2a",
+    "ids": [
+     "S2A_T29SQC_20231008T111641_L2A",
+     "S2A_T30STH_20231008T111641_L2A",
+     "S2A_T30SUH_20231008T111641_L2A",
+     "S2A_T29SQD_20231008T111641_L2A",
+     "S2A_T30STJ_20231008T111641_L2A",
+     "S2A_T30SUJ_20231008T111641_L2A"
+    ],
+    "nubes": 85.7,
+    "sin_dato": 0.0,
+    "vaso_ha": 7444.2,
+    "vaso_visto_pct": 14.8,
+    "vaso_seco_pct": 78.4,
+    "pasa": false
+   },
+   {
+    "fecha": "2023-10-03",
+    "sat": "sentinel-2b",
+    "ids": [
+     "S2B_T29SQC_20231003T111708_L2A",
+     "S2B_T30STH_20231003T111708_L2A",
+     "S2B_T30SUH_20231003T111708_L2A",
+     "S2B_T29SQD_20231003T111708_L2A",
+     "S2B_T30STJ_20231003T111708_L2A",
+     "S2B_T30SUJ_20231003T111708_L2A"
+    ],
+    "nubes": 3.2,
+    "sin_dato": 0.0,
+    "vaso_ha": 7444.2,
+    "vaso_visto_pct": 92.6,
+    "vaso_seco_pct": 54.4,
+    "pasa": true
+   }
+  ]
+ },
+ {
+  "id": "cijara-2023",
+  "punto": [
+   -4.85,
+   39.37
+  ],
+  "anio": 2023,
+  "caja": [
+   -4.995,
+   39.257,
+   -4.705,
+   39.483
+  ],
+  "cortes": [],
+  "effis_anio": [],
+  "effis_antes": [],
+  "escenas": [
+   {
+    "fecha": "2023-10-15",
+    "sat": "sentinel-2a",
+    "nubes_tesela": 74.184853
+   },
+   {
+    "fecha": "2023-10-13",
+    "sat": "sentinel-2b",
+    "nubes_tesela": 93.750358
+   },
+   {
+    "fecha": "2023-10-10",
+    "sat": "sentinel-2b",
+    "ids": [
+     "S2B_T30SUJ_20231010T110442_L2A"
+    ],
+    "nubes": 0.0,
+    "sin_dato": 86.48,
+    "vaso_ha": 4364.0,
+    "vaso_visto_pct": 0.0,
+    "vaso_seco_pct": 0.0,
+    "pasa": false
+   },
+   {
+    "fecha": "2023-10-08",
+    "sat": "sentinel-2a",
+    "ids": [
+     "S2A_T30SUJ_20231008T111641_L2A"
+    ],
+    "nubes": 100.0,
+    "sin_dato": 0.0,
+    "vaso_ha": 4364.0,
+    "vaso_visto_pct": 0.0,
+    "vaso_seco_pct": 0.0,
+    "pasa": false
+   },
+   {
+    "fecha": "2023-10-05",
+    "sat": "sentinel-2a",
+    "ids": [
+     "S2A_T30SUJ_20231005T110128_L2A"
+    ],
+    "nubes": 0.0,
+    "sin_dato": 84.3,
+    "vaso_ha": 4364.0,
+    "vaso_visto_pct": 0.0,
+    "vaso_seco_pct": 0.0,
+    "pasa": false
+   },
+   {
+    "fecha": "2023-10-03",
+    "sat": "sentinel-2b",
+    "ids": [
+     "S2B_T30SUJ_20231003T111708_L2A"
+    ],
+    "nubes": 1.76,
+    "sin_dato": 0.0,
+    "vaso_ha": 4364.0,
+    "vaso_visto_pct": 97.1,
+    "vaso_seco_pct": 64.7,
+    "pasa": true
+   }
+  ]
+ },
+ {
+  "id": "entrepenas-2023",
+  "punto": [
+   -2.7,
+   40.56
+  ],
+  "anio": 2023,
+  "caja": [
+   -2.848,
+   40.447,
+   -2.552,
+   40.673
+  ],
+  "cortes": [
+   "R22 buendia",
+   "oficial La Mierla (+30 km)"
+  ],
+  "effis_anio": [],
+  "effis_antes": [
+   {
+    "fecha": "2022-07-05",
+    "ha": 185.0
+   }
+  ],
+  "escenas": [
+   {
+    "fecha": "2023-10-15",
+    "sat": "sentinel-2a",
+    "ids": [
+     "S2A_T30TWK_20231015T110621_L2A",
+     "S2A_T30TWL_20231015T110621_L2A"
+    ],
+    "nubes": 69.8,
+    "sin_dato": 0.0,
+    "vaso_ha": 2245.0,
+    "vaso_visto_pct": 34.1,
+    "vaso_seco_pct": 71.5,
+    "pasa": false
+   },
+   {
+    "fecha": "2023-10-10",
+    "sat": "sentinel-2b",
+    "ids": [
+     "S2B_T30TWK_20231010T110442_L2A",
+     "S2B_T30TWL_20231010T110442_L2A"
+    ],
+    "nubes": 0.0,
+    "sin_dato": 0.0,
+    "vaso_ha": 2245.0,
+    "vaso_visto_pct": 100.0,
+    "vaso_seco_pct": 44.1,
+    "pasa": true
+   }
+  ]
+ },
+ {
+  "id": "alqueva-2023",
+  "punto": [
+   -7.42,
+   38.3
+  ],
+  "anio": 2023,
+  "caja": [
+   -7.563,
+   38.187,
+   -7.277,
+   38.413
+  ],
+  "cortes": [],
+  "effis_anio": [
+   {
+    "fecha": "2023-08-07",
+    "ha": 7.0,
+    "municipio": "Campo e Campinho"
+   }
+  ],
+  "effis_antes": [],
+  "escenas": [
+   {
+    "fecha": "2023-10-13",
+    "sat": "sentinel-2b",
+    "nubes_tesela": 87.11772
+   },
+   {
+    "fecha": "2023-10-11",
+    "sat": "sentinel-2a",
+    "ids": [
+     "S2A_T29SPC_20231011T112813_L2A"
+    ],
+    "nubes": 59.06,
+    "sin_dato": 0.0,
+    "vaso_ha": 13500.8,
+    "vaso_visto_pct": 40.8,
+    "vaso_seco_pct": 16.0,
+    "pasa": false
+   },
+   {
+    "fecha": "2023-10-08",
+    "sat": "sentinel-2a",
+    "ids": [
+     "S2A_T29SPC_20231008T111641_L2A"
+    ],
+    "nubes": 1.18,
+    "sin_dato": 0.76,
+    "vaso_ha": 13500.8,
+    "vaso_visto_pct": 99.8,
+    "vaso_seco_pct": 15.8,
+    "pasa": true
+   }
+  ]
+ },
+ {
+  "id": "bravura-2024",
+  "punto": [
+   -8.7,
+   37.2
+  ],
+  "anio": 2024,
+  "caja": [
+   -8.841,
+   37.087,
+   -8.559,
+   37.313
+  ],
+  "cortes": [],
+  "effis_anio": [],
+  "effis_antes": [],
+  "escenas": [
+   {
+    "fecha": "2024-10-15",
+    "sat": "sentinel-2a",
+    "nubes_tesela": 99.578726
+   },
+   {
+    "fecha": "2024-10-10",
+    "sat": "sentinel-2b",
+    "nubes_tesela": 79.095393
+   },
+   {
+    "fecha": "2024-10-05",
+    "sat": "sentinel-2a",
+    "ids": [
+     "S2A_T29SNB_20241005T112446_L2A"
+    ],
+    "nubes": 47.84,
+    "sin_dato": 0.0,
+    "vaso_ha": 253.5,
+    "vaso_visto_pct": 17.8,
+    "vaso_seco_pct": 66.5,
+    "pasa": false
+   },
+   {
+    "fecha": "2024-09-30",
+    "sat": "sentinel-2b",
+    "ids": [
+     "S2B_T29SNB_20240930T112114_L2A"
+    ],
+    "nubes": 0.0,
+    "sin_dato": 0.0,
+    "vaso_ha": 253.5,
+    "vaso_visto_pct": 100.0,
+    "vaso_seco_pct": 66.1,
+    "pasa": true
+   }
+  ]
+ },
+ {
+  "id": "bornos-2023",
+  "punto": [
+   -5.7,
+   36.83
+  ],
+  "anio": 2023,
+  "caja": [
+   -5.84,
+   36.717,
+   -5.56,
+   36.943
+  ],
+  "cortes": [],
+  "effis_anio": [],
+  "effis_antes": [],
+  "escenas": [
+   {
+    "fecha": "2023-10-13",
+    "sat": "sentinel-2b",
+    "nubes_tesela": 75.747871
+   },
+   {
+    "fecha": "2023-10-08",
+    "sat": "sentinel-2a",
+    "ids": [
+     "S2A_T29SQA_20231008T111641_L2A",
+     "S2A_T30STF_20231008T111641_L2A",
+     "S2A_T29SQB_20231008T111641_L2A",
+     "S2A_T30STG_20231008T111641_L2A"
+    ],
+    "nubes": 38.31,
+    "sin_dato": 0.0,
+    "vaso_ha": 1893.0,
+    "vaso_visto_pct": 77.6,
+    "vaso_seco_pct": 70.8,
+    "pasa": false
+   },
+   {
+    "fecha": "2023-10-03",
+    "sat": "sentinel-2b",
+    "ids": [
+     "S2B_T29SQA_20231003T111708_L2A",
+     "S2B_T30STF_20231003T111708_L2A",
+     "S2B_T29SQB_20231003T111708_L2A",
+     "S2B_T30STG_20231003T111708_L2A"
+    ],
+    "nubes": 26.58,
+    "sin_dato": 0.0,
+    "vaso_ha": 1893.0,
+    "vaso_visto_pct": 44.7,
+    "vaso_seco_pct": 92.4,
+    "pasa": false
+   },
+   {
+    "fecha": "2023-09-28",
+    "sat": "sentinel-2a",
+    "ids": [
+     "S2A_T29SQA_20230928T111532_L2A",
+     "S2A_T30STF_20230928T111532_L2A",
+     "S2A_T29SQB_20230928T111532_L2A",
+     "S2A_T30STG_20230928T111532_L2A"
+    ],
+    "nubes": 3.76,
+    "sin_dato": 0.0,
+    "vaso_ha": 1893.0,
+    "vaso_visto_pct": 100.0,
+    "vaso_seco_pct": 75.8,
+    "pasa": true
+   }
+  ]
+ },
+ {
+  "id": "negratin-2024",
+  "punto": [
+   -2.95,
+   37.57
+  ],
+  "anio": 2024,
+  "caja": [
+   -3.092,
+   37.457,
+   -2.808,
+   37.683
+  ],
+  "cortes": [],
+  "effis_anio": [],
+  "effis_antes": [
+   {
+    "fecha": "2023-02-06",
+    "ha": 7.0
+   }
+  ],
+  "escenas": [
+   {
+    "fecha": "2024-10-14",
+    "sat": "sentinel-2b",
+    "nubes_tesela": 77.477813
+   },
+   {
+    "fecha": "2024-10-09",
+    "sat": "sentinel-2a",
+    "ids": [
+     "S2A_T30SVG_20241009T110547_L2A",
+     "S2A_T30SWG_20241009T110547_L2A"
+    ],
+    "nubes": 24.45,
+    "sin_dato": 0.0,
+    "vaso_ha": 1703.8,
+    "vaso_visto_pct": 62.5,
+    "vaso_seco_pct": 43.3,
+    "pasa": false
+   },
+   {
+    "fecha": "2024-10-04",
+    "sat": "sentinel-2b",
+    "ids": [
+     "S2B_T30SVG_20241004T110011_L2A",
+     "S2B_T30SWG_20241004T110011_L2A"
+    ],
+    "nubes": 87.28,
+    "sin_dato": 0.0,
+    "vaso_ha": 1703.8,
+    "vaso_visto_pct": 14.9,
+    "vaso_seco_pct": 13.2,
+    "pasa": false
+   },
+   {
+    "fecha": "2024-09-29",
+    "sat": "sentinel-2a",
+    "ids": [
+     "S2A_T30SVG_20240929T110248_L2A",
+     "S2A_T30SWG_20240929T110248_L2A"
+    ],
+    "nubes": 0.0,
+    "sin_dato": 0.0,
+    "vaso_ha": 1703.8,
+    "vaso_visto_pct": 99.9,
+    "vaso_seco_pct": 33.6,
+    "pasa": true
+   }
+  ]
+ },
+ {
+  "id": "santa-clara-2024",
+  "punto": [
+   -8.44,
+   37.52
+  ],
+  "anio": 2024,
+  "caja": [
+   -8.582,
+   37.407,
+   -8.298,
+   37.633
+  ],
+  "cortes": [],
+  "effis_anio": [],
+  "effis_antes": [],
+  "escenas": [
+   {
+    "fecha": "2024-10-15",
+    "sat": "sentinel-2a",
+    "nubes_tesela": 99.578726
+   },
+   {
+    "fecha": "2024-10-10",
+    "sat": "sentinel-2b",
+    "nubes_tesela": 79.095393
+   },
+   {
+    "fecha": "2024-10-05",
+    "sat": "sentinel-2a",
+    "ids": [
+     "S2A_T29SNB_20241005T112446_L2A"
+    ],
+    "nubes": 99.63,
+    "sin_dato": 0.0,
+    "vaso_ha": 1445.8,
+    "vaso_visto_pct": 0.0,
+    "vaso_seco_pct": 9.1,
+    "pasa": false
+   },
+   {
+    "fecha": "2024-09-30",
+    "sat": "sentinel-2b",
+    "ids": [
+     "S2B_T29SNB_20240930T112114_L2A"
+    ],
+    "nubes": 0.0,
+    "sin_dato": 0.0,
+    "vaso_ha": 1445.8,
+    "vaso_visto_pct": 100.0,
+    "vaso_seco_pct": 33.5,
+    "pasa": true
+   }
+  ]
+ },
+ {
+  "id": "valdecanas-2022",
+  "punto": [
+   -5.45,
+   39.8
+  ],
+  "anio": 2022,
+  "caja": [
+   -5.596,
+   39.687,
+   -5.304,
+   39.913
+  ],
+  "cortes": [],
+  "effis_anio": [],
+  "effis_antes": [
+   {
+    "fecha": "2021-07-08",
+    "ha": 466.0
+   }
+  ],
+  "escenas": []
+ },
+ {
+  "id": "mequinenza-2023",
+  "punto": [
+   0.3,
+   41.35
+  ],
+  "anio": 2023,
+  "caja": [
+   0.15,
+   41.237,
+   0.45,
+   41.463
+  ],
+  "cortes": [],
+  "effis_anio": [],
+  "effis_antes": [
+   {
+    "fecha": "2022-05-07",
+    "ha": 40.0
+   },
+   {
+    "fecha": "2022-06-16",
+    "ha": 2045.0
+   }
+  ],
+  "escenas": [
+   {
+    "fecha": "2023-10-12",
+    "sat": "sentinel-2a",
+    "ids": [
+     "S2A_T30TYL_20231012T105229_L2A",
+     "S2A_T31TBF_20231012T105229_L2A",
+     "S2A_T31TBG_20231012T105229_L2A",
+     "S2A_T30TYM_20231012T105229_L2A"
+    ],
+    "nubes": 0.0,
+    "sin_dato": 0.0,
+    "vaso_ha": 1497.4,
+    "vaso_visto_pct": 100.0,
+    "vaso_seco_pct": 12.7,
+    "pasa": true
+   }
+  ]
+ }
+]

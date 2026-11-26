@@ -1,0 +1,145 @@
+{
+ "par": "madrid-avila",
+ "sam2": {
+  "segundos": 48.13,
+  "factor": 8,
+  "masas": 6,
+  "carpeta": "data/external/r32-agua/examen/final/enlaces/madrid-avila",
+  "forma": [
+   6141,
+   9930
+  ],
+  "lado": 1288,
+  "hilos": 3,
+  "hecho": "2026-10-15 14:53:55"
+ },
+ "escalas": {
+  "sin": {
+   "zona_oscura_ha": 2214.03,
+   "franja_px": 1,
+   "f1_orilla_lejos_ems_ha": 31.51,
+   "dentro_de_la_zona_ha": 0.49,
+   "en_la_franja_ha": 5.0,
+   "fuera_ha": 26.02,
+   "f1_dentro_de_agua_sam2_ha": 66.02,
+   "f1_real_dentro_de_agua_sam2_ha": 25.47
+  },
+  "reg": {
+   "zona_oscura_ha": 2214.03,
+   "franja_px": 5,
+   "f1_orilla_lejos_ems_ha": 38.34,
+   "dentro_de_la_zona_ha": 1.6,
+   "en_la_franja_ha": 13.55,
+   "fuera_ha": 23.19,
+   "f1_dentro_de_agua_sam2_ha": 86.05,
+   "f1_real_dentro_de_agua_sam2_ha": 27.35
+  }
+ },
+ "agua_sam2_por_masa_ha": {
+  "479": [
+   "Embalse de El Burguillo",
+   779.68,
+   626.75,
+   {
+    "b12_mediana": 0.035,
+    "ndwi_mediana": 0.147,
+    "semilla_ha": 347.13
+   }
+  ],
+  "647": [
+   "Embalse de San Juan",
+   568.43,
+   52.62,
+   {
+    "b12_mediana": 0.038,
+    "ndwi_mediana": 0.235,
+    "semilla_ha": 326.21
+   }
+  ],
+  "892": [
+   "Embalse de Picadas",
+   80.49,
+   0.0,
+   {
+    "b12_mediana": 0.061,
+    "ndwi_mediana": 0.091,
+    "semilla_ha": 7.64
+   }
+  ],
+  "177": [
+   "Embalse de la Aceña",
+   98.43,
+   0.0,
+   {
+    "b12_mediana": 0.044,
+    "ndwi_mediana": 0.496,
+    "semilla_ha": 53.9
+   }
+  ],
+  "264": [
+   "Pantano de Valmayor",
+   660.72,
+   614.53,
+   {
+    "b12_mediana": 0.031,
+    "ndwi_mediana": 0.196,
+    "semilla_ha": 315.42
+   }
+  ],
+  "573": [
+   "Embalse del Charco del Cura",
+   30.35,
+   7.67,
+   {
+    "b12_mediana": 0.036,
+    "ndwi_mediana": 0.099,
+    "semilla_ha": 11.01
+   }
+  ],
+  "897": [
+   null,
+   null,
+   0.0,
+   {
+    "b12_mediana": 0.038,
+    "ndwi_mediana": 0.067,
+    "semilla_ha": 0.27
+   }
+  ],
+  "1180": [
+   null,
+   null,
+   0.0,
+   {
+    "b12_mediana": 0.204,
+    "ndwi_mediana": -0.018,
+    "semilla_ha": 0.0
+   }
+  ],
+  "588": [
+   null,
+   0.12,
+   0.0,
+   {
+    "b12_mediana": 0.158,
+    "ndwi_mediana": -0.44,
+    "semilla_ha": 0.0
+   }
+  ],
+  "1168": [
+   null,
+   1.49,
+   0.0,
+   {
+    "b12_mediana": 0.045,
+    "ndwi_mediana": -0.103,
+    "semilla_ha": 0.41
+   }
+  ]
+ },
+ "agua_sam2_ha": 3011.44,
+ "agua_conocida_ha": 5827.15,
+ "agua_sam2_en_conocida_ha": 2748.43,
+ "agua_sam2_fuera_de_conocida_ha": 263.01,
+ "agua_sam2_sobre_ems_ha": 33.02
+}

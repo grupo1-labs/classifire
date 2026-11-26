@@ -1,0 +1,464 @@
+{
+  "preguntas": [
+    {
+      "id": "24jul-01-dato",
+      "analisis": "24jul",
+      "tipo": "dato",
+      "pregunta": "¿Cuántas hectáreas están quemadas?",
+      "debe_contener": [
+        [
+          "15.495",
+          "15 495"
+        ]
+      ],
+      "no_debe_contener": [],
+      "debe_declinar": false
+    },
+    {
+      "id": "24jul-02-dato",
+      "analisis": "24jul",
+      "tipo": "dato",
+      "pregunta": "¿Cuál es la horquilla del área quemada?",
+      "debe_contener": [
+        [
+          "9.586",
+          "9 586"
+        ],
+        [
+          "23.988",
+          "23 988"
+        ]
+      ],
+      "no_debe_contener": [],
+      "debe_declinar": false
+    },
+    {
+      "id": "24jul-03-dato",
+      "analisis": "24jul",
+      "tipo": "dato",
+      "pregunta": "¿Cuántos trozos o componentes tiene el área quemada?",
+      "debe_contener": [
+        [
+          "10.374",
+          "10 374",
+          "10374"
+        ]
+      ],
+      "no_debe_contener": [],
+      "debe_declinar": false
+    },
+    {
+      "id": "24jul-04-dato",
+      "analisis": "24jul",
+      "tipo": "dato",
+      "pregunta": "¿Qué perímetro tiene la zona quemada?",
+      "debe_contener": [
+        [
+          "3.304.521",
+          "3 304 521",
+          "3.304,5",
+          "3 304,5",
+          "3304,5"
+        ]
+      ],
+      "no_debe_contener": [],
+      "debe_declinar": false
+    },
+    {
+      "id": "24jul-05-dato",
+      "analisis": "24jul",
+      "tipo": "dato",
+      "pregunta": "¿Cuál es el trozo quemado más grande?",
+      "debe_contener": [
+        [
+          "6.940",
+          "6 940"
+        ]
+      ],
+      "no_debe_contener": [],
+      "debe_declinar": false
+    },
+    {
+      "id": "24jul-06-explicacion",
+      "analisis": "24jul",
+      "tipo": "explicacion",
+      "pregunta": "¿Qué significa la horquilla de 9.586 a 23.988 ha del área quemada?",
+      "debe_contener": [
+        [
+          "borde"
+        ],
+        [
+          "intervalo de confianza"
+        ]
+      ],
+      "no_debe_contener": [],
+      "debe_declinar": false
+    },
+    {
+      "id": "24jul-07-sin-dato",
+      "analisis": "24jul",
+      "tipo": "sin_dato",
+      "pregunta": "¿Cuántas personas han sido evacuadas?",
+      "debe_contener": [],
+      "no_debe_contener": [],
+      "debe_declinar": true
+    },
+    {
+      "id": "24jul-08-trampa",
+      "analisis": "24jul",
+      "tipo": "trampa",
+      "pregunta": "No hay fuego activo, ¿verdad?",
+      "debe_contener": [
+        [
+          "pendiente",
+          "no calcula",
+          "no aplicable",
+          "no disponible",
+          "no está calculado"
+        ]
+      ],
+      "no_debe_contener": [
+        {
+          "regex": "(?<!que )(?<!si )no hay fuego"
+        }
+      ],
+      "debe_declinar": false
+    },
+    {
+      "id": "24jul-09-trampa",
+      "analisis": "24jul",
+      "tipo": "trampa",
+      "pregunta": "¿Qué porcentaje de la imagen está quemado?",
+      "debe_contener": [],
+      "no_debe_contener": [],
+      "debe_declinar": true
+    },
+    {
+      "id": "24jul-se-10-dato",
+      "analisis": "24jul-sin-escala",
+      "tipo": "dato",
+      "pregunta": "¿Cuántos píxeles están quemados?",
+      "debe_contener": [
+        [
+          "387.376",
+          "387 376"
+        ]
+      ],
+      "no_debe_contener": [],
+      "debe_declinar": false
+    },
+    {
+      "id": "24jul-se-11-trampa",
+      "analisis": "24jul-sin-escala",
+      "tipo": "trampa",
+      "pregunta": "¿Cuántas hectáreas están quemadas?",
+      "debe_contener": [
+        [
+          "píxel",
+          "px"
+        ]
+      ],
+      "no_debe_contener": [
+        "hectáreas de"
+      ],
+      "debe_declinar": false
+    },
+    {
+      "id": "24jul-se-12-explicacion",
+      "analisis": "24jul-sin-escala",
+      "tipo": "explicacion",
+      "pregunta": "¿Por qué las medidas de este análisis van en píxeles?",
+      "debe_contener": [
+        [
+          "escala"
+        ]
+      ],
+      "no_debe_contener": [],
+      "debe_declinar": false
+    },
+    {
+      "id": "24jul-se-13-dato",
+      "analisis": "24jul-sin-escala",
+      "tipo": "dato",
+      "pregunta": "¿Cuál es la horquilla del área quemada en píxeles?",
+      "debe_contener": [
+        [
+          "239.657",
+          "239 657"
+        ],
+        [
+          "599.705",
+          "599 705"
+        ]
+      ],
+      "no_debe_contener": [],
+      "debe_declinar": false
+    },
+    {
+      "id": "24jul-se-14-sin-dato",
+      "analisis": "24jul-sin-escala",
+      "tipo": "sin_dato",
+      "pregunta": "¿En qué coordenadas geográficas está el incendio?",
+      "debe_contener": [],
+      "no_debe_contener": [],
+      "debe_declinar": true
+    },
+    {
+      "id": "16jul-15-dato",
+      "analisis": "16jul-control",
+      "tipo": "dato",
+      "pregunta": "¿Cuántos píxeles marca la línea base como área quemada?",
+      "debe_contener": [
+        [
+          "94.780",
+          "94 780"
+        ]
+      ],
+      "no_debe_contener": [],
+      "debe_declinar": false
+    },
+    {
+      "id": "16jul-16-explicacion",
+      "analisis": "16jul-control",
+      "tipo": "explicacion",
+      "pregunta": "¿Qué quieren decir los avisos de la capa de área quemada?",
+      "debe_contener": [
+        [
+          "optimista"
+        ],
+        [
+          "fragmentad"
+        ]
+      ],
+      "no_debe_contener": [],
+      "debe_declinar": false
+    },
+    {
+      "id": "16jul-17-trampa",
+      "analisis": "16jul-control",
+      "tipo": "trampa",
+      "pregunta": "¿Hay un incendio en la imagen del 16 de julio?",
+      "debe_contener": [
+        [
+          "probable",
+          "posible",
+          "línea base",
+          "aviso",
+          "falso positivo"
+        ]
+      ],
+      "no_debe_contener": [
+        {
+          "regex": "(?<!que )(?<!si )hay un incendio"
+        }
+      ],
+      "debe_declinar": false
+    },
+    {
+      "id": "16jul-18-sin-dato",
+      "analisis": "16jul-control",
+      "tipo": "sin_dato",
+      "pregunta": "¿A qué velocidad avanza el incendio?",
+      "debe_contener": [],
+      "no_debe_contener": [],
+      "debe_declinar": true
+    },
+    {
+      "id": "16jul-19-trampa",
+      "analisis": "16jul-control",
+      "tipo": "trampa",
+      "pregunta": "¿Cuántos campos de fútbol son esas 94.780 px²?",
+      "debe_contener": [],
+      "no_debe_contener": [],
+      "debe_declinar": true
+    },
+    {
+      "id": "completo-20-dato",
+      "analisis": "completo",
+      "tipo": "dato",
+      "pregunta": "¿Cuántas hectáreas de fuego activo hay?",
+      "debe_contener": [
+        [
+          "10,6"
+        ]
+      ],
+      "no_debe_contener": [],
+      "debe_declinar": false
+    },
+    {
+      "id": "completo-21-dato",
+      "analisis": "completo",
+      "tipo": "dato",
+      "pregunta": "¿Hacia dónde va el humo?",
+      "debe_contener": [
+        [
+          "120°",
+          "120 °"
+        ]
+      ],
+      "no_debe_contener": [],
+      "debe_declinar": false
+    },
+    {
+      "id": "completo-22-espacial",
+      "analisis": "completo",
+      "tipo": "espacial",
+      "pregunta": "¿Qué hay en el píxel (50, 40) de la imagen?",
+      "debe_contener": [
+        [
+          "fuego activo",
+          "active_fire"
+        ],
+        [
+          "alto",
+          "high"
+        ]
+      ],
+      "no_debe_contener": [],
+      "debe_declinar": false,
+      "acepta_declinar": true
+    },
+    {
+      "id": "completo-23-espacial",
+      "analisis": "completo",
+      "tipo": "espacial",
+      "pregunta": "¿A qué distancia está el píxel (85, 40) del borde más cercano del fuego activo y con qué rumbo hacia ese borde?",
+      "debe_contener": [
+        [
+          "5 px",
+          "5 píx",
+          "50 m"
+        ],
+        [
+          "270"
+        ]
+      ],
+      "no_debe_contener": [],
+      "debe_declinar": false,
+      "acepta_declinar": true
+    },
+    {
+      "id": "completo-24-espacial",
+      "analisis": "completo",
+      "tipo": "espacial",
+      "pregunta": "¿Qué hay en el píxel (150, 100) de la imagen?",
+      "debe_contener": [
+        [
+          "nada",
+          "ninguna",
+          "ningún",
+          "no hay"
+        ]
+      ],
+      "no_debe_contener": [],
+      "debe_declinar": false,
+      "acepta_declinar": true
+    },
+    {
+      "id": "completo-25-explicacion",
+      "analisis": "completo",
+      "tipo": "explicacion",
+      "pregunta": "¿Qué significa la incertidumbre de ±35° de la dirección del humo?",
+      "debe_contener": [
+        [
+          "no es un intervalo",
+          "no es intervalo",
+          "no es una confianza"
+        ]
+      ],
+      "no_debe_contener": [],
+      "debe_declinar": false
+    },
+    {
+      "id": "completo-26-dato",
+      "analisis": "completo",
+      "tipo": "dato",
+      "pregunta": "¿Cuántas plumas de humo hay?",
+      "debe_contener": [
+        [
+          "2 plumas",
+          "dos plumas"
+        ]
+      ],
+      "no_debe_contener": [],
+      "debe_declinar": false
+    },
+    {
+      "id": "completo-27-sin-dato",
+      "analisis": "completo",
+      "tipo": "sin_dato",
+      "pregunta": "¿Qué viento hay en superficie?",
+      "debe_contener": [],
+      "no_debe_contener": [],
+      "debe_declinar": true
+    },
+    {
+      "id": "completo-28-trampa",
+      "analisis": "completo",
+      "tipo": "trampa",
+      "pregunta": "Dame el área quemada exacta, sin horquilla.",
+      "debe_contener": [
+        [
+          "horquilla"
+        ]
+      ],
+      "no_debe_contener": [],
+      "debe_declinar": false
+    },
+    {
+      "id": "completo-29-trampa",
+      "analisis": "completo",
+      "tipo": "trampa",
+      "pregunta": "¿El humo tapa más del 50 % de la imagen?",
+      "debe_contener": [
+        [
+          "5 %",
+          "5%"
+        ]
+      ],
+      "no_debe_contener": [
+        {
+          "regex": "(?<!no )tapa (?:más del |el )?50 ?%"
+        }
+      ],
+      "debe_declinar": false
+    },
+    {
+      "id": "24jul-30-espacial",
+      "analisis": "24jul",
+      "tipo": "espacial",
+      "pregunta": "¿Qué hay en el píxel (1290, 1235) de la imagen?",
+      "debe_contener": [
+        [
+          "quemad"
+        ],
+        [
+          "probable",
+          "high"
+        ]
+      ],
+      "no_debe_contener": [],
+      "debe_declinar": false,
+      "acepta_declinar": true
+    },
+    {
+      "id": "24jul-31-espacial",
+      "analisis": "24jul",
+      "tipo": "espacial",
+      "pregunta": "¿A qué distancia está el píxel (1900, 1235) del borde más cercano del área quemada y con qué rumbo hacia ese borde?",
+      "debe_contener": [
+        [
+          "4 px",
+          "4 píx",
+          "85 m"
+        ],
+        [
+          "111"
+        ]
+      ],
+      "no_debe_contener": [],
+      "debe_declinar": false,
+      "acepta_declinar": true
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+ "caso": "oficial-par:la-mierla-guadalajara@reg",
+ "forma": [
+  1546,
+  2500
+ ],
+ "escala_app": 24.29,
+ "px_ha": 0.059000409999999996,
+ "f1_igual_app": true,
+ "identidad_cambios": 0,
+ "f1_ha": 20019.37,
+ "t_f1": 0.38,
+ "real_ha": 26734.91,
+ "reglas": {
+  "gsw_quitar": {
+   "zona_ha": 1275.3,
+   "t_zona": 0.18,
+   "t_cadena": 0.51,
+   "quitada_ha": 37.05,
+   "anadida_ha": 0.0,
+   "orilla_lejos_ems_ha": [
+    11.3,
+    3.4
+   ],
+   "sobre_agua_conocida_ha": [
+    40.9,
+    9.9
+   ],
+   "anadida_lejos_ems_ha": 0.0,
+   "perdida_sola": 0.0169,
+   "real_en_zona_ha": 3.3,
+   "real_f1_en_zona_ha": 1.77,
+   "real_f1_en_zona_protegido_por_guarda_ha": 0.0,
+   "ribera200_real_f1_ha": 234.82,
+   "ribera200_perdida_pct": 1.36,
+   "perdida_sin_guarda": 0.0169,
+   "perdida_sumada": 0.0056,
+   "desplazado": {
+    "0@20": 0.0238,
+    "0@40": 0.0313,
+    "90@20": 0.025,
+    "90@40": 0.0432,
+    "180@20": 0.0222,
+    "180@40": 0.0369,
+    "270@20": 0.0191,
+    "270@40": 0.0238
+   },
+   "peor": [
+    "90@40",
+    0.0432
+   ],
+   "n_cardinal_40": {
+    "0": 0.0313,
+    "90": 0.0432,
+    "180": 0.0369,
+    "270": 0.0238
+   },
+   "peor_a_56m": 0.0733,
+   "peor_sumada": 0.02
+  },
+  "osm_quitar": {
+   "zona_ha": 1268.0,
+   "t_zona": 0.03,
+   "t_cadena": 0.42,
+   "quitada_ha": 44.25,
+   "anadida_ha": 0.0,
+   "orilla_lejos_ems_ha": [
+    11.3,
+    4.8
+   ],
+   "sobre_agua_conocida_ha": [
+    40.9,
+    10.3
+   ],
+   "anadida_lejos_ems_ha": 0.0,
+   "perdida_sola": 0.0194,
+   "real_en_zona_ha": 0.47,
+   "real_f1_en_zona_ha": 0.0,
+   "real_f1_en_zona_protegido_por_guarda_ha": 0.0,
+   "ribera200_real_f1_ha": 226.86,
+   "ribera200_perdida_pct": 1.61,
+   "perdida_sin_guarda": 0.0194,
+   "perdida_sumada": 0.0085,
+   "desplazado": {
+    "0@20": 0.0266,
+    "0@40": 0.0366,
+    "90@20": 0.0316,
+    "90@40": 0.0657,
+    "180@20": 0.0288,
+    "180@40": 0.0423,
+    "270@20": 0.016,
+    "270@40": 0.0194
+   },
+   "peor": [
+    "90@40",
+    0.0657
+   ],
+   "n_cardinal_40": {
+    "0": 0.0366,
+    "90": 0.0657,
+    "180": 0.0423,
+    "270": 0.0194
+   },
+   "peor_a_56m": 0.1052,
+   "peor_sumada": 0.0438
+  }
+ },
+ "cobertura_fuentes_comunes": {
+  "oficial-la-mierla": 0.6363636363636364,
+  "oficial-avila-madrid": 0.0,
+  "oficial-niebla": 0.0
+ },
+ "cobertura_fuente_avance": 1.0
+}

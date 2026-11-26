@@ -1,0 +1,1100 @@
+{
+ "schema_version": "1.1.0",
+ "id": "49c0e81b371a814b",
+ "source": {
+  "true_color_name": "true_color.png",
+  "swir_name": "swir.png",
+  "input_variant": "png-lineal"
+ },
+ "grid": {
+  "width": 3864,
+  "height": 2564
+ },
+ "scale_m": null,
+ "images": {
+  "true_color": {
+   "path": "true_color.png",
+   "width": 3864,
+   "height": 2564
+  },
+  "swir": {
+   "path": "swir.png",
+   "width": 3864,
+   "height": 2564
+  }
+ },
+ "input_quality": {
+  "size": {
+   "status": "known",
+   "value": "3864×2564 px",
+   "note": null
+  },
+  "format": {
+   "status": "known",
+   "value": "PNG",
+   "note": null
+  },
+  "render": {
+   "status": "approximate",
+   "value": "True Color: lineal ×2,5 (≈ supuesto) · SWIR: lineal ×2,5 (≈ supuesto)",
+   "note": "La reflectancia sale de invertir el render de cada imagen: ✔ detectado en ella, ≈ supuesto."
+  },
+  "scale": {
+   "status": "missing",
+   "value": null,
+   "note": "Se suponen 60 m/px solo para los filtros; las medidas van en píxeles."
+  },
+  "georeference": {
+   "status": "missing",
+   "value": null,
+   "note": "Sin coordenadas: el resultado no se sitúa en el mapa."
+  }
+ },
+ "layers": [
+  {
+   "id": "active_fire-seed-growth",
+   "kind": "active_fire",
+   "detector": "seed-growth",
+   "method": "",
+   "status": "not_applicable",
+   "reason": "Pendiente de F1.",
+   "contours": null,
+   "measures": null,
+   "warnings": []
+  },
+  {
+   "id": "burned_area-nbr-reference",
+   "kind": "burned_area",
+   "detector": "nbr-reference",
+   "method": "Línea base: NBR = (B8A − B12) / (B8A + B12) < −0,1 sobre los píxeles válidos (R09).",
+   "status": "ok",
+   "reason": null,
+   "contours": {
+    "pixel": {
+     "type": "FeatureCollection",
+     "features": []
+    },
+    "lonlat": null
+   },
+   "measures": {
+    "area": {
+     "value": 387376.0,
+     "unit": "px2",
+     "range": [
+      239657.0,
+      599705.0
+     ],
+     "bound": null
+    },
+    "perimeter": {
+     "value": 165226.0657409567,
+     "unit": "px",
+     "range": null,
+     "bound": null
+    },
+    "by_level": [
+     {
+      "level": "high",
+      "area": {
+       "value": 173023.0,
+       "unit": "px2",
+       "range": null,
+       "bound": null
+      }
+     },
+     {
+      "level": "nominal",
+      "area": {
+       "value": 214353.0,
+       "unit": "px2",
+       "range": null,
+       "bound": null
+      }
+     }
+    ],
+    "component_count": 10374,
+    "components": [
+     {
+      "area": {
+       "value": 173494.0,
+       "unit": "px2",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       1290.7641186438725,
+       1235.1642765744061
+      ],
+      "centroid_lonlat": null,
+      "bbox_px": [
+       724.0,
+       1007.0,
+       1866.0,
+       1437.0
+      ]
+     },
+     {
+      "area": {
+       "value": 46972.0,
+       "unit": "px2",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       2746.2658179340883,
+       1761.2715447500639
+      ],
+      "centroid_lonlat": null,
+      "bbox_px": [
+       2581.0,
+       1561.0,
+       2926.0,
+       1976.0
+      ]
+     },
+     {
+      "area": {
+       "value": 35303.0,
+       "unit": "px2",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       2585.336189558961,
+       1409.4360960824858
+      ],
+      "centroid_lonlat": null,
+      "bbox_px": [
+       2388.0,
+       1254.0,
+       2822.0,
+       1528.0
+      ]
+     },
+     {
+      "area": {
+       "value": 9710.0,
+       "unit": "px2",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       2914.342945417096,
+       1258.2255406797117
+      ],
+      "centroid_lonlat": null,
+      "bbox_px": [
+       2805.0,
+       1171.0,
+       3015.0,
+       1375.0
+      ]
+     },
+     {
+      "area": {
+       "value": 9467.0,
+       "unit": "px2",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       1960.584715326925,
+       1080.949878525404
+      ],
+      "centroid_lonlat": null,
+      "bbox_px": [
+       1846.0,
+       987.0,
+       2090.0,
+       1179.0
+      ]
+     },
+     {
+      "area": {
+       "value": 5493.0,
+       "unit": "px2",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       2619.680047332969,
+       238.64855270344074
+      ],
+      "centroid_lonlat": null,
+      "bbox_px": [
+       2590.0,
+       148.0,
+       2669.0,
+       321.0
+      ]
+     },
+     {
+      "area": {
+       "value": 4959.0,
+       "unit": "px2",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       2528.7083081266383,
+       1892.5885259124823
+      ],
+      "centroid_lonlat": null,
+      "bbox_px": [
+       2479.0,
+       1845.0,
+       2591.0,
+       1954.0
+      ]
+     },
+     {
+      "area": {
+       "value": 2598.0,
+       "unit": "px2",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       2646.018090839107,
+       1306.2933025404157
+      ],
+      "centroid_lonlat": null,
+      "bbox_px": [
+       2610.0,
+       1275.0,
+       2691.0,
+       1347.0
+      ]
+     },
+     {
+      "area": {
+       "value": 2538.0,
+       "unit": "px2",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       2642.0248226950353,
+       363.32427107959023
+      ],
+      "centroid_lonlat": null,
+      "bbox_px": [
+       2613.0,
+       320.0,
+       2668.0,
+       404.0
+      ]
+     },
+     {
+      "area": {
+       "value": 2331.0,
+       "unit": "px2",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       2754.9856284856287,
+       1299.4262119262119
+      ],
+      "centroid_lonlat": null,
+      "bbox_px": [
+       2719.0,
+       1249.0,
+       2793.0,
+       1350.0
+      ]
+     },
+     {
+      "area": {
+       "value": 1832.0,
+       "unit": "px2",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       1489.1140829694323,
+       855.0753275109171
+      ],
+      "centroid_lonlat": null,
+      "bbox_px": [
+       1459.0,
+       828.0,
+       1522.0,
+       882.0
+      ]
+     },
+     {
+      "area": {
+       "value": 1766.0,
+       "unit": "px2",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       1449.7355605889015,
+       895.9983012457532
+      ],
+      "centroid_lonlat": null,
+      "bbox_px": [
+       1420.0,
+       866.0,
+       1481.0,
+       925.0
+      ]
+     },
+     {
+      "area": {
+       "value": 1251.0,
+       "unit": "px2",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       2681.6047162270183,
+       214.85571542765788
+      ],
+      "centroid_lonlat": null,
+      "bbox_px": [
+       2661.0,
+       193.0,
+       2709.0,
+       245.0
+      ]
+     },
+     {
+      "area": {
+       "value": 1233.0,
+       "unit": "px2",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       31.359691808596917,
+       2461.5121654501218
+      ],
+      "centroid_lonlat": null,
+      "bbox_px": [
+       0.0,
+       2444.0,
+       70.0,
+       2486.0
+      ]
+     },
+     {
+      "area": {
+       "value": 1088.0,
+       "unit": "px2",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       1055.8823529411766,
+       795.2068014705883
+      ],
+      "centroid_lonlat": null,
+      "bbox_px": [
+       1031.0,
+       769.0,
+       1081.0,
+       825.0
+      ]
+     },
+     {
+      "area": {
+       "value": 995.0,
+       "unit": "px2",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       1788.9954773869347,
+       1128.5281407035177
+      ],
+      "centroid_lonlat": null,
+      "bbox_px": [
+       1763.0,
+       1105.0,
+       1816.0,
+       1152.0
+      ]
+     },
+     {
+      "area": {
+       "value": 995.0,
+       "unit": "px2",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       2506.986432160804,
+       1193.6145728643216
+      ],
+      "centroid_lonlat": null,
+      "bbox_px": [
+       2468.0,
+       1174.0,
+       2565.0,
+       1209.0
+      ]
+     },
+     {
+      "area": {
+       "value": 948.0,
+       "unit": "px2",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       3031.856540084388,
+       1146.7879746835442
+      ],
+      "centroid_lonlat": null,
+      "bbox_px": [
+       3013.0,
+       1120.0,
+       3048.0,
+       1174.0
+      ]
+     },
+     {
+      "area": {
+       "value": 898.0,
+       "unit": "px2",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       2006.7327394209353,
+       915.2461024498887
+      ],
+      "centroid_lonlat": null,
+      "bbox_px": [
+       1985.0,
+       879.0,
+       2025.0,
+       950.0
+      ]
+     },
+     {
+      "area": {
+       "value": 789.0,
+       "unit": "px2",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       141.25158428390367,
+       1035.8117870722433
+      ],
+      "centroid_lonlat": null,
+      "bbox_px": [
+       108.0,
+       1025.0,
+       178.0,
+       1050.0
+      ]
+     },
+     {
+      "area": {
+       "value": 714.0,
+       "unit": "px2",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       2126.3039215686276,
+       988.2829131652661
+      ],
+      "centroid_lonlat": null,
+      "bbox_px": [
+       2096.0,
+       963.0,
+       2153.0,
+       1006.0
+      ]
+     },
+     {
+      "area": {
+       "value": 685.0,
+       "unit": "px2",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       2098.321897810219,
+       846.5861313868613
+      ],
+      "centroid_lonlat": null,
+      "bbox_px": [
+       2078.0,
+       827.0,
+       2114.0,
+       867.0
+      ]
+     },
+     {
+      "area": {
+       "value": 675.0,
+       "unit": "px2",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       2924.628888888889,
+       1591.1044444444444
+      ],
+      "centroid_lonlat": null,
+      "bbox_px": [
+       2903.0,
+       1568.0,
+       2945.0,
+       1619.0
+      ]
+     },
+     {
+      "area": {
+       "value": 627.0,
+       "unit": "px2",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       2625.5382775119615,
+       169.78070175438597
+      ],
+      "centroid_lonlat": null,
+      "bbox_px": [
+       2612.0,
+       150.0,
+       2643.0,
+       197.0
+      ]
+     },
+     {
+      "area": {
+       "value": 627.0,
+       "unit": "px2",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       1067.0470494417864,
+       1134.139553429027
+      ],
+      "centroid_lonlat": null,
+      "bbox_px": [
+       1035.0,
+       1123.0,
+       1093.0,
+       1147.0
+      ]
+     },
+     {
+      "area": {
+       "value": 586.0,
+       "unit": "px2",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       1836.5597269624573,
+       1607.245733788396
+      ],
+      "centroid_lonlat": null,
+      "bbox_px": [
+       1823.0,
+       1591.0,
+       1850.0,
+       1622.0
+      ]
+     },
+     {
+      "area": {
+       "value": 559.0,
+       "unit": "px2",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       3211.04740608229,
+       963.45885509839
+      ],
+      "centroid_lonlat": null,
+      "bbox_px": [
+       3191.0,
+       945.0,
+       3230.0,
+       981.0
+      ]
+     },
+     {
+      "area": {
+       "value": 556.0,
+       "unit": "px2",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       3087.4208633093526,
+       1049.2931654676258
+      ],
+      "centroid_lonlat": null,
+      "bbox_px": [
+       3064.0,
+       1034.0,
+       3111.0,
+       1062.0
+      ]
+     },
+     {
+      "area": {
+       "value": 513.0,
+       "unit": "px2",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       979.9697855750487,
+       1138.837231968811
+      ],
+      "centroid_lonlat": null,
+      "bbox_px": [
+       966.0,
+       1119.0,
+       994.0,
+       1161.0
+      ]
+     },
+     {
+      "area": {
+       "value": 478.0,
+       "unit": "px2",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       1017.6108786610879,
+       875.407949790795
+      ],
+      "centroid_lonlat": null,
+      "bbox_px": [
+       999.0,
+       860.0,
+       1040.0,
+       891.0
+      ]
+     },
+     {
+      "area": {
+       "value": 410.0,
+       "unit": "px2",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       2551.6170731707316,
+       837.9634146341464
+      ],
+      "centroid_lonlat": null,
+      "bbox_px": [
+       2540.0,
+       824.0,
+       2563.0,
+       851.0
+      ]
+     },
+     {
+      "area": {
+       "value": 405.0,
+       "unit": "px2",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       2739.6481481481483,
+       1534.8037037037036
+      ],
+      "centroid_lonlat": null,
+      "bbox_px": [
+       2716.0,
+       1513.0,
+       2759.0,
+       1561.0
+      ]
+     },
+     {
+      "area": {
+       "value": 398.0,
+       "unit": "px2",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       85.59547738693468,
+       1017.821608040201
+      ],
+      "centroid_lonlat": null,
+      "bbox_px": [
+       56.0,
+       1011.0,
+       117.0,
+       1027.0
+      ]
+     },
+     {
+      "area": {
+       "value": 394.0,
+       "unit": "px2",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       72.69796954314721,
+       2437.3223350253807
+      ],
+      "centroid_lonlat": null,
+      "bbox_px": [
+       63.0,
+       2420.0,
+       82.0,
+       2458.0
+      ]
+     },
+     {
+      "area": {
+       "value": 392.0,
+       "unit": "px2",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       1623.2219387755101,
+       1244.533163265306
+      ],
+      "centroid_lonlat": null,
+      "bbox_px": [
+       1594.0,
+       1221.0,
+       1644.0,
+       1268.0
+      ]
+     },
+     {
+      "area": {
+       "value": 370.0,
+       "unit": "px2",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       3663.2972972972975,
+       2258.5216216216218
+      ],
+      "centroid_lonlat": null,
+      "bbox_px": [
+       3648.0,
+       2245.0,
+       3681.0,
+       2276.0
+      ]
+     },
+     {
+      "area": {
+       "value": 335.0,
+       "unit": "px2",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       2579.762686567164,
+       1461.7119402985074
+      ],
+      "centroid_lonlat": null,
+      "bbox_px": [
+       2555.0,
+       1449.0,
+       2603.0,
+       1478.0
+      ]
+     },
+     {
+      "area": {
+       "value": 332.0,
+       "unit": "px2",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       825.183734939759,
+       1851.262048192771
+      ],
+      "centroid_lonlat": null,
+      "bbox_px": [
+       813.0,
+       1835.0,
+       838.0,
+       1870.0
+      ]
+     },
+     {
+      "area": {
+       "value": 321.0,
+       "unit": "px2",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       264.40342679127724,
+       1598.151090342679
+      ],
+      "centroid_lonlat": null,
+      "bbox_px": [
+       241.0,
+       1588.0,
+       289.0,
+       1611.0
+      ]
+     },
+     {
+      "area": {
+       "value": 301.0,
+       "unit": "px2",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       2635.6661129568106,
+       1353.2740863787376
+      ],
+      "centroid_lonlat": null,
+      "bbox_px": [
+       2609.0,
+       1344.0,
+       2659.0,
+       1365.0
+      ]
+     },
+     {
+      "area": {
+       "value": 292.0,
+       "unit": "px2",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       2464.6643835616437,
+       1903.1438356164383
+      ],
+      "centroid_lonlat": null,
+      "bbox_px": [
+       2448.0,
+       1888.0,
+       2480.0,
+       1917.0
+      ]
+     },
+     {
+      "area": {
+       "value": 291.0,
+       "unit": "px2",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       1033.070446735395,
+       826.9639175257732
+      ],
+      "centroid_lonlat": null,
+      "bbox_px": [
+       1019.0,
+       812.0,
+       1049.0,
+       840.0
+      ]
+     },
+     {
+      "area": {
+       "value": 291.0,
+       "unit": "px2",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       3134.2319587628867,
+       1249.816151202749
+      ],
+      "centroid_lonlat": null,
+      "bbox_px": [
+       3124.0,
+       1235.0,
+       3146.0,
+       1264.0
+      ]
+     },
+     {
+      "area": {
+       "value": 282.0,
+       "unit": "px2",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       3544.244680851064,
+       788.0460992907801
+      ],
+      "centroid_lonlat": null,
+      "bbox_px": [
+       3528.0,
+       774.0,
+       3560.0,
+       800.0
+      ]
+     },
+     {
+      "area": {
+       "value": 279.0,
+       "unit": "px2",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       3432.7258064516127,
+       1322.8655913978494
+      ],
+      "centroid_lonlat": null,
+      "bbox_px": [
+       3424.0,
+       1308.0,
+       3444.0,
+       1335.0
+      ]
+     },
+     {
+      "area": {
+       "value": 277.0,
+       "unit": "px2",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       2634.153429602888,
+       298.1823104693141
+      ],
+      "centroid_lonlat": null,
+      "bbox_px": [
+       2623.0,
+       280.0,
+       2646.0,
+       314.0
+      ]
+     },
+     {
+      "area": {
+       "value": 272.0,
+       "unit": "px2",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       2153.8529411764707,
+       621.3125
+      ],
+      "centroid_lonlat": null,
+      "bbox_px": [
+       2138.0,
+       615.0,
+       2175.0,
+       632.0
+      ]
+     },
+     {
+      "area": {
+       "value": 270.0,
+       "unit": "px2",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       962.2037037037037,
+       930.5259259259259
+      ],
+      "centroid_lonlat": null,
+      "bbox_px": [
+       949.0,
+       915.0,
+       972.0,
+       943.0
+      ]
+     },
+     {
+      "area": {
+       "value": 264.0,
+       "unit": "px2",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       3533.840909090909,
+       1306.5189393939395
+      ],
+      "centroid_lonlat": null,
+      "bbox_px": [
+       3520.0,
+       1299.0,
+       3550.0,
+       1316.0
+      ]
+     },
+     {
+      "area": {
+       "value": 263.0,
+       "unit": "px2",
+       "range": null,
+       "bound": null
+      },
+      "centroid_px": [
+       3129.7509505703424,
+       2450.4011406844106
+      ],
+      "centroid_lonlat": null,
+      "bbox_px": [
+       3115.0,
+       2437.0,
+       3142.0,
+       2469.0
+      ]
+     }
+    ]
+   },
+   "warnings": [
+    "Línea base con umbral optimista: −0,1 se eligió sobre la misma verdad de EMS con la que se compara (R09) y no se ha validado en otra escena.",
+    "Delimitación fragmentada: el área cambia más de un 30 % al mover el borde 1 px (horquilla de R11)."
+   ]
+  },
+  {
+   "id": "smoke-blue-residual",
+   "kind": "smoke",
+   "detector": "blue-residual",
+   "method": "",
+   "status": "not_applicable",
+   "reason": "Pendiente de F1.",
+   "contours": null,
+   "measures": null,
+   "warnings": []
+  }
+ ],
+ "timings": {
+  "read": 0.5804395679151639,
+  "scene": 0.20443949196487665,
+  "detectors": 0.06830591196194291,
+  "measures": 1.3038316280581057,
+  "write": 0.17283057095482945,
+  "total": 2.356492299004458
+ },
+ "extras": [],
+ "warnings": [
+  "Sin escala: se suponen 60 m/px solo para los filtros; las medidas van en píxeles."
+ ],
+ "assumed_scale_m": 60.0,
+ "smoke_direction": null
+}

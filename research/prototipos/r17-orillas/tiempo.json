@@ -1,0 +1,20 @@
+{
+ "24jul png-lineal": {
+  "base_s": 0.437,
+  "orilla_de_agua": 0.313,
+  "E60+B": 1.087,
+  "D40+B": 0.749
+ },
+ "8ago png-lineal": {
+  "base_s": 0.961,
+  "orilla_de_agua": 0.191,
+  "E60+B": 0.9,
+  "D40+B": 0.616
+ },
+ "8ago 60m": {
+  "base_s": 0.06,
+  "orilla_de_agua": 0.013,
+  "E60+B": 0.044,
+  "D40+B": 0.038
+ }
+}

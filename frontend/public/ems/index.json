@@ -1,0 +1,425 @@
+{
+ "note": "Simplificada para la web: el borde se aparta como mucho 30 m, y no van los trozos ni los huecos de menos de 0,56 ha (la unidad mínima que declara EMS).",
+ "products": [
+  {
+   "id": "EMSR898_AOI01_DEL_M0",
+   "aoi": "La Mierla",
+   "date": "2026-07-20",
+   "bbox": [
+    -3.27791,
+    40.92555,
+    -2.82633,
+    41.35882
+   ],
+   "path": "EMSR898_AOI01_DEL_M0.json"
+  },
+  {
+   "id": "EMSR898_AOI01_DEL_M1",
+   "aoi": "La Mierla",
+   "date": "2026-07-21",
+   "bbox": [
+    -3.27791,
+    40.92555,
+    -2.82633,
+    41.35882
+   ],
+   "path": "EMSR898_AOI01_DEL_M1.json"
+  },
+  {
+   "id": "EMSR898_AOI02_DEL_M0",
+   "aoi": "Selas",
+   "date": "2026-07-21",
+   "bbox": [
+    -2.13079,
+    40.90481,
+    -2.02223,
+    40.97531
+   ],
+   "path": "EMSR898_AOI02_DEL_M0.json"
+  },
+  {
+   "id": "EMSR900_AOI01_FEP_M0",
+   "aoi": "Brieva",
+   "date": "2026-07-21",
+   "bbox": [
+    -4.07057,
+    41.01764,
+    -3.90993,
+    41.12207
+   ],
+   "path": "EMSR900_AOI01_FEP_M0.json"
+  },
+  {
+   "id": "EMSR898_AOI01_DEL_M2",
+   "aoi": "La Mierla",
+   "date": "2026-07-23",
+   "bbox": [
+    -3.27791,
+    40.92555,
+    -2.82633,
+    41.35882
+   ],
+   "path": "EMSR898_AOI01_DEL_M2.json"
+  },
+  {
+   "id": "EMSR900_AOI01_DEL_M0",
+   "aoi": "Brieva",
+   "date": "2026-07-23",
+   "bbox": [
+    -4.07057,
+    41.01764,
+    -3.90993,
+    41.12207
+   ],
+   "path": "EMSR900_AOI01_DEL_M0.json"
+  },
+  {
+   "id": "EMSR900_AOI02_DEL_M0",
+   "aoi": "Villa del Prado",
+   "date": "2026-07-23",
+   "bbox": [
+    -4.39511,
+    40.24201,
+    -4.29503,
+    40.29969
+   ],
+   "path": "EMSR900_AOI02_DEL_M0.json"
+  },
+  {
+   "id": "EMSR898_AOI01_DEL_M3",
+   "aoi": "La Mierla",
+   "date": "2026-07-24",
+   "bbox": [
+    -3.27791,
+    40.92555,
+    -2.82633,
+    41.35882
+   ],
+   "path": "EMSR898_AOI01_DEL_M3.json"
+  },
+  {
+   "id": "EMSR900_AOI03_DEL_M0",
+   "aoi": "La Atalaya",
+   "date": "2026-07-24",
+   "bbox": [
+    -4.81381,
+    40.31905,
+    -4.28463,
+    40.44946
+   ],
+   "path": "EMSR900_AOI03_DEL_M0.json"
+  },
+  {
+   "id": "EMSR898_AOI02_DEL_M1",
+   "aoi": "Selas",
+   "date": "2026-07-25",
+   "bbox": [
+    -2.09693,
+    40.91226,
+    -1.93458,
+    40.99821
+   ],
+   "path": "EMSR898_AOI02_DEL_M1.json"
+  },
+  {
+   "id": "EMSR900_AOI02_DEL_M1",
+   "aoi": "Villa del Prado",
+   "date": "2026-07-25",
+   "bbox": [
+    -4.39512,
+    40.24201,
+    -4.23237,
+    40.33215
+   ],
+   "path": "EMSR900_AOI02_DEL_M1.json"
+  },
+  {
+   "id": "EMSR900_AOI03_DEL_M1",
+   "aoi": "La Atalaya",
+   "date": "2026-07-25",
+   "bbox": [
+    -4.81381,
+    40.28383,
+    -4.14941,
+    40.4978
+   ],
+   "path": "EMSR900_AOI03_DEL_M1.json"
+  },
+  {
+   "id": "EMSR898_AOI01_GRA_M0",
+   "aoi": "La Mierla",
+   "date": "2026-07-26",
+   "bbox": [
+    -3.27791,
+    40.92555,
+    -2.82633,
+    41.35882
+   ],
+   "path": "EMSR898_AOI01_GRA_M0.json"
+  },
+  {
+   "id": "EMSR898_AOI02_GRA_M0",
+   "aoi": "Selas",
+   "date": "2026-07-26",
+   "bbox": [
+    -2.09693,
+    40.91226,
+    -1.93458,
+    40.99821
+   ],
+   "path": "EMSR898_AOI02_GRA_M0.json"
+  },
+  {
+   "id": "EMSR900_AOI02_DEL_M2",
+   "aoi": "Villa del Prado",
+   "date": "2026-07-26",
+   "bbox": [
+    -4.39512,
+    40.24201,
+    -4.23237,
+    40.33215
+   ],
+   "path": "EMSR900_AOI02_DEL_M2.json"
+  },
+  {
+   "id": "EMSR900_AOI03_DEL_M2",
+   "aoi": "La Atalaya",
+   "date": "2026-07-26",
+   "bbox": [
+    -4.81381,
+    40.28383,
+    -4.11345,
+    40.5503
+   ],
+   "path": "EMSR900_AOI03_DEL_M2.json"
+  },
+  {
+   "id": "EMSR900_AOI01_GRA_M0",
+   "aoi": "Brieva",
+   "date": "2026-07-27",
+   "bbox": [
+    -4.07057,
+    41.01764,
+    -3.90993,
+    41.12207
+   ],
+   "path": "EMSR900_AOI01_GRA_M0.json"
+  },
+  {
+   "id": "EMSR900_AOI02_GRA_M0",
+   "aoi": "Villa del Prado",
+   "date": "2026-07-27",
+   "bbox": [
+    -4.39512,
+    40.24201,
+    -4.23237,
+    40.33215
+   ],
+   "path": "EMSR900_AOI02_GRA_M0.json"
+  },
+  {
+   "id": "EMSR900_AOI03_DEL_M3",
+   "aoi": "La Atalaya",
+   "date": "2026-07-27",
+   "bbox": [
+    -4.84846,
+    40.22099,
+    -4.11345,
+    40.5503
+   ],
+   "path": "EMSR900_AOI03_DEL_M3.json"
+  },
+  {
+   "id": "EMSR900_AOI03_DEL_M4",
+   "aoi": "La Atalaya",
+   "date": "2026-07-28",
+   "bbox": [
+    -4.84846,
+    40.22099,
+    -4.11345,
+    40.5503
+   ],
+   "path": "EMSR900_AOI03_DEL_M4.json"
+  },
+  {
+   "id": "EMSR900_AOI04_GRA_M0",
+   "aoi": "Piedralaves",
+   "date": "2026-08-05",
+   "bbox": [
+    -4.83552,
+    40.22217,
+    -4.56299,
+    40.461
+   ],
+   "path": "EMSR900_AOI04_GRA_M0.json"
+  },
+  {
+   "id": "EMSR900_AOI04_GRA_M1",
+   "aoi": "Piedralaves",
+   "date": "2026-08-05",
+   "bbox": [
+    -4.78751,
+    40.25267,
+    -4.65093,
+    40.34217
+   ],
+   "path": "EMSR900_AOI04_GRA_M1.json"
+  },
+  {
+   "id": "EMSR900_AOI05_GRA_M0",
+   "aoi": "San Martin de Valdeiglesias",
+   "date": "2026-08-05",
+   "bbox": [
+    -4.57035,
+    40.30656,
+    -4.24808,
+    40.44996
+   ],
+   "path": "EMSR900_AOI05_GRA_M0.json"
+  },
+  {
+   "id": "EMSR900_AOI05_GRA_M1",
+   "aoi": "San Martin de Valdeiglesias",
+   "date": "2026-08-05",
+   "bbox": [
+    -4.52012,
+    40.35469,
+    -4.39747,
+    40.42755
+   ],
+   "path": "EMSR900_AOI05_GRA_M1.json"
+  },
+  {
+   "id": "EMSR900_AOI06_GRA_M0",
+   "aoi": "Navas del Rey",
+   "date": "2026-08-05",
+   "bbox": [
+    -4.50324,
+    40.33121,
+    -4.13159,
+    40.54003
+   ],
+   "path": "EMSR900_AOI06_GRA_M0.json"
+  },
+  {
+   "id": "EMSR900_AOI07_GRA_M0",
+   "aoi": "La Rinconada",
+   "date": "2026-08-05",
+   "bbox": [
+    -4.63555,
+    40.39351,
+    -4.5684,
+    40.42407
+   ],
+   "path": "EMSR900_AOI07_GRA_M0.json"
+  },
+  {
+   "id": "EMSR913_AOI01_FEP_M0",
+   "aoi": "Niebla",
+   "date": "2026-08-07",
+   "bbox": [
+    -6.72579,
+    37.44675,
+    -6.61893,
+    37.53396
+   ],
+   "path": "EMSR913_AOI01_FEP_M0.json"
+  },
+  {
+   "id": "EMSR913_AOI01_DEL_M0",
+   "aoi": "Niebla",
+   "date": "2026-08-08",
+   "bbox": [
+    -6.73231,
+    37.43698,
+    -6.5839,
+    37.53396
+   ],
+   "path": "EMSR913_AOI01_DEL_M0.json"
+  },
+  {
+   "id": "EMSR913_AOI01_DEL_M1",
+   "aoi": "Niebla",
+   "date": "2026-08-09",
+   "bbox": [
+    -6.84296,
+    37.33532,
+    -6.36506,
+    37.63303
+   ],
+   "path": "EMSR913_AOI01_DEL_M1.json"
+  },
+  {
+   "id": "EMSR913_AOI01_DEL_M2",
+   "aoi": "Niebla",
+   "date": "2026-08-10",
+   "bbox": [
+    -6.84296,
+    37.33532,
+    -6.36506,
+    37.63303
+   ],
+   "path": "EMSR913_AOI01_DEL_M2.json"
+  },
+  {
+   "id": "EMSR913_AOI01_DEL_M3",
+   "aoi": "Niebla",
+   "date": "2026-08-11",
+   "bbox": [
+    -6.84296,
+    37.33532,
+    -6.36506,
+    37.63303
+   ],
+   "path": "EMSR913_AOI01_DEL_M3.json"
+  },
+  {
+   "id": "EMSR913_AOI01_DEL_M4",
+   "aoi": "Niebla",
+   "date": "2026-08-12",
+   "bbox": [
+    -6.7668,
+    37.40069,
+    -6.25799,
+    37.69687
+   ],
+   "path": "EMSR913_AOI01_DEL_M4.json"
+  },
+  {
+   "id": "EMSR913_AOI01_DEL_M5",
+   "aoi": "Niebla",
+   "date": "2026-08-13",
+   "bbox": [
+    -6.7668,
+    37.40069,
+    -6.25799,
+    37.69687
+   ],
+   "path": "EMSR913_AOI01_DEL_M5.json"
+  },
+  {
+   "id": "EMSR913_AOI01_DEL_M6",
+   "aoi": "Niebla",
+   "date": "2026-08-14",
+   "bbox": [
+    -6.7668,
+    37.40069,
+    -6.2472,
+    37.69687
+   ],
+   "path": "EMSR913_AOI01_DEL_M6.json"
+  },
+  {
+   "id": "EMSR913_AOI01_GRA_M0",
+   "aoi": "Niebla",
+   "date": "2026-08-15",
+   "bbox": [
+    -6.7668,
+    37.40069,
+    -6.2472,
+    37.69687
+   ],
+   "path": "EMSR913_AOI01_GRA_M0.json"
+  }
+ ]
+}

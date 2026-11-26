@@ -1,0 +1,1702 @@
+[
+ {
+  "grupo": "r16",
+  "sitio": "huelva-2026",
+  "dia": "evento",
+  "escena": "2026-06-09_S2B",
+  "lejos": {
+   "0.10": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.15": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.20": {
+    "px": 2,
+    "trozos": 1,
+    "trozos_2px": 1
+   },
+   "0.25": {
+    "px": 26,
+    "trozos": 14,
+    "trozos_2px": 6
+   },
+   "0.30": {
+    "px": 364,
+    "trozos": 132,
+    "trozos_2px": 66
+   }
+  },
+  "llamas": {
+   "0.10": 0,
+   "0.15": 1,
+   "0.20": 5,
+   "0.25": 6,
+   "0.30": 6
+  },
+  "n_llamas": 18
+ },
+ {
+  "grupo": "r16",
+  "sitio": "huelva-2026",
+  "dia": "control",
+  "escena": "2026-05-27_S2A",
+  "lejos": {
+   "0.10": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.15": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.20": {
+    "px": 2,
+    "trozos": 1,
+    "trozos_2px": 1
+   },
+   "0.25": {
+    "px": 31,
+    "trozos": 13,
+    "trozos_2px": 7
+   },
+   "0.30": {
+    "px": 176,
+    "trozos": 61,
+    "trozos_2px": 32
+   }
+  }
+ },
+ {
+  "grupo": "r16",
+  "sitio": "aragon-2026",
+  "dia": "evento",
+  "escena": "2026-07-18_S2C",
+  "lejos": {
+   "0.10": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.15": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.20": {
+    "px": 3,
+    "trozos": 2,
+    "trozos_2px": 1
+   },
+   "0.25": {
+    "px": 7,
+    "trozos": 6,
+    "trozos_2px": 1
+   },
+   "0.30": {
+    "px": 92,
+    "trozos": 37,
+    "trozos_2px": 19
+   }
+  },
+  "llamas": {
+   "0.10": 0,
+   "0.15": 9,
+   "0.20": 27,
+   "0.25": 31,
+   "0.30": 31
+  },
+  "n_llamas": 32
+ },
+ {
+  "grupo": "r16",
+  "sitio": "aragon-2026",
+  "dia": "control",
+  "escena": "2026-07-06_S2B",
+  "lejos": {
+   "0.10": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.15": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.20": {
+    "px": 12,
+    "trozos": 2,
+    "trozos_2px": 2
+   },
+   "0.25": {
+    "px": 22,
+    "trozos": 8,
+    "trozos_2px": 3
+   },
+   "0.30": {
+    "px": 197,
+    "trozos": 64,
+    "trozos_2px": 28
+   }
+  }
+ },
+ {
+  "grupo": "r16",
+  "sitio": "castellon-2026",
+  "dia": "evento",
+  "escena": "2026-07-30_S2A",
+  "lejos": {
+   "0.10": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.15": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.20": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.25": {
+    "px": 34,
+    "trozos": 24,
+    "trozos_2px": 8
+   },
+   "0.30": {
+    "px": 476,
+    "trozos": 120,
+    "trozos_2px": 50
+   }
+  },
+  "llamas": {
+   "0.10": 0,
+   "0.15": 0,
+   "0.20": 0,
+   "0.25": 1,
+   "0.30": 1
+  },
+  "n_llamas": 11
+ },
+ {
+  "grupo": "r16",
+  "sitio": "castellon-2026",
+  "dia": "control",
+  "escena": "2026-07-23_S2B",
+  "lejos": {
+   "0.10": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.15": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.20": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.25": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.30": {
+    "px": 200,
+    "trozos": 30,
+    "trozos_2px": 23
+   }
+  }
+ },
+ {
+  "grupo": "r16",
+  "sitio": "trancoso-2025",
+  "dia": "evento",
+  "escena": "2025-08-11_S2C",
+  "lejos": {
+   "0.10": {
+    "px": 5,
+    "trozos": 2,
+    "trozos_2px": 1
+   },
+   "0.15": {
+    "px": 169,
+    "trozos": 2,
+    "trozos_2px": 2
+   },
+   "0.20": {
+    "px": 252,
+    "trozos": 7,
+    "trozos_2px": 3
+   },
+   "0.25": {
+    "px": 308,
+    "trozos": 12,
+    "trozos_2px": 8
+   },
+   "0.30": {
+    "px": 403,
+    "trozos": 36,
+    "trozos_2px": 16
+   }
+  },
+  "llamas": {
+   "0.10": 0,
+   "0.15": 8,
+   "0.20": 15,
+   "0.25": 15,
+   "0.30": 15
+  },
+  "n_llamas": 19
+ },
+ {
+  "grupo": "r16",
+  "sitio": "trancoso-2025",
+  "dia": "control",
+  "escena": "2025-08-03_S2A",
+  "lejos": {
+   "0.10": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.15": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.20": {
+    "px": 2,
+    "trozos": 1,
+    "trozos_2px": 1
+   },
+   "0.25": {
+    "px": 33,
+    "trozos": 18,
+    "trozos_2px": 5
+   },
+   "0.30": {
+    "px": 221,
+    "trozos": 111,
+    "trozos_2px": 31
+   }
+  }
+ },
+ {
+  "grupo": "r16",
+  "sitio": "ferreruela-2025",
+  "dia": "evento",
+  "escena": "2025-08-16_S2B",
+  "lejos": {
+   "0.10": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.15": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.20": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.25": {
+    "px": 2,
+    "trozos": 2,
+    "trozos_2px": 0
+   },
+   "0.30": {
+    "px": 73,
+    "trozos": 24,
+    "trozos_2px": 9
+   }
+  },
+  "llamas": {
+   "0.10": 0,
+   "0.15": 0,
+   "0.20": 0,
+   "0.25": 0,
+   "0.30": 0
+  },
+  "n_llamas": 0
+ },
+ {
+  "grupo": "r16",
+  "sitio": "ferreruela-2025",
+  "dia": "control",
+  "escena": "2025-07-31_S2A",
+  "lejos": {
+   "0.10": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.15": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.20": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.25": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.30": {
+    "px": 100,
+    "trozos": 44,
+    "trozos_2px": 15
+   }
+  }
+ },
+ {
+  "grupo": "r16",
+  "sitio": "varnavas-2024",
+  "dia": "evento",
+  "escena": "2024-08-12_S2B",
+  "lejos": {
+   "0.10": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.15": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.20": {
+    "px": 1,
+    "trozos": 1,
+    "trozos_2px": 0
+   },
+   "0.25": {
+    "px": 46,
+    "trozos": 23,
+    "trozos_2px": 7
+   },
+   "0.30": {
+    "px": 246,
+    "trozos": 117,
+    "trozos_2px": 43
+   }
+  },
+  "llamas": {
+   "0.10": 1,
+   "0.15": 47,
+   "0.20": 104,
+   "0.25": 126,
+   "0.30": 134
+  },
+  "n_llamas": 168
+ },
+ {
+  "grupo": "r16",
+  "sitio": "varnavas-2024",
+  "dia": "control",
+  "escena": "2024-08-02_S2B",
+  "lejos": {
+   "0.10": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.15": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.20": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.25": {
+    "px": 7,
+    "trozos": 7,
+    "trozos_2px": 0
+   },
+   "0.30": {
+    "px": 105,
+    "trozos": 62,
+    "trozos_2px": 20
+   }
+  }
+ },
+ {
+  "grupo": "r16",
+  "sitio": "evros-2023",
+  "dia": "evento",
+  "escena": "2023-08-20_S2A",
+  "lejos": {
+   "0.10": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.15": {
+    "px": 29,
+    "trozos": 6,
+    "trozos_2px": 4
+   },
+   "0.20": {
+    "px": 90,
+    "trozos": 11,
+    "trozos_2px": 5
+   },
+   "0.25": {
+    "px": 176,
+    "trozos": 19,
+    "trozos_2px": 14
+   },
+   "0.30": {
+    "px": 433,
+    "trozos": 38,
+    "trozos_2px": 25
+   }
+  },
+  "llamas": {
+   "0.10": 3,
+   "0.15": 15,
+   "0.20": 20,
+   "0.25": 24,
+   "0.30": 25
+  },
+  "n_llamas": 25
+ },
+ {
+  "grupo": "r16",
+  "sitio": "evros-2023",
+  "dia": "control",
+  "escena": "2023-08-05_S2B",
+  "lejos": {
+   "0.10": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.15": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.20": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.25": {
+    "px": 5,
+    "trozos": 2,
+    "trozos_2px": 1
+   },
+   "0.30": {
+    "px": 112,
+    "trozos": 47,
+    "trozos_2px": 17
+   }
+  }
+ },
+ {
+  "grupo": "r16",
+  "sitio": "tenerife-2023",
+  "dia": "evento",
+  "escena": "2023-08-18_S2A",
+  "lejos": {
+   "0.10": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.15": {
+    "px": 1,
+    "trozos": 1,
+    "trozos_2px": 0
+   },
+   "0.20": {
+    "px": 87,
+    "trozos": 12,
+    "trozos_2px": 7
+   },
+   "0.25": {
+    "px": 186,
+    "trozos": 30,
+    "trozos_2px": 18
+   },
+   "0.30": {
+    "px": 203,
+    "trozos": 39,
+    "trozos_2px": 21
+   }
+  },
+  "llamas": {
+   "0.10": 0,
+   "0.15": 0,
+   "0.20": 10,
+   "0.25": 21,
+   "0.30": 26
+  },
+  "n_llamas": 68
+ },
+ {
+  "grupo": "r16",
+  "sitio": "tenerife-2023",
+  "dia": "control",
+  "escena": "2023-08-08_S2A",
+  "lejos": {
+   "0.10": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.15": {
+    "px": 10,
+    "trozos": 3,
+    "trozos_2px": 2
+   },
+   "0.20": {
+    "px": 154,
+    "trozos": 28,
+    "trozos_2px": 12
+   },
+   "0.25": {
+    "px": 360,
+    "trozos": 42,
+    "trozos_2px": 29
+   },
+   "0.30": {
+    "px": 378,
+    "trozos": 47,
+    "trozos_2px": 32
+   }
+  }
+ },
+ {
+  "grupo": "sierra-oeste",
+  "sitio": "sierra-oeste-24jul",
+  "dia": "evento",
+  "escena": "2026-07-24_S2C",
+  "lejos": {
+   "0.10": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.15": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.20": {
+    "px": 20,
+    "trozos": 16,
+    "trozos_2px": 3
+   },
+   "0.25": {
+    "px": 223,
+    "trozos": 98,
+    "trozos_2px": 33
+   },
+   "0.30": {
+    "px": 2176,
+    "trozos": 530,
+    "trozos_2px": 219
+   }
+  },
+  "llamas": {
+   "0.10": 8,
+   "0.15": 10,
+   "0.20": 11,
+   "0.25": 11,
+   "0.30": 11
+  },
+  "n_llamas": 11
+ },
+ {
+  "grupo": "sierra-oeste",
+  "sitio": "sierra-oeste-24jul",
+  "dia": "control",
+  "escena": "2026-07-16_S2A",
+  "lejos": {
+   "0.10": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.15": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.20": {
+    "px": 20,
+    "trozos": 13,
+    "trozos_2px": 4
+   },
+   "0.25": {
+    "px": 203,
+    "trozos": 88,
+    "trozos_2px": 33
+   },
+   "0.30": {
+    "px": 2178,
+    "trozos": 459,
+    "trozos_2px": 224
+   }
+  }
+ },
+ {
+  "grupo": "sierra-oeste",
+  "sitio": "sierra-oeste-26jul",
+  "dia": "evento",
+  "escena": "2026-07-26_S2B",
+  "lejos": {
+   "0.10": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.15": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.20": {
+    "px": 68,
+    "trozos": 24,
+    "trozos_2px": 10
+   },
+   "0.25": {
+    "px": 907,
+    "trozos": 144,
+    "trozos_2px": 82
+   },
+   "0.30": {
+    "px": 3214,
+    "trozos": 691,
+    "trozos_2px": 332
+   }
+  },
+  "llamas": {
+   "0.10": 2,
+   "0.15": 4,
+   "0.20": 16,
+   "0.25": 22,
+   "0.30": 22
+  },
+  "n_llamas": 22
+ },
+ {
+  "grupo": "sierra-oeste",
+  "sitio": "sierra-oeste-26jul",
+  "dia": "control",
+  "escena": "2026-07-16_S2A",
+  "lejos": {
+   "0.10": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.15": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.20": {
+    "px": 20,
+    "trozos": 13,
+    "trozos_2px": 4
+   },
+   "0.25": {
+    "px": 203,
+    "trozos": 88,
+    "trozos_2px": 33
+   },
+   "0.30": {
+    "px": 2178,
+    "trozos": 459,
+    "trozos_2px": 224
+   }
+  }
+ },
+ {
+  "grupo": "r22-casos",
+  "sitio": "almeria-invernaderos",
+  "dia": "trampa",
+  "lejos": {
+   "0.10": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.15": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.20": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.25": {
+    "px": 7,
+    "trozos": 7,
+    "trozos_2px": 0
+   },
+   "0.30": {
+    "px": 76,
+    "trozos": 40,
+    "trozos_2px": 13
+   }
+  }
+ },
+ {
+  "grupo": "r22-casos",
+  "sitio": "buendia",
+  "dia": "trampa",
+  "lejos": {
+   "0.10": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.15": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.20": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.25": {
+    "px": 1,
+    "trozos": 1,
+    "trozos_2px": 0
+   },
+   "0.30": {
+    "px": 7,
+    "trozos": 4,
+    "trozos_2px": 1
+   }
+  }
+ },
+ {
+  "grupo": "r22-casos",
+  "sitio": "cadiz",
+  "dia": "trampa",
+  "lejos": {
+   "0.10": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.15": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.20": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.25": {
+    "px": 48,
+    "trozos": 13,
+    "trozos_2px": 8
+   },
+   "0.30": {
+    "px": 113,
+    "trozos": 35,
+    "trozos_2px": 18
+   }
+  }
+ },
+ {
+  "grupo": "r22-casos",
+  "sitio": "escombreras",
+  "dia": "trampa",
+  "lejos": {
+   "0.10": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.15": {
+    "px": 1,
+    "trozos": 1,
+    "trozos_2px": 0
+   },
+   "0.20": {
+    "px": 3,
+    "trozos": 3,
+    "trozos_2px": 0
+   },
+   "0.25": {
+    "px": 30,
+    "trozos": 14,
+    "trozos_2px": 7
+   },
+   "0.30": {
+    "px": 144,
+    "trozos": 57,
+    "trozos_2px": 27
+   }
+  }
+ },
+ {
+  "grupo": "r22-casos",
+  "sitio": "huelva-refineria",
+  "dia": "trampa",
+  "lejos": {
+   "0.10": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.15": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.20": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.25": {
+    "px": 3,
+    "trozos": 2,
+    "trozos_2px": 1
+   },
+   "0.30": {
+    "px": 39,
+    "trozos": 19,
+    "trozos_2px": 7
+   }
+  }
+ },
+ {
+  "grupo": "r22-casos",
+  "sitio": "madrid",
+  "dia": "trampa",
+  "lejos": {
+   "0.10": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.15": {
+    "px": 3,
+    "trozos": 2,
+    "trozos_2px": 1
+   },
+   "0.20": {
+    "px": 9,
+    "trozos": 6,
+    "trozos_2px": 1
+   },
+   "0.25": {
+    "px": 70,
+    "trozos": 49,
+    "trozos_2px": 13
+   },
+   "0.30": {
+    "px": 551,
+    "trozos": 312,
+    "trozos_2px": 113
+   }
+  }
+ },
+ {
+  "grupo": "r22-casos",
+  "sitio": "nubes-iberico",
+  "dia": "trampa",
+  "lejos": {
+   "0.10": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.15": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.20": {
+    "px": 1,
+    "trozos": 1,
+    "trozos_2px": 0
+   },
+   "0.25": {
+    "px": 18,
+    "trozos": 12,
+    "trozos_2px": 4
+   },
+   "0.30": {
+    "px": 213,
+    "trozos": 89,
+    "trozos_2px": 36
+   }
+  }
+ },
+ {
+  "grupo": "r22-casos",
+  "sitio": "pirineo",
+  "dia": "trampa",
+  "lejos": {
+   "0.10": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.15": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.20": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.25": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.30": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   }
+  }
+ },
+ {
+  "grupo": "r22-casos",
+  "sitio": "riotinto",
+  "dia": "trampa",
+  "lejos": {
+   "0.10": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.15": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.20": {
+    "px": 5,
+    "trozos": 2,
+    "trozos_2px": 2
+   },
+   "0.25": {
+    "px": 49,
+    "trozos": 23,
+    "trozos_2px": 8
+   },
+   "0.30": {
+    "px": 313,
+    "trozos": 75,
+    "trozos_2px": 37
+   }
+  }
+ },
+ {
+  "grupo": "r22-casos",
+  "sitio": "sines",
+  "dia": "trampa",
+  "lejos": {
+   "0.10": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.15": {
+    "px": 4,
+    "trozos": 1,
+    "trozos_2px": 1
+   },
+   "0.20": {
+    "px": 8,
+    "trozos": 3,
+    "trozos_2px": 1
+   },
+   "0.25": {
+    "px": 60,
+    "trozos": 28,
+    "trozos_2px": 7
+   },
+   "0.30": {
+    "px": 1459,
+    "trozos": 205,
+    "trozos_2px": 103
+   }
+  }
+ },
+ {
+  "grupo": "r22-casos",
+  "sitio": "solar-guadix",
+  "dia": "trampa",
+  "lejos": {
+   "0.10": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.15": {
+    "px": 73,
+    "trozos": 19,
+    "trozos_2px": 11
+   },
+   "0.20": {
+    "px": 658,
+    "trozos": 38,
+    "trozos_2px": 24
+   },
+   "0.25": {
+    "px": 847,
+    "trozos": 63,
+    "trozos_2px": 45
+   },
+   "0.30": {
+    "px": 991,
+    "trozos": 84,
+    "trozos_2px": 62
+   }
+  }
+ },
+ {
+  "grupo": "r22-casos",
+  "sitio": "solar-sanlucar",
+  "dia": "trampa",
+  "lejos": {
+   "0.10": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.15": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.20": {
+    "px": 3,
+    "trozos": 2,
+    "trozos_2px": 1
+   },
+   "0.25": {
+    "px": 13,
+    "trozos": 6,
+    "trozos_2px": 5
+   },
+   "0.30": {
+    "px": 808,
+    "trozos": 130,
+    "trozos_2px": 68
+   }
+  }
+ },
+ {
+  "grupo": "r22-casos",
+  "sitio": "solar-usagre",
+  "dia": "trampa",
+  "lejos": {
+   "0.10": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.15": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.20": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.25": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.30": {
+    "px": 193,
+    "trozos": 53,
+    "trozos_2px": 22
+   }
+  }
+ },
+ {
+  "grupo": "r22-casos",
+  "sitio": "tarragona",
+  "dia": "trampa",
+  "lejos": {
+   "0.10": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.15": {
+    "px": 3,
+    "trozos": 1,
+    "trozos_2px": 1
+   },
+   "0.20": {
+    "px": 23,
+    "trozos": 10,
+    "trozos_2px": 4
+   },
+   "0.25": {
+    "px": 72,
+    "trozos": 35,
+    "trozos_2px": 13
+   },
+   "0.30": {
+    "px": 228,
+    "trozos": 93,
+    "trozos_2px": 49
+   }
+  }
+ },
+ {
+  "grupo": "r22-casos",
+  "sitio": "torrevieja",
+  "dia": "trampa",
+  "lejos": {
+   "0.10": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.15": {
+    "px": 1,
+    "trozos": 1,
+    "trozos_2px": 0
+   },
+   "0.20": {
+    "px": 7,
+    "trozos": 2,
+    "trozos_2px": 2
+   },
+   "0.25": {
+    "px": 14,
+    "trozos": 5,
+    "trozos_2px": 2
+   },
+   "0.30": {
+    "px": 97,
+    "trozos": 50,
+    "trozos_2px": 15
+   }
+  }
+ },
+ {
+  "grupo": "r22-casos-julio",
+  "sitio": "almeria-invernaderos",
+  "dia": "trampa",
+  "lejos": {
+   "0.10": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.15": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.20": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.25": {
+    "px": 1,
+    "trozos": 1,
+    "trozos_2px": 0
+   },
+   "0.30": {
+    "px": 19,
+    "trozos": 9,
+    "trozos_2px": 4
+   }
+  }
+ },
+ {
+  "grupo": "r22-casos-julio",
+  "sitio": "buendia",
+  "dia": "trampa",
+  "lejos": {
+   "0.10": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.15": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.20": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.25": {
+    "px": 1,
+    "trozos": 1,
+    "trozos_2px": 0
+   },
+   "0.30": {
+    "px": 38,
+    "trozos": 17,
+    "trozos_2px": 6
+   }
+  }
+ },
+ {
+  "grupo": "r22-casos-julio",
+  "sitio": "cadiz",
+  "dia": "trampa",
+  "lejos": {
+   "0.10": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.15": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.20": {
+    "px": 1,
+    "trozos": 1,
+    "trozos_2px": 0
+   },
+   "0.25": {
+    "px": 55,
+    "trozos": 17,
+    "trozos_2px": 9
+   },
+   "0.30": {
+    "px": 118,
+    "trozos": 38,
+    "trozos_2px": 17
+   }
+  }
+ },
+ {
+  "grupo": "r22-casos-julio",
+  "sitio": "escombreras",
+  "dia": "trampa",
+  "lejos": {
+   "0.10": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.15": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.20": {
+    "px": 3,
+    "trozos": 3,
+    "trozos_2px": 0
+   },
+   "0.25": {
+    "px": 26,
+    "trozos": 12,
+    "trozos_2px": 5
+   },
+   "0.30": {
+    "px": 134,
+    "trozos": 56,
+    "trozos_2px": 23
+   }
+  }
+ },
+ {
+  "grupo": "r22-casos-julio",
+  "sitio": "huelva-refineria",
+  "dia": "trampa",
+  "lejos": {
+   "0.10": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.15": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.20": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.25": {
+    "px": 2,
+    "trozos": 1,
+    "trozos_2px": 1
+   },
+   "0.30": {
+    "px": 107,
+    "trozos": 33,
+    "trozos_2px": 10
+   }
+  }
+ },
+ {
+  "grupo": "r22-casos-julio",
+  "sitio": "madrid",
+  "dia": "trampa",
+  "lejos": {
+   "0.10": {
+    "px": 2,
+    "trozos": 2,
+    "trozos_2px": 0
+   },
+   "0.15": {
+    "px": 5,
+    "trozos": 5,
+    "trozos_2px": 0
+   },
+   "0.20": {
+    "px": 21,
+    "trozos": 14,
+    "trozos_2px": 5
+   },
+   "0.25": {
+    "px": 220,
+    "trozos": 147,
+    "trozos_2px": 44
+   },
+   "0.30": {
+    "px": 1092,
+    "trozos": 492,
+    "trozos_2px": 209
+   }
+  }
+ },
+ {
+  "grupo": "r22-casos-julio",
+  "sitio": "nubes-iberico",
+  "dia": "trampa",
+  "lejos": {
+   "0.10": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.15": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.20": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.25": {
+    "px": 14,
+    "trozos": 8,
+    "trozos_2px": 3
+   },
+   "0.30": {
+    "px": 122,
+    "trozos": 52,
+    "trozos_2px": 30
+   }
+  }
+ },
+ {
+  "grupo": "r22-casos-julio",
+  "sitio": "pirineo",
+  "dia": "trampa",
+  "lejos": {
+   "0.10": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.15": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.20": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.25": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.30": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   }
+  }
+ },
+ {
+  "grupo": "r22-casos-julio",
+  "sitio": "riotinto",
+  "dia": "trampa",
+  "lejos": {
+   "0.10": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.15": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.20": {
+    "px": 2,
+    "trozos": 1,
+    "trozos_2px": 1
+   },
+   "0.25": {
+    "px": 13,
+    "trozos": 6,
+    "trozos_2px": 2
+   },
+   "0.30": {
+    "px": 153,
+    "trozos": 41,
+    "trozos_2px": 16
+   }
+  }
+ },
+ {
+  "grupo": "r22-casos-julio",
+  "sitio": "sines",
+  "dia": "trampa",
+  "lejos": {
+   "0.10": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.15": {
+    "px": 2,
+    "trozos": 1,
+    "trozos_2px": 1
+   },
+   "0.20": {
+    "px": 5,
+    "trozos": 2,
+    "trozos_2px": 1
+   },
+   "0.25": {
+    "px": 31,
+    "trozos": 12,
+    "trozos_2px": 6
+   },
+   "0.30": {
+    "px": 901,
+    "trozos": 165,
+    "trozos_2px": 82
+   }
+  }
+ },
+ {
+  "grupo": "r22-casos-julio",
+  "sitio": "solar-guadix",
+  "dia": "trampa",
+  "lejos": {
+   "0.10": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.15": {
+    "px": 99,
+    "trozos": 16,
+    "trozos_2px": 10
+   },
+   "0.20": {
+    "px": 933,
+    "trozos": 42,
+    "trozos_2px": 26
+   },
+   "0.25": {
+    "px": 1242,
+    "trozos": 74,
+    "trozos_2px": 47
+   },
+   "0.30": {
+    "px": 1466,
+    "trozos": 108,
+    "trozos_2px": 67
+   }
+  }
+ },
+ {
+  "grupo": "r22-casos-julio",
+  "sitio": "solar-sanlucar",
+  "dia": "trampa",
+  "lejos": {
+   "0.10": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.15": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.20": {
+    "px": 2,
+    "trozos": 1,
+    "trozos_2px": 1
+   },
+   "0.25": {
+    "px": 4,
+    "trozos": 2,
+    "trozos_2px": 2
+   },
+   "0.30": {
+    "px": 155,
+    "trozos": 64,
+    "trozos_2px": 29
+   }
+  }
+ },
+ {
+  "grupo": "r22-casos-julio",
+  "sitio": "solar-usagre",
+  "dia": "trampa",
+  "lejos": {
+   "0.10": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.15": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.20": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.25": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.30": {
+    "px": 469,
+    "trozos": 101,
+    "trozos_2px": 46
+   }
+  }
+ },
+ {
+  "grupo": "r22-casos-julio",
+  "sitio": "tarragona",
+  "dia": "trampa",
+  "lejos": {
+   "0.10": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.15": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.20": {
+    "px": 13,
+    "trozos": 4,
+    "trozos_2px": 4
+   },
+   "0.25": {
+    "px": 73,
+    "trozos": 26,
+    "trozos_2px": 14
+   },
+   "0.30": {
+    "px": 238,
+    "trozos": 90,
+    "trozos_2px": 36
+   }
+  }
+ },
+ {
+  "grupo": "r22-casos-julio",
+  "sitio": "torrevieja",
+  "dia": "trampa",
+  "lejos": {
+   "0.10": {
+    "px": 0,
+    "trozos": 0,
+    "trozos_2px": 0
+   },
+   "0.15": {
+    "px": 3,
+    "trozos": 2,
+    "trozos_2px": 1
+   },
+   "0.20": {
+    "px": 11,
+    "trozos": 4,
+    "trozos_2px": 2
+   },
+   "0.25": {
+    "px": 20,
+    "trozos": 5,
+    "trozos_2px": 3
+   },
+   "0.30": {
+    "px": 114,
+    "trozos": 68,
+    "trozos_2px": 20
+   }
+  }
+ }
+]

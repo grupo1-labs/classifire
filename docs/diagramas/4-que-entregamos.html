@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Qué entregamos en cada escenario</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Geist', system-ui, sans-serif; background: #f1f1ed; color: #002532; min-height: 100vh; padding: 3rem 2rem; }
+    .frame { max-width: 1200px; margin: 0 auto; }
+    .eyebrow { font-family: 'Geist Mono', ui-monospace, monospace; font-size: 0.66rem; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: #646459; margin-bottom: 0.5rem; }
+    h1 { font-family: 'Instrument Serif', serif; font-size: clamp(1.5rem, 2.4vw + 0.75rem, 2rem); font-weight: 400; letter-spacing: -0.02em; line-height: 1.15; margin-bottom: 1.5rem; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    svg { width: 100%; min-width: 1040px; display: block; }
+    @media print {
+      .diagram-container { overflow-x: visible; }
+      svg { min-width: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">4 · Qué entregamos en cada escenario</p>
+    <h1>Cuanto más nos den, más arriba llegamos</h1>
+    <div class="diagram-container">
+      <svg viewBox="0 0 1040 540" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="entregamos-title entregamos-desc">
+        <title id="entregamos-title">Cuanto más nos den, más arriba llegamos</title>
+        <desc id="entregamos-desc">Seis niveles de caracterización del incendio, de la detección en la propia imagen a la evolución en el tiempo, con qué escenarios del 1 al 4 alcanzan cada nivel.</desc>
+        <rect width="100%" height="100%" fill="#f1f1ed"/>
+
+        <text x="40" y="68" fill="#646459" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.18em">MÁS DATOS</text>
+        <line x1="80" y1="84" x2="80" y2="440" stroke="rgba(0,37,50,0.30)" stroke-width="1"/>
+        <polygon points="76,84 84,84 80,76" fill="#646459"/>
+        <text x="40" y="460" fill="#646459" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.18em">LA BASE</text>
+
+        <text x="920" y="48" fill="#646459" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.18em">ESCENARIO</text>
+        <text x="860" y="68" fill="#002532" font-size="9" font-weight="600" font-family="'Geist Mono', monospace" text-anchor="middle">1</text>
+        <text x="900" y="68" fill="#002532" font-size="9" font-weight="600" font-family="'Geist Mono', monospace" text-anchor="middle">2</text>
+        <text x="940" y="68" fill="#002532" font-size="9" font-weight="600" font-family="'Geist Mono', monospace" text-anchor="middle">3</text>
+        <text x="980" y="68" fill="#002532" font-size="9" font-weight="600" font-family="'Geist Mono', monospace" text-anchor="middle">4</text>
+
+        <line x1="120" y1="80" x2="1000" y2="80" stroke="rgba(0,37,50,0.12)" stroke-width="1"/>
+        <line x1="120" y1="140" x2="1000" y2="140" stroke="rgba(0,37,50,0.12)" stroke-width="1"/>
+        <text x="136" y="114" fill="#646459" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.14em">N6</text>
+        <text x="180" y="116" fill="#002532" font-size="16" font-weight="600" font-family="'Geist', sans-serif">Evolución en el tiempo</text>
+        <text x="800" y="116" fill="#646459" font-size="10" font-family="'Geist Mono', monospace" text-anchor="end" letter-spacing="0.04em">slider: serie Sentinel-2 · EMS día a día · predicción</text>
+        <circle cx="860" cy="110" r="5" fill="none" stroke="rgba(0,37,50,0.30)" stroke-width="1"/>
+        <circle cx="900" cy="110" r="5" fill="none" stroke="#002532" stroke-width="1"/><path d="M900,105 A5,5 0 0,0 900,115 Z" fill="#002532"/>
+        <circle cx="940" cy="110" r="5" fill="none" stroke="rgba(0,37,50,0.30)" stroke-width="1"/>
+        <circle cx="980" cy="110" r="5" fill="#002532"/>
+        <line x1="120" y1="200" x2="1000" y2="200" stroke="rgba(0,37,50,0.12)" stroke-width="1"/>
+        <text x="136" y="174" fill="#646459" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.14em">N5</text>
+        <text x="180" y="176" fill="#002532" font-size="16" font-weight="600" font-family="'Geist', sans-serif">Contexto y riesgo</text>
+        <text x="800" y="176" fill="#646459" font-size="10" font-family="'Geist Mono', monospace" text-anchor="end" letter-spacing="0.04em">vegetación en 3D · combustible · municipios · población</text>
+        <circle cx="860" cy="170" r="5" fill="none" stroke="rgba(0,37,50,0.30)" stroke-width="1"/>
+        <circle cx="900" cy="170" r="5" fill="none" stroke="#002532" stroke-width="1"/><path d="M900,165 A5,5 0 0,0 900,175 Z" fill="#002532"/>
+        <circle cx="940" cy="170" r="5" fill="none" stroke="rgba(0,37,50,0.30)" stroke-width="1"/>
+        <circle cx="980" cy="170" r="5" fill="#002532"/>
+        <line x1="120" y1="260" x2="1000" y2="260" stroke="rgba(0,37,50,0.12)" stroke-width="1"/>
+        <text x="136" y="234" fill="#646459" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.14em">N4</text>
+        <text x="180" y="236" fill="#002532" font-size="16" font-weight="600" font-family="'Geist', sans-serif">Severidad</text>
+        <text x="800" y="236" fill="#646459" font-size="10" font-family="'Geist Mono', monospace" text-anchor="end" letter-spacing="0.04em">dNBR con la imagen previa al incendio</text>
+        <circle cx="860" cy="230" r="5" fill="none" stroke="rgba(0,37,50,0.30)" stroke-width="1"/>
+        <circle cx="900" cy="230" r="5" fill="none" stroke="#002532" stroke-width="1"/><path d="M900,225 A5,5 0 0,0 900,235 Z" fill="#002532"/>
+        <circle cx="940" cy="230" r="5" fill="none" stroke="rgba(0,37,50,0.30)" stroke-width="1"/>
+        <circle cx="980" cy="230" r="5" fill="#002532"/>
+        <line x1="120" y1="320" x2="1000" y2="320" stroke="rgba(0,37,50,0.12)" stroke-width="1"/>
+        <text x="136" y="294" fill="#646459" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.14em">N3</text>
+        <text x="180" y="296" fill="#002532" font-size="16" font-weight="600" font-family="'Geist', sans-serif">Índices reales</text>
+        <text x="800" y="296" fill="#646459" font-size="10" font-family="'Geist Mono', monospace" text-anchor="end" letter-spacing="0.04em">NBR · regla de fuego activo · NHI</text>
+        <circle cx="860" cy="290" r="5" fill="none" stroke="rgba(0,37,50,0.30)" stroke-width="1"/>
+        <circle cx="900" cy="290" r="5" fill="none" stroke="#002532" stroke-width="1"/><path d="M900,285 A5,5 0 0,0 900,295 Z" fill="#002532"/>
+        <circle cx="940" cy="290" r="5" fill="#002532"/>
+        <circle cx="980" cy="290" r="5" fill="#002532"/>
+        <line x1="120" y1="380" x2="1000" y2="380" stroke="rgba(0,37,50,0.12)" stroke-width="1"/>
+        <text x="136" y="354" fill="#646459" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.14em">N2</text>
+        <text x="180" y="356" fill="#002532" font-size="16" font-weight="600" font-family="'Geist', sans-serif">Medidas reales</text>
+        <text x="800" y="356" fill="#646459" font-size="10" font-family="'Geist Mono', monospace" text-anchor="end" letter-spacing="0.04em">hectáreas · perímetro · frente en km · mapa</text>
+        <circle cx="860" cy="350" r="5" fill="none" stroke="#002532" stroke-width="1"/><path d="M860,345 A5,5 0 0,0 860,355 Z" fill="#002532"/>
+        <circle cx="900" cy="350" r="5" fill="none" stroke="#002532" stroke-width="1"/><path d="M900,345 A5,5 0 0,0 900,355 Z" fill="#002532"/>
+        <circle cx="940" cy="350" r="5" fill="#002532"/>
+        <circle cx="980" cy="350" r="5" fill="#002532"/>
+        <rect x="120" y="380" width="880" height="60" fill="rgba(0,176,189,0.10)"/>
+        <rect x="120" y="380" width="880" height="60" fill="none" stroke="#006b74" stroke-width="1"/>
+        <text x="136" y="414" fill="#006b74" font-size="8" font-weight="600" font-family="'Geist Mono', monospace" letter-spacing="0.14em">N1</text>
+        <text x="180" y="416" fill="#002532" font-size="16" font-weight="600" font-family="'Geist', sans-serif">Detección en la imagen</text>
+        <text x="800" y="416" fill="#006b74" font-size="10" font-family="'Geist Mono', monospace" text-anchor="end" letter-spacing="0.04em">fuego activo · área quemada · humo · dirección</text>
+        <circle cx="860" cy="410" r="5" fill="#002532"/>
+        <circle cx="900" cy="410" r="5" fill="#002532"/>
+        <circle cx="940" cy="410" r="5" fill="#002532"/>
+        <circle cx="980" cy="410" r="5" fill="#002532"/>
+
+        <line x1="40" y1="488" x2="1000" y2="488" stroke="rgba(0,37,50,0.10)" stroke-width="0.8"/>
+        <circle cx="48" cy="510" r="5" fill="#002532"/>
+        <text x="60" y="513" fill="#646459" font-size="8.5" font-family="'Geist', sans-serif">Lo entregamos</text>
+        <circle cx="156" cy="510" r="5" fill="none" stroke="#002532" stroke-width="1"/><path d="M156,505 A5,5 0 0,0 156,515 Z" fill="#002532"/>
+        <text x="168" y="513" fill="#646459" font-size="8.5" font-family="'Geist', sans-serif">Depende: en el 1, de que nos den la escala; en el 2, de que reconozcamos la escena</text>
+        <circle cx="576" cy="510" r="5" fill="none" stroke="rgba(0,37,50,0.30)" stroke-width="1"/>
+        <text x="588" y="513" fill="#646459" font-size="8.5" font-family="'Geist', sans-serif">No se puede</text>
+        <text x="672" y="513" fill="#646459" font-size="8.5" font-family="'Geist', sans-serif" font-style="italic">El informe y el asistente de IA pueden resumir cualquier nivel.</text>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

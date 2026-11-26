@@ -1,0 +1,511 @@
+[
+ {
+  "escena": "valmojado-2025/2025-07-21",
+  "papel": "incendio",
+  "fuego_hoy_px": 0,
+  "255": {
+   "px": 422,
+   "trozos": 115,
+   "en_referencia_px": 6,
+   "lejos_px": 416
+  },
+  "255_junto_a_probable": {
+   "px": 13,
+   "trozos": 4,
+   "en_referencia_px": 6,
+   "lejos_px": 7
+  }
+ },
+ {
+  "escena": "valmojado-2025/2025-07-16",
+  "papel": "control",
+  "fuego_hoy_px": 0,
+  "255": {
+   "px": 191,
+   "trozos": 59,
+   "en_referencia_px": 0,
+   "lejos_px": 191
+  },
+  "255_junto_a_probable": {
+   "px": 0,
+   "trozos": 0,
+   "en_referencia_px": 0,
+   "lejos_px": 0
+  }
+ },
+ {
+  "escena": "valmojado-2025/2025-07-18",
+  "papel": "incendio",
+  "fuego_hoy_px": 0,
+  "255": {
+   "px": 231,
+   "trozos": 68,
+   "en_referencia_px": 0,
+   "lejos_px": 231
+  },
+  "255_junto_a_probable": {
+   "px": 0,
+   "trozos": 0,
+   "en_referencia_px": 0,
+   "lejos_px": 0
+  }
+ },
+ {
+  "escena": "loeches-2024/2024-08-05",
+  "papel": "incendio",
+  "fuego_hoy_px": 0,
+  "255": {
+   "px": 297,
+   "trozos": 70,
+   "en_referencia_px": 7,
+   "lejos_px": 281
+  },
+  "255_junto_a_probable": {
+   "px": 65,
+   "trozos": 10,
+   "en_referencia_px": 4,
+   "lejos_px": 52
+  }
+ },
+ {
+  "escena": "loeches-2024/2024-07-26",
+  "papel": "control",
+  "fuego_hoy_px": 0,
+  "255": {
+   "px": 289,
+   "trozos": 64,
+   "en_referencia_px": 0,
+   "lejos_px": 289
+  },
+  "255_junto_a_probable": {
+   "px": 65,
+   "trozos": 3,
+   "en_referencia_px": 0,
+   "lejos_px": 65
+  }
+ },
+ {
+  "escena": "loeches-2024/2024-07-31",
+  "papel": "control",
+  "fuego_hoy_px": 0,
+  "255": {
+   "px": 134,
+   "trozos": 28,
+   "en_referencia_px": 0,
+   "lejos_px": 134
+  },
+  "255_junto_a_probable": {
+   "px": 51,
+   "trozos": 4,
+   "en_referencia_px": 0,
+   "lejos_px": 51
+  }
+ },
+ {
+  "escena": "zarzalejo-2020/2020-08-04",
+  "papel": "incendio",
+  "fuego_hoy_px": 0,
+  "255": {
+   "px": 8,
+   "trozos": 2,
+   "en_referencia_px": 0,
+   "lejos_px": 8
+  },
+  "255_junto_a_probable": {
+   "px": 0,
+   "trozos": 0,
+   "en_referencia_px": 0,
+   "lejos_px": 0
+  }
+ },
+ {
+  "escena": "zarzalejo-2020/2020-07-25",
+  "papel": "control",
+  "fuego_hoy_px": 0,
+  "255": {
+   "px": 6,
+   "trozos": 1,
+   "en_referencia_px": 0,
+   "lejos_px": 6
+  },
+  "255_junto_a_probable": {
+   "px": 0,
+   "trozos": 0,
+   "en_referencia_px": 0,
+   "lejos_px": 0
+  }
+ },
+ {
+  "escena": "vegas-de-matute-2026/2026-08-18",
+  "papel": "incendio",
+  "fuego_hoy_px": 0,
+  "255": {
+   "px": 115,
+   "trozos": 27,
+   "en_referencia_px": 6,
+   "lejos_px": 109
+  },
+  "255_junto_a_probable": {
+   "px": 11,
+   "trozos": 4,
+   "en_referencia_px": 6,
+   "lejos_px": 5
+  }
+ },
+ {
+  "escena": "vegas-de-matute-2026/2026-08-13",
+  "papel": "incendio",
+  "fuego_hoy_px": 0,
+  "255": {
+   "px": 29,
+   "trozos": 4,
+   "en_referencia_px": 0,
+   "lejos_px": 29
+  },
+  "255_junto_a_probable": {
+   "px": 0,
+   "trozos": 0,
+   "en_referencia_px": 0,
+   "lejos_px": 0
+  }
+ },
+ {
+  "escena": "vegas-de-matute-2026/2026-08-05",
+  "papel": "control",
+  "fuego_hoy_px": 0,
+  "255": {
+   "px": 57,
+   "trozos": 13,
+   "en_referencia_px": 0,
+   "lejos_px": 57
+  },
+  "255_junto_a_probable": {
+   "px": 0,
+   "trozos": 0,
+   "en_referencia_px": 0,
+   "lejos_px": 0
+  }
+ },
+ {
+  "escena": "puentes-viejas-2026/2026-07-21",
+  "papel": "incendio",
+  "fuego_hoy_px": 0,
+  "255": {
+   "px": 0,
+   "trozos": 0,
+   "en_referencia_px": 0,
+   "lejos_px": 0
+  },
+  "255_junto_a_probable": {
+   "px": 0,
+   "trozos": 0,
+   "en_referencia_px": 0,
+   "lejos_px": 0
+  }
+ },
+ {
+  "escena": "puentes-viejas-2026/2026-07-03",
+  "papel": "control",
+  "fuego_hoy_px": 0,
+  "255": {
+   "px": 3,
+   "trozos": 1,
+   "en_referencia_px": 0,
+   "lejos_px": 3
+  },
+  "255_junto_a_probable": {
+   "px": 0,
+   "trozos": 0,
+   "en_referencia_px": 0,
+   "lejos_px": 0
+  }
+ },
+ {
+  "escena": "la-mierla-2026/2026-07-21",
+  "papel": "incendio",
+  "fuego_hoy_px": 0,
+  "255": {
+   "px": 4006,
+   "trozos": 162,
+   "en_referencia_px": 3004,
+   "lejos_px": 4,
+   "llamas_ems_hoy": "0/82",
+   "llamas_ems_con": "55/82"
+  },
+  "255_junto_a_probable": {
+   "px": 3166,
+   "trozos": 56,
+   "en_referencia_px": 2250,
+   "lejos_px": 0,
+   "llamas_ems_hoy": "0/82",
+   "llamas_ems_con": "21/82"
+  }
+ },
+ {
+  "escena": "la-mierla-2026/2026-07-03",
+  "papel": "control",
+  "fuego_hoy_px": 0,
+  "255": {
+   "px": 62,
+   "trozos": 17,
+   "en_referencia_px": 0,
+   "lejos_px": 62
+  },
+  "255_junto_a_probable": {
+   "px": 0,
+   "trozos": 0,
+   "en_referencia_px": 0,
+   "lejos_px": 0
+  }
+ },
+ {
+  "escena": "la-mierla-2026/2026-07-16",
+  "papel": "control",
+  "fuego_hoy_px": 0,
+  "255": {
+   "px": 315,
+   "trozos": 55,
+   "en_referencia_px": 0,
+   "lejos_px": 315
+  },
+  "255_junto_a_probable": {
+   "px": 0,
+   "trozos": 0,
+   "en_referencia_px": 0,
+   "lejos_px": 0
+  }
+ },
+ {
+  "escena": "brieva-2026/2026-07-24",
+  "papel": "incendio",
+  "fuego_hoy_px": 0,
+  "255": {
+   "px": 27,
+   "trozos": 9,
+   "en_referencia_px": 0,
+   "lejos_px": 25
+  },
+  "255_junto_a_probable": {
+   "px": 6,
+   "trozos": 2,
+   "en_referencia_px": 0,
+   "lejos_px": 6
+  }
+ },
+ {
+  "escena": "brieva-2026/2026-07-23",
+  "papel": "incendio",
+  "fuego_hoy_px": 0,
+  "255": {
+   "px": 41,
+   "trozos": 9,
+   "en_referencia_px": 29,
+   "lejos_px": 2
+  },
+  "255_junto_a_probable": {
+   "px": 38,
+   "trozos": 8,
+   "en_referencia_px": 29,
+   "lejos_px": 2
+  }
+ },
+ {
+  "escena": "brieva-2026/2026-07-16",
+  "papel": "control",
+  "fuego_hoy_px": 0,
+  "255": {
+   "px": 44,
+   "trozos": 11,
+   "en_referencia_px": 0,
+   "lejos_px": 41
+  },
+  "255_junto_a_probable": {
+   "px": 0,
+   "trozos": 0,
+   "en_referencia_px": 0,
+   "lejos_px": 0
+  }
+ },
+ {
+  "escena": "brieva-2026/2026-07-21",
+  "papel": "incendio",
+  "fuego_hoy_px": 8,
+  "255": {
+   "px": 37,
+   "trozos": 11,
+   "en_referencia_px": 21,
+   "lejos_px": 0,
+   "llamas_ems_hoy": "1/1",
+   "llamas_ems_con": "1/1"
+  },
+  "255_junto_a_probable": {
+   "px": 8,
+   "trozos": 4,
+   "en_referencia_px": 5,
+   "lejos_px": 0,
+   "llamas_ems_hoy": "1/1",
+   "llamas_ems_con": "1/1"
+  }
+ },
+ {
+  "escena": "toledo-2019/2019-07-01",
+  "papel": "incendio",
+  "fuego_hoy_px": 0,
+  "255": {
+   "px": 65,
+   "trozos": 19,
+   "en_referencia_px": 0,
+   "lejos_px": 65
+  },
+  "255_junto_a_probable": {
+   "px": 0,
+   "trozos": 0,
+   "en_referencia_px": 0,
+   "lejos_px": 0
+  }
+ },
+ {
+  "escena": "toledo-2019/2019-06-26",
+  "papel": "control",
+  "fuego_hoy_px": 0,
+  "255": {
+   "px": 550,
+   "trozos": 100,
+   "en_referencia_px": 0,
+   "lejos_px": 550
+  },
+  "255_junto_a_probable": {
+   "px": 21,
+   "trozos": 2,
+   "en_referencia_px": 0,
+   "lejos_px": 21
+  }
+ },
+ {
+  "escena": "sierra-oeste/2026-07-16",
+  "papel": "en muestra",
+  "fuego_hoy_px": 221,
+  "255": {
+   "px": 2145,
+   "trozos": 275,
+   "en_referencia_px": 0,
+   "lejos_px": 1992
+  },
+  "255_junto_a_probable": {
+   "px": 247,
+   "trozos": 14,
+   "en_referencia_px": 0,
+   "lejos_px": 222
+  }
+ },
+ {
+  "escena": "sierra-oeste/2026-07-24",
+  "papel": "en muestra",
+  "fuego_hoy_px": 3886,
+  "255": {
+   "px": 6736,
+   "trozos": 420,
+   "en_referencia_px": 907,
+   "lejos_px": 1904,
+   "llamas_ems_hoy": "8/9",
+   "llamas_ems_con": "8/9"
+  },
+  "255_junto_a_probable": {
+   "px": 4442,
+   "trozos": 134,
+   "en_referencia_px": 767,
+   "lejos_px": 14,
+   "llamas_ems_hoy": "8/9",
+   "llamas_ems_con": "8/9"
+  }
+ },
+ {
+  "escena": "sierra-oeste/2026-07-26",
+  "papel": "en muestra",
+  "fuego_hoy_px": 613,
+  "255": {
+   "px": 5715,
+   "trozos": 512,
+   "en_referencia_px": 1784,
+   "lejos_px": 2959,
+   "llamas_ems_hoy": "2/22",
+   "llamas_ems_con": "20/22"
+  },
+  "255_junto_a_probable": {
+   "px": 3568,
+   "trozos": 159,
+   "en_referencia_px": 1658,
+   "lejos_px": 1264,
+   "llamas_ems_hoy": "2/22",
+   "llamas_ems_con": "10/22"
+  }
+ },
+ {
+  "escena": "sierra-oeste/2026-07-29",
+  "papel": "fuera de muestra",
+  "fuego_hoy_px": 4,
+  "255": {
+   "px": 3246,
+   "trozos": 399,
+   "en_referencia_px": 0,
+   "lejos_px": 2961
+  },
+  "255_junto_a_probable": {
+   "px": 179,
+   "trozos": 34,
+   "en_referencia_px": 0,
+   "lejos_px": 73
+  }
+ },
+ {
+  "escena": "sierra-oeste/2026-08-02",
+  "papel": "fuera de muestra",
+  "fuego_hoy_px": 0,
+  "255": {
+   "px": 1033,
+   "trozos": 174,
+   "en_referencia_px": 0,
+   "lejos_px": 931
+  },
+  "255_junto_a_probable": {
+   "px": 531,
+   "trozos": 44,
+   "en_referencia_px": 0,
+   "lejos_px": 489
+  }
+ },
+ {
+  "escena": "sierra-oeste/2026-08-08",
+  "papel": "fuera de muestra",
+  "fuego_hoy_px": 0,
+  "255": {
+   "px": 2556,
+   "trozos": 276,
+   "en_referencia_px": 0,
+   "lejos_px": 2293
+  },
+  "255_junto_a_probable": {
+   "px": 128,
+   "trozos": 25,
+   "en_referencia_px": 0,
+   "lejos_px": 46
+  }
+ },
+ {
+  "escena": "tres-cantos/2025-08-13",
+  "papel": "fuera de muestra",
+  "fuego_hoy_px": 0,
+  "255": {
+   "px": 380,
+   "trozos": 95,
+   "en_referencia_px": 0,
+   "lejos_px": 380
+  },
+  "255_junto_a_probable": {
+   "px": 35,
+   "trozos": 2,
+   "en_referencia_px": 0,
+   "lejos_px": 35
+  }
+ }
+]

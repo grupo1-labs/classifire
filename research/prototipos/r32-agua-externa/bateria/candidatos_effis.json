@@ -1,0 +1,684 @@
+[
+ {
+  "id": "effis-pedrogao-2017-585",
+  "pista": "pedrogao-2017",
+  "effis": "585",
+  "fecha": "2017-06-17",
+  "final": "2017-06-21",
+  "ha": 29819.0,
+  "municipio": "Graça",
+  "d_min": 0.0,
+  "ha_60": 359.2,
+  "ha_dentro": 190.4,
+  "ha_300": 1071.5,
+  "ha_quemado": 29657.2,
+  "vaso_ha": 155.2,
+  "vaso_caja": [
+   -8.2192,
+   39.8491,
+   -8.1394,
+   39.9006
+  ],
+  "contacto": [
+   -8.2122,
+   39.8603
+  ],
+  "caja": [
+   -8.34,
+   39.725,
+   -8.084,
+   39.996
+  ],
+  "cortes": []
+ },
+ {
+  "id": "effis-pedrogao-2017-11147",
+  "pista": "pedrogao-2017",
+  "effis": "11147",
+  "fecha": "2017-09-09",
+  "final": "2017-09-10",
+  "ha": 3966.0,
+  "municipio": "Sertã",
+  "d_min": null
+ },
+ {
+  "id": "effis-pedrogao-2017-10165",
+  "pista": "pedrogao-2017",
+  "effis": "10165",
+  "fecha": "2017-10-15",
+  "final": "2017-10-22",
+  "ha": 34844.0,
+  "municipio": "Portela do Fojo-Machio",
+  "d_min": 0.0,
+  "ha_60": 434.0,
+  "ha_dentro": 225.4,
+  "ha_300": 1623.1,
+  "ha_quemado": 34647.2,
+  "vaso_ha": 118.9,
+  "vaso_caja": [
+   -7.8656,
+   40.0893,
+   -7.8411,
+   40.1126
+  ],
+  "contacto": [
+   -7.9912,
+   39.9795
+  ],
+  "caja": [
+   -8.145,
+   39.844,
+   -7.838,
+   40.115
+  ],
+  "cortes": []
+ },
+ {
+  "id": "effis-pedrogao-2017-12120",
+  "pista": "pedrogao-2017",
+  "effis": "12120",
+  "fecha": "2017-07-23",
+  "final": "2017-07-28",
+  "ha": 35575.0,
+  "municipio": "Carvoeiro",
+  "d_min": 0.0,
+  "ha_60": 203.0,
+  "ha_dentro": 109.1,
+  "ha_300": 635.8,
+  "ha_quemado": 35361.0,
+  "vaso_ha": 389.9,
+  "vaso_caja": [
+   -7.8306,
+   39.5626,
+   -7.7654,
+   39.7101
+  ],
+  "contacto": [
+   -7.8175,
+   39.5662
+  ],
+  "caja": [
+   -7.992,
+   39.431,
+   -7.643,
+   39.702
+  ],
+  "cortes": []
+ },
+ {
+  "id": "effis-pedrogao-2017-12221",
+  "pista": "pedrogao-2017",
+  "effis": "12221",
+  "fecha": "2017-08-13",
+  "final": "2017-08-20",
+  "ha": 10282.0,
+  "municipio": "Vila de Rei",
+  "d_min": 0.0,
+  "ha_60": 719.3,
+  "ha_dentro": 450.3,
+  "ha_300": 1726.1,
+  "ha_quemado": 10221.0,
+  "vaso_ha": 2060.8,
+  "vaso_caja": [
+   -8.2953,
+   39.5991,
+   -8.166,
+   39.8466
+  ],
+  "contacto": [
+   -8.2219,
+   39.681
+  ],
+  "caja": [
+   -8.354,
+   39.581,
+   -8.046,
+   39.849
+  ],
+  "cortes": []
+ },
+ {
+  "id": "effis-pedrogao-2017-13295",
+  "pista": "pedrogao-2017",
+  "effis": "13295",
+  "fecha": "2017-07-17",
+  "final": "2017-07-18",
+  "ha": 509.0,
+  "municipio": "Mosteiro",
+  "d_min": null
+ },
+ {
+  "id": "effis-pedrogao-2017-11033",
+  "pista": "pedrogao-2017",
+  "effis": "11033",
+  "fecha": "2017-06-18",
+  "final": "2017-06-25",
+  "ha": 16950.0,
+  "municipio": "Alvares",
+  "d_min": 0.0,
+  "ha_60": 652.5,
+  "ha_dentro": 391.8,
+  "ha_300": 1633.7,
+  "ha_quemado": 16850.4,
+  "vaso_ha": 1225.0,
+  "vaso_caja": [
+   -8.1357,
+   39.9313,
+   -7.9575,
+   40.0093
+  ],
+  "contacto": [
+   -8.0706,
+   39.9805
+  ],
+  "caja": [
+   -8.196,
+   39.845,
+   -7.945,
+   40.116
+  ],
+  "cortes": []
+ },
+ {
+  "id": "effis-pedrogao-2017-11017",
+  "pista": "pedrogao-2017",
+  "effis": "11017",
+  "fecha": "2017-08-23",
+  "final": "2017-08-24",
+  "ha": 317.0,
+  "municipio": "Várzea dos Cavaleiros",
+  "d_min": null
+ },
+ {
+  "id": "effis-aguieira-2017-11045",
+  "pista": "aguieira-2017",
+  "effis": "11045",
+  "fecha": "2017-07-26",
+  "final": "2017-07-27",
+  "ha": 364.0,
+  "municipio": "Arrifana",
+  "d_min": null
+ },
+ {
+  "id": "effis-aguieira-2017-11903",
+  "pista": "aguieira-2017",
+  "effis": "11903",
+  "fecha": "2017-10-07",
+  "final": "2017-10-08",
+  "ha": 888.0,
+  "municipio": "Espinho",
+  "d_min": null
+ },
+ {
+  "id": "effis-aguieira-2017-10293",
+  "pista": "aguieira-2017",
+  "effis": "10293",
+  "fecha": "2017-10-15",
+  "final": "2017-10-22",
+  "ha": 64321.0,
+  "municipio": "Lagos da Beira e Lajeosa",
+  "d_min": 1487.4,
+  "ha_60": 0.0,
+  "ha_dentro": 0.0,
+  "ha_300": 0.0,
+  "ha_quemado": 63940.1,
+  "vaso_ha": 41.6,
+  "vaso_caja": [
+   -8.0245,
+   40.3866,
+   -7.9875,
+   40.4021
+  ],
+  "contacto": [
+   -7.9804,
+   40.4142
+  ],
+  "caja": [
+   -8.157,
+   40.279,
+   -7.803,
+   40.55
+  ],
+  "cortes": []
+ },
+ {
+  "id": "effis-aguieira-2017-10170",
+  "pista": "aguieira-2017",
+  "effis": "10170",
+  "fecha": "2017-10-14",
+  "final": "2017-10-21",
+  "ha": 67521.0,
+  "municipio": "Pinheiro de Ázere",
+  "d_min": 0.0,
+  "ha_60": 2934.2,
+  "ha_dentro": 1771.1,
+  "ha_300": 7111.6,
+  "ha_quemado": 67154.5,
+  "vaso_ha": 1489.5,
+  "vaso_caja": [
+   -8.1976,
+   40.3133,
+   -7.9876,
+   40.4375
+  ],
+  "contacto": [
+   -8.1449,
+   40.3457
+  ],
+  "caja": [
+   -8.322,
+   40.21,
+   -7.968,
+   40.481
+  ],
+  "cortes": []
+ },
+ {
+  "id": "effis-vila-de-rei-2019-15695",
+  "pista": "vila-de-rei-2019",
+  "effis": "15695",
+  "fecha": "2019-09-14",
+  "final": "2019-09-15",
+  "ha": 762.0,
+  "municipio": "Cumeada e Marmeleiro",
+  "d_min": null
+ },
+ {
+  "id": "effis-vila-de-rei-2019-18351",
+  "pista": "vila-de-rei-2019",
+  "effis": "18351",
+  "fecha": "2019-07-20",
+  "final": "2019-07-22",
+  "ha": 9924.0,
+  "municipio": "Cardigos",
+  "d_min": 8908.2,
+  "ha_60": 0.0,
+  "ha_dentro": 0.0,
+  "ha_300": 0.0,
+  "ha_quemado": 9870.7,
+  "vaso_ha": 60.0,
+  "vaso_caja": [
+   -8.1979,
+   39.6237,
+   -8.1661,
+   39.6415
+  ],
+  "contacto": [
+   -8.0785,
+   39.6696
+  ],
+  "caja": [
+   -8.202,
+   39.602,
+   -7.939,
+   39.783
+  ],
+  "cortes": []
+ },
+ {
+  "id": "effis-monchique-2018-14031",
+  "pista": "monchique-2018",
+  "effis": "14031",
+  "fecha": "2018-08-03",
+  "final": "2018-08-10",
+  "ha": 27635.0,
+  "municipio": "Alferce",
+  "d_min": 0.0,
+  "ha_60": 158.5,
+  "ha_dentro": 62.2,
+  "ha_300": 893.9,
+  "ha_quemado": 27502.2,
+  "vaso_ha": 445.2,
+  "vaso_caja": [
+   -8.4777,
+   37.2861,
+   -8.3762,
+   37.3458
+  ],
+  "contacto": [
+   -8.4215,
+   37.2849
+  ],
+  "caja": [
+   -8.64,
+   37.17,
+   -8.327,
+   37.428
+  ],
+  "cortes": []
+ },
+ {
+  "id": "effis-culebra-tera-2022-203513",
+  "pista": "culebra-tera-2022",
+  "effis": "203513",
+  "fecha": "2022-06-16",
+  "final": "2022-06-24",
+  "ha": 28046.0,
+  "municipio": "Ferreras de Arriba",
+  "d_min": 0.0,
+  "ha_60": 60.8,
+  "ha_dentro": 9.4,
+  "ha_300": 498.7,
+  "ha_quemado": 27872.9,
+  "vaso_ha": 284.5,
+  "vaso_caja": [
+   -6.2667,
+   41.9668,
+   -6.1409,
+   42.0021
+  ],
+  "contacto": [
+   -6.2309,
+   41.9619
+  ],
+  "caja": [
+   -6.412,
+   41.864,
+   -6.05,
+   42.06
+  ],
+  "cortes": [
+   "R16/R28 ferreruela-2025"
+  ]
+ },
+ {
+  "id": "effis-culebra-tera-2022-205947",
+  "pista": "culebra-tera-2022",
+  "effis": "205947",
+  "fecha": "2022-07-15",
+  "final": "2022-07-15",
+  "ha": 1186.0,
+  "municipio": "Figueruela de Arriba",
+  "d_min": null
+ },
+ {
+  "id": "effis-culebra-tera-2022-206474",
+  "pista": "culebra-tera-2022",
+  "effis": "206474",
+  "fecha": "2022-07-17",
+  "final": "2022-07-24",
+  "ha": 32528.0,
+  "municipio": "Tábara",
+  "d_min": 7861.9,
+  "ha_60": 0.0,
+  "ha_dentro": 0.0,
+  "ha_300": 0.0,
+  "ha_quemado": 32335.5,
+  "vaso_ha": 115.4,
+  "vaso_caja": [
+   -6.1684,
+   41.9668,
+   -6.1409,
+   41.9806
+  ],
+  "contacto": [
+   -6.0778,
+   41.9205
+  ],
+  "caja": [
+   -6.245,
+   41.785,
+   -5.911,
+   42.056
+  ],
+  "cortes": [
+   "R16/R28 ferreruela-2025"
+  ]
+ },
+ {
+  "id": "effis-culebra-tera-2022-203620",
+  "pista": "culebra-tera-2022",
+  "effis": "203620",
+  "fecha": "2022-06-16",
+  "final": "2022-06-18",
+  "ha": 539.0,
+  "municipio": "Ferreras de Abajo",
+  "d_min": null
+ },
+ {
+  "id": "effis-tabara-2022-207237",
+  "pista": "tabara-2022",
+  "effis": "207237",
+  "fecha": "2022-07-24",
+  "final": "2022-07-25",
+  "ha": 1485.0,
+  "municipio": "Losacio",
+  "d_min": 1096.2,
+  "ha_60": 0.0,
+  "ha_dentro": 0.0,
+  "ha_300": 0.0,
+  "ha_quemado": 1476.1,
+  "vaso_ha": 89.2,
+  "vaso_caja": [
+   -6.0904,
+   41.6662,
+   -6.0681,
+   41.6879
+  ],
+  "contacto": [
+   -6.068,
+   41.6938
+  ],
+  "caja": [
+   -6.153,
+   41.605,
+   -5.912,
+   41.786
+  ],
+  "cortes": [
+   "R16/R28 ferreruela-2025"
+  ]
+ },
+ {
+  "id": "effis-tabara-2022-206474",
+  "pista": "tabara-2022",
+  "effis": "206474",
+  "fecha": "2022-07-17",
+  "final": "2022-07-24",
+  "ha": 32528.0,
+  "municipio": "Tábara",
+  "d_min": 7861.9,
+  "ha_60": 0.0,
+  "ha_dentro": 0.0,
+  "ha_300": 0.0,
+  "ha_quemado": 32335.5,
+  "vaso_ha": 115.4,
+  "vaso_caja": [
+   -6.1684,
+   41.9668,
+   -6.1409,
+   41.9806
+  ],
+  "contacto": [
+   -6.0778,
+   41.9205
+  ],
+  "caja": [
+   -6.245,
+   41.785,
+   -5.911,
+   42.056
+  ],
+  "cortes": [
+   "R16/R28 ferreruela-2025"
+  ]
+ },
+ {
+  "id": "effis-tabara-2022-203620",
+  "pista": "tabara-2022",
+  "effis": "203620",
+  "fecha": "2022-06-16",
+  "final": "2022-06-18",
+  "ha": 539.0,
+  "municipio": "Ferreras de Abajo",
+  "d_min": null
+ },
+ {
+  "id": "effis-tabara-2022-203513",
+  "pista": "tabara-2022",
+  "effis": "203513",
+  "fecha": "2022-06-16",
+  "final": "2022-06-24",
+  "ha": 28046.0,
+  "municipio": "Ferreras de Arriba",
+  "d_min": 0.0,
+  "ha_60": 60.8,
+  "ha_dentro": 9.4,
+  "ha_300": 498.7,
+  "ha_quemado": 27872.9,
+  "vaso_ha": 284.5,
+  "vaso_caja": [
+   -6.2667,
+   41.9668,
+   -6.1409,
+   42.0021
+  ],
+  "contacto": [
+   -6.2309,
+   41.9619
+  ],
+  "caja": [
+   -6.412,
+   41.864,
+   -6.05,
+   42.06
+  ],
+  "cortes": [
+   "R16/R28 ferreruela-2025"
+  ]
+ },
+ {
+  "id": "effis-hurdes-2022-205334",
+  "pista": "hurdes-2022",
+  "effis": "205334",
+  "fecha": "2022-07-11",
+  "final": "2022-07-18",
+  "ha": 12687.0,
+  "municipio": "Ladrillar",
+  "d_min": null
+ },
+ {
+  "id": "effis-monfrague-2022-205945",
+  "pista": "monfrague-2022",
+  "effis": "205945",
+  "fecha": "2022-07-14",
+  "final": "2022-07-17",
+  "ha": 2886.0,
+  "municipio": "Casas de Miravete",
+  "d_min": 691.1,
+  "ha_60": 0.0,
+  "ha_dentro": 0.0,
+  "ha_300": 0.0,
+  "ha_quemado": 2870.5,
+  "vaso_ha": 110.4,
+  "vaso_caja": [
+   -5.8154,
+   39.76,
+   -5.7501,
+   39.7772
+  ],
+  "contacto": [
+   -5.7755,
+   39.7539
+  ],
+  "caja": [
+   -5.88,
+   39.64,
+   -5.646,
+   39.821
+  ],
+  "cortes": []
+ },
+ {
+  "id": "effis-bejis-2022-209196",
+  "pista": "bejis-2022",
+  "effis": "209196",
+  "fecha": "2022-08-15",
+  "final": "2022-08-22",
+  "ha": 19362.0,
+  "municipio": "Bejís",
+  "d_min": null
+ },
+ {
+  "id": "effis-valdeorras-2022-206648",
+  "pista": "valdeorras-2022",
+  "effis": "206648",
+  "fecha": "2022-07-15",
+  "final": "2022-07-22",
+  "ha": 12735.0,
+  "municipio": "Carballeda de Valdeorras",
+  "d_min": 20.6,
+  "ha_60": 5.1,
+  "ha_dentro": 0.0,
+  "ha_300": 98.8,
+  "ha_quemado": 12657.6,
+  "vaso_ha": 55.6,
+  "vaso_caja": [
+   -6.8607,
+   42.402,
+   -6.8287,
+   42.4147
+  ],
+  "contacto": [
+   -6.8409,
+   42.409
+  ],
+  "caja": [
+   -7.062,
+   42.304,
+   -6.777,
+   42.498
+  ],
+  "cortes": []
+ },
+ {
+  "id": "effis-valdeorras-2022-209072",
+  "pista": "valdeorras-2022",
+  "effis": "209072",
+  "fecha": "2022-08-09",
+  "final": "2022-08-10",
+  "ha": 594.0,
+  "municipio": "Carballeda de Valdeorras",
+  "d_min": null
+ },
+ {
+  "id": "effis-serra-estrela-2022-205020",
+  "pista": "serra-estrela-2022",
+  "effis": "205020",
+  "fecha": "2022-07-07",
+  "final": "2022-07-10",
+  "ha": 749.0,
+  "municipio": "Maçainhas",
+  "d_min": null
+ },
+ {
+  "id": "effis-serra-estrela-2022-209560",
+  "pista": "serra-estrela-2022",
+  "effis": "209560",
+  "fecha": "2022-08-15",
+  "final": "2022-08-21",
+  "ha": 10126.0,
+  "municipio": "Valhelhas",
+  "d_min": null
+ },
+ {
+  "id": "effis-serra-estrela-2022-209050",
+  "pista": "serra-estrela-2022",
+  "effis": "209050",
+  "fecha": "2022-08-06",
+  "final": "2022-08-13",
+  "ha": 15134.0,
+  "municipio": "Sameiro",
+  "d_min": null
+ },
+ {
+  "id": "effis-serra-estrela-2022-209387",
+  "pista": "serra-estrela-2022",
+  "effis": "209387",
+  "fecha": "2022-08-18",
+  "final": "2022-08-19",
+  "ha": 579.0,
+  "municipio": "Gouveia",
+  "d_min": null
+ }
+]

@@ -1,0 +1,6 @@
+zona,referencia,resultado,imagen,inliers,residuo_m,segundos,crs,oeste,sur,este,norte,m_px_x,m_px_y,ancho_km,alto_km
+la-mierla-guadalajara,La Mierla 21 jul 60m,Registration,swir,3013,17.7,0.82,EPSG:4326,-3.4205,40.9252,-2.6961,41.2628,24.33,24.25,60.8,37.5
+la-mierla-guadalajara,La Mierla 6 jul S2B 60m,Registration,swir,1623,19.4,0.76,EPSG:4326,-3.4205,40.9252,-2.6961,41.2628,24.34,24.24,60.8,37.5
+madrid-avila,La Mierla 6 jul S2B 60m,Registration,swir,118,23.2,1.7,EPSG:32630,-4.9373,40.1229,-3.4881,40.8116,12.31,12.32,122.3,75.7
+niebla-huelva,Niebla 5 ago S2A 60m,Registration,swir,1160,17.8,0.75,EPSG:4326,-6.8413,37.3996,-6.479,37.5774,12.82,12.76,32.0,19.7
+niebla-huelva,Niebla 8 ago S2B 60m,Registration,swir,1388,17.8,0.9,EPSG:4326,-6.8413,37.3996,-6.479,37.5774,12.82,12.76,32.0,19.7

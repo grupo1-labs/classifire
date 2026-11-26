@@ -1,0 +1,3522 @@
+[
+{
+"clave": "valmojado-2025/2025-07-21/png-lineal@sin-escala",
+"incendio": "valmojado-2025",
+"fecha": "2025-07-21",
+"papel": "incendio",
+"aparte": null,
+"formato": "png-lineal",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 79.52,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "valmojado-2025/2025-07-21/png-lineal@20m",
+"incendio": "valmojado-2025",
+"fecha": "2025-07-21",
+"papel": "incendio",
+"aparte": null,
+"formato": "png-lineal",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 374.48,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "valmojado-2025/2025-07-21/cb-por-defecto@sin-escala",
+"incendio": "valmojado-2025",
+"fecha": "2025-07-21",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 90.96,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "valmojado-2025/2025-07-21/cb-por-defecto@20m",
+"incendio": "valmojado-2025",
+"fecha": "2025-07-21",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 437.4,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "valmojado-2025/2025-07-21/cb-por-defecto-jpg@sin-escala",
+"incendio": "valmojado-2025",
+"fecha": "2025-07-21",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto-jpg",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 14.24,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "valmojado-2025/2025-07-21/cb-por-defecto-jpg@20m",
+"incendio": "valmojado-2025",
+"fecha": "2025-07-21",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto-jpg",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 19.96,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "valmojado-2025/2025-07-21/cb-por-defecto-60m@sin-escala",
+"incendio": "valmojado-2025",
+"fecha": "2025-07-21",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto-60m",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 254.88,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "valmojado-2025/2025-07-21/cb-por-defecto-60m@60m",
+"incendio": "valmojado-2025",
+"fecha": "2025-07-21",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto-60m",
+"escala_m": 60.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 254.88,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "valmojado-2025/2025-07-16/png-lineal@sin-escala",
+"incendio": "valmojado-2025",
+"fecha": "2025-07-16",
+"papel": "control",
+"aparte": null,
+"formato": "png-lineal",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 122.4,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "valmojado-2025/2025-07-16/png-lineal@20m",
+"incendio": "valmojado-2025",
+"fecha": "2025-07-16",
+"papel": "control",
+"aparte": null,
+"formato": "png-lineal",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 103.96,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "valmojado-2025/2025-07-16/cb-por-defecto@sin-escala",
+"incendio": "valmojado-2025",
+"fecha": "2025-07-16",
+"papel": "control",
+"aparte": null,
+"formato": "cb-por-defecto",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 154.28,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "valmojado-2025/2025-07-16/cb-por-defecto@20m",
+"incendio": "valmojado-2025",
+"fecha": "2025-07-16",
+"papel": "control",
+"aparte": null,
+"formato": "cb-por-defecto",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 116.96,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "valmojado-2025/2025-07-16/cb-por-defecto-jpg@sin-escala",
+"incendio": "valmojado-2025",
+"fecha": "2025-07-16",
+"papel": "control",
+"aparte": null,
+"formato": "cb-por-defecto-jpg",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 133.12,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "valmojado-2025/2025-07-16/cb-por-defecto-jpg@20m",
+"incendio": "valmojado-2025",
+"fecha": "2025-07-16",
+"papel": "control",
+"aparte": null,
+"formato": "cb-por-defecto-jpg",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 142.16,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "valmojado-2025/2025-07-16/cb-por-defecto-60m@sin-escala",
+"incendio": "valmojado-2025",
+"fecha": "2025-07-16",
+"papel": "control",
+"aparte": null,
+"formato": "cb-por-defecto-60m",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 62.28,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "valmojado-2025/2025-07-16/cb-por-defecto-60m@60m",
+"incendio": "valmojado-2025",
+"fecha": "2025-07-16",
+"papel": "control",
+"aparte": null,
+"formato": "cb-por-defecto-60m",
+"escala_m": 60.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 62.28,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "valmojado-2025/2025-07-18/png-lineal@sin-escala",
+"incendio": "valmojado-2025",
+"fecha": "2025-07-18",
+"papel": "incendio",
+"aparte": "durante",
+"formato": "png-lineal",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 62.24,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "valmojado-2025/2025-07-18/png-lineal@20m",
+"incendio": "valmojado-2025",
+"fecha": "2025-07-18",
+"papel": "incendio",
+"aparte": "durante",
+"formato": "png-lineal",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 287.92,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "valmojado-2025/2025-07-18/cb-por-defecto@sin-escala",
+"incendio": "valmojado-2025",
+"fecha": "2025-07-18",
+"papel": "incendio",
+"aparte": "durante",
+"formato": "cb-por-defecto",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 67.4,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "valmojado-2025/2025-07-18/cb-por-defecto@20m",
+"incendio": "valmojado-2025",
+"fecha": "2025-07-18",
+"papel": "incendio",
+"aparte": "durante",
+"formato": "cb-por-defecto",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 323.2,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "valmojado-2025/2025-07-18/cb-por-defecto-jpg@sin-escala",
+"incendio": "valmojado-2025",
+"fecha": "2025-07-18",
+"papel": "incendio",
+"aparte": "durante",
+"formato": "cb-por-defecto-jpg",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 48.44,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "valmojado-2025/2025-07-18/cb-por-defecto-jpg@20m",
+"incendio": "valmojado-2025",
+"fecha": "2025-07-18",
+"papel": "incendio",
+"aparte": "durante",
+"formato": "cb-por-defecto-jpg",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 298.8,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "valmojado-2025/2025-07-18/cb-por-defecto-60m@sin-escala",
+"incendio": "valmojado-2025",
+"fecha": "2025-07-18",
+"papel": "incendio",
+"aparte": "durante",
+"formato": "cb-por-defecto-60m",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 160.92,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "valmojado-2025/2025-07-18/cb-por-defecto-60m@60m",
+"incendio": "valmojado-2025",
+"fecha": "2025-07-18",
+"papel": "incendio",
+"aparte": "durante",
+"formato": "cb-por-defecto-60m",
+"escala_m": 60.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 160.92,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "loeches-2024/2024-08-05/png-lineal@sin-escala",
+"incendio": "loeches-2024",
+"fecha": "2024-08-05",
+"papel": "incendio",
+"aparte": null,
+"formato": "png-lineal",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 84.36,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "loeches-2024/2024-08-05/png-lineal@20m",
+"incendio": "loeches-2024",
+"fecha": "2024-08-05",
+"papel": "incendio",
+"aparte": null,
+"formato": "png-lineal",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 432.04,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "loeches-2024/2024-08-05/cb-por-defecto@sin-escala",
+"incendio": "loeches-2024",
+"fecha": "2024-08-05",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 93.24,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "loeches-2024/2024-08-05/cb-por-defecto@20m",
+"incendio": "loeches-2024",
+"fecha": "2024-08-05",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 462.88,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "loeches-2024/2024-08-05/cb-por-defecto-jpg@sin-escala",
+"incendio": "loeches-2024",
+"fecha": "2024-08-05",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto-jpg",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 142.16,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "loeches-2024/2024-08-05/cb-por-defecto-jpg@20m",
+"incendio": "loeches-2024",
+"fecha": "2024-08-05",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto-jpg",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 494.64,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "loeches-2024/2024-08-05/cb-por-defecto-60m@sin-escala",
+"incendio": "loeches-2024",
+"fecha": "2024-08-05",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto-60m",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 260.28,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "loeches-2024/2024-08-05/cb-por-defecto-60m@60m",
+"incendio": "loeches-2024",
+"fecha": "2024-08-05",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto-60m",
+"escala_m": 60.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 260.28,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "loeches-2024/2024-07-26/png-lineal@sin-escala",
+"incendio": "loeches-2024",
+"fecha": "2024-07-26",
+"papel": "control",
+"aparte": null,
+"formato": "png-lineal",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 237.84,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "loeches-2024/2024-07-26/png-lineal@20m",
+"incendio": "loeches-2024",
+"fecha": "2024-07-26",
+"papel": "control",
+"aparte": null,
+"formato": "png-lineal",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 155.4,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "loeches-2024/2024-07-26/cb-por-defecto@sin-escala",
+"incendio": "loeches-2024",
+"fecha": "2024-07-26",
+"papel": "control",
+"aparte": null,
+"formato": "cb-por-defecto",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 254.8,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "loeches-2024/2024-07-26/cb-por-defecto@20m",
+"incendio": "loeches-2024",
+"fecha": "2024-07-26",
+"papel": "control",
+"aparte": null,
+"formato": "cb-por-defecto",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 162.76,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "loeches-2024/2024-07-26/cb-por-defecto-jpg@sin-escala",
+"incendio": "loeches-2024",
+"fecha": "2024-07-26",
+"papel": "control",
+"aparte": null,
+"formato": "cb-por-defecto-jpg",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 221.96,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "loeches-2024/2024-07-26/cb-por-defecto-jpg@20m",
+"incendio": "loeches-2024",
+"fecha": "2024-07-26",
+"papel": "control",
+"aparte": null,
+"formato": "cb-por-defecto-jpg",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 134.8,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "loeches-2024/2024-07-26/cb-por-defecto-60m@sin-escala",
+"incendio": "loeches-2024",
+"fecha": "2024-07-26",
+"papel": "control",
+"aparte": null,
+"formato": "cb-por-defecto-60m",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 98.64,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "loeches-2024/2024-07-26/cb-por-defecto-60m@60m",
+"incendio": "loeches-2024",
+"fecha": "2024-07-26",
+"papel": "control",
+"aparte": null,
+"formato": "cb-por-defecto-60m",
+"escala_m": 60.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 98.64,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "loeches-2024/2024-07-31/png-lineal@sin-escala",
+"incendio": "loeches-2024",
+"fecha": "2024-07-31",
+"papel": "control",
+"aparte": "inicio",
+"formato": "png-lineal",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 178.44,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "loeches-2024/2024-07-31/png-lineal@20m",
+"incendio": "loeches-2024",
+"fecha": "2024-07-31",
+"papel": "control",
+"aparte": "inicio",
+"formato": "png-lineal",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 103.64,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "loeches-2024/2024-07-31/cb-por-defecto@sin-escala",
+"incendio": "loeches-2024",
+"fecha": "2024-07-31",
+"papel": "control",
+"aparte": "inicio",
+"formato": "cb-por-defecto",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 183.52,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "loeches-2024/2024-07-31/cb-por-defecto@20m",
+"incendio": "loeches-2024",
+"fecha": "2024-07-31",
+"papel": "control",
+"aparte": "inicio",
+"formato": "cb-por-defecto",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 105.44,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "loeches-2024/2024-07-31/cb-por-defecto-jpg@sin-escala",
+"incendio": "loeches-2024",
+"fecha": "2024-07-31",
+"papel": "control",
+"aparte": "inicio",
+"formato": "cb-por-defecto-jpg",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 69.48,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "loeches-2024/2024-07-31/cb-por-defecto-jpg@20m",
+"incendio": "loeches-2024",
+"fecha": "2024-07-31",
+"papel": "control",
+"aparte": "inicio",
+"formato": "cb-por-defecto-jpg",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 96.44,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "loeches-2024/2024-07-31/cb-por-defecto-60m@sin-escala",
+"incendio": "loeches-2024",
+"fecha": "2024-07-31",
+"papel": "control",
+"aparte": "inicio",
+"formato": "cb-por-defecto-60m",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 63.72,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "loeches-2024/2024-07-31/cb-por-defecto-60m@60m",
+"incendio": "loeches-2024",
+"fecha": "2024-07-31",
+"papel": "control",
+"aparte": "inicio",
+"formato": "cb-por-defecto-60m",
+"escala_m": 60.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 63.72,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "zarzalejo-2020/2020-08-04/png-lineal@sin-escala",
+"incendio": "zarzalejo-2020",
+"fecha": "2020-08-04",
+"papel": "incendio",
+"aparte": null,
+"formato": "png-lineal",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 19.36,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "zarzalejo-2020/2020-08-04/png-lineal@20m",
+"incendio": "zarzalejo-2020",
+"fecha": "2020-08-04",
+"papel": "incendio",
+"aparte": null,
+"formato": "png-lineal",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 34.68,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "zarzalejo-2020/2020-08-04/cb-por-defecto@sin-escala",
+"incendio": "zarzalejo-2020",
+"fecha": "2020-08-04",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 19.48,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "zarzalejo-2020/2020-08-04/cb-por-defecto@20m",
+"incendio": "zarzalejo-2020",
+"fecha": "2020-08-04",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 35.04,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "zarzalejo-2020/2020-08-04/cb-por-defecto-jpg@sin-escala",
+"incendio": "zarzalejo-2020",
+"fecha": "2020-08-04",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto-jpg",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 10.56,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "zarzalejo-2020/2020-08-04/cb-por-defecto-jpg@20m",
+"incendio": "zarzalejo-2020",
+"fecha": "2020-08-04",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto-jpg",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 14.12,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "zarzalejo-2020/2020-08-04/cb-por-defecto-60m@sin-escala",
+"incendio": "zarzalejo-2020",
+"fecha": "2020-08-04",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto-60m",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 12.24,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "zarzalejo-2020/2020-08-04/cb-por-defecto-60m@60m",
+"incendio": "zarzalejo-2020",
+"fecha": "2020-08-04",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto-60m",
+"escala_m": 60.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 12.24,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "zarzalejo-2020/2020-07-25/png-lineal@sin-escala",
+"incendio": "zarzalejo-2020",
+"fecha": "2020-07-25",
+"papel": "control",
+"aparte": null,
+"formato": "png-lineal",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 7.64,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "zarzalejo-2020/2020-07-25/png-lineal@20m",
+"incendio": "zarzalejo-2020",
+"fecha": "2020-07-25",
+"papel": "control",
+"aparte": null,
+"formato": "png-lineal",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 11.64,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "zarzalejo-2020/2020-07-25/cb-por-defecto@sin-escala",
+"incendio": "zarzalejo-2020",
+"fecha": "2020-07-25",
+"papel": "control",
+"aparte": null,
+"formato": "cb-por-defecto",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 7.64,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "zarzalejo-2020/2020-07-25/cb-por-defecto@20m",
+"incendio": "zarzalejo-2020",
+"fecha": "2020-07-25",
+"papel": "control",
+"aparte": null,
+"formato": "cb-por-defecto",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 11.76,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "zarzalejo-2020/2020-07-25/cb-por-defecto-jpg@sin-escala",
+"incendio": "zarzalejo-2020",
+"fecha": "2020-07-25",
+"papel": "control",
+"aparte": null,
+"formato": "cb-por-defecto-jpg",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 2.84,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "zarzalejo-2020/2020-07-25/cb-por-defecto-jpg@20m",
+"incendio": "zarzalejo-2020",
+"fecha": "2020-07-25",
+"papel": "control",
+"aparte": null,
+"formato": "cb-por-defecto-jpg",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 3.12,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "zarzalejo-2020/2020-07-25/cb-por-defecto-60m@sin-escala",
+"incendio": "zarzalejo-2020",
+"fecha": "2020-07-25",
+"papel": "control",
+"aparte": null,
+"formato": "cb-por-defecto-60m",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 3.24,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "zarzalejo-2020/2020-07-25/cb-por-defecto-60m@60m",
+"incendio": "zarzalejo-2020",
+"fecha": "2020-07-25",
+"papel": "control",
+"aparte": null,
+"formato": "cb-por-defecto-60m",
+"escala_m": 60.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 3.24,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "vegas-de-matute-2026/2026-08-18/png-lineal@sin-escala",
+"incendio": "vegas-de-matute-2026",
+"fecha": "2026-08-18",
+"papel": "incendio",
+"aparte": null,
+"formato": "png-lineal",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 26.24,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "vegas-de-matute-2026/2026-08-18/png-lineal@20m",
+"incendio": "vegas-de-matute-2026",
+"fecha": "2026-08-18",
+"papel": "incendio",
+"aparte": null,
+"formato": "png-lineal",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 106.76,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "vegas-de-matute-2026/2026-08-18/cb-por-defecto@sin-escala",
+"incendio": "vegas-de-matute-2026",
+"fecha": "2026-08-18",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 27.08,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "vegas-de-matute-2026/2026-08-18/cb-por-defecto@20m",
+"incendio": "vegas-de-matute-2026",
+"fecha": "2026-08-18",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 137.6,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "vegas-de-matute-2026/2026-08-18/cb-por-defecto-jpg@sin-escala",
+"incendio": "vegas-de-matute-2026",
+"fecha": "2026-08-18",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto-jpg",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 4.64,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "vegas-de-matute-2026/2026-08-18/cb-por-defecto-jpg@20m",
+"incendio": "vegas-de-matute-2026",
+"fecha": "2026-08-18",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto-jpg",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 7.36,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "vegas-de-matute-2026/2026-08-18/cb-por-defecto-60m@sin-escala",
+"incendio": "vegas-de-matute-2026",
+"fecha": "2026-08-18",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto-60m",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 57.96,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "vegas-de-matute-2026/2026-08-18/cb-por-defecto-60m@60m",
+"incendio": "vegas-de-matute-2026",
+"fecha": "2026-08-18",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto-60m",
+"escala_m": 60.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 57.96,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "vegas-de-matute-2026/2026-08-13/png-lineal@sin-escala",
+"incendio": "vegas-de-matute-2026",
+"fecha": "2026-08-13",
+"papel": "incendio",
+"aparte": "nubes",
+"formato": "png-lineal",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 3.84,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "vegas-de-matute-2026/2026-08-13/png-lineal@20m",
+"incendio": "vegas-de-matute-2026",
+"fecha": "2026-08-13",
+"papel": "incendio",
+"aparte": "nubes",
+"formato": "png-lineal",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 20.72,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "vegas-de-matute-2026/2026-08-13/cb-por-defecto@sin-escala",
+"incendio": "vegas-de-matute-2026",
+"fecha": "2026-08-13",
+"papel": "incendio",
+"aparte": "nubes",
+"formato": "cb-por-defecto",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 3.44,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "vegas-de-matute-2026/2026-08-13/cb-por-defecto@20m",
+"incendio": "vegas-de-matute-2026",
+"fecha": "2026-08-13",
+"papel": "incendio",
+"aparte": "nubes",
+"formato": "cb-por-defecto",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 16.28,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "vegas-de-matute-2026/2026-08-13/cb-por-defecto-jpg@sin-escala",
+"incendio": "vegas-de-matute-2026",
+"fecha": "2026-08-13",
+"papel": "incendio",
+"aparte": "nubes",
+"formato": "cb-por-defecto-jpg",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 7.12,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "vegas-de-matute-2026/2026-08-13/cb-por-defecto-jpg@20m",
+"incendio": "vegas-de-matute-2026",
+"fecha": "2026-08-13",
+"papel": "incendio",
+"aparte": "nubes",
+"formato": "cb-por-defecto-jpg",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 47.04,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "vegas-de-matute-2026/2026-08-13/cb-por-defecto-60m@sin-escala",
+"incendio": "vegas-de-matute-2026",
+"fecha": "2026-08-13",
+"papel": "incendio",
+"aparte": "nubes",
+"formato": "cb-por-defecto-60m",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 5.76,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "vegas-de-matute-2026/2026-08-13/cb-por-defecto-60m@60m",
+"incendio": "vegas-de-matute-2026",
+"fecha": "2026-08-13",
+"papel": "incendio",
+"aparte": "nubes",
+"formato": "cb-por-defecto-60m",
+"escala_m": 60.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 5.76,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "vegas-de-matute-2026/2026-08-05/png-lineal@sin-escala",
+"incendio": "vegas-de-matute-2026",
+"fecha": "2026-08-05",
+"papel": "control",
+"aparte": null,
+"formato": "png-lineal",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 36.84,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "vegas-de-matute-2026/2026-08-05/png-lineal@20m",
+"incendio": "vegas-de-matute-2026",
+"fecha": "2026-08-05",
+"papel": "control",
+"aparte": null,
+"formato": "png-lineal",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 50.68,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "vegas-de-matute-2026/2026-08-05/cb-por-defecto@sin-escala",
+"incendio": "vegas-de-matute-2026",
+"fecha": "2026-08-05",
+"papel": "control",
+"aparte": null,
+"formato": "cb-por-defecto",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 40.76,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "vegas-de-matute-2026/2026-08-05/cb-por-defecto@20m",
+"incendio": "vegas-de-matute-2026",
+"fecha": "2026-08-05",
+"papel": "control",
+"aparte": null,
+"formato": "cb-por-defecto",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 63.72,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "vegas-de-matute-2026/2026-08-05/cb-por-defecto-jpg@sin-escala",
+"incendio": "vegas-de-matute-2026",
+"fecha": "2026-08-05",
+"papel": "control",
+"aparte": null,
+"formato": "cb-por-defecto-jpg",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 17.64,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "vegas-de-matute-2026/2026-08-05/cb-por-defecto-jpg@20m",
+"incendio": "vegas-de-matute-2026",
+"fecha": "2026-08-05",
+"papel": "control",
+"aparte": null,
+"formato": "cb-por-defecto-jpg",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 59.28,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "vegas-de-matute-2026/2026-08-05/cb-por-defecto-60m@sin-escala",
+"incendio": "vegas-de-matute-2026",
+"fecha": "2026-08-05",
+"papel": "control",
+"aparte": null,
+"formato": "cb-por-defecto-60m",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 37.44,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "vegas-de-matute-2026/2026-08-05/cb-por-defecto-60m@60m",
+"incendio": "vegas-de-matute-2026",
+"fecha": "2026-08-05",
+"papel": "control",
+"aparte": null,
+"formato": "cb-por-defecto-60m",
+"escala_m": 60.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 37.44,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "puentes-viejas-2026/2026-07-21/png-lineal@sin-escala",
+"incendio": "puentes-viejas-2026",
+"fecha": "2026-07-21",
+"papel": "incendio",
+"aparte": null,
+"formato": "png-lineal",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 28.56,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "puentes-viejas-2026/2026-07-21/png-lineal@20m",
+"incendio": "puentes-viejas-2026",
+"fecha": "2026-07-21",
+"papel": "incendio",
+"aparte": null,
+"formato": "png-lineal",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 102.36,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "puentes-viejas-2026/2026-07-21/cb-por-defecto@sin-escala",
+"incendio": "puentes-viejas-2026",
+"fecha": "2026-07-21",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 28.8,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "puentes-viejas-2026/2026-07-21/cb-por-defecto@20m",
+"incendio": "puentes-viejas-2026",
+"fecha": "2026-07-21",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 103.08,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "puentes-viejas-2026/2026-07-21/cb-por-defecto-jpg@sin-escala",
+"incendio": "puentes-viejas-2026",
+"fecha": "2026-07-21",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto-jpg",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 9.92,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "puentes-viejas-2026/2026-07-21/cb-por-defecto-jpg@20m",
+"incendio": "puentes-viejas-2026",
+"fecha": "2026-07-21",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto-jpg",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 37.76,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "puentes-viejas-2026/2026-07-21/cb-por-defecto-60m@sin-escala",
+"incendio": "puentes-viejas-2026",
+"fecha": "2026-07-21",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto-60m",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 63.0,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "puentes-viejas-2026/2026-07-21/cb-por-defecto-60m@60m",
+"incendio": "puentes-viejas-2026",
+"fecha": "2026-07-21",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto-60m",
+"escala_m": 60.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 63.0,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "puentes-viejas-2026/2026-07-03/png-lineal@sin-escala",
+"incendio": "puentes-viejas-2026",
+"fecha": "2026-07-03",
+"papel": "control",
+"aparte": null,
+"formato": "png-lineal",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 35.88,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "puentes-viejas-2026/2026-07-03/png-lineal@20m",
+"incendio": "puentes-viejas-2026",
+"fecha": "2026-07-03",
+"papel": "control",
+"aparte": null,
+"formato": "png-lineal",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 93.24,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "puentes-viejas-2026/2026-07-03/cb-por-defecto@sin-escala",
+"incendio": "puentes-viejas-2026",
+"fecha": "2026-07-03",
+"papel": "control",
+"aparte": null,
+"formato": "cb-por-defecto",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 35.96,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "puentes-viejas-2026/2026-07-03/cb-por-defecto@20m",
+"incendio": "puentes-viejas-2026",
+"fecha": "2026-07-03",
+"papel": "control",
+"aparte": null,
+"formato": "cb-por-defecto",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 93.44,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "puentes-viejas-2026/2026-07-03/cb-por-defecto-jpg@sin-escala",
+"incendio": "puentes-viejas-2026",
+"fecha": "2026-07-03",
+"papel": "control",
+"aparte": null,
+"formato": "cb-por-defecto-jpg",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 20.64,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "puentes-viejas-2026/2026-07-03/cb-por-defecto-jpg@20m",
+"incendio": "puentes-viejas-2026",
+"fecha": "2026-07-03",
+"papel": "control",
+"aparte": null,
+"formato": "cb-por-defecto-jpg",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 31.36,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "puentes-viejas-2026/2026-07-03/cb-por-defecto-60m@sin-escala",
+"incendio": "puentes-viejas-2026",
+"fecha": "2026-07-03",
+"papel": "control",
+"aparte": null,
+"formato": "cb-por-defecto-60m",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 46.08,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "puentes-viejas-2026/2026-07-03/cb-por-defecto-60m@60m",
+"incendio": "puentes-viejas-2026",
+"fecha": "2026-07-03",
+"papel": "control",
+"aparte": null,
+"formato": "cb-por-defecto-60m",
+"escala_m": 60.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 46.08,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "la-mierla-2026/2026-07-21/png-lineal@sin-escala",
+"incendio": "la-mierla-2026",
+"fecha": "2026-07-21",
+"papel": "incendio",
+"aparte": null,
+"formato": "png-lineal",
+"escala_m": null,
+"referencia": "EMS AOI01_DEL_M1",
+"sobra_lejos_ha": 176.0,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "la-mierla-2026/2026-07-21/png-lineal@20m",
+"incendio": "la-mierla-2026",
+"fecha": "2026-07-21",
+"papel": "incendio",
+"aparte": null,
+"formato": "png-lineal",
+"escala_m": 20.0,
+"referencia": "EMS AOI01_DEL_M1",
+"sobra_lejos_ha": 244.32,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "la-mierla-2026/2026-07-21/cb-por-defecto@sin-escala",
+"incendio": "la-mierla-2026",
+"fecha": "2026-07-21",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto",
+"escala_m": null,
+"referencia": "EMS AOI01_DEL_M1",
+"sobra_lejos_ha": 159.64,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "la-mierla-2026/2026-07-21/cb-por-defecto@20m",
+"incendio": "la-mierla-2026",
+"fecha": "2026-07-21",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto",
+"escala_m": 20.0,
+"referencia": "EMS AOI01_DEL_M1",
+"sobra_lejos_ha": 194.16,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "la-mierla-2026/2026-07-21/cb-por-defecto-jpg@sin-escala",
+"incendio": "la-mierla-2026",
+"fecha": "2026-07-21",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto-jpg",
+"escala_m": null,
+"referencia": "EMS AOI01_DEL_M1",
+"sobra_lejos_ha": 146.72,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "la-mierla-2026/2026-07-21/cb-por-defecto-jpg@20m",
+"incendio": "la-mierla-2026",
+"fecha": "2026-07-21",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto-jpg",
+"escala_m": 20.0,
+"referencia": "EMS AOI01_DEL_M1",
+"sobra_lejos_ha": 168.2,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "la-mierla-2026/2026-07-21/cb-por-defecto-60m@sin-escala",
+"incendio": "la-mierla-2026",
+"fecha": "2026-07-21",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto-60m",
+"escala_m": null,
+"referencia": "EMS AOI01_DEL_M1",
+"sobra_lejos_ha": 169.56,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "la-mierla-2026/2026-07-21/cb-por-defecto-60m@60m",
+"incendio": "la-mierla-2026",
+"fecha": "2026-07-21",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto-60m",
+"escala_m": 60.0,
+"referencia": "EMS AOI01_DEL_M1",
+"sobra_lejos_ha": 169.56,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "la-mierla-2026/2026-07-03/png-lineal@sin-escala",
+"incendio": "la-mierla-2026",
+"fecha": "2026-07-03",
+"papel": "control",
+"aparte": null,
+"formato": "png-lineal",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 472.88,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "la-mierla-2026/2026-07-03/png-lineal@20m",
+"incendio": "la-mierla-2026",
+"fecha": "2026-07-03",
+"papel": "control",
+"aparte": null,
+"formato": "png-lineal",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 159.2,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "la-mierla-2026/2026-07-03/cb-por-defecto@sin-escala",
+"incendio": "la-mierla-2026",
+"fecha": "2026-07-03",
+"papel": "control",
+"aparte": null,
+"formato": "cb-por-defecto",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 500.64,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "la-mierla-2026/2026-07-03/cb-por-defecto@20m",
+"incendio": "la-mierla-2026",
+"fecha": "2026-07-03",
+"papel": "control",
+"aparte": null,
+"formato": "cb-por-defecto",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 161.96,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "la-mierla-2026/2026-07-03/cb-por-defecto-jpg@sin-escala",
+"incendio": "la-mierla-2026",
+"fecha": "2026-07-03",
+"papel": "control",
+"aparte": null,
+"formato": "cb-por-defecto-jpg",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 359.64,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "la-mierla-2026/2026-07-03/cb-por-defecto-jpg@20m",
+"incendio": "la-mierla-2026",
+"fecha": "2026-07-03",
+"papel": "control",
+"aparte": null,
+"formato": "cb-por-defecto-jpg",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 100.2,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "la-mierla-2026/2026-07-03/cb-por-defecto-60m@sin-escala",
+"incendio": "la-mierla-2026",
+"fecha": "2026-07-03",
+"papel": "control",
+"aparte": null,
+"formato": "cb-por-defecto-60m",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 94.68,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "la-mierla-2026/2026-07-03/cb-por-defecto-60m@60m",
+"incendio": "la-mierla-2026",
+"fecha": "2026-07-03",
+"papel": "control",
+"aparte": null,
+"formato": "cb-por-defecto-60m",
+"escala_m": 60.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 94.68,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "la-mierla-2026/2026-07-16/png-lineal@sin-escala",
+"incendio": "la-mierla-2026",
+"fecha": "2026-07-16",
+"papel": "control",
+"aparte": "inicio",
+"formato": "png-lineal",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 1548.72,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "la-mierla-2026/2026-07-16/png-lineal@20m",
+"incendio": "la-mierla-2026",
+"fecha": "2026-07-16",
+"papel": "control",
+"aparte": "inicio",
+"formato": "png-lineal",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 914.96,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "la-mierla-2026/2026-07-16/cb-por-defecto@sin-escala",
+"incendio": "la-mierla-2026",
+"fecha": "2026-07-16",
+"papel": "control",
+"aparte": "inicio",
+"formato": "cb-por-defecto",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 1674.64,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "la-mierla-2026/2026-07-16/cb-por-defecto@20m",
+"incendio": "la-mierla-2026",
+"fecha": "2026-07-16",
+"papel": "control",
+"aparte": "inicio",
+"formato": "cb-por-defecto",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 943.76,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "la-mierla-2026/2026-07-16/cb-por-defecto-jpg@sin-escala",
+"incendio": "la-mierla-2026",
+"fecha": "2026-07-16",
+"papel": "control",
+"aparte": "inicio",
+"formato": "cb-por-defecto-jpg",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 1114.12,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "la-mierla-2026/2026-07-16/cb-por-defecto-jpg@20m",
+"incendio": "la-mierla-2026",
+"fecha": "2026-07-16",
+"papel": "control",
+"aparte": "inicio",
+"formato": "cb-por-defecto-jpg",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 389.4,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "la-mierla-2026/2026-07-16/cb-por-defecto-60m@sin-escala",
+"incendio": "la-mierla-2026",
+"fecha": "2026-07-16",
+"papel": "control",
+"aparte": "inicio",
+"formato": "cb-por-defecto-60m",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 391.68,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "la-mierla-2026/2026-07-16/cb-por-defecto-60m@60m",
+"incendio": "la-mierla-2026",
+"fecha": "2026-07-16",
+"papel": "control",
+"aparte": "inicio",
+"formato": "cb-por-defecto-60m",
+"escala_m": 60.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 391.68,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "brieva-2026/2026-07-24/png-lineal@sin-escala",
+"incendio": "brieva-2026",
+"fecha": "2026-07-24",
+"papel": "incendio",
+"aparte": null,
+"formato": "png-lineal",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 26.8,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "brieva-2026/2026-07-24/png-lineal@20m",
+"incendio": "brieva-2026",
+"fecha": "2026-07-24",
+"papel": "incendio",
+"aparte": null,
+"formato": "png-lineal",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 66.2,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "brieva-2026/2026-07-24/cb-por-defecto@sin-escala",
+"incendio": "brieva-2026",
+"fecha": "2026-07-24",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 34.24,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "brieva-2026/2026-07-24/cb-por-defecto@20m",
+"incendio": "brieva-2026",
+"fecha": "2026-07-24",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 84.16,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "brieva-2026/2026-07-24/cb-por-defecto-jpg@sin-escala",
+"incendio": "brieva-2026",
+"fecha": "2026-07-24",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto-jpg",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 34.6,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "brieva-2026/2026-07-24/cb-por-defecto-jpg@20m",
+"incendio": "brieva-2026",
+"fecha": "2026-07-24",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto-jpg",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 90.52,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "brieva-2026/2026-07-24/cb-por-defecto-60m@sin-escala",
+"incendio": "brieva-2026",
+"fecha": "2026-07-24",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto-60m",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 42.48,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "brieva-2026/2026-07-24/cb-por-defecto-60m@60m",
+"incendio": "brieva-2026",
+"fecha": "2026-07-24",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto-60m",
+"escala_m": 60.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 42.48,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "brieva-2026/2026-07-23/png-lineal@sin-escala",
+"incendio": "brieva-2026",
+"fecha": "2026-07-23",
+"papel": "incendio",
+"aparte": null,
+"formato": "png-lineal",
+"escala_m": null,
+"referencia": "EMS AOI01_DEL_M0",
+"sobra_lejos_ha": 5.68,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "brieva-2026/2026-07-23/png-lineal@20m",
+"incendio": "brieva-2026",
+"fecha": "2026-07-23",
+"papel": "incendio",
+"aparte": null,
+"formato": "png-lineal",
+"escala_m": 20.0,
+"referencia": "EMS AOI01_DEL_M0",
+"sobra_lejos_ha": 12.48,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "brieva-2026/2026-07-23/cb-por-defecto@sin-escala",
+"incendio": "brieva-2026",
+"fecha": "2026-07-23",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto",
+"escala_m": null,
+"referencia": "EMS AOI01_DEL_M0",
+"sobra_lejos_ha": 7.72,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "brieva-2026/2026-07-23/cb-por-defecto@20m",
+"incendio": "brieva-2026",
+"fecha": "2026-07-23",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto",
+"escala_m": 20.0,
+"referencia": "EMS AOI01_DEL_M0",
+"sobra_lejos_ha": 15.08,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "brieva-2026/2026-07-23/cb-por-defecto-jpg@sin-escala",
+"incendio": "brieva-2026",
+"fecha": "2026-07-23",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto-jpg",
+"escala_m": null,
+"referencia": "EMS AOI01_DEL_M0",
+"sobra_lejos_ha": 8.68,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "brieva-2026/2026-07-23/cb-por-defecto-jpg@20m",
+"incendio": "brieva-2026",
+"fecha": "2026-07-23",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto-jpg",
+"escala_m": 20.0,
+"referencia": "EMS AOI01_DEL_M0",
+"sobra_lejos_ha": 17.24,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "brieva-2026/2026-07-23/cb-por-defecto-60m@sin-escala",
+"incendio": "brieva-2026",
+"fecha": "2026-07-23",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto-60m",
+"escala_m": null,
+"referencia": "EMS AOI01_DEL_M0",
+"sobra_lejos_ha": 15.12,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "brieva-2026/2026-07-23/cb-por-defecto-60m@60m",
+"incendio": "brieva-2026",
+"fecha": "2026-07-23",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto-60m",
+"escala_m": 60.0,
+"referencia": "EMS AOI01_DEL_M0",
+"sobra_lejos_ha": 15.12,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "brieva-2026/2026-07-16/png-lineal@sin-escala",
+"incendio": "brieva-2026",
+"fecha": "2026-07-16",
+"papel": "control",
+"aparte": null,
+"formato": "png-lineal",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 15.04,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "brieva-2026/2026-07-16/png-lineal@20m",
+"incendio": "brieva-2026",
+"fecha": "2026-07-16",
+"papel": "control",
+"aparte": null,
+"formato": "png-lineal",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 24.48,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "brieva-2026/2026-07-16/cb-por-defecto@sin-escala",
+"incendio": "brieva-2026",
+"fecha": "2026-07-16",
+"papel": "control",
+"aparte": null,
+"formato": "cb-por-defecto",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 15.12,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "brieva-2026/2026-07-16/cb-por-defecto@20m",
+"incendio": "brieva-2026",
+"fecha": "2026-07-16",
+"papel": "control",
+"aparte": null,
+"formato": "cb-por-defecto",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 25.0,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "brieva-2026/2026-07-16/cb-por-defecto-jpg@sin-escala",
+"incendio": "brieva-2026",
+"fecha": "2026-07-16",
+"papel": "control",
+"aparte": null,
+"formato": "cb-por-defecto-jpg",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 18.36,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "brieva-2026/2026-07-16/cb-por-defecto-jpg@20m",
+"incendio": "brieva-2026",
+"fecha": "2026-07-16",
+"papel": "control",
+"aparte": null,
+"formato": "cb-por-defecto-jpg",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 31.92,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "brieva-2026/2026-07-16/cb-por-defecto-60m@sin-escala",
+"incendio": "brieva-2026",
+"fecha": "2026-07-16",
+"papel": "control",
+"aparte": null,
+"formato": "cb-por-defecto-60m",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 104.04,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "brieva-2026/2026-07-16/cb-por-defecto-60m@60m",
+"incendio": "brieva-2026",
+"fecha": "2026-07-16",
+"papel": "control",
+"aparte": null,
+"formato": "cb-por-defecto-60m",
+"escala_m": 60.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 104.04,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "brieva-2026/2026-07-21/png-lineal@sin-escala",
+"incendio": "brieva-2026",
+"fecha": "2026-07-21",
+"papel": "incendio",
+"aparte": "durante",
+"formato": "png-lineal",
+"escala_m": null,
+"referencia": "EMS AOI01_FEP_M0",
+"sobra_lejos_ha": 0.44,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "brieva-2026/2026-07-21/png-lineal@20m",
+"incendio": "brieva-2026",
+"fecha": "2026-07-21",
+"papel": "incendio",
+"aparte": "durante",
+"formato": "png-lineal",
+"escala_m": 20.0,
+"referencia": "EMS AOI01_FEP_M0",
+"sobra_lejos_ha": 3.64,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "brieva-2026/2026-07-21/cb-por-defecto@sin-escala",
+"incendio": "brieva-2026",
+"fecha": "2026-07-21",
+"papel": "incendio",
+"aparte": "durante",
+"formato": "cb-por-defecto",
+"escala_m": null,
+"referencia": "EMS AOI01_FEP_M0",
+"sobra_lejos_ha": 1.68,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "brieva-2026/2026-07-21/cb-por-defecto@20m",
+"incendio": "brieva-2026",
+"fecha": "2026-07-21",
+"papel": "incendio",
+"aparte": "durante",
+"formato": "cb-por-defecto",
+"escala_m": 20.0,
+"referencia": "EMS AOI01_FEP_M0",
+"sobra_lejos_ha": 5.16,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "brieva-2026/2026-07-21/cb-por-defecto-jpg@sin-escala",
+"incendio": "brieva-2026",
+"fecha": "2026-07-21",
+"papel": "incendio",
+"aparte": "durante",
+"formato": "cb-por-defecto-jpg",
+"escala_m": null,
+"referencia": "EMS AOI01_FEP_M0",
+"sobra_lejos_ha": 7.52,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "brieva-2026/2026-07-21/cb-por-defecto-jpg@20m",
+"incendio": "brieva-2026",
+"fecha": "2026-07-21",
+"papel": "incendio",
+"aparte": "durante",
+"formato": "cb-por-defecto-jpg",
+"escala_m": 20.0,
+"referencia": "EMS AOI01_FEP_M0",
+"sobra_lejos_ha": 11.52,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "brieva-2026/2026-07-21/cb-por-defecto-60m@sin-escala",
+"incendio": "brieva-2026",
+"fecha": "2026-07-21",
+"papel": "incendio",
+"aparte": "durante",
+"formato": "cb-por-defecto-60m",
+"escala_m": null,
+"referencia": "EMS AOI01_FEP_M0",
+"sobra_lejos_ha": 17.28,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "brieva-2026/2026-07-21/cb-por-defecto-60m@60m",
+"incendio": "brieva-2026",
+"fecha": "2026-07-21",
+"papel": "incendio",
+"aparte": "durante",
+"formato": "cb-por-defecto-60m",
+"escala_m": 60.0,
+"referencia": "EMS AOI01_FEP_M0",
+"sobra_lejos_ha": 17.28,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "toledo-2019/2019-07-01/png-lineal@sin-escala",
+"incendio": "toledo-2019",
+"fecha": "2019-07-01",
+"papel": "incendio",
+"aparte": null,
+"formato": "png-lineal",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 434.08,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "toledo-2019/2019-07-01/png-lineal@20m",
+"incendio": "toledo-2019",
+"fecha": "2019-07-01",
+"papel": "incendio",
+"aparte": null,
+"formato": "png-lineal",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 1179.12,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "toledo-2019/2019-07-01/cb-por-defecto@sin-escala",
+"incendio": "toledo-2019",
+"fecha": "2019-07-01",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 457.2,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "toledo-2019/2019-07-01/cb-por-defecto@20m",
+"incendio": "toledo-2019",
+"fecha": "2019-07-01",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 1209.28,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "toledo-2019/2019-07-01/cb-por-defecto-jpg@sin-escala",
+"incendio": "toledo-2019",
+"fecha": "2019-07-01",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto-jpg",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 460.28,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "toledo-2019/2019-07-01/cb-por-defecto-jpg@20m",
+"incendio": "toledo-2019",
+"fecha": "2019-07-01",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto-jpg",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 1129.32,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "toledo-2019/2019-07-01/cb-por-defecto-60m@sin-escala",
+"incendio": "toledo-2019",
+"fecha": "2019-07-01",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto-60m",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 730.8,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "toledo-2019/2019-07-01/cb-por-defecto-60m@60m",
+"incendio": "toledo-2019",
+"fecha": "2019-07-01",
+"papel": "incendio",
+"aparte": null,
+"formato": "cb-por-defecto-60m",
+"escala_m": 60.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 730.8,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": 0.0,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "toledo-2019/2019-06-26/png-lineal@sin-escala",
+"incendio": "toledo-2019",
+"fecha": "2019-06-26",
+"papel": "control",
+"aparte": null,
+"formato": "png-lineal",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 2373.92,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "toledo-2019/2019-06-26/png-lineal@20m",
+"incendio": "toledo-2019",
+"fecha": "2019-06-26",
+"papel": "control",
+"aparte": null,
+"formato": "png-lineal",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 2895.76,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "toledo-2019/2019-06-26/cb-por-defecto@sin-escala",
+"incendio": "toledo-2019",
+"fecha": "2019-06-26",
+"papel": "control",
+"aparte": null,
+"formato": "cb-por-defecto",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 2478.8,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "toledo-2019/2019-06-26/cb-por-defecto@20m",
+"incendio": "toledo-2019",
+"fecha": "2019-06-26",
+"papel": "control",
+"aparte": null,
+"formato": "cb-por-defecto",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 3006.56,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "toledo-2019/2019-06-26/cb-por-defecto-jpg@sin-escala",
+"incendio": "toledo-2019",
+"fecha": "2019-06-26",
+"papel": "control",
+"aparte": null,
+"formato": "cb-por-defecto-jpg",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 2348.72,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "toledo-2019/2019-06-26/cb-por-defecto-jpg@20m",
+"incendio": "toledo-2019",
+"fecha": "2019-06-26",
+"papel": "control",
+"aparte": null,
+"formato": "cb-por-defecto-jpg",
+"escala_m": 20.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 2896.28,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "toledo-2019/2019-06-26/cb-por-defecto-60m@sin-escala",
+"incendio": "toledo-2019",
+"fecha": "2019-06-26",
+"papel": "control",
+"aparte": null,
+"formato": "cb-por-defecto-60m",
+"escala_m": null,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 2216.16,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+},
+{
+"clave": "toledo-2019/2019-06-26/cb-por-defecto-60m@60m",
+"incendio": "toledo-2019",
+"fecha": "2019-06-26",
+"papel": "control",
+"aparte": null,
+"formato": "cb-por-defecto-60m",
+"escala_m": 60.0,
+"referencia": "EFFIS",
+"sobra_lejos_ha": 2216.16,
+"regla": {
+"sobra_quitada_ha": 0.0,
+"sobra_lejos_quitada_ha": 0.0,
+"sobra_anadida_ha": 0.0,
+"referencia_perdida_ha": 0.0,
+"referencia_ganada_ha": 0.0,
+"referencia_perdida_pct": null,
+"fuera_del_dominio_quitada_ha": 0.0
+}
+}
+]

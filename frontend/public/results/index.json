@@ -1,0 +1,82 @@
+{
+  "results": [
+    {
+      "slug": "avila-madrid-2026-07-26",
+      "title": "Ávila-Madrid, 26 jul 2026",
+      "description": "El par oficial principal: los JPEG de Indra, sin coordenadas ni escala, analizados con datos externos.",
+      "id": "9448ec25bd7f3633",
+      "path": "avila-madrid-2026-07-26/analysis.json",
+      "official": true,
+      "options": {
+        "scale_m": null,
+        "swir_composite": "B12-B8A-B04",
+        "main_fire_only": true,
+        "external_sources": [
+          "reference_library",
+          "ems",
+          "basemap",
+          "settlements",
+          "previous_scene"
+        ],
+        "date": "2026-07-26"
+      }
+    },
+    {
+      "slug": "niebla-2026-08-08",
+      "title": "Niebla (Huelva), 8 ago 2026",
+      "description": "Par oficial: los JPEG de Indra, sin coordenadas ni escala, analizados con datos externos.",
+      "id": "4c55c085672222a9",
+      "path": "niebla-2026-08-08/analysis.json",
+      "official": true,
+      "options": {
+        "scale_m": null,
+        "swir_composite": "B12-B8A-B04",
+        "main_fire_only": true,
+        "external_sources": [
+          "reference_library",
+          "ems",
+          "basemap",
+          "settlements",
+          "previous_scene"
+        ],
+        "date": "2026-08-08"
+      }
+    },
+    {
+      "slug": "la-mierla-2026-07-21",
+      "title": "La Mierla (Guadalajara), 21 jul 2026",
+      "description": "Par oficial: los JPEG de Indra, sin coordenadas ni escala, analizados con datos externos.",
+      "id": "4111635566c2b6ad",
+      "path": "la-mierla-2026-07-21/analysis.json",
+      "official": true,
+      "options": {
+        "scale_m": null,
+        "swir_composite": "B12-B8A-B04",
+        "main_fire_only": true,
+        "external_sources": [
+          "reference_library",
+          "ems",
+          "basemap",
+          "settlements",
+          "previous_scene"
+        ],
+        "date": "2026-07-21"
+      }
+    },
+    {
+      "slug": "sierra-oeste-2026-07-24",
+      "title": "Sierra Oeste, 24 jul 2026",
+      "description": "Incendio activo con humo. Par PNG lineal; escala de 20 m/px y fecha dadas.",
+      "id": "e6152d36a3b158d6",
+      "path": "sierra-oeste-2026-07-24/analysis.json",
+      "official": false,
+      "options": {
+        "scale_m": 20.0,
+        "swir_composite": "B12-B8A-B04",
+        "main_fire_only": true,
+        "external_sources": [],
+        "date": "2026-07-24"
+      }
+    }
+  ]
+}

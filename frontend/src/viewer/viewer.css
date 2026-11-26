@@ -1,0 +1,128 @@
+/* El Visor, con el diseño del mapa: la imagen a todo su hueco y, encima, los controles del mapa
+   (map/map.css: «Capas ▾», la leyenda y «Fondo»), «Comparar» con su cortina, como en la maqueta v23, y ⌂ y el zoom. */
+.viewer {
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+  background: var(--mapa-bg);
+}
+
+/* Los controles, fuera de lo que tapa la pantalla de B: las variables `--cromo-*`, `--leyenda-*` y
+   `--bajo-fichas` las pone la pantalla, en px desde el borde del visor. «Capas ▾» y «Comparar», bajo las fichas de
+   estado; la leyenda, abajo, hasta los controles de la derecha; «Fondo», ⌂ y el zoom, junto a la columna. */
+.viewer .map-bar {
+  top: var(--bajo-fichas, 14px);
+  left: 10px;
+}
+.viewer .map-legend {
+  left: 10px;
+  bottom: var(--leyenda-abajo, 14px);
+  max-width: calc(100% - var(--leyenda-derecha, 0px) - 10px);
+}
+.viewer .map-basemap {
+  right: calc(var(--cromo-derecha, 10px) + 42px);
+  bottom: var(--leyenda-abajo, 20px);
+}
+
+/* La cortina de «Comparar»: una línea blanca con el asa ◀▶ en medio, y un selector encima de cada lado. */
+.viewer-curtain {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  z-index: 7;
+  width: 0;
+}
+.viewer-curtain::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: -1px;
+  border-left: 2px solid #fff;
+  box-shadow: 0 0 6px rgb(0 0 0 / 0.6);
+}
+.viewer-curtain-handle {
+  position: absolute;
+  top: 50%;
+  left: -17px;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  margin-top: -17px;
+  border: 2px solid #fff;
+  background: var(--overlay-bg);
+  color: var(--overlay-ink);
+  font-size: 14px;
+  cursor: ew-resize;
+  touch-action: none;
+  user-select: none;
+}
+.viewer-curtain-handle:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.viewer-side {
+  position: absolute;
+  top: calc(var(--bajo-fichas, 14px) + 44px);
+  z-index: 7;
+}
+.viewer-side-left {
+  left: 14px;
+}
+.viewer-side-right {
+  right: calc(var(--cromo-derecha, 0px) + 14px);
+}
+.viewer-side select {
+  max-width: 44vw; /* en el móvil, los dos caben sin pisarse, como en la maqueta */
+  border: 1px solid var(--rule-2);
+  background: var(--overlay-bg);
+  color: var(--overlay-ink);
+  font: inherit;
+  font-size: 13.5px;
+  font-weight: 600;
+  padding: 5px 8px;
+}
+
+/* ⌂ y el zoom, abajo a la derecha, como los del mapa (MapLibre): «Fondo» va a su izquierda. */
+.viewer-nav {
+  position: absolute;
+  right: var(--cromo-derecha, 10px);
+  bottom: var(--leyenda-abajo, 20px);
+  z-index: 8;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.viewer-nav > div {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  box-shadow: 0 0 0 2px rgb(0 0 0 / 0.1);
+}
+.viewer-nav button {
+  display: grid;
+  place-items: center;
+  width: 29px;
+  height: 29px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #333; /* el de los iconos de MapLibre: los botones son blancos en todos los temas */
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+}
+.viewer-nav button + button {
+  border-top: 1px solid #ddd;
+}
+.viewer-nav button:hover {
+  background: rgb(0 0 0 / 0.05);
+}
+
+/* En el móvil, la leyenda va en la hoja de abajo, como en la maqueta: encima de la imagen tapaba media. */
+@media (max-width: 899px) {
+  .viewer .map-legend {
+    display: none;
+  }
+}

@@ -1,0 +1,2282 @@
+[
+ {
+  "grupo": "r22",
+  "sitio": "almeria-invernaderos",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 152.56
+ },
+ {
+  "grupo": "r22",
+  "sitio": "almeria-invernaderos",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 152.56
+ },
+ {
+  "grupo": "r22",
+  "sitio": "almeria-invernaderos",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 202.88
+ },
+ {
+  "grupo": "r22",
+  "sitio": "almeria-invernaderos",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 202.88
+ },
+ {
+  "grupo": "r22",
+  "sitio": "almeria-invernaderos",
+  "dia": "agosto",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 97.68
+ },
+ {
+  "grupo": "r22",
+  "sitio": "almeria-invernaderos",
+  "dia": "agosto",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 97.68
+ },
+ {
+  "grupo": "r22",
+  "sitio": "almeria-invernaderos",
+  "dia": "agosto",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 99.16
+ },
+ {
+  "grupo": "r22",
+  "sitio": "almeria-invernaderos",
+  "dia": "agosto",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 99.16
+ },
+ {
+  "grupo": "r22",
+  "sitio": "buendia",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 17.6
+ },
+ {
+  "grupo": "r22",
+  "sitio": "buendia",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 17.6
+ },
+ {
+  "grupo": "r22",
+  "sitio": "buendia",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 41.12
+ },
+ {
+  "grupo": "r22",
+  "sitio": "buendia",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 41.12
+ },
+ {
+  "grupo": "r22",
+  "sitio": "buendia",
+  "dia": "agosto",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 6.72
+ },
+ {
+  "grupo": "r22",
+  "sitio": "buendia",
+  "dia": "agosto",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 6.72
+ },
+ {
+  "grupo": "r22",
+  "sitio": "buendia",
+  "dia": "agosto",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 10.4
+ },
+ {
+  "grupo": "r22",
+  "sitio": "buendia",
+  "dia": "agosto",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 10.4
+ },
+ {
+  "grupo": "r22",
+  "sitio": "cadiz",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 51.72
+ },
+ {
+  "grupo": "r22",
+  "sitio": "cadiz",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 51.72
+ },
+ {
+  "grupo": "r22",
+  "sitio": "cadiz",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 74.16
+ },
+ {
+  "grupo": "r22",
+  "sitio": "cadiz",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 74.16
+ },
+ {
+  "grupo": "r22",
+  "sitio": "cadiz",
+  "dia": "agosto",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 25.28
+ },
+ {
+  "grupo": "r22",
+  "sitio": "cadiz",
+  "dia": "agosto",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 25.28
+ },
+ {
+  "grupo": "r22",
+  "sitio": "cadiz",
+  "dia": "agosto",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 15.72
+ },
+ {
+  "grupo": "r22",
+  "sitio": "cadiz",
+  "dia": "agosto",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 15.72
+ },
+ {
+  "grupo": "r22",
+  "sitio": "escombreras",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 261.2
+ },
+ {
+  "grupo": "r22",
+  "sitio": "escombreras",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 261.2
+ },
+ {
+  "grupo": "r22",
+  "sitio": "escombreras",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 300.52
+ },
+ {
+  "grupo": "r22",
+  "sitio": "escombreras",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 300.52
+ },
+ {
+  "grupo": "r22",
+  "sitio": "escombreras",
+  "dia": "agosto",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 173.08
+ },
+ {
+  "grupo": "r22",
+  "sitio": "escombreras",
+  "dia": "agosto",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 173.08
+ },
+ {
+  "grupo": "r22",
+  "sitio": "escombreras",
+  "dia": "agosto",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 166.76
+ },
+ {
+  "grupo": "r22",
+  "sitio": "escombreras",
+  "dia": "agosto",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 166.76
+ },
+ {
+  "grupo": "r22",
+  "sitio": "huelva-refineria",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 253.16
+ },
+ {
+  "grupo": "r22",
+  "sitio": "huelva-refineria",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 253.16
+ },
+ {
+  "grupo": "r22",
+  "sitio": "huelva-refineria",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 323.72
+ },
+ {
+  "grupo": "r22",
+  "sitio": "huelva-refineria",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 323.72
+ },
+ {
+  "grupo": "r22",
+  "sitio": "huelva-refineria",
+  "dia": "agosto",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 137.48
+ },
+ {
+  "grupo": "r22",
+  "sitio": "huelva-refineria",
+  "dia": "agosto",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 137.48
+ },
+ {
+  "grupo": "r22",
+  "sitio": "huelva-refineria",
+  "dia": "agosto",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 174.28
+ },
+ {
+  "grupo": "r22",
+  "sitio": "huelva-refineria",
+  "dia": "agosto",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 174.28
+ },
+ {
+  "grupo": "r22",
+  "sitio": "madrid",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 1548.44
+ },
+ {
+  "grupo": "r22",
+  "sitio": "madrid",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 1548.44
+ },
+ {
+  "grupo": "r22",
+  "sitio": "madrid",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 1997.44
+ },
+ {
+  "grupo": "r22",
+  "sitio": "madrid",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 1997.44
+ },
+ {
+  "grupo": "r22",
+  "sitio": "madrid",
+  "dia": "agosto",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 805.56
+ },
+ {
+  "grupo": "r22",
+  "sitio": "madrid",
+  "dia": "agosto",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 805.56
+ },
+ {
+  "grupo": "r22",
+  "sitio": "madrid",
+  "dia": "agosto",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 922.28
+ },
+ {
+  "grupo": "r22",
+  "sitio": "madrid",
+  "dia": "agosto",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 922.28
+ },
+ {
+  "grupo": "r22",
+  "sitio": "nubes-iberico",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 182.04
+ },
+ {
+  "grupo": "r22",
+  "sitio": "nubes-iberico",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 182.04
+ },
+ {
+  "grupo": "r22",
+  "sitio": "nubes-iberico",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 153.56
+ },
+ {
+  "grupo": "r22",
+  "sitio": "nubes-iberico",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 153.56
+ },
+ {
+  "grupo": "r22",
+  "sitio": "nubes-iberico",
+  "dia": "agosto",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 105.84
+ },
+ {
+  "grupo": "r22",
+  "sitio": "nubes-iberico",
+  "dia": "agosto",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 105.84
+ },
+ {
+  "grupo": "r22",
+  "sitio": "nubes-iberico",
+  "dia": "agosto",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 72.88
+ },
+ {
+  "grupo": "r22",
+  "sitio": "nubes-iberico",
+  "dia": "agosto",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 72.88
+ },
+ {
+  "grupo": "r22",
+  "sitio": "pirineo",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 116.64
+ },
+ {
+  "grupo": "r22",
+  "sitio": "pirineo",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 116.64
+ },
+ {
+  "grupo": "r22",
+  "sitio": "pirineo",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 221.04
+ },
+ {
+  "grupo": "r22",
+  "sitio": "pirineo",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 221.04
+ },
+ {
+  "grupo": "r22",
+  "sitio": "pirineo",
+  "dia": "agosto",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 29.76
+ },
+ {
+  "grupo": "r22",
+  "sitio": "pirineo",
+  "dia": "agosto",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 29.76
+ },
+ {
+  "grupo": "r22",
+  "sitio": "pirineo",
+  "dia": "agosto",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 87.84
+ },
+ {
+  "grupo": "r22",
+  "sitio": "pirineo",
+  "dia": "agosto",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 87.84
+ },
+ {
+  "grupo": "r22",
+  "sitio": "riotinto",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 909.4
+ },
+ {
+  "grupo": "r22",
+  "sitio": "riotinto",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 909.4
+ },
+ {
+  "grupo": "r22",
+  "sitio": "riotinto",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 1259.64
+ },
+ {
+  "grupo": "r22",
+  "sitio": "riotinto",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 1259.64
+ },
+ {
+  "grupo": "r22",
+  "sitio": "sines",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 1282.72
+ },
+ {
+  "grupo": "r22",
+  "sitio": "sines",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 1282.72
+ },
+ {
+  "grupo": "r22",
+  "sitio": "sines",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 1651.88
+ },
+ {
+  "grupo": "r22",
+  "sitio": "sines",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 1651.88
+ },
+ {
+  "grupo": "r22",
+  "sitio": "sines",
+  "dia": "agosto",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 803.4
+ },
+ {
+  "grupo": "r22",
+  "sitio": "sines",
+  "dia": "agosto",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 803.4
+ },
+ {
+  "grupo": "r22",
+  "sitio": "sines",
+  "dia": "agosto",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 890.04
+ },
+ {
+  "grupo": "r22",
+  "sitio": "sines",
+  "dia": "agosto",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 890.04
+ },
+ {
+  "grupo": "r22",
+  "sitio": "solar-guadix",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 270.88
+ },
+ {
+  "grupo": "r22",
+  "sitio": "solar-guadix",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 270.88
+ },
+ {
+  "grupo": "r22",
+  "sitio": "solar-guadix",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 331.08
+ },
+ {
+  "grupo": "r22",
+  "sitio": "solar-guadix",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 331.08
+ },
+ {
+  "grupo": "r22",
+  "sitio": "solar-sanlucar",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 1838.16
+ },
+ {
+  "grupo": "r22",
+  "sitio": "solar-sanlucar",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 1838.16
+ },
+ {
+  "grupo": "r22",
+  "sitio": "solar-sanlucar",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 2289.96
+ },
+ {
+  "grupo": "r22",
+  "sitio": "solar-sanlucar",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 2289.96
+ },
+ {
+  "grupo": "r22",
+  "sitio": "solar-sanlucar",
+  "dia": "agosto",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 1399.56
+ },
+ {
+  "grupo": "r22",
+  "sitio": "solar-sanlucar",
+  "dia": "agosto",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 1399.56
+ },
+ {
+  "grupo": "r22",
+  "sitio": "solar-sanlucar",
+  "dia": "agosto",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 1602.56
+ },
+ {
+  "grupo": "r22",
+  "sitio": "solar-sanlucar",
+  "dia": "agosto",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 1602.56
+ },
+ {
+  "grupo": "r22",
+  "sitio": "solar-usagre",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 399.12
+ },
+ {
+  "grupo": "r22",
+  "sitio": "solar-usagre",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 399.12
+ },
+ {
+  "grupo": "r22",
+  "sitio": "solar-usagre",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 121.12
+ },
+ {
+  "grupo": "r22",
+  "sitio": "solar-usagre",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 121.12
+ },
+ {
+  "grupo": "r22",
+  "sitio": "solar-usagre",
+  "dia": "agosto",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 217.36
+ },
+ {
+  "grupo": "r22",
+  "sitio": "solar-usagre",
+  "dia": "agosto",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 217.36
+ },
+ {
+  "grupo": "r22",
+  "sitio": "solar-usagre",
+  "dia": "agosto",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 76.88
+ },
+ {
+  "grupo": "r22",
+  "sitio": "solar-usagre",
+  "dia": "agosto",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 76.88
+ },
+ {
+  "grupo": "r22",
+  "sitio": "tarragona",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 735.96
+ },
+ {
+  "grupo": "r22",
+  "sitio": "tarragona",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 735.96
+ },
+ {
+  "grupo": "r22",
+  "sitio": "tarragona",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 905.2
+ },
+ {
+  "grupo": "r22",
+  "sitio": "tarragona",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 905.2
+ },
+ {
+  "grupo": "r22",
+  "sitio": "tarragona",
+  "dia": "agosto",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 324.64
+ },
+ {
+  "grupo": "r22",
+  "sitio": "tarragona",
+  "dia": "agosto",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 324.64
+ },
+ {
+  "grupo": "r22",
+  "sitio": "tarragona",
+  "dia": "agosto",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 355.2
+ },
+ {
+  "grupo": "r22",
+  "sitio": "tarragona",
+  "dia": "agosto",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 355.2
+ },
+ {
+  "grupo": "r22",
+  "sitio": "torrevieja",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 117.8
+ },
+ {
+  "grupo": "r22",
+  "sitio": "torrevieja",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 117.8
+ },
+ {
+  "grupo": "r22",
+  "sitio": "torrevieja",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 117.28
+ },
+ {
+  "grupo": "r22",
+  "sitio": "torrevieja",
+  "dia": "agosto",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 117.28
+ },
+ {
+  "grupo": "r22",
+  "sitio": "torrevieja",
+  "dia": "agosto",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 16.92
+ },
+ {
+  "grupo": "r22",
+  "sitio": "torrevieja",
+  "dia": "agosto",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 16.92
+ },
+ {
+  "grupo": "r22",
+  "sitio": "torrevieja",
+  "dia": "agosto",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 46.84
+ },
+ {
+  "grupo": "r22",
+  "sitio": "torrevieja",
+  "dia": "agosto",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 46.84
+ },
+ {
+  "grupo": "r22",
+  "sitio": "almeria-invernaderos",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 9.32
+ },
+ {
+  "grupo": "r22",
+  "sitio": "almeria-invernaderos",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 9.32
+ },
+ {
+  "grupo": "r22",
+  "sitio": "almeria-invernaderos",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 19.72
+ },
+ {
+  "grupo": "r22",
+  "sitio": "almeria-invernaderos",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 19.72
+ },
+ {
+  "grupo": "r22",
+  "sitio": "almeria-invernaderos",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 6.4
+ },
+ {
+  "grupo": "r22",
+  "sitio": "almeria-invernaderos",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 6.4
+ },
+ {
+  "grupo": "r22",
+  "sitio": "almeria-invernaderos",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 11.24
+ },
+ {
+  "grupo": "r22",
+  "sitio": "almeria-invernaderos",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 11.24
+ },
+ {
+  "grupo": "r22",
+  "sitio": "buendia",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 4.24
+ },
+ {
+  "grupo": "r22",
+  "sitio": "buendia",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 4.24
+ },
+ {
+  "grupo": "r22",
+  "sitio": "buendia",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 35.04
+ },
+ {
+  "grupo": "r22",
+  "sitio": "buendia",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 35.04
+ },
+ {
+  "grupo": "r22",
+  "sitio": "buendia",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 4.04
+ },
+ {
+  "grupo": "r22",
+  "sitio": "buendia",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 4.04
+ },
+ {
+  "grupo": "r22",
+  "sitio": "buendia",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 5.8
+ },
+ {
+  "grupo": "r22",
+  "sitio": "buendia",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 5.8
+ },
+ {
+  "grupo": "r22",
+  "sitio": "cadiz",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 58.68
+ },
+ {
+  "grupo": "r22",
+  "sitio": "cadiz",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 58.68
+ },
+ {
+  "grupo": "r22",
+  "sitio": "cadiz",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 75.52
+ },
+ {
+  "grupo": "r22",
+  "sitio": "cadiz",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 75.52
+ },
+ {
+  "grupo": "r22",
+  "sitio": "cadiz",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 31.88
+ },
+ {
+  "grupo": "r22",
+  "sitio": "cadiz",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 31.88
+ },
+ {
+  "grupo": "r22",
+  "sitio": "cadiz",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 32.16
+ },
+ {
+  "grupo": "r22",
+  "sitio": "cadiz",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 32.16
+ },
+ {
+  "grupo": "r22",
+  "sitio": "escombreras",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 172.32
+ },
+ {
+  "grupo": "r22",
+  "sitio": "escombreras",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 172.32
+ },
+ {
+  "grupo": "r22",
+  "sitio": "escombreras",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 182.56
+ },
+ {
+  "grupo": "r22",
+  "sitio": "escombreras",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 182.56
+ },
+ {
+  "grupo": "r22",
+  "sitio": "escombreras",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 118.76
+ },
+ {
+  "grupo": "r22",
+  "sitio": "escombreras",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 118.76
+ },
+ {
+  "grupo": "r22",
+  "sitio": "escombreras",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 102.56
+ },
+ {
+  "grupo": "r22",
+  "sitio": "escombreras",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 102.56
+ },
+ {
+  "grupo": "r22",
+  "sitio": "huelva-refineria",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 97.8
+ },
+ {
+  "grupo": "r22",
+  "sitio": "huelva-refineria",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 97.8
+ },
+ {
+  "grupo": "r22",
+  "sitio": "huelva-refineria",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 201.12
+ },
+ {
+  "grupo": "r22",
+  "sitio": "huelva-refineria",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 201.12
+ },
+ {
+  "grupo": "r22",
+  "sitio": "huelva-refineria",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 65.44
+ },
+ {
+  "grupo": "r22",
+  "sitio": "huelva-refineria",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 65.44
+ },
+ {
+  "grupo": "r22",
+  "sitio": "huelva-refineria",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 102.68
+ },
+ {
+  "grupo": "r22",
+  "sitio": "huelva-refineria",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 102.68
+ },
+ {
+  "grupo": "r22",
+  "sitio": "madrid",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 5,
+  "quemado_ha": 2271.44
+ },
+ {
+  "grupo": "r22",
+  "sitio": "madrid",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 6,
+  "quemado_ha": 2271.44
+ },
+ {
+  "grupo": "r22",
+  "sitio": "madrid",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 5,
+  "quemado_ha": 3014.88
+ },
+ {
+  "grupo": "r22",
+  "sitio": "madrid",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 6,
+  "quemado_ha": 3014.88
+ },
+ {
+  "grupo": "r22",
+  "sitio": "madrid",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 1462.32
+ },
+ {
+  "grupo": "r22",
+  "sitio": "madrid",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 1462.32
+ },
+ {
+  "grupo": "r22",
+  "sitio": "madrid",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 1731.6
+ },
+ {
+  "grupo": "r22",
+  "sitio": "madrid",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 1731.6
+ },
+ {
+  "grupo": "r22",
+  "sitio": "nubes-iberico",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 32.24
+ },
+ {
+  "grupo": "r22",
+  "sitio": "nubes-iberico",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 32.24
+ },
+ {
+  "grupo": "r22",
+  "sitio": "nubes-iberico",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 90.2
+ },
+ {
+  "grupo": "r22",
+  "sitio": "nubes-iberico",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 90.2
+ },
+ {
+  "grupo": "r22",
+  "sitio": "nubes-iberico",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 7.84
+ },
+ {
+  "grupo": "r22",
+  "sitio": "nubes-iberico",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 7.84
+ },
+ {
+  "grupo": "r22",
+  "sitio": "nubes-iberico",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 22.72
+ },
+ {
+  "grupo": "r22",
+  "sitio": "nubes-iberico",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 22.72
+ },
+ {
+  "grupo": "r22",
+  "sitio": "pirineo",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 19.8
+ },
+ {
+  "grupo": "r22",
+  "sitio": "pirineo",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 19.8
+ },
+ {
+  "grupo": "r22",
+  "sitio": "pirineo",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 73.48
+ },
+ {
+  "grupo": "r22",
+  "sitio": "pirineo",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 73.48
+ },
+ {
+  "grupo": "r22",
+  "sitio": "pirineo",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 3.92
+ },
+ {
+  "grupo": "r22",
+  "sitio": "pirineo",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 3.92
+ },
+ {
+  "grupo": "r22",
+  "sitio": "pirineo",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 21.8
+ },
+ {
+  "grupo": "r22",
+  "sitio": "pirineo",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 21.8
+ },
+ {
+  "grupo": "r22",
+  "sitio": "riotinto",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 337.08
+ },
+ {
+  "grupo": "r22",
+  "sitio": "riotinto",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 337.08
+ },
+ {
+  "grupo": "r22",
+  "sitio": "riotinto",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 536.04
+ },
+ {
+  "grupo": "r22",
+  "sitio": "riotinto",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 536.04
+ },
+ {
+  "grupo": "r22",
+  "sitio": "riotinto",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 231.92
+ },
+ {
+  "grupo": "r22",
+  "sitio": "riotinto",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 231.92
+ },
+ {
+  "grupo": "r22",
+  "sitio": "riotinto",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 276.48
+ },
+ {
+  "grupo": "r22",
+  "sitio": "riotinto",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 276.48
+ },
+ {
+  "grupo": "r22",
+  "sitio": "sines",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 751.64
+ },
+ {
+  "grupo": "r22",
+  "sitio": "sines",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 751.64
+ },
+ {
+  "grupo": "r22",
+  "sitio": "sines",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 667.8
+ },
+ {
+  "grupo": "r22",
+  "sitio": "sines",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 667.8
+ },
+ {
+  "grupo": "r22",
+  "sitio": "sines",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 452.08
+ },
+ {
+  "grupo": "r22",
+  "sitio": "sines",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 452.08
+ },
+ {
+  "grupo": "r22",
+  "sitio": "sines",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 516.84
+ },
+ {
+  "grupo": "r22",
+  "sitio": "sines",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 516.84
+ },
+ {
+  "grupo": "r22",
+  "sitio": "solar-guadix",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 326.92
+ },
+ {
+  "grupo": "r22",
+  "sitio": "solar-guadix",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 326.92
+ },
+ {
+  "grupo": "r22",
+  "sitio": "solar-guadix",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 422.56
+ },
+ {
+  "grupo": "r22",
+  "sitio": "solar-guadix",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 422.56
+ },
+ {
+  "grupo": "r22",
+  "sitio": "solar-sanlucar",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 1080.8
+ },
+ {
+  "grupo": "r22",
+  "sitio": "solar-sanlucar",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 1080.8
+ },
+ {
+  "grupo": "r22",
+  "sitio": "solar-sanlucar",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 1296.68
+ },
+ {
+  "grupo": "r22",
+  "sitio": "solar-sanlucar",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 1296.68
+ },
+ {
+  "grupo": "r22",
+  "sitio": "solar-sanlucar",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 866.2
+ },
+ {
+  "grupo": "r22",
+  "sitio": "solar-sanlucar",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 866.2
+ },
+ {
+  "grupo": "r22",
+  "sitio": "solar-sanlucar",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 945.8
+ },
+ {
+  "grupo": "r22",
+  "sitio": "solar-sanlucar",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 945.8
+ },
+ {
+  "grupo": "r22",
+  "sitio": "solar-usagre",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 463.6
+ },
+ {
+  "grupo": "r22",
+  "sitio": "solar-usagre",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 463.6
+ },
+ {
+  "grupo": "r22",
+  "sitio": "solar-usagre",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 235.72
+ },
+ {
+  "grupo": "r22",
+  "sitio": "solar-usagre",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 235.72
+ },
+ {
+  "grupo": "r22",
+  "sitio": "solar-usagre",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 268.64
+ },
+ {
+  "grupo": "r22",
+  "sitio": "solar-usagre",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 268.64
+ },
+ {
+  "grupo": "r22",
+  "sitio": "solar-usagre",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 79.08
+ },
+ {
+  "grupo": "r22",
+  "sitio": "solar-usagre",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 79.08
+ },
+ {
+  "grupo": "r22",
+  "sitio": "tarragona",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 165.76
+ },
+ {
+  "grupo": "r22",
+  "sitio": "tarragona",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 165.76
+ },
+ {
+  "grupo": "r22",
+  "sitio": "tarragona",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 304.72
+ },
+ {
+  "grupo": "r22",
+  "sitio": "tarragona",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 304.72
+ },
+ {
+  "grupo": "r22",
+  "sitio": "tarragona",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 103.64
+ },
+ {
+  "grupo": "r22",
+  "sitio": "tarragona",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 103.64
+ },
+ {
+  "grupo": "r22",
+  "sitio": "tarragona",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 110.04
+ },
+ {
+  "grupo": "r22",
+  "sitio": "tarragona",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 110.04
+ },
+ {
+  "grupo": "r22",
+  "sitio": "torrevieja",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 53.36
+ },
+ {
+  "grupo": "r22",
+  "sitio": "torrevieja",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 53.36
+ },
+ {
+  "grupo": "r22",
+  "sitio": "torrevieja",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 86.76
+ },
+ {
+  "grupo": "r22",
+  "sitio": "torrevieja",
+  "dia": "julio",
+  "caso": "png-lineal",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 86.76
+ },
+ {
+  "grupo": "r22",
+  "sitio": "torrevieja",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 8.4
+ },
+ {
+  "grupo": "r22",
+  "sitio": "torrevieja",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": null,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 8.4
+ },
+ {
+  "grupo": "r22",
+  "sitio": "torrevieja",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "base",
+  "fuego_px": 0,
+  "quemado_ha": 23.36
+ },
+ {
+  "grupo": "r22",
+  "sitio": "torrevieja",
+  "dia": "julio",
+  "caso": "jpg",
+  "escala": 20.0,
+  "variante": "lin20h",
+  "fuego_px": 0,
+  "quemado_ha": 23.36
+ }
+]

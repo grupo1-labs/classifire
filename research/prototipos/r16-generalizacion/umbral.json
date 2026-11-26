@@ -1,0 +1,3894 @@
+[
+ {
+  "incendio": "huelva-2026",
+  "dia": "control",
+  "caso": "png-lineal",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 30.88,
+  "falta_ha": null,
+  "umbral": -0.15,
+  "sobra": {
+   "todo": {
+    "agua y orillas": 0.24,
+    "superficie: pasto": 30.16,
+    "superficie: cultivo": 0.48
+   }
+  }
+ },
+ {
+  "incendio": "huelva-2026",
+  "dia": "evento",
+  "caso": "png-lineal",
+  "iou": 0.8263,
+  "ce": 0.0833,
+  "oe": 0.1066,
+  "area_err_pct": 0.9052,
+  "quemado_ha": 3863.28,
+  "falta_ha": 417.36,
+  "umbral": -0.15,
+  "sobra": {
+   "dominio": {
+    "cambio reciente: pasto": 24.68,
+    "cambio reciente: cultivo": 7.48,
+    "agua y orillas": 22.0,
+    "cambio reciente: urbano": 2.24,
+    "cambio reciente: matorral": 1.92,
+    "quemado reciente que EMS no delimita": 1.64,
+    "cambio reciente: suelo desnudo": 2.88,
+    "cicatriz vieja (EFFIS)": 0.08,
+    "estable (también en el control): pasto": 3.28,
+    "cambio reciente: arbolado": 0.16
+   },
+   "fuera": {
+    "cambio reciente: pasto": 21.32,
+    "cambio reciente: matorral": 0.04,
+    "agua y orillas": 1.08,
+    "cambio reciente: urbano": 3.2,
+    "cambio reciente: suelo desnudo": 0.16,
+    "quemado reciente que EMS no delimita": 18.92,
+    "cambio reciente: cultivo": 0.12,
+    "cambio reciente: arbolado": 1.24
+   }
+  }
+ },
+ {
+  "incendio": "huelva-2026",
+  "dia": "control",
+  "caso": "cb-por-defecto",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 30.96,
+  "falta_ha": null,
+  "umbral": -0.15,
+  "sobra": {
+   "todo": {
+    "agua y orillas": 0.24,
+    "superficie: pasto": 30.24,
+    "superficie: cultivo": 0.48
+   }
+  }
+ },
+ {
+  "incendio": "huelva-2026",
+  "dia": "evento",
+  "caso": "cb-por-defecto",
+  "iou": 0.8295,
+  "ce": 0.0787,
+  "oe": 0.1072,
+  "area_err_pct": 0.3321,
+  "quemado_ha": 3836.72,
+  "falta_ha": 419.88,
+  "umbral": -0.15,
+  "sobra": {
+   "dominio": {
+    "cambio reciente: pasto": 10.8,
+    "cambio reciente: cultivo": 7.84,
+    "agua y orillas": 18.2,
+    "cambio reciente: matorral": 2.28,
+    "quemado reciente que EMS no delimita": 1.64,
+    "cambio reciente: suelo desnudo": 2.8,
+    "cicatriz vieja (EFFIS)": 0.08,
+    "estable (también en el control): pasto": 0.28,
+    "cambio reciente: arbolado": 0.16,
+    "cambio reciente: urbano": 0.96
+   },
+   "fuera": {
+    "cambio reciente: pasto": 19.76,
+    "cambio reciente: matorral": 0.04,
+    "agua y orillas": 1.08,
+    "cambio reciente: suelo desnudo": 0.08,
+    "quemado reciente que EMS no delimita": 18.92,
+    "cambio reciente: arbolado": 1.24,
+    "cambio reciente: cultivo": 0.08
+   }
+  }
+ },
+ {
+  "incendio": "aragon-2026",
+  "dia": "control",
+  "caso": "png-lineal",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 8.4,
+  "falta_ha": null,
+  "umbral": -0.15,
+  "sobra": {
+   "todo": {
+    "superficie: suelo desnudo": 0.16,
+    "superficie: cultivo": 8.24
+   }
+  }
+ },
+ {
+  "incendio": "aragon-2026",
+  "dia": "evento",
+  "caso": "png-lineal",
+  "iou": 0.7903,
+  "ce": 0.083,
+  "oe": 0.1488,
+  "area_err_pct": -4.9728,
+  "quemado_ha": 10190.72,
+  "falta_ha": 1625.2,
+  "umbral": -0.15,
+  "sobra": {
+   "dominio": {
+    "cambio reciente: cultivo": 7.88,
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 12.04,
+    "quemado reciente que EMS no delimita": 33.32,
+    "nube, sombra o humo (SCL)": 4.28,
+    "cambio reciente: suelo desnudo": 0.04,
+    "cambio reciente: pasto": 5.2,
+    "agua y orillas": 0.04,
+    "cambio reciente: arbolado": 0.12,
+    "cambio reciente: urbano": 0.16,
+    "cicatriz vieja (EFFIS)": 1.6,
+    "cambio reciente: matorral": 0.08
+   },
+   "fuera": {
+    "quemado reciente que EMS no delimita": 2.48,
+    "mismo incendio fuera del dominio": 51.76,
+    "cicatriz vieja (EFFIS)": 0.32
+   }
+  }
+ },
+ {
+  "incendio": "aragon-2026",
+  "dia": "control",
+  "caso": "cb-por-defecto",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 8.96,
+  "falta_ha": null,
+  "umbral": -0.15,
+  "sobra": {
+   "todo": {
+    "superficie: suelo desnudo": 0.16,
+    "superficie: cultivo": 8.8
+   }
+  }
+ },
+ {
+  "incendio": "aragon-2026",
+  "dia": "evento",
+  "caso": "cb-por-defecto",
+  "iou": 0.7897,
+  "ce": 0.0825,
+  "oe": 0.1498,
+  "area_err_pct": -5.1314,
+  "quemado_ha": 10173.72,
+  "falta_ha": 1636.36,
+  "umbral": -0.15,
+  "sobra": {
+   "dominio": {
+    "cambio reciente: cultivo": 8.32,
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 11.12,
+    "quemado reciente que EMS no delimita": 34.64,
+    "nube, sombra o humo (SCL)": 2.96,
+    "cambio reciente: pasto": 4.88,
+    "agua y orillas": 0.04,
+    "cicatriz vieja (EFFIS)": 1.6,
+    "cambio reciente: matorral": 0.08,
+    "cambio reciente: arbolado": 0.04
+   },
+   "fuera": {
+    "quemado reciente que EMS no delimita": 2.36,
+    "mismo incendio fuera del dominio": 51.76,
+    "cicatriz vieja (EFFIS)": 0.32
+   }
+  }
+ },
+ {
+  "incendio": "castellon-2026",
+  "dia": "control",
+  "caso": "png-lineal",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 86.8,
+  "falta_ha": null,
+  "umbral": -0.15,
+  "sobra": {
+   "todo": {
+    "superficie: matorral": 86.52,
+    "superficie: arbolado": 0.28
+   }
+  }
+ },
+ {
+  "incendio": "castellon-2026",
+  "dia": "evento",
+  "caso": "png-lineal",
+  "iou": 0.7359,
+  "ce": 0.0133,
+  "oe": 0.2567,
+  "area_err_pct": -23.8374,
+  "quemado_ha": 5601.12,
+  "falta_ha": 1858.28,
+  "umbral": -0.15,
+  "sobra": {
+   "dominio": {
+    "cambio reciente: urbano": 8.2,
+    "agua y orillas": 0.08,
+    "quemado reciente que EMS no delimita": 1.44
+   },
+   "fuera": {
+    "quemado reciente que EMS no delimita": 1.84,
+    "cambio reciente: urbano": 0.6,
+    "estable (también en el control): matorral": 145.24,
+    "agua y orillas": 0.36,
+    "cambio reciente: arbolado": 0.96
+   }
+  }
+ },
+ {
+  "incendio": "castellon-2026",
+  "dia": "control",
+  "caso": "cb-por-defecto",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 86.8,
+  "falta_ha": null,
+  "umbral": -0.15,
+  "sobra": {
+   "todo": {
+    "superficie: matorral": 86.52,
+    "superficie: arbolado": 0.28
+   }
+  }
+ },
+ {
+  "incendio": "castellon-2026",
+  "dia": "evento",
+  "caso": "cb-por-defecto",
+  "iou": 0.7358,
+  "ce": 0.0135,
+  "oe": 0.2567,
+  "area_err_pct": -23.8245,
+  "quemado_ha": 5602.28,
+  "falta_ha": 1858.24,
+  "umbral": -0.15,
+  "sobra": {
+   "dominio": {
+    "cambio reciente: urbano": 8.88,
+    "agua y orillas": 0.08,
+    "quemado reciente que EMS no delimita": 1.44
+   },
+   "fuera": {
+    "quemado reciente que EMS no delimita": 1.84,
+    "cambio reciente: urbano": 0.84,
+    "estable (también en el control): matorral": 145.24,
+    "agua y orillas": 0.36,
+    "cambio reciente: arbolado": 0.96
+   }
+  }
+ },
+ {
+  "incendio": "trancoso-2025",
+  "dia": "control",
+  "caso": "png-lineal",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 7.96,
+  "falta_ha": null,
+  "umbral": -0.15,
+  "sobra": {
+   "todo": {
+    "superficie: urbano": 0.2,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 7.76
+   }
+  }
+ },
+ {
+  "incendio": "trancoso-2025",
+  "dia": "evento",
+  "caso": "png-lineal",
+  "iou": 0.1434,
+  "ce": 0.2061,
+  "oe": 0.8511,
+  "area_err_pct": -81.1874,
+  "quemado_ha": 1640.2,
+  "falta_ha": 7015.44,
+  "umbral": -0.15,
+  "sobra": {
+   "dominio": {
+    "quemado reciente que EMS no delimita": 79.0,
+    "cambio reciente: pasto": 21.72,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 14.56,
+    "cambio reciente: urbano": 8.8,
+    "cambio reciente: cultivo": 68.88,
+    "cambio reciente: arbolado": 0.08,
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 1.2,
+    "agua y orillas": 0.04
+   },
+   "fuera": {
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 0.68,
+    "cambio reciente: pasto": 4.88,
+    "cambio reciente: urbano": 2.8,
+    "mismo incendio fuera del dominio": 76.8,
+    "cambio reciente: cultivo": 6.4,
+    "nube, sombra o humo (SCL)": 0.08,
+    "quemado reciente que EMS no delimita": 2.52
+   }
+  }
+ },
+ {
+  "incendio": "trancoso-2025",
+  "dia": "control",
+  "caso": "cb-por-defecto",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 9.96,
+  "falta_ha": null,
+  "umbral": -0.15,
+  "sobra": {
+   "todo": {
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 9.72,
+    "superficie: urbano": 0.24
+   }
+  }
+ },
+ {
+  "incendio": "trancoso-2025",
+  "dia": "evento",
+  "caso": "cb-por-defecto",
+  "iou": 0.1432,
+  "ce": 0.2183,
+  "oe": 0.8509,
+  "area_err_pct": -80.8681,
+  "quemado_ha": 1684.88,
+  "falta_ha": 7013.76,
+  "umbral": -0.15,
+  "sobra": {
+   "dominio": {
+    "quemado reciente que EMS no delimita": 79.08,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 22.24,
+    "cambio reciente: pasto": 24.88,
+    "cambio reciente: urbano": 10.36,
+    "cambio reciente: cultivo": 76.48,
+    "cambio reciente: arbolado": 0.08,
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 1.2,
+    "agua y orillas": 0.04
+   },
+   "fuera": {
+    "mismo incendio fuera del dominio": 89.0,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 0.68,
+    "cambio reciente: pasto": 4.96,
+    "cambio reciente: urbano": 2.8,
+    "cambio reciente: cultivo": 8.16,
+    "nube, sombra o humo (SCL)": 0.08,
+    "quemado reciente que EMS no delimita": 6.92
+   }
+  }
+ },
+ {
+  "incendio": "ferreruela-2025",
+  "dia": "control",
+  "caso": "png-lineal",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 49.24,
+  "falta_ha": null,
+  "umbral": -0.15,
+  "sobra": {
+   "todo": {
+    "cicatriz vieja (EFFIS)": 27.36,
+    "superficie: urbano": 1.08,
+    "superficie: pasto": 8.32,
+    "agua y orillas": 0.24,
+    "superficie: cultivo": 12.24
+   }
+  }
+ },
+ {
+  "incendio": "ferreruela-2025",
+  "dia": "evento",
+  "caso": "png-lineal",
+  "iou": 0.9219,
+  "ce": 0.0144,
+  "oe": 0.0655,
+  "area_err_pct": -4.0686,
+  "quemado_ha": 5881.08,
+  "falta_ha": 406.4,
+  "umbral": -0.15,
+  "sobra": {
+   "dominio": {
+    "cicatriz vieja (EFFIS)": 11.76,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 1.0,
+    "cambio reciente: urbano": 2.56,
+    "cambio reciente: pasto": 0.72,
+    "cambio reciente: cultivo": 5.32,
+    "quemado reciente que EMS no delimita": 0.88,
+    "cambio reciente: suelo desnudo": 0.04,
+    "agua y orillas": 2.24
+   },
+   "fuera": {
+    "cambio reciente: urbano": 0.04
+   }
+  }
+ },
+ {
+  "incendio": "ferreruela-2025",
+  "dia": "control",
+  "caso": "cb-por-defecto",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 58.68,
+  "falta_ha": null,
+  "umbral": -0.15,
+  "sobra": {
+   "todo": {
+    "cicatriz vieja (EFFIS)": 36.72,
+    "superficie: urbano": 1.08,
+    "superficie: pasto": 8.32,
+    "agua y orillas": 0.24,
+    "superficie: cultivo": 12.32
+   }
+  }
+ },
+ {
+  "incendio": "ferreruela-2025",
+  "dia": "evento",
+  "caso": "cb-por-defecto",
+  "iou": 0.9212,
+  "ce": 0.0152,
+  "oe": 0.0655,
+  "area_err_pct": -3.9962,
+  "quemado_ha": 5885.52,
+  "falta_ha": 406.36,
+  "umbral": -0.15,
+  "sobra": {
+   "dominio": {
+    "cicatriz vieja (EFFIS)": 13.32,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 1.0,
+    "cambio reciente: urbano": 2.68,
+    "cambio reciente: pasto": 1.0,
+    "cambio reciente: cultivo": 6.56,
+    "quemado reciente que EMS no delimita": 1.24,
+    "estable (también en el control): cultivo": 0.08,
+    "cambio reciente: suelo desnudo": 0.04,
+    "agua y orillas": 2.24
+   },
+   "fuera": {
+    "cambio reciente: urbano": 0.04
+   }
+  }
+ },
+ {
+  "incendio": "varnavas-2024",
+  "dia": "control",
+  "caso": "png-lineal",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 132.12,
+  "falta_ha": null,
+  "umbral": -0.15,
+  "sobra": {
+   "todo": {
+    "cicatriz vieja (EFFIS)": 11.12,
+    "superficie: urbano": 3.92,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 116.64,
+    "superficie: matorral": 0.24,
+    "superficie: arbolado": 0.04,
+    "superficie: pasto": 0.16
+   }
+  }
+ },
+ {
+  "incendio": "varnavas-2024",
+  "dia": "evento",
+  "caso": "png-lineal",
+  "iou": 0.9019,
+  "ce": 0.0695,
+  "oe": 0.033,
+  "area_err_pct": 5.3028,
+  "quemado_ha": 9097.4,
+  "falta_ha": 287.24,
+  "umbral": -0.15,
+  "sobra": {
+   "dominio": {
+    "cambio reciente: pasto": 2.56,
+    "quemado reciente que EMS no delimita": 49.36,
+    "cambio reciente: arbolado": 0.2,
+    "cambio reciente: matorral": 2.48,
+    "cambio reciente: urbano": 1.28,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 110.72,
+    "cambio reciente: suelo desnudo": 0.28,
+    "agua y orillas": 1.16,
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 2.0,
+    "cambio reciente: cultivo": 0.2,
+    "cicatriz vieja (EFFIS)": 13.8,
+    "estable (también en el control): matorral": 0.28
+   },
+   "fuera": {
+    "cicatriz vieja (EFFIS)": 11.92,
+    "cambio reciente: cultivo": 0.08,
+    "cambio reciente: urbano": 35.84,
+    "cambio reciente: arbolado": 0.12,
+    "estable (también en el control): urbano": 0.16
+   }
+  }
+ },
+ {
+  "incendio": "varnavas-2024",
+  "dia": "control",
+  "caso": "cb-por-defecto",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 138.16,
+  "falta_ha": null,
+  "umbral": -0.15,
+  "sobra": {
+   "todo": {
+    "cicatriz vieja (EFFIS)": 11.12,
+    "superficie: urbano": 9.76,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 116.84,
+    "superficie: matorral": 0.24,
+    "superficie: arbolado": 0.04,
+    "superficie: pasto": 0.16
+   }
+  }
+ },
+ {
+  "incendio": "varnavas-2024",
+  "dia": "evento",
+  "caso": "cb-por-defecto",
+  "iou": 0.9017,
+  "ce": 0.0706,
+  "oe": 0.032,
+  "area_err_pct": 5.5401,
+  "quemado_ha": 9118.6,
+  "falta_ha": 278.68,
+  "umbral": -0.15,
+  "sobra": {
+   "dominio": {
+    "cambio reciente: pasto": 2.64,
+    "quemado reciente que EMS no delimita": 51.56,
+    "cambio reciente: arbolado": 0.2,
+    "cambio reciente: matorral": 2.48,
+    "cambio reciente: urbano": 1.8,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 110.8,
+    "cambio reciente: suelo desnudo": 1.16,
+    "agua y orillas": 1.16,
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 2.0,
+    "cambio reciente: cultivo": 0.2,
+    "cicatriz vieja (EFFIS)": 13.8,
+    "estable (también en el control): matorral": 0.28
+   },
+   "fuera": {
+    "cicatriz vieja (EFFIS)": 11.92,
+    "cambio reciente: cultivo": 0.08,
+    "cambio reciente: urbano": 36.48,
+    "cambio reciente: arbolado": 0.12,
+    "estable (también en el control): urbano": 0.16,
+    "cambio reciente: pasto": 0.12
+   }
+  }
+ },
+ {
+  "incendio": "evros-2023",
+  "dia": "control",
+  "caso": "png-lineal",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 11.96,
+  "falta_ha": null,
+  "umbral": -0.15,
+  "sobra": {
+   "todo": {
+    "superficie: cultivo": 11.96
+   }
+  }
+ },
+ {
+  "incendio": "evros-2023",
+  "dia": "evento",
+  "caso": "png-lineal",
+  "iou": 0.7162,
+  "ce": 0.0396,
+  "oe": 0.262,
+  "area_err_pct": -22.6416,
+  "quemado_ha": 3902.88,
+  "falta_ha": 1329.88,
+  "umbral": -0.15,
+  "sobra": {
+   "dominio": {
+    "quemado reciente que EMS no delimita": 62.48,
+    "agua y orillas": 0.08,
+    "cambio reciente: pasto": 2.48,
+    "nube, sombra o humo (SCL)": 2.44,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 4.32,
+    "cambio reciente: cultivo": 2.2,
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 6.8
+   },
+   "fuera": {
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 3.6
+   }
+  }
+ },
+ {
+  "incendio": "evros-2023",
+  "dia": "control",
+  "caso": "cb-por-defecto",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 11.96,
+  "falta_ha": null,
+  "umbral": -0.15,
+  "sobra": {
+   "todo": {
+    "superficie: cultivo": 11.96
+   }
+  }
+ },
+ {
+  "incendio": "evros-2023",
+  "dia": "evento",
+  "caso": "cb-por-defecto",
+  "iou": 0.7085,
+  "ce": 0.0525,
+  "oe": 0.2625,
+  "area_err_pct": -21.6362,
+  "quemado_ha": 3953.56,
+  "falta_ha": 1332.28,
+  "umbral": -0.15,
+  "sobra": {
+   "dominio": {
+    "quemado reciente que EMS no delimita": 109.72,
+    "agua y orillas": 0.08,
+    "cambio reciente: pasto": 2.4,
+    "nube, sombra o humo (SCL)": 0.12,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 4.72,
+    "cambio reciente: cultivo": 2.2,
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 7.04
+   },
+   "fuera": {
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 3.6
+   }
+  }
+ },
+ {
+  "incendio": "tenerife-2023",
+  "dia": "control",
+  "caso": "png-lineal",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 208.44,
+  "falta_ha": null,
+  "umbral": -0.15,
+  "sobra": {
+   "todo": {
+    "superficie: cultivo": 51.68,
+    "superficie: pasto": 55.08,
+    "superficie: urbano": 3.88,
+    "superficie: matorral": 9.6,
+    "superficie: suelo desnudo": 26.16,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 61.84,
+    "agua y orillas": 0.2
+   }
+  }
+ },
+ {
+  "incendio": "tenerife-2023",
+  "dia": "evento",
+  "caso": "png-lineal",
+  "iou": 0.0316,
+  "ce": 0.1624,
+  "oe": 0.9682,
+  "area_err_pct": -96.2002,
+  "quemado_ha": 315.08,
+  "falta_ha": 5693.08,
+  "umbral": -0.15,
+  "sobra": {
+   "dominio": {
+    "estable (también en el control): pasto": 0.04,
+    "cambio reciente: urbano": 1.0,
+    "estable (también en el control): suelo desnudo": 9.96,
+    "cambio reciente: pasto": 0.12,
+    "cambio reciente: suelo desnudo": 0.08,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 17.64,
+    "quemado reciente que EMS no delimita": 1.64
+   },
+   "fuera": {
+    "estable (también en el control): cultivo": 17.68,
+    "estable (también en el control): pasto": 38.44,
+    "estable (también en el control): urbano": 2.36,
+    "estable (también en el control): matorral": 0.04,
+    "cambio reciente: matorral": 0.04,
+    "cambio reciente: pasto": 0.24,
+    "cambio reciente: urbano": 0.12,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 22.56,
+    "estable (también en el control): suelo desnudo": 10.4
+   }
+  }
+ },
+ {
+  "incendio": "tenerife-2023",
+  "dia": "control",
+  "caso": "cb-por-defecto",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 211.52,
+  "falta_ha": null,
+  "umbral": -0.15,
+  "sobra": {
+   "todo": {
+    "superficie: cultivo": 51.68,
+    "superficie: pasto": 56.32,
+    "superficie: urbano": 5.6,
+    "agua y orillas": 0.32,
+    "superficie: matorral": 9.6,
+    "superficie: suelo desnudo": 26.16,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 61.84
+   }
+  }
+ },
+ {
+  "incendio": "tenerife-2023",
+  "dia": "evento",
+  "caso": "cb-por-defecto",
+  "iou": 0.0521,
+  "ce": 0.1146,
+  "oe": 0.9476,
+  "area_err_pct": -94.0708,
+  "quemado_ha": 440.52,
+  "falta_ha": 5571.68,
+  "umbral": -0.15,
+  "sobra": {
+   "dominio": {
+    "estable (también en el control): pasto": 0.64,
+    "cambio reciente: urbano": 1.6,
+    "estable (también en el control): urbano": 1.56,
+    "estable (también en el control): suelo desnudo": 9.96,
+    "cambio reciente: pasto": 0.12,
+    "cambio reciente: suelo desnudo": 0.08,
+    "quemado reciente que EMS no delimita": 2.28,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 17.68
+   },
+   "fuera": {
+    "estable (también en el control): cultivo": 17.68,
+    "estable (también en el control): pasto": 38.44,
+    "estable (también en el control): urbano": 2.52,
+    "cambio reciente: urbano": 0.16,
+    "estable (también en el control): matorral": 0.04,
+    "cambio reciente: matorral": 0.04,
+    "cambio reciente: pasto": 0.24,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 22.6,
+    "cambio reciente: suelo desnudo": 0.12,
+    "estable (también en el control): suelo desnudo": 10.4
+   }
+  }
+ },
+ {
+  "incendio": "huelva-2026",
+  "dia": "control",
+  "caso": "png-lineal",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 1893.36,
+  "falta_ha": null,
+  "umbral": -0.1,
+  "sobra": {
+   "todo": {
+    "superficie: pasto": 1384.44,
+    "superficie: matorral": 41.64,
+    "agua y orillas": 57.4,
+    "superficie: suelo desnudo": 7.12,
+    "superficie: arbolado": 9.08,
+    "superficie: cultivo": 210.32,
+    "superficie: urbano": 11.92,
+    "zona que arderá después": 168.32,
+    "cicatriz vieja (EFFIS)": 3.12
+   }
+  }
+ },
+ {
+  "incendio": "huelva-2026",
+  "dia": "evento",
+  "caso": "png-lineal",
+  "iou": 0.7699,
+  "ce": 0.2028,
+  "oe": 0.0425,
+  "area_err_pct": 24.3504,
+  "quemado_ha": 5427.68,
+  "falta_ha": 166.6,
+  "umbral": -0.1,
+  "sobra": {
+   "dominio": {
+    "estable (también en el control): pasto": 284.2,
+    "cambio reciente: pasto": 79.88,
+    "estable (también en el control): cultivo": 22.52,
+    "cambio reciente: urbano": 24.56,
+    "agua y orillas": 41.6,
+    "estable (también en el control): urbano": 7.48,
+    "cambio reciente: arbolado": 6.64,
+    "cambio reciente: matorral": 20.2,
+    "estable (también en el control): matorral": 7.88,
+    "cambio reciente: cultivo": 17.92,
+    "cambio reciente: suelo desnudo": 0.48,
+    "cicatriz vieja (EFFIS)": 5.36,
+    "quemado reciente que EMS no delimita": 1.04,
+    "estable (también en el control): suelo desnudo": 4.48,
+    "estable (también en el control): arbolado": 0.28
+   },
+   "fuera": {
+    "estable (también en el control): matorral": 12.76,
+    "cambio reciente: pasto": 92.24,
+    "estable (también en el control): pasto": 504.56,
+    "cambio reciente: matorral": 8.48,
+    "cambio reciente: suelo desnudo": 0.76,
+    "estable (también en el control): suelo desnudo": 0.04,
+    "estable (también en el control): arbolado": 2.0,
+    "cambio reciente: cultivo": 25.88,
+    "estable (también en el control): cultivo": 28.2,
+    "agua y orillas": 10.84,
+    "cambio reciente: arbolado": 0.64,
+    "quemado reciente que EMS no delimita": 20.84,
+    "cambio reciente: urbano": 15.96,
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 0.36
+   }
+  }
+ },
+ {
+  "incendio": "huelva-2026",
+  "dia": "control",
+  "caso": "cb-por-defecto",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 1984.04,
+  "falta_ha": null,
+  "umbral": -0.1,
+  "sobra": {
+   "todo": {
+    "superficie: pasto": 1411.08,
+    "superficie: matorral": 88.6,
+    "agua y orillas": 57.44,
+    "superficie: arbolado": 14.32,
+    "superficie: cultivo": 220.16,
+    "superficie: urbano": 13.96,
+    "superficie: suelo desnudo": 7.4,
+    "zona que arderá después": 167.96,
+    "cicatriz vieja (EFFIS)": 3.12
+   }
+  }
+ },
+ {
+  "incendio": "huelva-2026",
+  "dia": "evento",
+  "caso": "cb-por-defecto",
+  "iou": 0.8303,
+  "ce": 0.1369,
+  "oe": 0.0438,
+  "area_err_pct": 14.6881,
+  "quemado_ha": 4657.72,
+  "falta_ha": 171.72,
+  "umbral": -0.1,
+  "sobra": {
+   "dominio": {
+    "estable (también en el control): pasto": 56.04,
+    "cambio reciente: pasto": 17.16,
+    "estable (también en el control): urbano": 0.68,
+    "agua y orillas": 28.88,
+    "cambio reciente: suelo desnudo": 0.36,
+    "cambio reciente: matorral": 12.64,
+    "estable (también en el control): matorral": 4.64,
+    "estable (también en el control): cultivo": 22.36,
+    "cambio reciente: cultivo": 11.32,
+    "quemado reciente que EMS no delimita": 1.08,
+    "cambio reciente: arbolado": 2.04,
+    "cicatriz vieja (EFFIS)": 0.92,
+    "cambio reciente: urbano": 0.32,
+    "estable (también en el control): suelo desnudo": 3.96
+   },
+   "fuera": {
+    "estable (también en el control): matorral": 10.76,
+    "estable (también en el control): pasto": 193.4,
+    "cambio reciente: matorral": 5.04,
+    "cambio reciente: pasto": 58.24,
+    "estable (también en el control): suelo desnudo": 0.04,
+    "cambio reciente: suelo desnudo": 0.2,
+    "agua y orillas": 11.24,
+    "quemado reciente que EMS no delimita": 20.84,
+    "cambio reciente: arbolado": 0.08,
+    "estable (también en el control): cultivo": 0.56,
+    "cambio reciente: cultivo": 16.4,
+    "cambio reciente: urbano": 0.36,
+    "estable (también en el control): arbolado": 1.6,
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 0.36
+   }
+  }
+ },
+ {
+  "incendio": "aragon-2026",
+  "dia": "control",
+  "caso": "png-lineal",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 157.2,
+  "falta_ha": null,
+  "umbral": -0.1,
+  "sobra": {
+   "todo": {
+    "superficie: pasto": 10.84,
+    "superficie: matorral": 0.24,
+    "superficie: arbolado": 0.04,
+    "superficie: urbano": 24.4,
+    "superficie: cultivo": 106.16,
+    "zona que arderá después": 14.28,
+    "agua y orillas": 1.0,
+    "superficie: suelo desnudo": 0.24
+   }
+  }
+ },
+ {
+  "incendio": "aragon-2026",
+  "dia": "evento",
+  "caso": "png-lineal",
+  "iou": 0.8128,
+  "ce": 0.1101,
+  "oe": 0.0964,
+  "area_err_pct": 3.9548,
+  "quemado_ha": 11174.8,
+  "falta_ha": 1052.44,
+  "umbral": -0.1,
+  "sobra": {
+   "dominio": {
+    "cambio reciente: cultivo": 16.96,
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 17.84,
+    "nube, sombra o humo (SCL)": 5.76,
+    "cambio reciente: arbolado": 0.44,
+    "quemado reciente que EMS no delimita": 57.04,
+    "cambio reciente: pasto": 30.08,
+    "cambio reciente: matorral": 1.08,
+    "cambio reciente: suelo desnudo": 0.08,
+    "cambio reciente: urbano": 0.72,
+    "agua y orillas": 0.04,
+    "estable (también en el control): urbano": 0.24,
+    "cicatriz vieja (EFFIS)": 3.0,
+    "estable (también en el control): cultivo": 4.52
+   },
+   "fuera": {
+    "mismo incendio fuera del dominio": 82.0,
+    "quemado reciente que EMS no delimita": 4.16,
+    "nube, sombra o humo (SCL)": 0.2
+   }
+  }
+ },
+ {
+  "incendio": "aragon-2026",
+  "dia": "control",
+  "caso": "cb-por-defecto",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 246.56,
+  "falta_ha": null,
+  "umbral": -0.1,
+  "sobra": {
+   "todo": {
+    "superficie: pasto": 13.04,
+    "superficie: matorral": 0.28,
+    "superficie: urbano": 22.08,
+    "superficie: cultivo": 190.48,
+    "superficie: arbolado": 0.12,
+    "zona que arderá después": 14.68,
+    "superficie: suelo desnudo": 0.32,
+    "cicatriz vieja (EFFIS)": 4.56,
+    "agua y orillas": 1.0
+   }
+  }
+ },
+ {
+  "incendio": "aragon-2026",
+  "dia": "evento",
+  "caso": "cb-por-defecto",
+  "iou": 0.8133,
+  "ce": 0.109,
+  "oe": 0.0969,
+  "area_err_pct": 3.7707,
+  "quemado_ha": 11154.8,
+  "falta_ha": 1058.0,
+  "umbral": -0.1,
+  "sobra": {
+   "dominio": {
+    "cambio reciente: cultivo": 16.28,
+    "nube, sombra o humo (SCL)": 5.0,
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 16.48,
+    "cambio reciente: arbolado": 0.32,
+    "quemado reciente que EMS no delimita": 55.76,
+    "cambio reciente: pasto": 26.72,
+    "cambio reciente: matorral": 1.08,
+    "agua y orillas": 0.04,
+    "cicatriz vieja (EFFIS)": 3.0,
+    "estable (también en el control): cultivo": 3.36
+   },
+   "fuera": {
+    "mismo incendio fuera del dominio": 82.0,
+    "quemado reciente que EMS no delimita": 3.88,
+    "nube, sombra o humo (SCL)": 0.08
+   }
+  }
+ },
+ {
+  "incendio": "castellon-2026",
+  "dia": "control",
+  "caso": "png-lineal",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 121.6,
+  "falta_ha": null,
+  "umbral": -0.1,
+  "sobra": {
+   "todo": {
+    "superficie: matorral": 121.56,
+    "superficie: urbano": 0.04
+   }
+  }
+ },
+ {
+  "incendio": "castellon-2026",
+  "dia": "evento",
+  "caso": "png-lineal",
+  "iou": 0.7923,
+  "ce": 0.0445,
+  "oe": 0.1773,
+  "area_err_pct": -12.9485,
+  "quemado_ha": 6397.76,
+  "falta_ha": 1283.4,
+  "umbral": -0.1,
+  "sobra": {
+   "dominio": {
+    "cambio reciente: urbano": 134.6,
+    "agua y orillas": 0.6,
+    "quemado reciente que EMS no delimita": 1.88,
+    "cambio reciente: suelo desnudo": 0.48,
+    "cambio reciente: arbolado": 0.96,
+    "cambio reciente: pasto": 0.32,
+    "cambio reciente: matorral": 0.04
+   },
+   "fuera": {
+    "cambio reciente: urbano": 5.76,
+    "cambio reciente: suelo desnudo": 0.08,
+    "cambio reciente: pasto": 0.56,
+    "cambio reciente: arbolado": 1.4,
+    "quemado reciente que EMS no delimita": 2.04,
+    "estable (también en el control): matorral": 155.0,
+    "agua y orillas": 1.32
+   }
+  }
+ },
+ {
+  "incendio": "castellon-2026",
+  "dia": "control",
+  "caso": "cb-por-defecto",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 121.6,
+  "falta_ha": null,
+  "umbral": -0.1,
+  "sobra": {
+   "todo": {
+    "superficie: matorral": 121.56,
+    "superficie: urbano": 0.04
+   }
+  }
+ },
+ {
+  "incendio": "castellon-2026",
+  "dia": "evento",
+  "caso": "cb-por-defecto",
+  "iou": 0.792,
+  "ce": 0.045,
+  "oe": 0.1773,
+  "area_err_pct": -12.9016,
+  "quemado_ha": 6401.48,
+  "falta_ha": 1283.4,
+  "umbral": -0.1,
+  "sobra": {
+   "dominio": {
+    "cambio reciente: urbano": 138.0,
+    "agua y orillas": 0.6,
+    "quemado reciente que EMS no delimita": 1.88,
+    "cambio reciente: suelo desnudo": 0.48,
+    "cambio reciente: arbolado": 1.0,
+    "cambio reciente: pasto": 0.32,
+    "cambio reciente: matorral": 0.04
+   },
+   "fuera": {
+    "cambio reciente: urbano": 6.08,
+    "cambio reciente: suelo desnudo": 0.08,
+    "cambio reciente: pasto": 0.56,
+    "cambio reciente: arbolado": 1.44,
+    "quemado reciente que EMS no delimita": 2.04,
+    "estable (también en el control): matorral": 155.0,
+    "agua y orillas": 1.32
+   }
+  }
+ },
+ {
+  "incendio": "trancoso-2025",
+  "dia": "control",
+  "caso": "png-lineal",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 131.52,
+  "falta_ha": null,
+  "umbral": -0.1,
+  "sobra": {
+   "todo": {
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 63.6,
+    "superficie: urbano": 36.0,
+    "superficie: pasto": 27.24,
+    "superficie: cultivo": 4.64,
+    "superficie: arbolado": 0.04
+   }
+  }
+ },
+ {
+  "incendio": "trancoso-2025",
+  "dia": "evento",
+  "caso": "png-lineal",
+  "iou": 0.3143,
+  "ce": 0.1294,
+  "oe": 0.6703,
+  "area_err_pct": -62.0131,
+  "quemado_ha": 3185.92,
+  "falta_ha": 5525.12,
+  "umbral": -0.1,
+  "sobra": {
+   "dominio": {
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 28.72,
+    "cambio reciente: pasto": 53.68,
+    "cambio reciente: cultivo": 26.08,
+    "cambio reciente: matorral": 0.04,
+    "cambio reciente: arbolado": 5.92,
+    "quemado reciente que EMS no delimita": 95.44,
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 1.0,
+    "agua y orillas": 0.08,
+    "estable (también en el control): urbano": 0.24,
+    "cambio reciente: urbano": 3.08
+   },
+   "fuera": {
+    "mismo incendio fuera del dominio": 36.6,
+    "quemado reciente que EMS no delimita": 27.52
+   }
+  }
+ },
+ {
+  "incendio": "trancoso-2025",
+  "dia": "control",
+  "caso": "cb-por-defecto",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 141.64,
+  "falta_ha": null,
+  "umbral": -0.1,
+  "sobra": {
+   "todo": {
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 69.08,
+    "superficie: urbano": 37.68,
+    "superficie: pasto": 28.32,
+    "superficie: cultivo": 6.48,
+    "superficie: arbolado": 0.08
+   }
+  }
+ },
+ {
+  "incendio": "trancoso-2025",
+  "dia": "evento",
+  "caso": "cb-por-defecto",
+  "iou": 0.333,
+  "ce": 0.1655,
+  "oe": 0.6435,
+  "area_err_pct": -57.1492,
+  "quemado_ha": 3692.32,
+  "falta_ha": 5304.2,
+  "umbral": -0.1,
+  "sobra": {
+   "dominio": {
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 38.56,
+    "cambio reciente: cultivo": 98.12,
+    "cambio reciente: pasto": 68.56,
+    "cambio reciente: matorral": 0.04,
+    "cambio reciente: arbolado": 6.28,
+    "quemado reciente que EMS no delimita": 118.6,
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 1.56,
+    "agua y orillas": 0.28,
+    "estable (también en el control): urbano": 0.24,
+    "cambio reciente: urbano": 6.4
+   },
+   "fuera": {
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 1.2,
+    "quemado reciente que EMS no delimita": 34.24,
+    "cambio reciente: pasto": 7.28,
+    "cambio reciente: urbano": 6.44,
+    "mismo incendio fuera del dominio": 121.16,
+    "nube, sombra o humo (SCL)": 0.04,
+    "cambio reciente: cultivo": 0.44
+   }
+  }
+ },
+ {
+  "incendio": "ferreruela-2025",
+  "dia": "control",
+  "caso": "png-lineal",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 230.68,
+  "falta_ha": null,
+  "umbral": -0.1,
+  "sobra": {
+   "todo": {
+    "superficie: cultivo": 61.8,
+    "cicatriz vieja (EFFIS)": 119.6,
+    "superficie: pasto": 27.04,
+    "superficie: urbano": 21.68,
+    "agua y orillas": 0.48,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 0.04,
+    "superficie: suelo desnudo": 0.04
+   }
+  }
+ },
+ {
+  "incendio": "ferreruela-2025",
+  "dia": "evento",
+  "caso": "png-lineal",
+  "iou": 0.9126,
+  "ce": 0.0565,
+  "oe": 0.0346,
+  "area_err_pct": 3.5243,
+  "quemado_ha": 6347.64,
+  "falta_ha": 214.68,
+  "umbral": -0.1,
+  "sobra": {
+   "dominio": {
+    "cicatriz vieja (EFFIS)": 92.12,
+    "quemado reciente que EMS no delimita": 1.04,
+    "cambio reciente: arbolado": 0.08,
+    "cambio reciente: matorral": 1.64,
+    "cambio reciente: cultivo": 93.92,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 3.24,
+    "cambio reciente: pasto": 9.28,
+    "cambio reciente: urbano": 8.96,
+    "cambio reciente: suelo desnudo": 0.12,
+    "agua y orillas": 0.4
+   },
+   "fuera": {
+    "cicatriz vieja (EFFIS)": 0.84,
+    "cambio reciente: cultivo": 0.04,
+    "cambio reciente: arbolado": 0.08,
+    "cambio reciente: urbano": 0.16
+   }
+  }
+ },
+ {
+  "incendio": "ferreruela-2025",
+  "dia": "control",
+  "caso": "cb-por-defecto",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 296.8,
+  "falta_ha": null,
+  "umbral": -0.1,
+  "sobra": {
+   "todo": {
+    "superficie: cultivo": 80.8,
+    "cicatriz vieja (EFFIS)": 166.2,
+    "superficie: pasto": 27.56,
+    "superficie: urbano": 21.72,
+    "agua y orillas": 0.48,
+    "superficie: suelo desnudo": 0.04
+   }
+  }
+ },
+ {
+  "incendio": "ferreruela-2025",
+  "dia": "evento",
+  "caso": "cb-por-defecto",
+  "iou": 0.9091,
+  "ce": 0.0602,
+  "oe": 0.0346,
+  "area_err_pct": 3.9347,
+  "quemado_ha": 6372.8,
+  "falta_ha": 214.68,
+  "umbral": -0.1,
+  "sobra": {
+   "dominio": {
+    "cicatriz vieja (EFFIS)": 116.2,
+    "quemado reciente que EMS no delimita": 1.2,
+    "cambio reciente: arbolado": 0.08,
+    "cambio reciente: matorral": 1.68,
+    "cambio reciente: cultivo": 92.04,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 3.24,
+    "cambio reciente: pasto": 9.56,
+    "cambio reciente: urbano": 8.96,
+    "estable (también en el control): cultivo": 2.24,
+    "cambio reciente: suelo desnudo": 0.12,
+    "agua y orillas": 0.4
+   },
+   "fuera": {
+    "cicatriz vieja (EFFIS)": 0.84,
+    "cambio reciente: cultivo": 0.04,
+    "cambio reciente: arbolado": 0.08,
+    "cambio reciente: urbano": 0.16
+   }
+  }
+ },
+ {
+  "incendio": "varnavas-2024",
+  "dia": "control",
+  "caso": "png-lineal",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 153.88,
+  "falta_ha": null,
+  "umbral": -0.1,
+  "sobra": {
+   "todo": {
+    "cicatriz vieja (EFFIS)": 12.4,
+    "superficie: urbano": 14.92,
+    "superficie: pasto": 0.2,
+    "superficie: arbolado": 0.44,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 125.68,
+    "superficie: cultivo": 0.04,
+    "superficie: matorral": 0.2
+   }
+  }
+ },
+ {
+  "incendio": "varnavas-2024",
+  "dia": "evento",
+  "caso": "png-lineal",
+  "iou": 0.8918,
+  "ce": 0.0938,
+  "oe": 0.0175,
+  "area_err_pct": 9.8638,
+  "quemado_ha": 9523.64,
+  "falta_ha": 152.32,
+  "umbral": -0.1,
+  "sobra": {
+   "dominio": {
+    "cambio reciente: pasto": 19.2,
+    "quemado reciente que EMS no delimita": 45.0,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 118.2,
+    "cambio reciente: arbolado": 1.84,
+    "cambio reciente: urbano": 8.88,
+    "cambio reciente: matorral": 15.68,
+    "cambio reciente: cultivo": 1.0,
+    "cambio reciente: suelo desnudo": 1.44,
+    "agua y orillas": 1.32,
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 0.68,
+    "cicatriz vieja (EFFIS)": 44.72,
+    "estable (también en el control): matorral": 0.44,
+    "estable (también en el control): pasto": 0.08
+   },
+   "fuera": {
+    "cicatriz vieja (EFFIS)": 13.88,
+    "cambio reciente: cultivo": 0.24,
+    "cambio reciente: urbano": 66.0,
+    "cambio reciente: arbolado": 0.6,
+    "estable (también en el control): urbano": 0.24,
+    "cambio reciente: pasto": 1.44
+   }
+  }
+ },
+ {
+  "incendio": "varnavas-2024",
+  "dia": "control",
+  "caso": "cb-por-defecto",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 161.28,
+  "falta_ha": null,
+  "umbral": -0.1,
+  "sobra": {
+   "todo": {
+    "cicatriz vieja (EFFIS)": 12.44,
+    "superficie: urbano": 22.04,
+    "superficie: pasto": 0.32,
+    "superficie: arbolado": 0.56,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 125.68,
+    "superficie: cultivo": 0.04,
+    "superficie: matorral": 0.2
+   }
+  }
+ },
+ {
+  "incendio": "varnavas-2024",
+  "dia": "evento",
+  "caso": "cb-por-defecto",
+  "iou": 0.8904,
+  "ce": 0.0956,
+  "oe": 0.017,
+  "area_err_pct": 10.1333,
+  "quemado_ha": 9545.48,
+  "falta_ha": 148.32,
+  "umbral": -0.1,
+  "sobra": {
+   "dominio": {
+    "cambio reciente: pasto": 19.28,
+    "quemado reciente que EMS no delimita": 45.84,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 118.2,
+    "cambio reciente: arbolado": 1.84,
+    "cambio reciente: urbano": 9.44,
+    "cambio reciente: matorral": 16.2,
+    "cambio reciente: cultivo": 1.6,
+    "cambio reciente: suelo desnudo": 11.32,
+    "agua y orillas": 1.32,
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 0.68,
+    "cicatriz vieja (EFFIS)": 45.8,
+    "estable (también en el control): matorral": 0.44,
+    "estable (también en el control): pasto": 0.08
+   },
+   "fuera": {
+    "cicatriz vieja (EFFIS)": 13.88,
+    "cambio reciente: cultivo": 0.24,
+    "cambio reciente: urbano": 64.28,
+    "cambio reciente: arbolado": 0.6,
+    "estable (también en el control): urbano": 0.24,
+    "cambio reciente: pasto": 1.8
+   }
+  }
+ },
+ {
+  "incendio": "evros-2023",
+  "dia": "control",
+  "caso": "png-lineal",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 14.76,
+  "falta_ha": null,
+  "umbral": -0.1,
+  "sobra": {
+   "todo": {
+    "superficie: cultivo": 14.76
+   }
+  }
+ },
+ {
+  "incendio": "evros-2023",
+  "dia": "evento",
+  "caso": "png-lineal",
+  "iou": 0.7721,
+  "ce": 0.0489,
+  "oe": 0.196,
+  "area_err_pct": -14.8972,
+  "quemado_ha": 4298.4,
+  "falta_ha": 994.92,
+  "umbral": -0.1,
+  "sobra": {
+   "dominio": {
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 6.04,
+    "quemado reciente que EMS no delimita": 90.44,
+    "agua y orillas": 0.12,
+    "cambio reciente: pasto": 10.44,
+    "nube, sombra o humo (SCL)": 3.68,
+    "cambio reciente: cultivo": 2.68,
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 0.48
+   },
+   "fuera": {
+    "cambio reciente: urbano": 0.04,
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 8.72
+   }
+  }
+ },
+ {
+  "incendio": "evros-2023",
+  "dia": "control",
+  "caso": "cb-por-defecto",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 172.72,
+  "falta_ha": null,
+  "umbral": -0.1,
+  "sobra": {
+   "todo": {
+    "superficie: cultivo": 48.8,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 26.84,
+    "superficie: urbano": 5.68,
+    "superficie: pasto": 14.8,
+    "agua y orillas": 67.88,
+    "superficie: humedal": 7.04,
+    "superficie: suelo desnudo": 1.68
+   }
+  }
+ },
+ {
+  "incendio": "evros-2023",
+  "dia": "evento",
+  "caso": "cb-por-defecto",
+  "iou": 0.767,
+  "ce": 0.0567,
+  "oe": 0.1958,
+  "area_err_pct": -14.1655,
+  "quemado_ha": 4335.28,
+  "falta_ha": 993.92,
+  "umbral": -0.1,
+  "sobra": {
+   "dominio": {
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 6.2,
+    "quemado reciente que EMS no delimita": 125.84,
+    "agua y orillas": 0.12,
+    "cambio reciente: pasto": 10.24,
+    "nube, sombra o humo (SCL)": 0.2,
+    "cambio reciente: cultivo": 2.72,
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 0.6,
+    "estable (también en el control): pasto": 0.2
+   },
+   "fuera": {
+    "cambio reciente: urbano": 0.04,
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 8.72
+   }
+  }
+ },
+ {
+  "incendio": "tenerife-2023",
+  "dia": "control",
+  "caso": "png-lineal",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 474.8,
+  "falta_ha": null,
+  "umbral": -0.1,
+  "sobra": {
+   "todo": {
+    "superficie: cultivo": 122.16,
+    "superficie: pasto": 164.68,
+    "superficie: urbano": 14.84,
+    "superficie: arbolado": 0.12,
+    "superficie: suelo desnudo": 44.04,
+    "superficie: matorral": 20.6,
+    "agua y orillas": 6.76,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 101.56,
+    "zona que arderá después": 0.04
+   }
+  }
+ },
+ {
+  "incendio": "tenerife-2023",
+  "dia": "evento",
+  "caso": "png-lineal",
+  "iou": 0.0393,
+  "ce": 0.2082,
+  "oe": 0.9603,
+  "area_err_pct": -94.9751,
+  "quemado_ha": 529.28,
+  "falta_ha": 5646.32,
+  "umbral": -0.1,
+  "sobra": {
+   "dominio": {
+    "estable (también en el control): pasto": 2.48,
+    "estable (también en el control): cultivo": 1.96,
+    "estable (también en el control): matorral": 0.04,
+    "cambio reciente: urbano": 1.08,
+    "estable (también en el control): urbano": 0.88,
+    "estable (también en el control): suelo desnudo": 11.88,
+    "cambio reciente: pasto": 1.12,
+    "cambio reciente: matorral": 0.08,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 31.6,
+    "quemado reciente que EMS no delimita": 2.16
+   },
+   "fuera": {
+    "estable (también en el control): cultivo": 79.68,
+    "estable (también en el control): pasto": 88.24,
+    "estable (también en el control): arbolado": 0.04,
+    "estable (también en el control): urbano": 5.8,
+    "cambio reciente: pasto": 2.52,
+    "estable (también en el control): matorral": 5.36,
+    "cambio reciente: urbano": 0.2,
+    "cambio reciente: cultivo": 0.68,
+    "cambio reciente: matorral": 0.2,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 38.08,
+    "estable (también en el control): suelo desnudo": 13.24,
+    "agua y orillas": 0.08
+   }
+  }
+ },
+ {
+  "incendio": "tenerife-2023",
+  "dia": "control",
+  "caso": "cb-por-defecto",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 481.12,
+  "falta_ha": null,
+  "umbral": -0.1,
+  "sobra": {
+   "todo": {
+    "superficie: cultivo": 122.16,
+    "superficie: pasto": 166.92,
+    "superficie: urbano": 18.56,
+    "superficie: arbolado": 0.16,
+    "superficie: suelo desnudo": 43.96,
+    "superficie: matorral": 20.6,
+    "agua y orillas": 7.16,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 101.56,
+    "zona que arderá después": 0.04
+   }
+  }
+ },
+ {
+  "incendio": "tenerife-2023",
+  "dia": "evento",
+  "caso": "cb-por-defecto",
+  "iou": 0.0612,
+  "ce": 0.1559,
+  "oe": 0.9381,
+  "area_err_pct": -92.655,
+  "quemado_ha": 667.36,
+  "falta_ha": 5515.88,
+  "umbral": -0.1,
+  "sobra": {
+   "dominio": {
+    "cambio reciente: arbolado": 0.04,
+    "estable (también en el control): pasto": 3.52,
+    "estable (también en el control): cultivo": 1.96,
+    "estable (también en el control): matorral": 0.04,
+    "estable (también en el control): urbano": 3.6,
+    "cambio reciente: matorral": 0.2,
+    "cambio reciente: urbano": 1.68,
+    "cambio reciente: pasto": 1.16,
+    "estable (también en el control): suelo desnudo": 11.88,
+    "quemado reciente que EMS no delimita": 2.88,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 31.52,
+    "agua y orillas": 0.16
+   },
+   "fuera": {
+    "estable (también en el control): cultivo": 79.68,
+    "estable (también en el control): pasto": 88.24,
+    "estable (también en el control): arbolado": 0.04,
+    "estable (también en el control): urbano": 7.2,
+    "cambio reciente: pasto": 2.52,
+    "estable (también en el control): matorral": 5.36,
+    "cambio reciente: urbano": 0.24,
+    "cambio reciente: cultivo": 0.68,
+    "cambio reciente: matorral": 0.2,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 38.08,
+    "cambio reciente: suelo desnudo": 0.36,
+    "estable (también en el control): suelo desnudo": 13.24,
+    "agua y orillas": 0.08
+   }
+  }
+ },
+ {
+  "incendio": "huelva-2026",
+  "dia": "control",
+  "caso": "png-lineal",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 8973.48,
+  "falta_ha": null,
+  "umbral": -0.05,
+  "sobra": {
+   "todo": {
+    "superficie: arbolado": 188.2,
+    "superficie: matorral": 428.16,
+    "superficie: pasto": 5715.76,
+    "agua y orillas": 237.48,
+    "superficie: cultivo": 1265.12,
+    "superficie: urbano": 103.36,
+    "superficie: suelo desnudo": 18.48,
+    "zona que arderá después": 956.44,
+    "cicatriz vieja (EFFIS)": 60.44,
+    "superficie: humedal": 0.04
+   }
+  }
+ },
+ {
+  "incendio": "huelva-2026",
+  "dia": "evento",
+  "caso": "png-lineal",
+  "iou": 0.44,
+  "ce": 0.5567,
+  "oe": 0.017,
+  "area_err_pct": 129.5634,
+  "quemado_ha": 14227.44,
+  "falta_ha": 66.48,
+  "umbral": -0.05,
+  "sobra": {
+   "dominio": {
+    "estable (también en el control): pasto": 2677.16,
+    "cambio reciente: pasto": 201.2,
+    "estable (también en el control): matorral": 244.88,
+    "estable (también en el control): urbano": 181.2,
+    "estable (también en el control): cultivo": 595.44,
+    "cambio reciente: arbolado": 9.44,
+    "cambio reciente: cultivo": 32.36,
+    "cambio reciente: urbano": 18.52,
+    "cambio reciente: matorral": 37.84,
+    "cambio reciente: suelo desnudo": 3.32,
+    "agua y orillas": 146.56,
+    "estable (también en el control): arbolado": 10.36,
+    "cicatriz vieja (EFFIS)": 56.76,
+    "quemado reciente que EMS no delimita": 0.28,
+    "estable (también en el control): suelo desnudo": 6.2,
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 0.08
+   },
+   "fuera": {
+    "estable (también en el control): matorral": 311.4,
+    "cambio reciente: matorral": 134.4,
+    "agua y orillas": 99.08,
+    "estable (también en el control): pasto": 4027.4,
+    "cambio reciente: pasto": 276.96,
+    "cambio reciente: cultivo": 141.08,
+    "estable (también en el control): cultivo": 113.04,
+    "estable (también en el control): arbolado": 208.0,
+    "cambio reciente: arbolado": 84.28,
+    "cambio reciente: suelo desnudo": 9.72,
+    "estable (también en el control): suelo desnudo": 14.72,
+    "cambio reciente: urbano": 5.72,
+    "estable (también en el control): urbano": 50.76,
+    "cicatriz vieja (EFFIS)": 32.96,
+    "quemado reciente que EMS no delimita": 27.72,
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 5.8,
+    "cambio reciente: humedal": 0.12
+   }
+  }
+ },
+ {
+  "incendio": "huelva-2026",
+  "dia": "control",
+  "caso": "cb-por-defecto",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 9225.36,
+  "falta_ha": null,
+  "umbral": -0.05,
+  "sobra": {
+   "todo": {
+    "superficie: arbolado": 275.92,
+    "superficie: matorral": 443.4,
+    "superficie: pasto": 5773.92,
+    "agua y orillas": 246.68,
+    "superficie: cultivo": 1341.8,
+    "superficie: suelo desnudo": 20.52,
+    "superficie: urbano": 108.12,
+    "zona que arderá después": 954.52,
+    "cicatriz vieja (EFFIS)": 60.44,
+    "superficie: humedal": 0.04
+   }
+  }
+ },
+ {
+  "incendio": "huelva-2026",
+  "dia": "evento",
+  "caso": "cb-por-defecto",
+  "iou": 0.621,
+  "ce": 0.3721,
+  "oe": 0.0175,
+  "area_err_pct": 62.0014,
+  "quemado_ha": 8591.24,
+  "falta_ha": 68.36,
+  "umbral": -0.05,
+  "sobra": {
+   "dominio": {
+    "estable (también en el control): pasto": 1146.52,
+    "cambio reciente: arbolado": 4.08,
+    "estable (también en el control): cultivo": 97.96,
+    "cambio reciente: pasto": 77.36,
+    "estable (también en el control): matorral": 126.2,
+    "estable (también en el control): arbolado": 17.12,
+    "cambio reciente: matorral": 33.0,
+    "cambio reciente: suelo desnudo": 0.6,
+    "agua y orillas": 128.12,
+    "quemado reciente que EMS no delimita": 0.44,
+    "cicatriz vieja (EFFIS)": 24.84,
+    "estable (también en el control): suelo desnudo": 6.8,
+    "cambio reciente: cultivo": 6.64,
+    "cambio reciente: urbano": 1.68,
+    "estable (también en el control): urbano": 0.84
+   },
+   "fuera": {
+    "cambio reciente: matorral": 157.76,
+    "estable (también en el control): matorral": 188.04,
+    "agua y orillas": 88.6,
+    "estable (también en el control): pasto": 1605.08,
+    "cambio reciente: pasto": 186.88,
+    "cambio reciente: arbolado": 56.28,
+    "cambio reciente: suelo desnudo": 1.2,
+    "cambio reciente: cultivo": 83.16,
+    "estable (también en el control): suelo desnudo": 24.92,
+    "estable (también en el control): arbolado": 10.92,
+    "estable (también en el control): cultivo": 19.72,
+    "quemado reciente que EMS no delimita": 27.12,
+    "estable (también en el control): urbano": 1.2,
+    "cambio reciente: urbano": 1.52,
+    "cicatriz vieja (EFFIS)": 9.84,
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 0.56
+   }
+  }
+ },
+ {
+  "incendio": "aragon-2026",
+  "dia": "control",
+  "caso": "png-lineal",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 783.44,
+  "falta_ha": null,
+  "umbral": -0.05,
+  "sobra": {
+   "todo": {
+    "superficie: pasto": 78.0,
+    "superficie: matorral": 5.04,
+    "superficie: arbolado": 1.56,
+    "superficie: cultivo": 562.64,
+    "superficie: urbano": 70.72,
+    "zona que arderá después": 42.56,
+    "superficie: suelo desnudo": 6.08,
+    "agua y orillas": 3.76,
+    "cicatriz vieja (EFFIS)": 13.08
+   }
+  }
+ },
+ {
+  "incendio": "aragon-2026",
+  "dia": "evento",
+  "caso": "png-lineal",
+  "iou": 0.8106,
+  "ce": 0.1403,
+  "oe": 0.0658,
+  "area_err_pct": 11.2445,
+  "quemado_ha": 12003.52,
+  "falta_ha": 718.76,
+  "umbral": -0.05,
+  "sobra": {
+   "dominio": {
+    "cambio reciente: cultivo": 66.28,
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 25.08,
+    "quemado reciente que EMS no delimita": 91.52,
+    "cambio reciente: arbolado": 1.84,
+    "cambio reciente: pasto": 46.68,
+    "nube, sombra o humo (SCL)": 11.04,
+    "cambio reciente: matorral": 7.04,
+    "cambio reciente: suelo desnudo": 0.8,
+    "estable (también en el control): urbano": 3.88,
+    "agua y orillas": 0.04,
+    "estable (también en el control): cultivo": 33.16,
+    "estable (también en el control): pasto": 1.24,
+    "cicatriz vieja (EFFIS)": 3.8,
+    "cambio reciente: urbano": 1.56
+   },
+   "fuera": {
+    "cambio reciente: cultivo": 0.28,
+    "cambio reciente: pasto": 0.08,
+    "mismo incendio fuera del dominio": 128.52,
+    "quemado reciente que EMS no delimita": 7.76,
+    "nube, sombra o humo (SCL)": 0.72,
+    "estable (también en el control): cultivo": 0.08,
+    "estable (también en el control): arbolado": 0.08
+   }
+  }
+ },
+ {
+  "incendio": "aragon-2026",
+  "dia": "control",
+  "caso": "cb-por-defecto",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 887.64,
+  "falta_ha": null,
+  "umbral": -0.05,
+  "sobra": {
+   "todo": {
+    "superficie: pasto": 81.28,
+    "superficie: matorral": 6.04,
+    "superficie: cultivo": 658.32,
+    "superficie: arbolado": 1.56,
+    "superficie: urbano": 73.52,
+    "zona que arderá después": 40.56,
+    "superficie: suelo desnudo": 7.2,
+    "agua y orillas": 3.76,
+    "cicatriz vieja (EFFIS)": 15.4
+   }
+  }
+ },
+ {
+  "incendio": "aragon-2026",
+  "dia": "evento",
+  "caso": "cb-por-defecto",
+  "iou": 0.8131,
+  "ce": 0.1375,
+  "oe": 0.0658,
+  "area_err_pct": 10.8901,
+  "quemado_ha": 11963.04,
+  "falta_ha": 718.84,
+  "umbral": -0.05,
+  "sobra": {
+   "dominio": {
+    "estable (también en el control): cultivo": 25.4,
+    "quemado reciente que EMS no delimita": 90.84,
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 20.12,
+    "cambio reciente: arbolado": 1.68,
+    "cambio reciente: cultivo": 49.8,
+    "nube, sombra o humo (SCL)": 9.32,
+    "cambio reciente: pasto": 40.64,
+    "cambio reciente: matorral": 7.08,
+    "agua y orillas": 0.04,
+    "estable (también en el control): pasto": 2.08,
+    "cicatriz vieja (EFFIS)": 3.92,
+    "cambio reciente: urbano": 1.16
+   },
+   "fuera": {
+    "estable (también en el control): cultivo": 0.32,
+    "cambio reciente: pasto": 0.08,
+    "mismo incendio fuera del dominio": 126.84,
+    "quemado reciente que EMS no delimita": 7.0,
+    "cambio reciente: cultivo": 0.04,
+    "nube, sombra o humo (SCL)": 0.52
+   }
+  }
+ },
+ {
+  "incendio": "castellon-2026",
+  "dia": "control",
+  "caso": "png-lineal",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 145.52,
+  "falta_ha": null,
+  "umbral": -0.05,
+  "sobra": {
+   "todo": {
+    "superficie: urbano": 3.56,
+    "superficie: matorral": 141.56,
+    "superficie: pasto": 0.2,
+    "superficie: arbolado": 0.2
+   }
+  }
+ },
+ {
+  "incendio": "castellon-2026",
+  "dia": "evento",
+  "caso": "png-lineal",
+  "iou": 0.7989,
+  "ce": 0.1051,
+  "oe": 0.1184,
+  "area_err_pct": -0.3951,
+  "quemado_ha": 7593.96,
+  "falta_ha": 856.64,
+  "umbral": -0.05,
+  "sobra": {
+   "dominio": {
+    "cambio reciente: urbano": 443.28,
+    "cambio reciente: arbolado": 13.0,
+    "agua y orillas": 1.96,
+    "cambio reciente: pasto": 5.84,
+    "cambio reciente: suelo desnudo": 3.56,
+    "quemado reciente que EMS no delimita": 4.76,
+    "cambio reciente: cultivo": 2.2,
+    "cambio reciente: matorral": 5.24
+   },
+   "fuera": {
+    "cambio reciente: arbolado": 15.72,
+    "cambio reciente: pasto": 19.4,
+    "cambio reciente: urbano": 234.72,
+    "cambio reciente: matorral": 12.28,
+    "cambio reciente: suelo desnudo": 1.24,
+    "quemado reciente que EMS no delimita": 1.72,
+    "cambio reciente: cultivo": 0.32,
+    "agua y orillas": 4.28,
+    "cicatriz vieja (EFFIS)": 1.68,
+    "estable (también en el control): matorral": 167.04,
+    "estable (también en el control): urbano": 5.16,
+    "estable (también en el control): pasto": 0.16
+   }
+  }
+ },
+ {
+  "incendio": "castellon-2026",
+  "dia": "control",
+  "caso": "cb-por-defecto",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 145.52,
+  "falta_ha": null,
+  "umbral": -0.05,
+  "sobra": {
+   "todo": {
+    "superficie: urbano": 3.56,
+    "superficie: matorral": 141.56,
+    "superficie: pasto": 0.2,
+    "superficie: arbolado": 0.2
+   }
+  }
+ },
+ {
+  "incendio": "castellon-2026",
+  "dia": "evento",
+  "caso": "cb-por-defecto",
+  "iou": 0.7982,
+  "ce": 0.106,
+  "oe": 0.1184,
+  "area_err_pct": -0.2912,
+  "quemado_ha": 7613.52,
+  "falta_ha": 856.64,
+  "umbral": -0.05,
+  "sobra": {
+   "dominio": {
+    "cambio reciente: urbano": 449.92,
+    "cambio reciente: arbolado": 13.04,
+    "agua y orillas": 1.96,
+    "cambio reciente: pasto": 6.36,
+    "cambio reciente: suelo desnudo": 3.68,
+    "quemado reciente que EMS no delimita": 4.76,
+    "cambio reciente: cultivo": 2.2,
+    "cambio reciente: matorral": 5.24
+   },
+   "fuera": {
+    "cambio reciente: arbolado": 15.88,
+    "cambio reciente: pasto": 19.44,
+    "cambio reciente: urbano": 246.64,
+    "cambio reciente: matorral": 12.28,
+    "cambio reciente: suelo desnudo": 1.24,
+    "quemado reciente que EMS no delimita": 1.72,
+    "cambio reciente: cultivo": 0.32,
+    "agua y orillas": 4.28,
+    "cicatriz vieja (EFFIS)": 1.68,
+    "estable (también en el control): matorral": 167.04,
+    "estable (también en el control): urbano": 5.16,
+    "estable (también en el control): pasto": 0.16
+   }
+  }
+ },
+ {
+  "incendio": "trancoso-2025",
+  "dia": "control",
+  "caso": "png-lineal",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 2665.84,
+  "falta_ha": null,
+  "umbral": -0.05,
+  "sobra": {
+   "todo": {
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 1288.52,
+    "superficie: matorral": 4.4,
+    "superficie: pasto": 898.08,
+    "superficie: cultivo": 207.88,
+    "superficie: urbano": 232.52,
+    "agua y orillas": 2.48,
+    "superficie: arbolado": 10.84,
+    "superficie: suelo desnudo": 0.88,
+    "cicatriz vieja (EFFIS)": 16.68,
+    "zona que arderá después": 3.56
+   }
+  }
+ },
+ {
+  "incendio": "trancoso-2025",
+  "dia": "evento",
+  "caso": "png-lineal",
+  "iou": 0.5119,
+  "ce": 0.2298,
+  "oe": 0.3958,
+  "area_err_pct": -21.3218,
+  "quemado_ha": 6904.64,
+  "falta_ha": 3262.72,
+  "umbral": -0.05,
+  "sobra": {
+   "dominio": {
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 103.44,
+    "cambio reciente: matorral": 0.16,
+    "estable (también en el control): pasto": 3.44,
+    "cambio reciente: urbano": 32.08,
+    "cambio reciente: pasto": 669.6,
+    "cambio reciente: cultivo": 122.36,
+    "quemado reciente que EMS no delimita": 51.36,
+    "estable (también en el control): urbano": 2.04,
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 0.64,
+    "agua y orillas": 0.64,
+    "nube, sombra o humo (SCL)": 0.04
+   },
+   "fuera": {
+    "cambio reciente: pasto": 51.64,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 31.76,
+    "mismo incendio fuera del dominio": 127.92,
+    "nube, sombra o humo (SCL)": 0.48,
+    "quemado reciente que EMS no delimita": 205.92,
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 0.04,
+    "cambio reciente: cultivo": 21.0,
+    "cambio reciente: urbano": 0.04
+   }
+  }
+ },
+ {
+  "incendio": "trancoso-2025",
+  "dia": "control",
+  "caso": "cb-por-defecto",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 2884.8,
+  "falta_ha": null,
+  "umbral": -0.05,
+  "sobra": {
+   "todo": {
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 1304.96,
+    "superficie: matorral": 8.0,
+    "superficie: pasto": 977.64,
+    "superficie: cultivo": 281.04,
+    "superficie: urbano": 248.72,
+    "superficie: suelo desnudo": 2.12,
+    "agua y orillas": 2.56,
+    "superficie: arbolado": 39.52,
+    "cicatriz vieja (EFFIS)": 16.68,
+    "zona que arderá después": 3.56
+   }
+  }
+ },
+ {
+  "incendio": "trancoso-2025",
+  "dia": "evento",
+  "caso": "cb-por-defecto",
+  "iou": 0.5128,
+  "ce": 0.2206,
+  "oe": 0.4002,
+  "area_err_pct": -22.8171,
+  "quemado_ha": 6752.4,
+  "falta_ha": 3298.96,
+  "umbral": -0.05,
+  "sobra": {
+   "dominio": {
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 90.16,
+    "estable (también en el control): pasto": 1.44,
+    "cambio reciente: pasto": 638.92,
+    "cambio reciente: cultivo": 102.36,
+    "quemado reciente que EMS no delimita": 51.44,
+    "cambio reciente: matorral": 0.04,
+    "cambio reciente: urbano": 31.08,
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 1.32,
+    "agua y orillas": 0.64,
+    "nube, sombra o humo (SCL)": 0.04
+   },
+   "fuera": {
+    "cambio reciente: pasto": 26.08,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 31.64,
+    "mismo incendio fuera del dominio": 135.12,
+    "nube, sombra o humo (SCL)": 0.56,
+    "quemado reciente que EMS no delimita": 215.76,
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 0.04,
+    "cambio reciente: cultivo": 0.2,
+    "cambio reciente: urbano": 0.04
+   }
+  }
+ },
+ {
+  "incendio": "ferreruela-2025",
+  "dia": "control",
+  "caso": "png-lineal",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 1985.56,
+  "falta_ha": null,
+  "umbral": -0.05,
+  "sobra": {
+   "todo": {
+    "cicatriz vieja (EFFIS)": 661.56,
+    "superficie: pasto": 191.68,
+    "superficie: cultivo": 948.28,
+    "superficie: urbano": 81.8,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 71.28,
+    "superficie: matorral": 4.6,
+    "superficie: suelo desnudo": 1.92,
+    "zona que arderá después": 9.88,
+    "agua y orillas": 14.4,
+    "superficie: arbolado": 0.16
+   }
+  }
+ },
+ {
+  "incendio": "ferreruela-2025",
+  "dia": "evento",
+  "caso": "png-lineal",
+  "iou": 0.8532,
+  "ce": 0.1326,
+  "oe": 0.0188,
+  "area_err_pct": 14.4481,
+  "quemado_ha": 7027.88,
+  "falta_ha": 116.6,
+  "umbral": -0.05,
+  "sobra": {
+   "dominio": {
+    "cicatriz vieja (EFFIS)": 310.32,
+    "quemado reciente que EMS no delimita": 1.28,
+    "cambio reciente: arbolado": 0.28,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 6.88,
+    "estable (también en el control): pasto": 20.48,
+    "estable (también en el control): cultivo": 219.84,
+    "cambio reciente: pasto": 30.24,
+    "cambio reciente: matorral": 11.64,
+    "cambio reciente: cultivo": 42.48,
+    "estable (también en el control): urbano": 14.4,
+    "cambio reciente: urbano": 5.96,
+    "estable (también en el control): suelo desnudo": 0.16,
+    "cambio reciente: suelo desnudo": 0.04,
+    "agua y orillas": 0.04,
+    "estable (también en el control): matorral": 1.48,
+    "estable (también en el control): arbolado": 0.04
+   },
+   "fuera": {
+    "cicatriz vieja (EFFIS)": 8.84,
+    "estable (también en el control): cultivo": 0.88,
+    "estable (también en el control): pasto": 0.6,
+    "cambio reciente: pasto": 0.36,
+    "cambio reciente: cultivo": 0.2,
+    "estable (también en el control): arbolado": 0.12,
+    "estable (también en el control): suelo desnudo": 0.08,
+    "cambio reciente: matorral": 0.04,
+    "estable (también en el control): urbano": 0.2,
+    "cambio reciente: suelo desnudo": 0.36
+   }
+  }
+ },
+ {
+  "incendio": "ferreruela-2025",
+  "dia": "control",
+  "caso": "cb-por-defecto",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 2179.92,
+  "falta_ha": null,
+  "umbral": -0.05,
+  "sobra": {
+   "todo": {
+    "cicatriz vieja (EFFIS)": 776.16,
+    "superficie: pasto": 195.48,
+    "superficie: cultivo": 1016.32,
+    "superficie: urbano": 85.08,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 71.96,
+    "superficie: matorral": 9.32,
+    "superficie: suelo desnudo": 2.12,
+    "zona que arderá después": 9.96,
+    "agua y orillas": 13.36,
+    "superficie: arbolado": 0.16
+   }
+  }
+ },
+ {
+  "incendio": "ferreruela-2025",
+  "dia": "evento",
+  "caso": "cb-por-defecto",
+  "iou": 0.8526,
+  "ce": 0.1332,
+  "oe": 0.0188,
+  "area_err_pct": 14.531,
+  "quemado_ha": 7032.96,
+  "falta_ha": 116.6,
+  "umbral": -0.05,
+  "sobra": {
+   "dominio": {
+    "cicatriz vieja (EFFIS)": 311.6,
+    "quemado reciente que EMS no delimita": 1.28,
+    "cambio reciente: arbolado": 0.28,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 6.88,
+    "estable (también en el control): pasto": 20.4,
+    "estable (también en el control): cultivo": 231.28,
+    "cambio reciente: pasto": 30.32,
+    "cambio reciente: matorral": 5.6,
+    "estable (también en el control): urbano": 14.4,
+    "cambio reciente: cultivo": 34.84,
+    "cambio reciente: urbano": 5.96,
+    "estable (también en el control): suelo desnudo": 0.16,
+    "cambio reciente: suelo desnudo": 0.04,
+    "agua y orillas": 0.04,
+    "estable (también en el control): matorral": 7.52,
+    "estable (también en el control): arbolado": 0.04
+   },
+   "fuera": {
+    "cicatriz vieja (EFFIS)": 8.84,
+    "estable (también en el control): cultivo": 0.88,
+    "estable (también en el control): pasto": 0.6,
+    "cambio reciente: pasto": 0.36,
+    "cambio reciente: cultivo": 0.2,
+    "estable (también en el control): arbolado": 0.12,
+    "estable (también en el control): suelo desnudo": 0.08,
+    "cambio reciente: matorral": 0.04,
+    "estable (también en el control): urbano": 0.2,
+    "cambio reciente: suelo desnudo": 0.36
+   }
+  }
+ },
+ {
+  "incendio": "varnavas-2024",
+  "dia": "control",
+  "caso": "png-lineal",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 480.4,
+  "falta_ha": null,
+  "umbral": -0.05,
+  "sobra": {
+   "todo": {
+    "superficie: suelo desnudo": 1.4,
+    "superficie: pasto": 10.92,
+    "superficie: arbolado": 6.08,
+    "cicatriz vieja (EFFIS)": 25.28,
+    "superficie: urbano": 289.72,
+    "superficie: cultivo": 9.36,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 136.0,
+    "superficie: matorral": 1.0,
+    "agua y orillas": 0.64
+   }
+  }
+ },
+ {
+  "incendio": "varnavas-2024",
+  "dia": "evento",
+  "caso": "png-lineal",
+  "iou": 0.873,
+  "ce": 0.12,
+  "oe": 0.009,
+  "area_err_pct": 14.114,
+  "quemado_ha": 9856.6,
+  "falta_ha": 78.6,
+  "umbral": -0.05,
+  "sobra": {
+   "dominio": {
+    "cambio reciente: pasto": 48.8,
+    "quemado reciente que EMS no delimita": 54.2,
+    "cambio reciente: matorral": 40.64,
+    "cambio reciente: arbolado": 5.8,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 133.76,
+    "cambio reciente: urbano": 7.36,
+    "cambio reciente: cultivo": 2.96,
+    "estable (también en el control): urbano": 11.24,
+    "agua y orillas": 2.08,
+    "cambio reciente: suelo desnudo": 5.08,
+    "estable (también en el control): suelo desnudo": 0.56,
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 0.08,
+    "cicatriz vieja (EFFIS)": 75.28,
+    "estable (también en el control): arbolado": 0.04,
+    "estable (también en el control): cultivo": 0.2,
+    "estable (también en el control): matorral": 0.36
+   },
+   "fuera": {
+    "cicatriz vieja (EFFIS)": 14.76,
+    "estable (también en el control): urbano": 34.84,
+    "estable (también en el control): pasto": 0.2,
+    "cambio reciente: urbano": 0.08,
+    "estable (también en el control): cultivo": 0.24
+   }
+  }
+ },
+ {
+  "incendio": "varnavas-2024",
+  "dia": "control",
+  "caso": "cb-por-defecto",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 508.64,
+  "falta_ha": null,
+  "umbral": -0.05,
+  "sobra": {
+   "todo": {
+    "superficie: suelo desnudo": 1.52,
+    "superficie: pasto": 11.4,
+    "superficie: arbolado": 6.64,
+    "cicatriz vieja (EFFIS)": 26.76,
+    "superficie: urbano": 313.24,
+    "superficie: cultivo": 11.32,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 136.08,
+    "zona que arderá después": 0.04,
+    "superficie: matorral": 1.0,
+    "agua y orillas": 0.64
+   }
+  }
+ },
+ {
+  "incendio": "varnavas-2024",
+  "dia": "evento",
+  "caso": "cb-por-defecto",
+  "iou": 0.8702,
+  "ce": 0.1231,
+  "oe": 0.0088,
+  "area_err_pct": 14.5445,
+  "quemado_ha": 9897.24,
+  "falta_ha": 76.28,
+  "umbral": -0.05,
+  "sobra": {
+   "dominio": {
+    "cambio reciente: pasto": 50.24,
+    "quemado reciente que EMS no delimita": 54.72,
+    "cambio reciente: matorral": 40.6,
+    "cambio reciente: arbolado": 5.84,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 134.0,
+    "cambio reciente: urbano": 6.56,
+    "cambio reciente: cultivo": 3.24,
+    "estable (también en el control): urbano": 12.52,
+    "agua y orillas": 2.08,
+    "cambio reciente: suelo desnudo": 26.56,
+    "estable (también en el control): suelo desnudo": 0.56,
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 0.08,
+    "cicatriz vieja (EFFIS)": 80.52,
+    "estable (también en el control): cultivo": 0.6,
+    "estable (también en el control): arbolado": 0.04,
+    "estable (también en el control): matorral": 0.36
+   },
+   "fuera": {
+    "cicatriz vieja (EFFIS)": 14.76,
+    "estable (también en el control): urbano": 36.44,
+    "estable (también en el control): pasto": 0.2,
+    "cambio reciente: urbano": 2.08,
+    "estable (también en el control): cultivo": 0.24
+   }
+  }
+ },
+ {
+  "incendio": "evros-2023",
+  "dia": "control",
+  "caso": "png-lineal",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 746.08,
+  "falta_ha": null,
+  "umbral": -0.05,
+  "sobra": {
+   "todo": {
+    "superficie: cultivo": 334.12,
+    "superficie: pasto": 87.72,
+    "superficie: arbolado": 0.16,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 107.48,
+    "superficie: urbano": 83.08,
+    "superficie: suelo desnudo": 13.68,
+    "agua y orillas": 91.92,
+    "zona que arderá después": 0.2,
+    "superficie: humedal": 27.72
+   }
+  }
+ },
+ {
+  "incendio": "evros-2023",
+  "dia": "evento",
+  "caso": "png-lineal",
+  "iou": 0.8147,
+  "ce": 0.0586,
+  "oe": 0.1418,
+  "area_err_pct": -8.2233,
+  "quemado_ha": 4679.8,
+  "falta_ha": 719.8,
+  "umbral": -0.05,
+  "sobra": {
+   "dominio": {
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 9.52,
+    "quemado reciente que EMS no delimita": 115.68,
+    "agua y orillas": 0.28,
+    "cambio reciente: pasto": 2.08,
+    "nube, sombra o humo (SCL)": 4.2,
+    "estable (también en el control): pasto": 0.08,
+    "estable (también en el control): urbano": 0.04,
+    "cambio reciente: urbano": 0.04,
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 9.72,
+    "cambio reciente: arbolado": 0.04,
+    "cambio reciente: cultivo": 0.08,
+    "estable (también en el control): cultivo": 0.08
+   },
+   "fuera": {
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 4.56,
+    "agua y orillas": 0.44,
+    "quemado reciente que EMS no delimita": 48.76
+   }
+  }
+ },
+ {
+  "incendio": "evros-2023",
+  "dia": "control",
+  "caso": "cb-por-defecto",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 820.6,
+  "falta_ha": null,
+  "umbral": -0.05,
+  "sobra": {
+   "todo": {
+    "superficie: cultivo": 344.12,
+    "superficie: pasto": 88.8,
+    "superficie: arbolado": 0.16,
+    "superficie: urbano": 90.56,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 107.76,
+    "superficie: suelo desnudo": 18.92,
+    "agua y orillas": 135.48,
+    "zona que arderá después": 0.2,
+    "superficie: humedal": 34.6
+   }
+  }
+ },
+ {
+  "incendio": "evros-2023",
+  "dia": "evento",
+  "caso": "cb-por-defecto",
+  "iou": 0.8125,
+  "ce": 0.0617,
+  "oe": 0.1416,
+  "area_err_pct": -7.8916,
+  "quemado_ha": 4696.72,
+  "falta_ha": 718.8,
+  "umbral": -0.05,
+  "sobra": {
+   "dominio": {
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 7.56,
+    "quemado reciente que EMS no delimita": 133.32,
+    "agua y orillas": 0.28,
+    "cambio reciente: pasto": 2.08,
+    "nube, sombra o humo (SCL)": 0.24,
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 11.84,
+    "estable (también en el control): pasto": 0.08,
+    "estable (también en el control): urbano": 0.04,
+    "cambio reciente: urbano": 0.04,
+    "cambio reciente: arbolado": 0.04,
+    "cambio reciente: cultivo": 0.08,
+    "estable (también en el control): cultivo": 0.08
+   },
+   "fuera": {
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 4.56,
+    "agua y orillas": 0.44,
+    "quemado reciente que EMS no delimita": 48.96
+   }
+  }
+ },
+ {
+  "incendio": "tenerife-2023",
+  "dia": "control",
+  "caso": "png-lineal",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 1132.32,
+  "falta_ha": null,
+  "umbral": -0.05,
+  "sobra": {
+   "todo": {
+    "superficie: cultivo": 101.24,
+    "superficie: pasto": 583.16,
+    "superficie: urbano": 67.84,
+    "superficie: arbolado": 2.24,
+    "superficie: matorral": 100.4,
+    "superficie: suelo desnudo": 54.12,
+    "agua y orillas": 22.48,
+    "nube, sombra o humo (SCL)": 1.28,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 198.68,
+    "zona que arderá después": 0.88
+   }
+  }
+ },
+ {
+  "incendio": "tenerife-2023",
+  "dia": "evento",
+  "caso": "png-lineal",
+  "iou": 0.0756,
+  "ce": 0.2278,
+  "oe": 0.9226,
+  "area_err_pct": -89.972,
+  "quemado_ha": 1187.0,
+  "falta_ha": 5425.2,
+  "umbral": -0.05,
+  "sobra": {
+   "dominio": {
+    "estable (también en el control): pasto": 13.16,
+    "estable (también en el control): matorral": 0.68,
+    "estable (también en el control): cultivo": 0.72,
+    "estable (también en el control): urbano": 1.68,
+    "cambio reciente: urbano": 1.32,
+    "cambio reciente: pasto": 1.68,
+    "cambio reciente: matorral": 1.8,
+    "estable (también en el control): suelo desnudo": 35.16,
+    "cambio reciente: arbolado": 0.72,
+    "quemado reciente que EMS no delimita": 3.8,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 57.04,
+    "agua y orillas": 0.2,
+    "nube, sombra o humo (SCL)": 1.16
+   },
+   "fuera": {
+    "estable (también en el control): cultivo": 191.44,
+    "estable (también en el control): pasto": 276.44,
+    "estable (también en el control): suelo desnudo": 10.16,
+    "estable (también en el control): urbano": 11.36,
+    "cambio reciente: pasto": 26.6,
+    "cambio reciente: urbano": 1.52,
+    "estable (también en el control): matorral": 11.8,
+    "cambio reciente: matorral": 1.24,
+    "cambio reciente: cultivo": 4.24,
+    "cambio reciente: suelo desnudo": 0.04,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 62.88,
+    "agua y orillas": 0.24
+   }
+  }
+ },
+ {
+  "incendio": "tenerife-2023",
+  "dia": "control",
+  "caso": "cb-por-defecto",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 1150.72,
+  "falta_ha": null,
+  "umbral": -0.05,
+  "sobra": {
+   "todo": {
+    "superficie: cultivo": 101.24,
+    "superficie: pasto": 588.4,
+    "superficie: urbano": 78.92,
+    "superficie: arbolado": 2.6,
+    "superficie: matorral": 101.24,
+    "superficie: suelo desnudo": 54.0,
+    "agua y orillas": 23.4,
+    "nube, sombra o humo (SCL)": 1.28,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 198.76,
+    "zona que arderá después": 0.88
+   }
+  }
+ },
+ {
+  "incendio": "tenerife-2023",
+  "dia": "evento",
+  "caso": "cb-por-defecto",
+  "iou": 0.0807,
+  "ce": 0.2373,
+  "oe": 0.9172,
+  "area_err_pct": -89.1351,
+  "quemado_ha": 1239.44,
+  "falta_ha": 5393.28,
+  "umbral": -0.05,
+  "sobra": {
+   "dominio": {
+    "cambio reciente: arbolado": 0.76,
+    "cambio reciente: pasto": 2.84,
+    "estable (también en el control): urbano": 6.88,
+    "estable (también en el control): pasto": 15.36,
+    "estable (también en el control): matorral": 0.8,
+    "cambio reciente: urbano": 7.36,
+    "estable (también en el control): cultivo": 0.72,
+    "cambio reciente: matorral": 2.76,
+    "estable (también en el control): arbolado": 0.12,
+    "estable (también en el control): suelo desnudo": 35.16,
+    "cambio reciente: suelo desnudo": 0.04,
+    "quemado reciente que EMS no delimita": 4.84,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 57.04,
+    "agua y orillas": 0.2,
+    "nube, sombra o humo (SCL)": 1.16
+   },
+   "fuera": {
+    "estable (también en el control): cultivo": 191.44,
+    "estable (también en el control): pasto": 276.4,
+    "estable (también en el control): suelo desnudo": 10.16,
+    "estable (también en el control): urbano": 14.32,
+    "cambio reciente: pasto": 26.72,
+    "cambio reciente: urbano": 1.6,
+    "estable (también en el control): matorral": 11.84,
+    "cambio reciente: matorral": 1.24,
+    "agua y orillas": 0.32,
+    "cambio reciente: cultivo": 4.24,
+    "cambio reciente: arbolado": 0.04,
+    "cambio reciente: suelo desnudo": 0.04,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 62.88
+   }
+  }
+ },
+ {
+  "incendio": "huelva-2026",
+  "dia": "control",
+  "caso": "png-lineal",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 19410.8,
+  "falta_ha": null,
+  "umbral": 0.0,
+  "sobra": {
+   "todo": {
+    "superficie: matorral": 513.08,
+    "superficie: pasto": 16754.96,
+    "superficie: cultivo": 738.48,
+    "agua y orillas": 438.56,
+    "superficie: arbolado": 263.56,
+    "superficie: suelo desnudo": 84.0,
+    "superficie: urbano": 213.4,
+    "zona que arderá después": 369.52,
+    "cicatriz vieja (EFFIS)": 35.24
+   }
+  }
+ },
+ {
+  "incendio": "huelva-2026",
+  "dia": "evento",
+  "caso": "png-lineal",
+  "iou": 0.2932,
+  "ce": 0.7062,
+  "oe": 0.0062,
+  "area_err_pct": 250.2109,
+  "quemado_ha": 25921.72,
+  "falta_ha": 24.4,
+  "umbral": 0.0,
+  "sobra": {
+   "dominio": {
+    "estable (también en el control): pasto": 7362.8,
+    "cambio reciente: pasto": 156.4,
+    "estable (también en el control): cultivo": 268.32,
+    "estable (también en el control): urbano": 248.04,
+    "cambio reciente: matorral": 69.2,
+    "estable (también en el control): matorral": 151.52,
+    "estable (también en el control): suelo desnudo": 19.2,
+    "agua y orillas": 276.68,
+    "cambio reciente: arbolado": 11.0,
+    "cicatriz vieja (EFFIS)": 0.04,
+    "cambio reciente: urbano": 2.8,
+    "cambio reciente: cultivo": 20.4,
+    "cambio reciente: suelo desnudo": 2.6,
+    "estable (también en el control): arbolado": 37.12,
+    "quemado reciente que EMS no delimita": 0.28,
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 0.2
+   },
+   "fuera": {
+    "cambio reciente: matorral": 286.2,
+    "cambio reciente: pasto": 422.12,
+    "cambio reciente: arbolado": 89.24,
+    "estable (también en el control): pasto": 10209.4,
+    "estable (también en el control): matorral": 462.12,
+    "agua y orillas": 129.4,
+    "estable (también en el control): arbolado": 179.64,
+    "estable (también en el control): cultivo": 275.2,
+    "cambio reciente: urbano": 13.76,
+    "cambio reciente: suelo desnudo": 18.2,
+    "cambio reciente: cultivo": 245.68,
+    "cicatriz vieja (EFFIS)": 101.64,
+    "estable (también en el control): urbano": 121.2,
+    "estable (también en el control): suelo desnudo": 78.84,
+    "quemado reciente que EMS no delimita": 37.48,
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 3.24,
+    "cambio reciente: humedal": 0.04
+   }
+  }
+ },
+ {
+  "incendio": "huelva-2026",
+  "dia": "control",
+  "caso": "cb-por-defecto",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 19602.52,
+  "falta_ha": null,
+  "umbral": 0.0,
+  "sobra": {
+   "todo": {
+    "superficie: matorral": 512.72,
+    "superficie: pasto": 16789.68,
+    "superficie: cultivo": 749.96,
+    "agua y orillas": 433.16,
+    "superficie: arbolado": 395.72,
+    "superficie: suelo desnudo": 102.24,
+    "superficie: urbano": 214.28,
+    "zona que arderá después": 369.52,
+    "cicatriz vieja (EFFIS)": 35.24
+   }
+  }
+ },
+ {
+  "incendio": "huelva-2026",
+  "dia": "evento",
+  "caso": "cb-por-defecto",
+  "iou": 0.2948,
+  "ce": 0.7047,
+  "oe": 0.0062,
+  "area_err_pct": 248.3859,
+  "quemado_ha": 25266.0,
+  "falta_ha": 24.36,
+  "umbral": 0.0,
+  "sobra": {
+   "dominio": {
+    "estable (también en el control): pasto": 7342.48,
+    "cambio reciente: pasto": 149.76,
+    "estable (también en el control): cultivo": 239.16,
+    "estable (también en el control): urbano": 247.48,
+    "cambio reciente: matorral": 69.2,
+    "estable (también en el control): matorral": 151.56,
+    "estable (también en el control): suelo desnudo": 18.48,
+    "agua y orillas": 276.16,
+    "cambio reciente: arbolado": 7.52,
+    "cicatriz vieja (EFFIS)": 0.04,
+    "cambio reciente: urbano": 3.04,
+    "cambio reciente: cultivo": 19.28,
+    "cambio reciente: suelo desnudo": 2.04,
+    "estable (también en el control): arbolado": 29.96,
+    "quemado reciente que EMS no delimita": 0.28,
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 0.2
+   },
+   "fuera": {
+    "cambio reciente: matorral": 286.0,
+    "cambio reciente: pasto": 238.48,
+    "cambio reciente: arbolado": 40.32,
+    "estable (también en el control): pasto": 10089.2,
+    "estable (también en el control): matorral": 462.16,
+    "agua y orillas": 128.4,
+    "estable (también en el control): arbolado": 124.04,
+    "estable (también en el control): cultivo": 165.08,
+    "cambio reciente: urbano": 13.72,
+    "cambio reciente: suelo desnudo": 12.88,
+    "cambio reciente: cultivo": 195.4,
+    "cicatriz vieja (EFFIS)": 101.64,
+    "estable (también en el control): urbano": 114.88,
+    "quemado reciente que EMS no delimita": 42.0,
+    "estable (también en el control): suelo desnudo": 71.64,
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 0.84,
+    "cambio reciente: humedal": 0.04
+   }
+  }
+ },
+ {
+  "incendio": "aragon-2026",
+  "dia": "control",
+  "caso": "png-lineal",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 2218.48,
+  "falta_ha": null,
+  "umbral": 0.0,
+  "sobra": {
+   "todo": {
+    "superficie: cultivo": 1597.72,
+    "superficie: pasto": 302.92,
+    "superficie: matorral": 37.56,
+    "superficie: suelo desnudo": 6.88,
+    "superficie: arbolado": 4.08,
+    "zona que arderá después": 119.12,
+    "superficie: urbano": 107.36,
+    "agua y orillas": 14.0,
+    "cicatriz vieja (EFFIS)": 28.84
+   }
+  }
+ },
+ {
+  "incendio": "aragon-2026",
+  "dia": "evento",
+  "caso": "png-lineal",
+  "iou": 0.7879,
+  "ce": 0.18,
+  "oe": 0.0473,
+  "area_err_pct": 18.9415,
+  "quemado_ha": 12970.88,
+  "falta_ha": 516.64,
+  "umbral": 0.0,
+  "sobra": {
+   "dominio": {
+    "estable (también en el control): cultivo": 211.32,
+    "estable (también en el control): pasto": 22.48,
+    "cambio reciente: pasto": 93.04,
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 36.36,
+    "cambio reciente: cultivo": 149.6,
+    "nube, sombra o humo (SCL)": 22.8,
+    "quemado reciente que EMS no delimita": 96.2,
+    "cambio reciente: arbolado": 10.08,
+    "cambio reciente: matorral": 15.72,
+    "cambio reciente: suelo desnudo": 0.36,
+    "estable (también en el control): urbano": 7.84,
+    "estable (también en el control): arbolado": 1.6,
+    "agua y orillas": 0.08,
+    "cambio reciente: urbano": 3.44,
+    "cicatriz vieja (EFFIS)": 5.12,
+    "estable (también en el control): suelo desnudo": 2.08
+   },
+   "fuera": {
+    "estable (también en el control): cultivo": 58.4,
+    "estable (también en el control): pasto": 1.16,
+    "mismo incendio fuera del dominio": 187.04,
+    "quemado reciente que EMS no delimita": 15.44,
+    "cambio reciente: cultivo": 18.64,
+    "nube, sombra o humo (SCL)": 1.88,
+    "cicatriz vieja (EFFIS)": 0.76,
+    "cambio reciente: pasto": 0.04,
+    "estable (también en el control): suelo desnudo": 0.32,
+    "estable (también en el control): urbano": 0.2
+   }
+  }
+ },
+ {
+  "incendio": "aragon-2026",
+  "dia": "control",
+  "caso": "cb-por-defecto",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 2224.8,
+  "falta_ha": null,
+  "umbral": 0.0,
+  "sobra": {
+   "todo": {
+    "superficie: cultivo": 1608.0,
+    "superficie: pasto": 299.6,
+    "superficie: matorral": 37.56,
+    "superficie: suelo desnudo": 6.96,
+    "superficie: arbolado": 3.96,
+    "zona que arderá después": 119.04,
+    "superficie: urbano": 106.68,
+    "agua y orillas": 14.0,
+    "cicatriz vieja (EFFIS)": 29.0
+   }
+  }
+ },
+ {
+  "incendio": "aragon-2026",
+  "dia": "evento",
+  "caso": "cb-por-defecto",
+  "iou": 0.8031,
+  "ce": 0.163,
+  "oe": 0.048,
+  "area_err_pct": 16.4416,
+  "quemado_ha": 12640.88,
+  "falta_ha": 524.2,
+  "umbral": 0.0,
+  "sobra": {
+   "dominio": {
+    "estable (también en el control): pasto": 9.0,
+    "estable (también en el control): cultivo": 68.28,
+    "cambio reciente: cultivo": 95.24,
+    "nube, sombra o humo (SCL)": 18.24,
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 22.52,
+    "quemado reciente que EMS no delimita": 106.2,
+    "cambio reciente: arbolado": 6.08,
+    "cambio reciente: matorral": 16.56,
+    "cambio reciente: pasto": 79.04,
+    "agua y orillas": 0.08,
+    "cicatriz vieja (EFFIS)": 5.2,
+    "estable (también en el control): arbolado": 0.68,
+    "cambio reciente: urbano": 1.36,
+    "estable (también en el control): suelo desnudo": 0.36
+   },
+   "fuera": {
+    "estable (también en el control): cultivo": 21.04,
+    "estable (también en el control): pasto": 0.76,
+    "mismo incendio fuera del dominio": 184.76,
+    "quemado reciente que EMS no delimita": 12.76,
+    "cambio reciente: cultivo": 0.12,
+    "nube, sombra o humo (SCL)": 0.96,
+    "estable (también en el control): urbano": 0.08
+   }
+  }
+ },
+ {
+  "incendio": "castellon-2026",
+  "dia": "control",
+  "caso": "png-lineal",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 2072.76,
+  "falta_ha": null,
+  "umbral": 0.0,
+  "sobra": {
+   "todo": {
+    "superficie: suelo desnudo": 228.44,
+    "superficie: arbolado": 106.96,
+    "superficie: urbano": 1373.92,
+    "agua y orillas": 14.12,
+    "superficie: matorral": 177.8,
+    "superficie: pasto": 119.6,
+    "superficie: cultivo": 22.64,
+    "nube, sombra o humo (SCL)": 14.48,
+    "zona que arderá después": 2.72,
+    "cicatriz vieja (EFFIS)": 12.08
+   }
+  }
+ },
+ {
+  "incendio": "castellon-2026",
+  "dia": "evento",
+  "caso": "png-lineal",
+  "iou": 0.7868,
+  "ce": 0.1571,
+  "oe": 0.078,
+  "area_err_pct": 10.5966,
+  "quemado_ha": 8605.68,
+  "falta_ha": 564.56,
+  "umbral": 0.0,
+  "sobra": {
+   "dominio": {
+    "estable (también en el control): urbano": 454.16,
+    "cambio reciente: matorral": 52.48,
+    "estable (también en el control): arbolado": 1.04,
+    "cambio reciente: urbano": 209.64,
+    "cambio reciente: arbolado": 38.56,
+    "agua y orillas": 5.48,
+    "estable (también en el control): matorral": 0.2,
+    "estable (también en el control): pasto": 4.44,
+    "cambio reciente: pasto": 28.4,
+    "quemado reciente que EMS no delimita": 5.92,
+    "estable (también en el control): suelo desnudo": 5.28,
+    "cambio reciente: cultivo": 2.36,
+    "cicatriz vieja (EFFIS)": 0.2,
+    "cambio reciente: suelo desnudo": 0.44
+   },
+   "fuera": {
+    "estable (también en el control): urbano": 207.52,
+    "cambio reciente: urbano": 92.36,
+    "cambio reciente: pasto": 64.6,
+    "cambio reciente: arbolado": 7.72,
+    "quemado reciente que EMS no delimita": 0.36,
+    "agua y orillas": 1.8,
+    "cambio reciente: cultivo": 4.92,
+    "cicatriz vieja (EFFIS)": 5.6,
+    "cambio reciente: matorral": 90.0,
+    "cambio reciente: suelo desnudo": 0.52,
+    "estable (también en el control): matorral": 180.76,
+    "estable (también en el control): pasto": 3.24,
+    "estable (también en el control): suelo desnudo": 29.0,
+    "estable (también en el control): arbolado": 0.2
+   }
+  }
+ },
+ {
+  "incendio": "castellon-2026",
+  "dia": "control",
+  "caso": "cb-por-defecto",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 2111.64,
+  "falta_ha": null,
+  "umbral": 0.0,
+  "sobra": {
+   "todo": {
+    "superficie: suelo desnudo": 239.32,
+    "superficie: arbolado": 106.56,
+    "superficie: urbano": 1407.72,
+    "agua y orillas": 14.12,
+    "superficie: matorral": 177.84,
+    "superficie: pasto": 116.36,
+    "superficie: cultivo": 22.36,
+    "nube, sombra o humo (SCL)": 12.56,
+    "zona que arderá después": 2.72,
+    "cicatriz vieja (EFFIS)": 12.08
+   }
+  }
+ },
+ {
+  "incendio": "castellon-2026",
+  "dia": "evento",
+  "caso": "cb-por-defecto",
+  "iou": 0.7863,
+  "ce": 0.1577,
+  "oe": 0.078,
+  "area_err_pct": 10.6698,
+  "quemado_ha": 8621.64,
+  "falta_ha": 564.64,
+  "umbral": 0.0,
+  "sobra": {
+   "dominio": {
+    "estable (también en el control): urbano": 451.92,
+    "cambio reciente: matorral": 52.36,
+    "estable (también en el control): arbolado": 1.04,
+    "cambio reciente: urbano": 212.88,
+    "cambio reciente: arbolado": 43.88,
+    "agua y orillas": 5.48,
+    "estable (también en el control): matorral": 0.2,
+    "estable (también en el control): pasto": 4.36,
+    "cambio reciente: pasto": 28.12,
+    "cambio reciente: suelo desnudo": 0.48,
+    "quemado reciente que EMS no delimita": 5.92,
+    "estable (también en el control): suelo desnudo": 5.4,
+    "cambio reciente: cultivo": 2.36,
+    "cicatriz vieja (EFFIS)": 0.2
+   },
+   "fuera": {
+    "estable (también en el control): urbano": 208.44,
+    "cambio reciente: urbano": 95.04,
+    "cambio reciente: arbolado": 8.8,
+    "cambio reciente: pasto": 59.96,
+    "quemado reciente que EMS no delimita": 0.64,
+    "agua y orillas": 1.8,
+    "cambio reciente: cultivo": 5.04,
+    "cicatriz vieja (EFFIS)": 5.6,
+    "cambio reciente: matorral": 90.0,
+    "cambio reciente: suelo desnudo": 0.48,
+    "estable (también en el control): matorral": 180.76,
+    "estable (también en el control): pasto": 13.48,
+    "estable (también en el control): suelo desnudo": 29.08,
+    "estable (también en el control): arbolado": 0.2
+   }
+  }
+ },
+ {
+  "incendio": "trancoso-2025",
+  "dia": "control",
+  "caso": "png-lineal",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 11267.56,
+  "falta_ha": null,
+  "umbral": 0.0,
+  "sobra": {
+   "todo": {
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 4818.08,
+    "superficie: cultivo": 1145.44,
+    "superficie: matorral": 13.0,
+    "superficie: pasto": 4395.44,
+    "superficie: suelo desnudo": 2.08,
+    "superficie: urbano": 714.6,
+    "agua y orillas": 1.76,
+    "superficie: arbolado": 97.08,
+    "cicatriz vieja (EFFIS)": 66.2,
+    "zona que arderá después": 13.88
+   }
+  }
+ },
+ {
+  "incendio": "trancoso-2025",
+  "dia": "evento",
+  "caso": "png-lineal",
+  "iou": 0.5863,
+  "ce": 0.3232,
+  "oe": 0.1858,
+  "area_err_pct": 20.6612,
+  "quemado_ha": 11345.6,
+  "falta_ha": 1531.4,
+  "umbral": 0.0,
+  "sobra": {
+   "dominio": {
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 353.04,
+    "cambio reciente: cultivo": 243.72,
+    "cambio reciente: pasto": 1321.08,
+    "estable (también en el control): pasto": 112.48,
+    "estable (también en el control): urbano": 234.6,
+    "estable (también en el control): arbolado": 0.04,
+    "cambio reciente: urbano": 69.56,
+    "cambio reciente: arbolado": 4.76,
+    "cambio reciente: matorral": 0.72,
+    "estable (también en el control): cultivo": 42.68,
+    "quemado reciente que EMS no delimita": 78.2,
+    "estable (también en el control): matorral": 0.52,
+    "estable (también en el control): suelo desnudo": 3.64,
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 0.36,
+    "agua y orillas": 0.08,
+    "nube, sombra o humo (SCL)": 2.12
+   },
+   "fuera": {
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 330.52,
+    "nube, sombra o humo (SCL)": 7.88,
+    "estable (también en el control): pasto": 109.2,
+    "cambio reciente: pasto": 316.16,
+    "estable (también en el control): cultivo": 0.4,
+    "agua y orillas": 0.16,
+    "mismo incendio fuera del dominio": 46.08,
+    "cambio reciente: cultivo": 95.24,
+    "estable (también en el control): urbano": 0.56,
+    "quemado reciente que EMS no delimita": 522.2,
+    "cambio reciente: arbolado": 0.2,
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 0.8,
+    "cambio reciente: urbano": 0.16
+   }
+  }
+ },
+ {
+  "incendio": "trancoso-2025",
+  "dia": "control",
+  "caso": "cb-por-defecto",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 11554.6,
+  "falta_ha": null,
+  "umbral": 0.0,
+  "sobra": {
+   "todo": {
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 4827.16,
+    "superficie: cultivo": 1290.88,
+    "superficie: matorral": 13.12,
+    "superficie: pasto": 4481.04,
+    "superficie: suelo desnudo": 3.84,
+    "superficie: urbano": 752.36,
+    "agua y orillas": 2.44,
+    "superficie: arbolado": 102.64,
+    "cicatriz vieja (EFFIS)": 66.44,
+    "zona que arderá después": 14.68
+   }
+  }
+ },
+ {
+  "incendio": "trancoso-2025",
+  "dia": "evento",
+  "caso": "cb-por-defecto",
+  "iou": 0.6103,
+  "ce": 0.2902,
+  "oe": 0.1868,
+  "area_err_pct": 14.9036,
+  "quemado_ha": 10725.44,
+  "falta_ha": 1540.0,
+  "umbral": 0.0,
+  "sobra": {
+   "dominio": {
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 278.76,
+    "cambio reciente: pasto": 1240.28,
+    "estable (también en el control): pasto": 70.32,
+    "cambio reciente: cultivo": 183.2,
+    "cambio reciente: matorral": 0.28,
+    "estable (también en el control): cultivo": 13.68,
+    "cambio reciente: urbano": 41.16,
+    "cambio reciente: arbolado": 1.48,
+    "quemado reciente que EMS no delimita": 78.12,
+    "estable (también en el control): urbano": 95.0,
+    "estable (también en el control): suelo desnudo": 3.64,
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 0.36,
+    "agua y orillas": 0.08,
+    "nube, sombra o humo (SCL)": 2.04
+   },
+   "fuera": {
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 243.08,
+    "nube, sombra o humo (SCL)": 1.36,
+    "cambio reciente: pasto": 295.92,
+    "estable (también en el control): pasto": 33.92,
+    "estable (también en el control): cultivo": 0.12,
+    "cambio reciente: cultivo": 90.0,
+    "agua y orillas": 0.16,
+    "mismo incendio fuera del dominio": 43.76,
+    "cambio reciente: arbolado": 0.08,
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 0.8,
+    "quemado reciente que EMS no delimita": 573.28,
+    "estable (también en el control): urbano": 0.08
+   }
+  }
+ },
+ {
+  "incendio": "ferreruela-2025",
+  "dia": "control",
+  "caso": "png-lineal",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 6422.96,
+  "falta_ha": null,
+  "umbral": 0.0,
+  "sobra": {
+   "todo": {
+    "cicatriz vieja (EFFIS)": 2279.0,
+    "superficie: pasto": 1146.76,
+    "superficie: cultivo": 2368.88,
+    "superficie: matorral": 31.72,
+    "superficie: urbano": 166.16,
+    "superficie: arbolado": 1.72,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 369.36,
+    "agua y orillas": 46.2,
+    "superficie: suelo desnudo": 7.72,
+    "zona que arderá después": 5.44
+   }
+  }
+ },
+ {
+  "incendio": "ferreruela-2025",
+  "dia": "evento",
+  "caso": "png-lineal",
+  "iou": 0.7424,
+  "ce": 0.2522,
+  "oe": 0.0097,
+  "area_err_pct": 33.982,
+  "quemado_ha": 8297.92,
+  "falta_ha": 60.36,
+  "umbral": 0.0,
+  "sobra": {
+   "dominio": {
+    "cicatriz vieja (EFFIS)": 628.44,
+    "quemado reciente que EMS no delimita": 1.8,
+    "cambio reciente: arbolado": 1.04,
+    "estable (también en el control): arbolado": 1.2,
+    "estable (también en el control): pasto": 398.0,
+    "cambio reciente: cultivo": 4.2,
+    "estable (también en el control): matorral": 31.28,
+    "estable (también en el control): cultivo": 533.44,
+    "cambio reciente: pasto": 28.2,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 9.84,
+    "cambio reciente: matorral": 5.76,
+    "cambio reciente: urbano": 0.52,
+    "estable (también en el control): urbano": 31.8,
+    "agua y orillas": 10.4,
+    "cambio reciente: suelo desnudo": 1.16,
+    "estable (también en el control): suelo desnudo": 1.4
+   },
+   "fuera": {
+    "cicatriz vieja (EFFIS)": 20.68,
+    "estable (también en el control): cultivo": 26.36,
+    "estable (también en el control): pasto": 25.04,
+    "cambio reciente: pasto": 1.68,
+    "cambio reciente: cultivo": 1.12,
+    "cambio reciente: urbano": 0.04,
+    "estable (también en el control): arbolado": 0.28,
+    "estable (también en el control): urbano": 8.24,
+    "cambio reciente: suelo desnudo": 0.76
+   }
+  }
+ },
+ {
+  "incendio": "ferreruela-2025",
+  "dia": "control",
+  "caso": "cb-por-defecto",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 6445.92,
+  "falta_ha": null,
+  "umbral": 0.0,
+  "sobra": {
+   "todo": {
+    "cicatriz vieja (EFFIS)": 2305.28,
+    "superficie: pasto": 1147.48,
+    "superficie: cultivo": 2365.2,
+    "superficie: matorral": 31.72,
+    "superficie: urbano": 166.16,
+    "superficie: arbolado": 1.68,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 369.2,
+    "agua y orillas": 46.2,
+    "superficie: suelo desnudo": 7.72,
+    "zona que arderá después": 5.28
+   }
+  }
+ },
+ {
+  "incendio": "ferreruela-2025",
+  "dia": "evento",
+  "caso": "cb-por-defecto",
+  "iou": 0.7424,
+  "ce": 0.2522,
+  "oe": 0.0097,
+  "area_err_pct": 33.982,
+  "quemado_ha": 8297.92,
+  "falta_ha": 60.36,
+  "umbral": 0.0,
+  "sobra": {
+   "dominio": {
+    "cicatriz vieja (EFFIS)": 628.44,
+    "quemado reciente que EMS no delimita": 1.8,
+    "cambio reciente: arbolado": 1.04,
+    "estable (también en el control): arbolado": 1.2,
+    "estable (también en el control): pasto": 398.0,
+    "cambio reciente: cultivo": 4.28,
+    "estable (también en el control): matorral": 30.16,
+    "estable (también en el control): cultivo": 533.36,
+    "cambio reciente: pasto": 28.2,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 9.84,
+    "cambio reciente: matorral": 6.88,
+    "cambio reciente: urbano": 0.52,
+    "estable (también en el control): urbano": 31.8,
+    "agua y orillas": 10.4,
+    "cambio reciente: suelo desnudo": 1.16,
+    "estable (también en el control): suelo desnudo": 1.4
+   },
+   "fuera": {
+    "cicatriz vieja (EFFIS)": 20.68,
+    "estable (también en el control): cultivo": 26.36,
+    "estable (también en el control): pasto": 25.04,
+    "cambio reciente: pasto": 1.68,
+    "cambio reciente: cultivo": 1.12,
+    "cambio reciente: urbano": 0.04,
+    "estable (también en el control): arbolado": 0.28,
+    "estable (también en el control): urbano": 8.24,
+    "cambio reciente: suelo desnudo": 0.76
+   }
+  }
+ },
+ {
+  "incendio": "varnavas-2024",
+  "dia": "control",
+  "caso": "png-lineal",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 1233.36,
+  "falta_ha": null,
+  "umbral": 0.0,
+  "sobra": {
+   "todo": {
+    "superficie: suelo desnudo": 1.96,
+    "superficie: pasto": 116.52,
+    "superficie: arbolado": 21.8,
+    "cicatriz vieja (EFFIS)": 193.0,
+    "superficie: urbano": 596.72,
+    "superficie: matorral": 65.6,
+    "superficie: cultivo": 49.24,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 185.72,
+    "agua y orillas": 2.8
+   }
+  }
+ },
+ {
+  "incendio": "varnavas-2024",
+  "dia": "evento",
+  "caso": "png-lineal",
+  "iou": 0.8305,
+  "ce": 0.1665,
+  "oe": 0.0043,
+  "area_err_pct": 21.0457,
+  "quemado_ha": 10509.64,
+  "falta_ha": 37.64,
+  "umbral": 0.0,
+  "sobra": {
+   "dominio": {
+    "cambio reciente: pasto": 183.44,
+    "quemado reciente que EMS no delimita": 42.88,
+    "cambio reciente: matorral": 89.08,
+    "cambio reciente: arbolado": 26.84,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 163.04,
+    "cambio reciente: urbano": 20.6,
+    "cambio reciente: cultivo": 2.76,
+    "estable (también en el control): pasto": 2.48,
+    "estable (también en el control): urbano": 0.72,
+    "agua y orillas": 2.48,
+    "cambio reciente: suelo desnudo": 9.48,
+    "cicatriz vieja (EFFIS)": 263.0,
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 0.08,
+    "estable (también en el control): arbolado": 0.08,
+    "estable (también en el control): cultivo": 0.48,
+    "estable (también en el control): matorral": 0.24
+   },
+   "fuera": {
+    "estable (también en el control): pasto": 0.36,
+    "estable (también en el control): urbano": 85.76,
+    "cicatriz vieja (EFFIS)": 15.24,
+    "cambio reciente: urbano": 0.88,
+    "estable (también en el control): matorral": 0.08,
+    "estable (también en el control): arbolado": 4.24,
+    "agua y orillas": 0.52,
+    "cambio reciente: matorral": 0.4
+   }
+  }
+ },
+ {
+  "incendio": "varnavas-2024",
+  "dia": "control",
+  "caso": "cb-por-defecto",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 1254.56,
+  "falta_ha": null,
+  "umbral": 0.0,
+  "sobra": {
+   "todo": {
+    "superficie: suelo desnudo": 6.0,
+    "superficie: pasto": 105.88,
+    "superficie: arbolado": 22.28,
+    "cicatriz vieja (EFFIS)": 194.52,
+    "superficie: urbano": 617.04,
+    "superficie: matorral": 64.48,
+    "superficie: cultivo": 55.56,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 185.92,
+    "agua y orillas": 2.88
+   }
+  }
+ },
+ {
+  "incendio": "varnavas-2024",
+  "dia": "evento",
+  "caso": "cb-por-defecto",
+  "iou": 0.8273,
+  "ce": 0.1697,
+  "oe": 0.0043,
+  "area_err_pct": 21.5176,
+  "quemado_ha": 10549.84,
+  "falta_ha": 37.4,
+  "umbral": 0.0,
+  "sobra": {
+   "dominio": {
+    "cambio reciente: pasto": 183.44,
+    "quemado reciente que EMS no delimita": 43.12,
+    "cambio reciente: matorral": 89.0,
+    "cambio reciente: arbolado": 26.84,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 162.84,
+    "cambio reciente: urbano": 17.08,
+    "cambio reciente: cultivo": 3.68,
+    "estable (también en el control): pasto": 2.48,
+    "estable (también en el control): urbano": 0.72,
+    "agua y orillas": 2.48,
+    "cambio reciente: suelo desnudo": 29.88,
+    "cicatriz vieja (EFFIS)": 284.56,
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 0.08,
+    "estable (también en el control): arbolado": 0.08,
+    "estable (también en el control): cultivo": 0.48,
+    "estable (también en el control): matorral": 0.24
+   },
+   "fuera": {
+    "estable (también en el control): pasto": 0.36,
+    "estable (también en el control): urbano": 85.32,
+    "cicatriz vieja (EFFIS)": 15.24,
+    "cambio reciente: urbano": 0.92,
+    "estable (también en el control): matorral": 0.08,
+    "estable (también en el control): arbolado": 4.24,
+    "agua y orillas": 0.52,
+    "cambio reciente: matorral": 0.4
+   }
+  }
+ },
+ {
+  "incendio": "evros-2023",
+  "dia": "control",
+  "caso": "png-lineal",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 3374.8,
+  "falta_ha": null,
+  "umbral": 0.0,
+  "sobra": {
+   "todo": {
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 467.16,
+    "superficie: pasto": 814.12,
+    "superficie: cultivo": 1234.88,
+    "agua y orillas": 246.52,
+    "superficie: urbano": 410.48,
+    "superficie: suelo desnudo": 47.52,
+    "cicatriz vieja (EFFIS)": 1.52,
+    "superficie: matorral": 0.08,
+    "zona que arderá después": 0.28,
+    "superficie: arbolado": 0.2,
+    "superficie: humedal": 152.04
+   }
+  }
+ },
+ {
+  "incendio": "evros-2023",
+  "dia": "evento",
+  "caso": "png-lineal",
+  "iou": 0.8426,
+  "ce": 0.0717,
+  "oe": 0.0987,
+  "area_err_pct": -2.2367,
+  "quemado_ha": 5041.72,
+  "falta_ha": 500.68,
+  "umbral": 0.0,
+  "sobra": {
+   "dominio": {
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 16.04,
+    "quemado reciente que EMS no delimita": 135.04,
+    "agua y orillas": 0.48,
+    "cambio reciente: pasto": 6.88,
+    "nube, sombra o humo (SCL)": 0.52,
+    "cambio reciente: urbano": 0.96,
+    "cambio reciente: cultivo": 1.12,
+    "estable (también en el control): urbano": 0.72,
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 5.96,
+    "estable (también en el control): cultivo": 2.64,
+    "estable (también en el control): pasto": 0.56
+   },
+   "fuera": {
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 4.8,
+    "agua y orillas": 0.56,
+    "quemado reciente que EMS no delimita": 108.56
+   }
+  }
+ },
+ {
+  "incendio": "evros-2023",
+  "dia": "control",
+  "caso": "cb-por-defecto",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 3389.68,
+  "falta_ha": null,
+  "umbral": 0.0,
+  "sobra": {
+   "todo": {
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 473.8,
+    "superficie: pasto": 810.84,
+    "superficie: cultivo": 1235.8,
+    "agua y orillas": 279.52,
+    "superficie: urbano": 412.0,
+    "superficie: suelo desnudo": 50.12,
+    "cicatriz vieja (EFFIS)": 1.52,
+    "superficie: matorral": 0.08,
+    "zona que arderá después": 0.28,
+    "superficie: arbolado": 0.2,
+    "superficie: humedal": 125.52
+   }
+  }
+ },
+ {
+  "incendio": "evros-2023",
+  "dia": "evento",
+  "caso": "cb-por-defecto",
+  "iou": 0.8419,
+  "ce": 0.0729,
+  "oe": 0.0984,
+  "area_err_pct": -2.078,
+  "quemado_ha": 5049.72,
+  "falta_ha": 499.16,
+  "umbral": 0.0,
+  "sobra": {
+   "dominio": {
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 16.04,
+    "quemado reciente que EMS no delimita": 140.72,
+    "agua y orillas": 0.48,
+    "cambio reciente: pasto": 6.88,
+    "nube, sombra o humo (SCL)": 0.52,
+    "cambio reciente: urbano": 0.96,
+    "cambio reciente: cultivo": 1.12,
+    "estable (también en el control): urbano": 0.72,
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 5.96,
+    "estable (también en el control): cultivo": 2.64,
+    "estable (también en el control): pasto": 0.56
+   },
+   "fuera": {
+    "cultivo con cambio fuerte (¿cosecha o quema de rastrojo?)": 4.8,
+    "agua y orillas": 0.56,
+    "quemado reciente que EMS no delimita": 108.56
+   }
+  }
+ },
+ {
+  "incendio": "tenerife-2023",
+  "dia": "control",
+  "caso": "png-lineal",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 2868.96,
+  "falta_ha": null,
+  "umbral": 0.0,
+  "sobra": {
+   "todo": {
+    "agua y orillas": 74.0,
+    "superficie: pasto": 1213.08,
+    "superficie: cultivo": 17.08,
+    "superficie: matorral": 383.28,
+    "superficie: urbano": 280.48,
+    "superficie: suelo desnudo": 75.84,
+    "superficie: arbolado": 6.52,
+    "cicatriz vieja (EFFIS)": 0.08,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 814.24,
+    "nube, sombra o humo (SCL)": 1.76,
+    "zona que arderá después": 2.6
+   }
+  }
+ },
+ {
+  "incendio": "tenerife-2023",
+  "dia": "evento",
+  "caso": "png-lineal",
+  "iou": 0.1098,
+  "ce": 0.3564,
+  "oe": 0.8831,
+  "area_err_pct": -81.8106,
+  "quemado_ha": 2463.4,
+  "falta_ha": 5192.4,
+  "umbral": 0.0,
+  "sobra": {
+   "dominio": {
+    "agua y orillas": 2.92,
+    "cambio reciente: arbolado": 2.88,
+    "estable (también en el control): urbano": 42.96,
+    "cambio reciente: urbano": 10.64,
+    "estable (también en el control): pasto": 138.92,
+    "estable (también en el control): matorral": 7.28,
+    "cambio reciente: pasto": 29.56,
+    "cambio reciente: matorral": 20.88,
+    "estable (también en el control): cultivo": 0.24,
+    "estable (también en el control): arbolado": 0.44,
+    "quemado reciente que EMS no delimita": 10.52,
+    "nube, sombra o humo (SCL)": 0.64,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 89.4,
+    "cambio reciente: cultivo": 0.08,
+    "estable (también en el control): suelo desnudo": 0.04
+   },
+   "fuera": {
+    "agua y orillas": 16.88,
+    "estable (también en el control): pasto": 1127.36,
+    "estable (también en el control): cultivo": 63.04,
+    "estable (también en el control): matorral": 22.52,
+    "cambio reciente: urbano": 17.16,
+    "cambio reciente: pasto": 21.88,
+    "estable (también en el control): urbano": 37.16,
+    "cambio reciente: arbolado": 0.16,
+    "estable (también en el control): arbolado": 0.6,
+    "estable (también en el control): suelo desnudo": 18.52,
+    "quemado reciente que EMS no delimita": 0.16,
+    "cicatriz vieja (EFFIS)": 0.04,
+    "cambio reciente: matorral": 6.28,
+    "nube, sombra o humo (SCL)": 0.08,
+    "cambio reciente: cultivo": 1.48,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 61.64
+   }
+  }
+ },
+ {
+  "incendio": "tenerife-2023",
+  "dia": "control",
+  "caso": "cb-por-defecto",
+  "iou": null,
+  "ce": null,
+  "oe": null,
+  "area_err_pct": null,
+  "quemado_ha": 2864.68,
+  "falta_ha": null,
+  "umbral": 0.0,
+  "sobra": {
+   "todo": {
+    "agua y orillas": 76.48,
+    "superficie: pasto": 1211.8,
+    "superficie: cultivo": 16.52,
+    "superficie: matorral": 384.56,
+    "superficie: urbano": 274.56,
+    "superficie: suelo desnudo": 75.6,
+    "superficie: arbolado": 6.44,
+    "cicatriz vieja (EFFIS)": 0.08,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 814.24,
+    "nube, sombra o humo (SCL)": 1.8,
+    "zona que arderá después": 2.6
+   }
+  }
+ },
+ {
+  "incendio": "tenerife-2023",
+  "dia": "evento",
+  "caso": "cb-por-defecto",
+  "iou": 0.111,
+  "ce": 0.3689,
+  "oe": 0.8813,
+  "area_err_pct": -81.1772,
+  "quemado_ha": 2510.32,
+  "falta_ha": 5182.28,
+  "umbral": 0.0,
+  "sobra": {
+   "dominio": {
+    "agua y orillas": 2.92,
+    "cambio reciente: arbolado": 2.88,
+    "estable (también en el control): urbano": 43.44,
+    "cambio reciente: urbano": 18.44,
+    "estable (también en el control): pasto": 138.92,
+    "estable (también en el control): matorral": 8.24,
+    "cambio reciente: pasto": 39.4,
+    "cambio reciente: matorral": 27.0,
+    "estable (también en el control): cultivo": 0.24,
+    "estable (también en el control): arbolado": 0.44,
+    "quemado reciente que EMS no delimita": 11.24,
+    "nube, sombra o humo (SCL)": 1.56,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 89.4,
+    "cambio reciente: cultivo": 0.08,
+    "estable (también en el control): suelo desnudo": 0.04
+   },
+   "fuera": {
+    "agua y orillas": 16.92,
+    "cambio reciente: urbano": 18.76,
+    "estable (también en el control): pasto": 1128.0,
+    "estable (también en el control): cultivo": 62.56,
+    "estable (también en el control): matorral": 21.08,
+    "cambio reciente: pasto": 21.96,
+    "estable (también en el control): urbano": 42.76,
+    "cambio reciente: arbolado": 0.2,
+    "estable (también en el control): arbolado": 0.56,
+    "estable (también en el control): suelo desnudo": 19.04,
+    "cambio reciente: matorral": 7.72,
+    "quemado reciente que EMS no delimita": 0.16,
+    "cicatriz vieja (EFFIS)": 0.04,
+    "nube, sombra o humo (SCL)": 0.24,
+    "cambio reciente: cultivo": 1.96,
+    "quemado de EFFIS de este año, sin fecha (dudoso)": 61.64,
+    "cambio reciente: suelo desnudo": 1.08
+   }
+  }
+ }
+]

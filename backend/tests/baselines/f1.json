@@ -1,0 +1,132 @@
+{
+  "cb-exportaciones/2026-07-24/analitica-png@sin-escala": {
+    "area_err_pct": 15.1758,
+    "burned_ha": 15818.5853,
+    "iou": 0.7678
+  },
+  "cb-exportaciones/2026-07-24/basica-jpg@sin-escala": {
+    "area_err_pct": -1.3489,
+    "burned_ha": 13281.0131,
+    "iou": 0.7421
+  },
+  "cb-exportaciones/2026-07-24/basica-png@sin-escala": {
+    "area_err_pct": 16.9385,
+    "burned_ha": 16251.0407,
+    "iou": 0.7737
+  },
+  "sierra-oeste-2026-07-16/cb-por-defecto-60m@sin-escala": {
+    "area_ha": 384.48
+  },
+  "sierra-oeste-2026-07-16/cb-por-defecto@20m": {
+    "area_ha": 382.88
+  },
+  "sierra-oeste-2026-07-16/cb-por-defecto@sin-escala": {
+    "area_ha": 383.0
+  },
+  "sierra-oeste-2026-07-16/png-lineal@20m": {
+    "area_ha": 383.04
+  },
+  "sierra-oeste-2026-07-16/png-lineal@sin-escala": {
+    "area_ha": 385.0
+  },
+  "sierra-oeste-2026-07-24/cb-por-defecto-60m-jpg@sin-escala": {
+    "area_err_pct": 0.946,
+    "burned_ha": 13567.68,
+    "iou": 0.7525
+  },
+  "sierra-oeste-2026-07-24/cb-por-defecto-60m@sin-escala": {
+    "area_err_pct": 12.718,
+    "burned_ha": 15518.52,
+    "iou": 0.7776
+  },
+  "sierra-oeste-2026-07-24/cb-por-defecto-jpg@20m": {
+    "area_err_pct": -2.0889,
+    "burned_ha": 13347.68,
+    "iou": 0.7478
+  },
+  "sierra-oeste-2026-07-24/cb-por-defecto-jpg@sin-escala": {
+    "area_err_pct": -2.0889,
+    "burned_ha": 13347.68,
+    "iou": 0.7478
+  },
+  "sierra-oeste-2026-07-24/cb-por-defecto@20m": {
+    "area_err_pct": 5.7672,
+    "burned_ha": 14522.56,
+    "iou": 0.7741
+  },
+  "sierra-oeste-2026-07-24/cb-por-defecto@sin-escala": {
+    "area_err_pct": 5.7672,
+    "burned_ha": 14522.56,
+    "iou": 0.7741
+  },
+  "sierra-oeste-2026-07-24/jpg@20m": {
+    "area_err_pct": -3.5933,
+    "burned_ha": 13026.0,
+    "iou": 0.7416
+  },
+  "sierra-oeste-2026-07-24/jpg@sin-escala": {
+    "area_err_pct": -3.5933,
+    "burned_ha": 13026.0,
+    "iou": 0.7416
+  },
+  "sierra-oeste-2026-07-24/png-lineal@20m": {
+    "area_err_pct": 5.2769,
+    "burned_ha": 14431.56,
+    "iou": 0.7724
+  },
+  "sierra-oeste-2026-07-24/png-lineal@sin-escala": {
+    "area_err_pct": 5.2769,
+    "burned_ha": 14431.56,
+    "iou": 0.7724
+  },
+  "sierra-oeste-2026-07-26_S2B/cb-por-defecto-60m-jpg@sin-escala": {
+    "area_err_pct": -1.8364,
+    "burned_ha": 17236.8,
+    "iou": 0.7411
+  },
+  "sierra-oeste-2026-07-26_S2B/cb-por-defecto-60m@sin-escala": {
+    "area_err_pct": 17.3619,
+    "burned_ha": 20604.6,
+    "iou": 0.7765
+  },
+  "sierra-oeste-2026-07-26_S2B/cb-por-defecto-jpg@20m": {
+    "area_err_pct": -2.687,
+    "burned_ha": 17095.76,
+    "iou": 0.7756
+  },
+  "sierra-oeste-2026-07-26_S2B/cb-por-defecto-jpg@sin-escala": {
+    "area_err_pct": -2.687,
+    "burned_ha": 17218.16,
+    "iou": 0.7756
+  },
+  "sierra-oeste-2026-07-26_S2B/cb-por-defecto@20m": {
+    "area_err_pct": 9.7744,
+    "burned_ha": 19244.24,
+    "iou": 0.8037
+  },
+  "sierra-oeste-2026-07-26_S2B/cb-por-defecto@sin-escala": {
+    "area_err_pct": 9.7744,
+    "burned_ha": 19244.24,
+    "iou": 0.8037
+  },
+  "sierra-oeste-2026-07-26_S2B/jpg@20m": {
+    "area_err_pct": -4.4604,
+    "burned_ha": 16782.88,
+    "iou": 0.7743
+  },
+  "sierra-oeste-2026-07-26_S2B/jpg@sin-escala": {
+    "area_err_pct": -4.4604,
+    "burned_ha": 16782.88,
+    "iou": 0.7743
+  },
+  "sierra-oeste-2026-07-26_S2B/png-lineal@20m": {
+    "area_err_pct": 10.055,
+    "burned_ha": 19291.68,
+    "iou": 0.8035
+  },
+  "sierra-oeste-2026-07-26_S2B/png-lineal@sin-escala": {
+    "area_err_pct": 10.055,
+    "burned_ha": 19291.68,
+    "iou": 0.8035
+  }
+}

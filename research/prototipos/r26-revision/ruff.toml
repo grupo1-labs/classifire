@@ -1,0 +1,4 @@
+# Lo de backend/pyproject.toml, con líneas de 120 (los docstrings del prototipo) y sin las copias literales de ajenas/
+extend = "../../../backend/pyproject.toml"
+line-length = 120
+extend-exclude = ["ajenas"]

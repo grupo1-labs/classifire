@@ -1,0 +1,17 @@
+regla,fecha,muestra,caso,escala,fuego_px,quemado_ha,ref_detectado_ha,ref_perdido_ha,ref_perdido_pct,fp_ha,fp_quitado_ha,gris_quitado_ha,fuego_quitado_px
+trozo_sin_carbon_semilla_cerca,16jul,en,bandas,20.0,695,483.0,140.9,0.4,0.284,66.2,42.4,46.7,0
+identidad,16jul,en,bandas,20.0,695,483.0,140.9,0.0,0.0,66.2,0.0,0.0,0
+trozo_sin_carbon_semilla_cerca,24jul,en,bandas,20.0,20935,14569.6,13433.0,5.52,0.041,140.3,2.8,2.2,0
+identidad,24jul,en,bandas,20.0,20935,14569.6,13433.0,0.0,0.0,140.3,0.0,0.0,0
+trozo_sin_carbon_semilla_cerca,26jul,en,bandas,20.0,8776,35574.7,33245.9,8.0,0.024,55.2,2.3,3.8,0
+identidad,26jul,en,bandas,20.0,8776,35574.7,33245.9,0.0,0.0,55.2,0.0,0.0,0
+trozo_sin_carbon_semilla_cerca,29jul,fuera,bandas,20.0,60,44345.2,41495.4,0.0,0.0,12.3,0.0,0.0,0
+identidad,29jul,fuera,bandas,20.0,60,44345.2,41495.4,0.0,0.0,12.3,0.0,0.0,0
+trozo_sin_carbon_semilla_cerca,2ago,fuera,bandas,20.0,0,22257.2,20170.4,35.52,0.176,260.9,237.4,60.3,0
+identidad,2ago,fuera,bandas,20.0,0,22257.2,20170.4,0.0,0.0,260.9,0.0,0.0,0
+trozo_sin_carbon_semilla_cerca,8ago,fuera,bandas,20.0,0,46330.3,41842.9,50.12,0.12,863.3,789.8,171.8,0
+identidad,8ago,fuera,bandas,20.0,0,46330.3,41842.9,0.0,0.0,863.3,0.0,0.0,0
+trozo_sin_carbon_semilla_cerca,tc13ago,fuera,bandas,20.0,0,2186.8,1886.3,0.0,0.0,258.4,223.3,0.8,0
+identidad,tc13ago,fuera,bandas,20.0,0,2186.8,1886.3,0.0,0.0,258.4,0.0,0.0,0
+trozo_sin_carbon_semilla_cerca,tc15ago,fuera,bandas,20.0,4,1952.6,1874.4,0.16,0.009,46.2,5.7,0.1,0
+identidad,tc15ago,fuera,bandas,20.0,4,1952.6,1874.4,0.0,0.0,46.2,0.0,0.0,0

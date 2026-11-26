@@ -1,0 +1,50 @@
+{
+ "intentos_de_red": [],
+ "zonas": {
+  "madrid-avila__gsw__congelada": {
+   "px": 345759,
+   "px_distintos_con_red": 0,
+   "segundos": 0.48
+  },
+  "madrid-avila__gsw__mia": {
+   "px": 345759,
+   "px_distintos_con_red": 0,
+   "segundos": null
+  },
+  "madrid-avila__osm__congelada": {
+   "px": 438603,
+   "px_distintos_con_red": 0,
+   "segundos": 0.26
+  },
+  "madrid-avila__osm__mia": {
+   "px": 438603,
+   "px_distintos_con_red": 0,
+   "segundos": null
+  },
+  "sierra-29jul-20m__gsw__congelada": {
+   "px": 50802,
+   "px_distintos_con_red": 0,
+   "segundos": 0.1
+  },
+  "sierra-29jul-20m__gsw__mia": {
+   "px": 50802,
+   "px_distintos_con_red": 0,
+   "segundos": null
+  },
+  "sierra-29jul-20m__osm__congelada": {
+   "px": 63986,
+   "px_distintos_con_red": 0,
+   "segundos": 0.06
+  },
+  "sierra-29jul-20m__osm__mia": {
+   "px": 63986,
+   "px_distintos_con_red": 0,
+   "segundos": null
+  }
+ },
+ "proxies": {
+  "HTTP_PROXY": "http://127.0.0.1:9",
+  "HTTPS_PROXY": "http://127.0.0.1:9"
+ },
+ "prueba_de_red": "sin red: [Errno -3] Temporary failure in name resolution"
+}

@@ -1,0 +1,142 @@
+[
+ {
+  "rejilla": "3864x2564@20m",
+  "fuente": "miteco_embalse",
+  "modo": "un sitio",
+  "segundos": 1.07,
+  "ha": 2503.2
+ },
+ {
+  "rejilla": "3864x2564@20m",
+  "fuente": "miteco_embalse",
+  "modo": "todos los sitios",
+  "segundos": 2.38,
+  "ha": 2503.2
+ },
+ {
+  "rejilla": "3864x2564@20m",
+  "fuente": "apa_albufeira",
+  "modo": "un sitio",
+  "segundos": 2.21,
+  "ha": 0.0
+ },
+ {
+  "rejilla": "3864x2564@20m",
+  "fuente": "apa_albufeira",
+  "modo": "todos los sitios",
+  "segundos": 3.01,
+  "ha": 0.0
+ },
+ {
+  "rejilla": "3864x2564@20m",
+  "fuente": "ign_agua",
+  "modo": "un sitio",
+  "segundos": 1.46,
+  "ha": 2679.0
+ },
+ {
+  "rejilla": "3864x2564@20m",
+  "fuente": "ign_agua",
+  "modo": "todos los sitios",
+  "segundos": 2.01,
+  "ha": 2679.0
+ },
+ {
+  "rejilla": "3864x2564@20m",
+  "fuente": "mdt_vaso",
+  "modo": "un sitio",
+  "segundos": 0.76,
+  "ha": 2481.9
+ },
+ {
+  "rejilla": "3864x2564@20m",
+  "fuente": "mdt_vaso",
+  "modo": "todos los sitios",
+  "segundos": 1.85,
+  "ha": 2485.8
+ },
+ {
+  "rejilla": "3864x2564@20m",
+  "fuente": "s2_agua_max",
+  "modo": "un sitio",
+  "segundos": 0.13,
+  "ha": 2311.6
+ },
+ {
+  "rejilla": "3864x2564@20m",
+  "fuente": "s2_agua_max",
+  "modo": "todos los sitios",
+  "segundos": 0.31,
+  "ha": 2371.6
+ },
+ {
+  "rejilla": "9930x6141@10m",
+  "fuente": "miteco_embalse",
+  "modo": "un sitio",
+  "segundos": 0.67,
+  "ha": 4555.3
+ },
+ {
+  "rejilla": "9930x6141@10m",
+  "fuente": "miteco_embalse",
+  "modo": "todos los sitios",
+  "segundos": 1.38,
+  "ha": 4555.3
+ },
+ {
+  "rejilla": "9930x6141@10m",
+  "fuente": "apa_albufeira",
+  "modo": "un sitio",
+  "segundos": 0.64,
+  "ha": 0.0
+ },
+ {
+  "rejilla": "9930x6141@10m",
+  "fuente": "apa_albufeira",
+  "modo": "todos los sitios",
+  "segundos": 1.5,
+  "ha": 0.0
+ },
+ {
+  "rejilla": "9930x6141@10m",
+  "fuente": "ign_agua",
+  "modo": "un sitio",
+  "segundos": 0.67,
+  "ha": 4746.1
+ },
+ {
+  "rejilla": "9930x6141@10m",
+  "fuente": "ign_agua",
+  "modo": "todos los sitios",
+  "segundos": 1.44,
+  "ha": 4746.1
+ },
+ {
+  "rejilla": "9930x6141@10m",
+  "fuente": "mdt_vaso",
+  "modo": "un sitio",
+  "segundos": 0.68,
+  "ha": 4752.8
+ },
+ {
+  "rejilla": "9930x6141@10m",
+  "fuente": "mdt_vaso",
+  "modo": "todos los sitios",
+  "segundos": 1.5,
+  "ha": 4758.7
+ },
+ {
+  "rejilla": "9930x6141@10m",
+  "fuente": "s2_agua_max",
+  "modo": "un sitio",
+  "segundos": 0.63,
+  "ha": 4388.8
+ },
+ {
+  "rejilla": "9930x6141@10m",
+  "fuente": "s2_agua_max",
+  "modo": "todos los sitios",
+  "segundos": 1.37,
+  "ha": 4613.0
+ }
+]

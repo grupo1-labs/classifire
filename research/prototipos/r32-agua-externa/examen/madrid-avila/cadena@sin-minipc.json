@@ -1,0 +1,33 @@
+{
+ "par": "madrid-avila",
+ "escala": "sin",
+ "scale_m": null,
+ "filter_scale_m": 60.0,
+ "forma": [
+  6141,
+  9930
+ ],
+ "render_tc_supuesto": false,
+ "render_swir_supuesto": false,
+ "igual_app": true,
+ "px_f1": 1991039,
+ "px_oe": 1990338,
+ "px_fuego": 12511,
+ "tiempos": {
+  "carga": 14.242,
+  "detectores": {
+   "active_fire": 5.277,
+   "burned_area": 3.472,
+   "smoke": 0.639
+  },
+  "f1": [
+   2.151
+  ],
+  "f1_oe": [
+   22.111
+  ],
+  "orilla_sola": [
+   21.003
+  ]
+ }
+}

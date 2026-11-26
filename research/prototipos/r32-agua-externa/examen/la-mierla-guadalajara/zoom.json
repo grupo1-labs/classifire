@@ -1,0 +1,24 @@
+[
+ {
+  "png": "zoom1.png",
+  "ventana_px": [
+   1160,
+   901,
+   256
+  ],
+  "fp_ha": 13.92,
+  "f1_ha": 1774.79,
+  "quita_oe_ha": 20.77
+ },
+ {
+  "png": "zoom2.png",
+  "ventana_px": [
+   515,
+   1290,
+   256
+  ],
+  "fp_ha": 0.06,
+  "f1_ha": 872.02,
+  "quita_oe_ha": 0.35
+ }
+]

@@ -1,0 +1,33 @@
+{
+ "par": "la-mierla-guadalajara",
+ "escala": "sin",
+ "scale_m": null,
+ "filter_scale_m": 60.0,
+ "forma": [
+  1546,
+  2500
+ ],
+ "render_tc_supuesto": false,
+ "render_swir_supuesto": false,
+ "igual_app": true,
+ "px_f1": 317549,
+ "px_oe": 317186,
+ "px_fuego": 1206,
+ "tiempos": {
+  "carga": 0.729,
+  "detectores": {
+   "active_fire": 0.018,
+   "burned_area": 0.166,
+   "smoke": 0.1
+  },
+  "f1": [
+   0.155
+  ],
+  "f1_oe": [
+   0.688
+  ],
+  "orilla_sola": [
+   0.566
+  ]
+ }
+}

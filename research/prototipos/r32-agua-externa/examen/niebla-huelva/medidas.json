@@ -1,0 +1,325 @@
+{
+ "par": "niebla-huelva",
+ "px_m": 12.789,
+ "px_ha": 0.016354503,
+ "registro": {
+  "residuo_m": 6.85,
+  "inliers": 4711,
+  "referencia": "data/external/r32-agua/examen/niebla-huelva/sentinel2/2026-08-08_S2B"
+ },
+ "agua_ha": {
+  "scl6": 145.9,
+  "wc80": 205.6,
+  "gsw": 327.1,
+  "union": 402.7,
+  "conocida": 390.8,
+  "agua_del_dia": 134.0,
+  "vaso": 256.8,
+  "scl6_fuera_de_conocida": 11.9,
+  "scl6_fuera_de_conocida_en_ems": 0.5
+ },
+ "cobertura": {
+  "scl": 1.0,
+  "wc": 1.0,
+  "gsw": 1.0
+ },
+ "real_ha": 3295.8,
+ "escalas": {
+  "sin": {
+   "f1": {
+    "union": {
+     "marcado_ha": 2618.47,
+     "acierta_ha": 2049.17,
+     "recall_pct": 62.18,
+     "cerca_agua_ha": 18.53,
+     "cerca_agua_pct": 0.71,
+     "en_agua_ha": 2.09,
+     "orilla_sobra_ha": 1.41,
+     "sobra_ha": 39.89
+    },
+    "conocida": {
+     "marcado_ha": 2618.47,
+     "acierta_ha": 2049.17,
+     "recall_pct": 62.18,
+     "cerca_agua_ha": 13.08,
+     "cerca_agua_pct": 0.5,
+     "en_agua_ha": 1.65,
+     "orilla_sobra_ha": 1.41,
+     "sobra_ha": 39.89,
+     "en_agua_del_dia_ha": 0.0,
+     "en_vaso_ha": 1.65
+    }
+   },
+   "f1_oe": {
+    "union": {
+     "marcado_ha": 2618.27,
+     "acierta_ha": 2049.17,
+     "recall_pct": 62.18,
+     "cerca_agua_ha": 18.33,
+     "cerca_agua_pct": 0.7,
+     "en_agua_ha": 2.0,
+     "orilla_sobra_ha": 1.34,
+     "sobra_ha": 39.82
+    },
+    "conocida": {
+     "marcado_ha": 2618.27,
+     "acierta_ha": 2049.17,
+     "recall_pct": 62.18,
+     "cerca_agua_ha": 12.89,
+     "cerca_agua_pct": 0.49,
+     "en_agua_ha": 1.55,
+     "orilla_sobra_ha": 1.34,
+     "sobra_ha": 39.82,
+     "en_agua_del_dia_ha": 0.0,
+     "en_vaso_ha": 1.55
+    }
+   },
+   "oe_frente_a_f1": {
+    "perdida_pct": 0.0,
+    "perdida_ha": 0.0,
+    "sobra_quitada_ha": 0.065,
+    "orilla_quitada_ha_union": 0.065,
+    "orilla_quitada_ha_conocida": 0.065,
+    "quitada_ha": 0.196,
+    "anadida_ha": 0.0
+   }
+  },
+  "reg": {
+   "f1": {
+    "union": {
+     "marcado_ha": 2899.36,
+     "acierta_ha": 2234.6,
+     "recall_pct": 67.8,
+     "cerca_agua_ha": 22.67,
+     "cerca_agua_pct": 0.78,
+     "en_agua_ha": 3.79,
+     "orilla_sobra_ha": 2.11,
+     "sobra_ha": 45.86
+    },
+    "conocida": {
+     "marcado_ha": 2899.36,
+     "acierta_ha": 2234.6,
+     "recall_pct": 67.8,
+     "cerca_agua_ha": 16.63,
+     "cerca_agua_pct": 0.57,
+     "en_agua_ha": 3.3,
+     "orilla_sobra_ha": 2.11,
+     "sobra_ha": 45.86,
+     "en_agua_del_dia_ha": 0.02,
+     "en_vaso_ha": 3.29
+    }
+   },
+   "f1_oe": {
+    "union": {
+     "marcado_ha": 2899.13,
+     "acierta_ha": 2234.6,
+     "recall_pct": 67.8,
+     "cerca_agua_ha": 22.44,
+     "cerca_agua_pct": 0.77,
+     "en_agua_ha": 3.68,
+     "orilla_sobra_ha": 1.88,
+     "sobra_ha": 45.63
+    },
+    "conocida": {
+     "marcado_ha": 2899.13,
+     "acierta_ha": 2234.6,
+     "recall_pct": 67.8,
+     "cerca_agua_ha": 16.4,
+     "cerca_agua_pct": 0.57,
+     "en_agua_ha": 3.19,
+     "orilla_sobra_ha": 1.88,
+     "sobra_ha": 45.63,
+     "en_agua_del_dia_ha": 0.0,
+     "en_vaso_ha": 3.19
+    }
+   },
+   "oe_frente_a_f1": {
+    "perdida_pct": 0.0,
+    "perdida_ha": 0.0,
+    "sobra_quitada_ha": 0.229,
+    "orilla_quitada_ha_union": 0.229,
+    "orilla_quitada_ha_conocida": 0.229,
+    "quitada_ha": 0.229,
+    "anadida_ha": 0.0
+   }
+  }
+ },
+ "masas": [
+  {
+   "id": 176,
+   "nombre": "sin nombre en OSM; municipio: Niebla",
+   "lon": -6.6854,
+   "lat": 37.4992,
+   "punto_px": [
+    1075,
+    679
+   ],
+   "agua_ha": 1.3,
+   "agua_del_dia_ha": 0.0,
+   "caja_px": [
+    1068,
+    673,
+    1083,
+    686
+   ],
+   "f1@sin_ha": 2.8,
+   "f1_oe@sin_ha": 2.7,
+   "f1@reg_ha": 5.5,
+   "f1_oe@reg_ha": 5.5
+  },
+  {
+   "id": 187,
+   "nombre": "sin nombre en OSM; municipio: Niebla",
+   "lon": -6.6818,
+   "lat": 37.493,
+   "punto_px": [
+    1100,
+    733
+   ],
+   "agua_ha": 0.2,
+   "agua_del_dia_ha": 0.0,
+   "caja_px": [
+    1098,
+    731,
+    1103,
+    735
+   ],
+   "f1@sin_ha": 1.8,
+   "f1_oe@sin_ha": 1.8,
+   "f1@reg_ha": 1.8,
+   "f1_oe@reg_ha": 1.8
+  },
+  {
+   "id": 157,
+   "nombre": "sin nombre en OSM; municipio: Niebla",
+   "lon": -6.6871,
+   "lat": 37.5051,
+   "punto_px": [
+    1063,
+    628
+   ],
+   "agua_ha": 0.5,
+   "agua_del_dia_ha": 0.0,
+   "caja_px": [
+    1058,
+    623,
+    1064,
+    629
+   ],
+   "f1@sin_ha": 1.5,
+   "f1_oe@sin_ha": 1.5,
+   "f1@reg_ha": 1.5,
+   "f1_oe@reg_ha": 1.5
+  },
+  {
+   "id": 183,
+   "nombre": "sin nombre en OSM; municipio: Niebla",
+   "lon": -6.6786,
+   "lat": 37.4948,
+   "punto_px": [
+    1122,
+    718
+   ],
+   "agua_ha": 0.0,
+   "agua_del_dia_ha": 0.0,
+   "caja_px": [
+    1122,
+    717,
+    1123,
+    719
+   ],
+   "f1@sin_ha": 1.2,
+   "f1_oe@sin_ha": 1.2,
+   "f1@reg_ha": 1.2,
+   "f1_oe@reg_ha": 1.2
+  },
+  {
+   "id": 184,
+   "nombre": "sin nombre en OSM; municipio: Niebla",
+   "lon": -6.6806,
+   "lat": 37.4944,
+   "punto_px": [
+    1108,
+    721
+   ],
+   "agua_ha": 0.0,
+   "agua_del_dia_ha": 0.0,
+   "caja_px": [
+    1108,
+    721,
+    1109,
+    723
+   ],
+   "f1@sin_ha": 1.2,
+   "f1_oe@sin_ha": 1.2,
+   "f1@reg_ha": 1.2,
+   "f1_oe@reg_ha": 1.2
+  },
+  {
+   "id": 186,
+   "nombre": "sin nombre en OSM; municipio: Niebla",
+   "lon": -6.6813,
+   "lat": 37.4937,
+   "punto_px": [
+    1103,
+    727
+   ],
+   "agua_ha": 0.1,
+   "agua_del_dia_ha": 0.0,
+   "caja_px": [
+    1102,
+    727,
+    1104,
+    729
+   ],
+   "f1@sin_ha": 1.0,
+   "f1_oe@sin_ha": 1.0,
+   "f1@reg_ha": 1.0,
+   "f1_oe@reg_ha": 1.0
+  },
+  {
+   "id": 182,
+   "nombre": "sin nombre en OSM; municipio: Niebla",
+   "lon": -6.6954,
+   "lat": 37.494,
+   "punto_px": [
+    1006,
+    725
+   ],
+   "agua_ha": 0.8,
+   "agua_del_dia_ha": 0.0,
+   "caja_px": [
+    998,
+    715,
+    1007,
+    725
+   ],
+   "f1@sin_ha": 0.7,
+   "f1_oe@sin_ha": 0.7,
+   "f1@reg_ha": 0.7,
+   "f1_oe@reg_ha": 0.7
+  },
+  {
+   "id": 179,
+   "nombre": "sin nombre en OSM; municipio: Niebla",
+   "lon": -6.6886,
+   "lat": 37.4971,
+   "punto_px": [
+    1053,
+    698
+   ],
+   "agua_ha": 0.9,
+   "agua_del_dia_ha": 0.0,
+   "caja_px": [
+    1045,
+    686,
+    1054,
+    697
+   ],
+   "f1@sin_ha": 0.5,
+   "f1_oe@sin_ha": 0.5,
+   "f1@reg_ha": 0.6,
+   "f1_oe@reg_ha": 0.6
+  }
+ ]
+}

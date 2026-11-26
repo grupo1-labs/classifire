@@ -1,0 +1,146 @@
+[
+ {
+  "nombre": "burguillo-masa479",
+  "esc": "sin",
+  "caja_px": [
+   1872,
+   3180,
+   2764,
+   3639
+  ],
+  "png": "final-recorte-burguillo-masa479@sin.png",
+  "kb": 119,
+  "ventana_px": [
+   1832,
+   2923,
+   2804,
+   3895
+  ]
+ },
+ {
+  "nombre": "burguillo-masa479",
+  "esc": "reg",
+  "caja_px": [
+   1872,
+   3180,
+   2764,
+   3639
+  ],
+  "png": "final-recorte-burguillo-masa479@reg.png",
+  "kb": 119,
+  "ventana_px": [
+   1832,
+   2923,
+   2804,
+   3895
+  ]
+ },
+ {
+  "nombre": "masa86",
+  "esc": "reg",
+  "caja_px": [
+   1534,
+   768,
+   1760,
+   1311
+  ],
+  "png": "final-recorte-masa86@reg.png",
+  "kb": 120,
+  "ventana_px": [
+   1336,
+   728,
+   1958,
+   1350
+  ]
+ },
+ {
+  "nombre": "masa177",
+  "esc": "sin",
+  "caja_px": [
+   4842,
+   1626,
+   4980,
+   1802
+  ],
+  "png": "final-recorte-masa177@sin.png",
+  "kb": 65,
+  "ventana_px": [
+   4783,
+   1586,
+   5039,
+   1842
+  ]
+ },
+ {
+  "nombre": "masa264",
+  "esc": "sin",
+  "caja_px": [
+   5850,
+   2006,
+   6135,
+   2619
+  ],
+  "png": "final-recorte-masa264@sin.png",
+  "kb": 124,
+  "ventana_px": [
+   5646,
+   1966,
+   6338,
+   2658
+  ]
+ },
+ {
+  "nombre": "masa288",
+  "esc": "reg",
+  "caja_px": [
+   3816,
+   2151,
+   3853,
+   2167
+  ],
+  "png": "final-recorte-masa288@reg.png",
+  "kb": 32,
+  "ventana_px": [
+   3774,
+   2099,
+   3894,
+   2219
+  ]
+ },
+ {
+  "nombre": "masa125",
+  "esc": "reg",
+  "caja_px": [
+   5537,
+   1263,
+   5618,
+   1338
+  ],
+  "png": "final-recorte-masa125@reg.png",
+  "kb": 39,
+  "ventana_px": [
+   5497,
+   1220,
+   5657,
+   1380
+  ]
+ },
+ {
+  "nombre": "masa346",
+  "esc": "reg",
+  "caja_px": [
+   3349,
+   2675,
+   3375,
+   2703
+  ],
+  "png": "final-recorte-masa346@reg.png",
+  "kb": 30,
+  "ventana_px": [
+   3302,
+   2629,
+   3422,
+   2749
+  ]
+ }
+]

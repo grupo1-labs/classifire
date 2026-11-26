@@ -1,0 +1,932 @@
+{
+ "sierra-oeste-2026-07-16__cb-por-defecto-jpg@sin-escala": {
+  "muestra": true,
+  "final_ha": 1488.8,
+  "quitado_ha": 1161.4,
+  "ref_ha": 163.7,
+  "ref_perdido_ha": 0.2,
+  "ref_perdido_pct": 0.098,
+  "por_clase": {
+   "fresco": [
+    0.2,
+    163.7
+   ],
+   "viejo": [
+    681.8,
+    694.2
+   ],
+   "semanas": [
+    0.0,
+    0.0
+   ],
+   "futuro": [
+    57.3,
+    74.2
+   ],
+   "borde": [
+    32.9,
+    46.1
+   ],
+   "otro": [
+    389.3,
+    510.6
+   ],
+   "ajeno": [
+    0.0,
+    0.0
+   ]
+  },
+  "viejo_por_ano": {
+   "2021": [
+    78.3,
+    78.4
+   ],
+   "2022": [
+    0.0,
+    0.0
+   ],
+   "2023": [
+    0.0,
+    0.0
+   ],
+   "2024": [
+    16.5,
+    16.6
+   ],
+   "2025": [
+    586.9,
+    599.2
+   ]
+  },
+  "segundos": 0.07,
+  "fp_quitado_ha": 1128.4,
+  "fp_ha": 1279.0
+ },
+ "sierra-oeste-2026-07-16__png-lineal@sin-escala": {
+  "muestra": true,
+  "final_ha": 491.0,
+  "quitado_ha": 174.2,
+  "ref_ha": 170.0,
+  "ref_perdido_ha": 0.0,
+  "ref_perdido_pct": 0.0,
+  "por_clase": {
+   "fresco": [
+    0.0,
+    170.0
+   ],
+   "viejo": [
+    165.4,
+    174.5
+   ],
+   "semanas": [
+    0.0,
+    0.0
+   ],
+   "futuro": [
+    0.0,
+    22.0
+   ],
+   "borde": [
+    0.6,
+    19.1
+   ],
+   "otro": [
+    8.2,
+    105.4
+   ],
+   "ajeno": [
+    0.0,
+    0.0
+   ]
+  },
+  "viejo_por_ano": {
+   "2019": [
+    0.0,
+    0.1
+   ],
+   "2021": [
+    0.0,
+    0.6
+   ],
+   "2022": [
+    0.0,
+    0.6
+   ],
+   "2025": [
+    165.4,
+    173.1
+   ]
+  },
+  "segundos": 0.06,
+  "fp_quitado_ha": 173.6,
+  "fp_ha": 301.9
+ },
+ "sierra-oeste-2026-07-24__cb-por-defecto-jpg@sin-escala": {
+  "muestra": true,
+  "final_ha": 12732.2,
+  "quitado_ha": 73.7,
+  "ref_ha": 11953.2,
+  "ref_perdido_ha": 63.0,
+  "ref_perdido_pct": 0.527,
+  "por_clase": {
+   "fresco": [
+    63.0,
+    11953.2
+   ],
+   "viejo": [
+    0.0,
+    23.0
+   ],
+   "semanas": [
+    0.0,
+    0.0
+   ],
+   "futuro": [
+    0.0,
+    0.0
+   ],
+   "borde": [
+    10.7,
+    696.3
+   ],
+   "otro": [
+    0.0,
+    9.2
+   ],
+   "ajeno": [
+    0.0,
+    50.6
+   ]
+  },
+  "viejo_por_ano": {
+   "2021": [
+    0.0,
+    23.0
+   ]
+  },
+  "segundos": 0.11,
+  "fp_quitado_ha": 0.0,
+  "fp_ha": 32.2
+ },
+ "sierra-oeste-2026-07-24__png-lineal@sin-escala": {
+  "muestra": true,
+  "final_ha": 13476.1,
+  "quitado_ha": 5.8,
+  "ref_ha": 12584.4,
+  "ref_perdido_ha": 4.0,
+  "ref_perdido_pct": 0.032,
+  "por_clase": {
+   "fresco": [
+    4.0,
+    12584.4
+   ],
+   "viejo": [
+    0.0,
+    37.9
+   ],
+   "semanas": [
+    0.0,
+    0.0
+   ],
+   "futuro": [
+    0.0,
+    0.0
+   ],
+   "borde": [
+    1.8,
+    773.0
+   ],
+   "otro": [
+    0.0,
+    11.0
+   ],
+   "ajeno": [
+    0.0,
+    69.8
+   ]
+  },
+  "viejo_por_ano": {
+   "2021": [
+    0.0,
+    37.9
+   ]
+  },
+  "segundos": 0.11,
+  "fp_quitado_ha": 0.0,
+  "fp_ha": 48.9
+ },
+ "sierra-oeste-2026-07-24__real-analitica-png@sin-escala": {
+  "muestra": true,
+  "final_ha": 14330.8,
+  "quitado_ha": 54.9,
+  "ref_ha": 13142.6,
+  "ref_perdido_ha": 43.2,
+  "ref_perdido_pct": 0.329,
+  "por_clase": {
+   "fresco": [
+    43.2,
+    13142.6
+   ],
+   "viejo": [
+    0.0,
+    24.4
+   ],
+   "semanas": [
+    0.0,
+    0.0
+   ],
+   "futuro": [
+    0.0,
+    0.0
+   ],
+   "borde": [
+    11.7,
+    1056.3
+   ],
+   "otro": [
+    0.0,
+    8.9
+   ],
+   "ajeno": [
+    0.0,
+    98.6
+   ]
+  },
+  "viejo_por_ano": {
+   "2021": [
+    0.0,
+    23.9
+   ],
+   "2022": [
+    0.0,
+    0.5
+   ]
+  },
+  "segundos": 0.01,
+  "fp_quitado_ha": 0.0,
+  "fp_ha": 33.3
+ },
+ "sierra-oeste-2026-07-24__real-basica-jpg@sin-escala": {
+  "muestra": true,
+  "final_ha": 12490.1,
+  "quitado_ha": 30.6,
+  "ref_ha": 11742.6,
+  "ref_perdido_ha": 24.8,
+  "ref_perdido_pct": 0.211,
+  "por_clase": {
+   "fresco": [
+    24.8,
+    11742.6
+   ],
+   "viejo": [
+    0.0,
+    1.7
+   ],
+   "semanas": [
+    0.0,
+    0.0
+   ],
+   "futuro": [
+    0.0,
+    0.0
+   ],
+   "borde": [
+    5.8,
+    719.0
+   ],
+   "otro": [
+    0.0,
+    3.1
+   ],
+   "ajeno": [
+    0.0,
+    23.8
+   ]
+  },
+  "viejo_por_ano": {
+   "2021": [
+    0.0,
+    1.7
+   ]
+  },
+  "segundos": 0.01,
+  "fp_quitado_ha": 0.0,
+  "fp_ha": 4.8
+ },
+ "sierra-oeste-2026-07-24__real-basica-png@sin-escala": {
+  "muestra": true,
+  "final_ha": 14867.1,
+  "quitado_ha": 87.2,
+  "ref_ha": 13562.8,
+  "ref_perdido_ha": 30.9,
+  "ref_perdido_pct": 0.228,
+  "por_clase": {
+   "fresco": [
+    30.9,
+    13562.8
+   ],
+   "viejo": [
+    4.8,
+    47.5
+   ],
+   "semanas": [
+    0.0,
+    0.0
+   ],
+   "futuro": [
+    0.0,
+    0.0
+   ],
+   "borde": [
+    27.2,
+    1151.8
+   ],
+   "otro": [
+    0.7,
+    13.6
+   ],
+   "ajeno": [
+    23.8,
+    91.3
+   ]
+  },
+  "viejo_por_ano": {
+   "2019": [
+    0.0,
+    0.7
+   ],
+   "2021": [
+    4.8,
+    46.8
+   ]
+  },
+  "segundos": 0.01,
+  "fp_quitado_ha": 5.5,
+  "fp_ha": 61.1
+ },
+ "sierra-oeste-2026-07-26__cb-por-defecto-jpg@sin-escala": {
+  "muestra": true,
+  "final_ha": 30142.2,
+  "quitado_ha": 450.6,
+  "ref_ha": 28780.8,
+  "ref_perdido_ha": 53.7,
+  "ref_perdido_pct": 0.187,
+  "por_clase": {
+   "fresco": [
+    53.7,
+    28780.8
+   ],
+   "viejo": [
+    336.4,
+    336.4
+   ],
+   "semanas": [
+    0.0,
+    0.0
+   ],
+   "futuro": [
+    0.0,
+    0.0
+   ],
+   "borde": [
+    39.4,
+    990.6
+   ],
+   "otro": [
+    2.5,
+    6.4
+   ],
+   "ajeno": [
+    18.6,
+    28.1
+   ]
+  },
+  "viejo_por_ano": {
+   "2025": [
+    336.4,
+    336.4
+   ]
+  },
+  "segundos": 0.19,
+  "fp_quitado_ha": 338.9,
+  "fp_ha": 342.8
+ },
+ "sierra-oeste-2026-07-26__png-lineal@sin-escala": {
+  "muestra": true,
+  "final_ha": 32125.0,
+  "quitado_ha": 2.4,
+  "ref_ha": 30902.2,
+  "ref_perdido_ha": 0.0,
+  "ref_perdido_pct": 0.0,
+  "por_clase": {
+   "fresco": [
+    0.0,
+    30902.2
+   ],
+   "viejo": [
+    0.0,
+    0.1
+   ],
+   "semanas": [
+    0.0,
+    0.0
+   ],
+   "futuro": [
+    0.0,
+    0.0
+   ],
+   "borde": [
+    0.0,
+    1191.6
+   ],
+   "otro": [
+    2.2,
+    18.4
+   ],
+   "ajeno": [
+    0.3,
+    12.6
+   ]
+  },
+  "viejo_por_ano": {
+   "2021": [
+    0.0,
+    0.0
+   ],
+   "2025": [
+    0.0,
+    0.0
+   ]
+  },
+  "segundos": 0.2,
+  "fp_quitado_ha": 2.2,
+  "fp_ha": 18.5
+ },
+ "sierra-oeste-2026-07-29__cb-por-defecto-jpg@sin-escala": {
+  "muestra": false,
+  "final_ha": 37222.2,
+  "quitado_ha": 42.4,
+  "ref_ha": 35748.2,
+  "ref_perdido_ha": 0.0,
+  "ref_perdido_pct": 0.0,
+  "por_clase": {
+   "fresco": [
+    0.0,
+    35748.2
+   ],
+   "viejo": [
+    0.0,
+    0.0
+   ],
+   "semanas": [
+    0.0,
+    0.0
+   ],
+   "futuro": [
+    0.0,
+    0.0
+   ],
+   "borde": [
+    0.0,
+    1403.0
+   ],
+   "otro": [
+    40.9,
+    60.3
+   ],
+   "ajeno": [
+    1.5,
+    10.8
+   ]
+  },
+  "viejo_por_ano": {},
+  "segundos": 0.22,
+  "fp_quitado_ha": 40.9,
+  "fp_ha": 60.3
+ },
+ "sierra-oeste-2026-07-29__png-lineal@sin-escala": {
+  "muestra": false,
+  "final_ha": 40167.6,
+  "quitado_ha": 0.0,
+  "ref_ha": 38527.6,
+  "ref_perdido_ha": 0.0,
+  "ref_perdido_pct": 0.0,
+  "por_clase": {
+   "fresco": [
+    0.0,
+    38527.6
+   ],
+   "viejo": [
+    0.0,
+    0.0
+   ],
+   "semanas": [
+    0.0,
+    0.0
+   ],
+   "futuro": [
+    0.0,
+    0.0
+   ],
+   "borde": [
+    0.0,
+    1620.8
+   ],
+   "otro": [
+    0.0,
+    9.3
+   ],
+   "ajeno": [
+    0.0,
+    9.9
+   ]
+  },
+  "viejo_por_ano": {},
+  "segundos": 0.23,
+  "fp_quitado_ha": 0.0,
+  "fp_ha": 9.3
+ },
+ "sierra-oeste-2026-08-02__cb-por-defecto-jpg@sin-escala": {
+  "muestra": false,
+  "final_ha": 18196.2,
+  "quitado_ha": 567.0,
+  "ref_ha": 17028.9,
+  "ref_perdido_ha": 90.6,
+  "ref_perdido_pct": 0.532,
+  "por_clase": {
+   "fresco": [
+    90.6,
+    17028.9
+   ],
+   "viejo": [
+    414.2,
+    414.2
+   ],
+   "semanas": [
+    0.0,
+    0.0
+   ],
+   "futuro": [
+    0.0,
+    0.0
+   ],
+   "borde": [
+    41.2,
+    720.6
+   ],
+   "otro": [
+    1.9,
+    5.1
+   ],
+   "ajeno": [
+    19.0,
+    27.4
+   ]
+  },
+  "viejo_por_ano": {
+   "2025": [
+    414.2,
+    414.2
+   ]
+  },
+  "segundos": 0.13,
+  "fp_quitado_ha": 416.1,
+  "fp_ha": 419.3
+ },
+ "sierra-oeste-2026-08-02__png-lineal@sin-escala": {
+  "muestra": false,
+  "final_ha": 19668.4,
+  "quitado_ha": 120.0,
+  "ref_ha": 18661.9,
+  "ref_perdido_ha": 22.1,
+  "ref_perdido_pct": 0.119,
+  "por_clase": {
+   "fresco": [
+    22.1,
+    18661.9
+   ],
+   "viejo": [
+    2.9,
+    2.9
+   ],
+   "semanas": [
+    0.0,
+    0.0
+   ],
+   "futuro": [
+    0.0,
+    0.0
+   ],
+   "borde": [
+    40.6,
+    928.8
+   ],
+   "otro": [
+    52.1,
+    63.2
+   ],
+   "ajeno": [
+    2.3,
+    11.6
+   ]
+  },
+  "viejo_por_ano": {
+   "2022": [
+    0.0,
+    0.0
+   ],
+   "2025": [
+    2.8,
+    2.8
+   ]
+  },
+  "segundos": 0.13,
+  "fp_quitado_ha": 55.0,
+  "fp_ha": 66.1
+ },
+ "sierra-oeste-2026-08-08__cb-por-defecto-jpg@sin-escala": {
+  "muestra": false,
+  "final_ha": 37437.1,
+  "quitado_ha": 438.2,
+  "ref_ha": 35615.1,
+  "ref_perdido_ha": 76.5,
+  "ref_perdido_pct": 0.215,
+  "por_clase": {
+   "fresco": [
+    76.5,
+    35615.1
+   ],
+   "viejo": [
+    297.1,
+    297.1
+   ],
+   "semanas": [
+    0.0,
+    0.0
+   ],
+   "futuro": [
+    0.0,
+    0.0
+   ],
+   "borde": [
+    44.1,
+    1460.1
+   ],
+   "otro": [
+    2.8,
+    14.6
+   ],
+   "ajeno": [
+    17.8,
+    50.2
+   ]
+  },
+  "viejo_por_ano": {
+   "2025": [
+    297.1,
+    297.1
+   ]
+  },
+  "segundos": 0.23,
+  "fp_quitado_ha": 299.9,
+  "fp_ha": 311.7
+ },
+ "sierra-oeste-2026-08-08__png-lineal@sin-escala": {
+  "muestra": false,
+  "final_ha": 40987.2,
+  "quitado_ha": 269.1,
+  "ref_ha": 38750.7,
+  "ref_perdido_ha": 37.6,
+  "ref_perdido_pct": 0.097,
+  "por_clase": {
+   "fresco": [
+    37.6,
+    38750.7
+   ],
+   "viejo": [
+    3.0,
+    3.2
+   ],
+   "semanas": [
+    0.0,
+    0.0
+   ],
+   "futuro": [
+    0.0,
+    0.0
+   ],
+   "borde": [
+    157.9,
+    2104.6
+   ],
+   "otro": [
+    67.7,
+    90.4
+   ],
+   "ajeno": [
+    3.0,
+    38.5
+   ]
+  },
+  "viejo_por_ano": {
+   "2021": [
+    0.0,
+    0.2
+   ],
+   "2023": [
+    0.1,
+    0.1
+   ],
+   "2025": [
+    2.9,
+    2.9
+   ]
+  },
+  "segundos": 0.24,
+  "fp_quitado_ha": 70.7,
+  "fp_ha": 93.6
+ },
+ "tres-cantos-2025-08-13__cb-por-defecto-jpg@sin-escala": {
+  "muestra": false,
+  "final_ha": 1791.2,
+  "quitado_ha": 46.2,
+  "ref_ha": 1712.3,
+  "ref_perdido_ha": 0.0,
+  "ref_perdido_pct": 0.0,
+  "por_clase": {
+   "fresco": [
+    0.0,
+    1712.3
+   ],
+   "viejo": [
+    0.0,
+    0.0
+   ],
+   "semanas": [
+    0.0,
+    0.2
+   ],
+   "futuro": [
+    0.0,
+    0.0
+   ],
+   "borde": [
+    0.0,
+    0.0
+   ],
+   "otro": [
+    46.0,
+    56.2
+   ],
+   "ajeno": [
+    0.1,
+    22.4
+   ]
+  },
+  "viejo_por_ano": {},
+  "segundos": 0.01,
+  "fp_quitado_ha": 46.0,
+  "fp_ha": 56.4
+ },
+ "tres-cantos-2025-08-13__png-lineal@sin-escala": {
+  "muestra": false,
+  "final_ha": 1864.6,
+  "quitado_ha": 23.0,
+  "ref_ha": 1776.2,
+  "ref_perdido_ha": 0.0,
+  "ref_perdido_pct": 0.0,
+  "por_clase": {
+   "fresco": [
+    0.0,
+    1776.2
+   ],
+   "viejo": [
+    0.2,
+    0.2
+   ],
+   "semanas": [
+    0.0,
+    12.4
+   ],
+   "futuro": [
+    0.0,
+    0.0
+   ],
+   "borde": [
+    0.0,
+    0.0
+   ],
+   "otro": [
+    21.5,
+    43.1
+   ],
+   "ajeno": [
+    1.3,
+    32.6
+   ]
+  },
+  "viejo_por_ano": {
+   "2024": [
+    0.2,
+    0.2
+   ]
+  },
+  "segundos": 0.01,
+  "fp_quitado_ha": 21.7,
+  "fp_ha": 55.7
+ },
+ "tres-cantos-2025-08-15__cb-por-defecto-jpg@sin-escala": {
+  "muestra": false,
+  "final_ha": 1739.9,
+  "quitado_ha": 2.0,
+  "ref_ha": 1693.0,
+  "ref_perdido_ha": 0.0,
+  "ref_perdido_pct": 0.0,
+  "por_clase": {
+   "fresco": [
+    0.0,
+    1693.0
+   ],
+   "viejo": [
+    0.0,
+    0.0
+   ],
+   "semanas": [
+    0.0,
+    14.2
+   ],
+   "futuro": [
+    0.0,
+    0.0
+   ],
+   "borde": [
+    0.0,
+    0.0
+   ],
+   "otro": [
+    2.0,
+    12.8
+   ],
+   "ajeno": [
+    0.0,
+    19.9
+   ]
+  },
+  "viejo_por_ano": {
+   "2024": [
+    0.0,
+    0.0
+   ]
+  },
+  "segundos": 0.01,
+  "fp_quitado_ha": 2.0,
+  "fp_ha": 27.0
+ },
+ "tres-cantos-2025-08-15__png-lineal@sin-escala": {
+  "muestra": false,
+  "final_ha": 1852.1,
+  "quitado_ha": 20.6,
+  "ref_ha": 1761.5,
+  "ref_perdido_ha": 0.0,
+  "ref_perdido_pct": 0.0,
+  "por_clase": {
+   "fresco": [
+    0.0,
+    1761.5
+   ],
+   "viejo": [
+    0.0,
+    0.0
+   ],
+   "semanas": [
+    0.0,
+    14.7
+   ],
+   "futuro": [
+    0.0,
+    0.0
+   ],
+   "borde": [
+    0.0,
+    0.0
+   ],
+   "otro": [
+    20.2,
+    47.5
+   ],
+   "ajeno": [
+    0.3,
+    28.4
+   ]
+  },
+  "viejo_por_ano": {
+   "2024": [
+    0.0,
+    0.0
+   ]
+  },
+  "segundos": 0.01,
+  "fp_quitado_ha": 20.2,
+  "fp_ha": 62.2
+ }
+}

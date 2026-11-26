@@ -1,0 +1,88 @@
+{
+ "par": "la-mierla-guadalajara",
+ "forma": [
+  1546,
+  2500
+ ],
+ "intentos": [
+  {
+   "referencia": "data/external/r32-agua/examen/la-mierla-guadalajara/sentinel2/2026-07-21_S2C",
+   "preparar_s": 6.9,
+   "segundos": 1.8,
+   "intentos": [
+    {
+     "imagen": "swir",
+     "inliers": 1188,
+     "aceptado": true
+    }
+   ],
+   "aceptado": true,
+   "crs": "EPSG:4326",
+   "transform": [
+    0.000289762609694662,
+    4.826111454914184e-09,
+    -3.4205127862054074,
+    -1.4792535224104093e-09,
+    -0.0002184017110125544,
+    41.26284105929394
+   ],
+   "residuo_m": 9.28,
+   "inliers": 4827,
+   "imagen": "swir",
+   "px_m_x": 24.335,
+   "px_m_y": 24.245,
+   "px_m": 24.29,
+   "esquinas_lonlat": [
+    [
+     -3.42051,
+     41.26284
+    ],
+    [
+     -2.69611,
+     41.26284
+    ],
+    [
+     -2.6961,
+     40.92519
+    ],
+    [
+     -3.42051,
+     40.92519
+    ]
+   ]
+  }
+ ],
+ "crs": "EPSG:4326",
+ "transform": [
+  0.000289762609694662,
+  4.826111454914184e-09,
+  -3.4205127862054074,
+  -1.4792535224104093e-09,
+  -0.0002184017110125544,
+  41.26284105929394
+ ],
+ "residuo_m": 9.28,
+ "inliers": 4827,
+ "px_m": 24.29,
+ "px_m_x": 24.335,
+ "px_m_y": 24.245,
+ "esquinas_lonlat": [
+  [
+   -3.42051,
+   41.26284
+  ],
+  [
+   -2.69611,
+   41.26284
+  ],
+  [
+   -2.6961,
+   40.92519
+  ],
+  [
+   -3.42051,
+   40.92519
+  ]
+ ],
+ "referencia": "data/external/r32-agua/examen/la-mierla-guadalajara/sentinel2/2026-07-21_S2C"
+}

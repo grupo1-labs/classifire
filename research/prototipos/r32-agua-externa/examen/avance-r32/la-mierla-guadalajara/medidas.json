@@ -1,0 +1,778 @@
+{
+ "par": "la-mierla-guadalajara",
+ "sha256_candidatas": "1c7c5496f7eb81faf36648d4e314f7de7435cbd53892a737c5dc511603de8efd",
+ "px_m": 24.29,
+ "px_ha": 0.0590002075,
+ "cobertura": {
+  "comunes": {
+   "gsw_max_extent": [
+    "la-mierla-2026",
+    0.6363764494997849
+   ],
+   "osm": [
+    "la-mierla-2026",
+    0.6363764494997849
+   ]
+  },
+  "avance": {
+   "gsw_max_extent": [
+    "la-mierla-guadalajara",
+    1.0
+   ],
+   "osm": [
+    "la-mierla-guadalajara",
+    1.0
+   ]
+  }
+ },
+ "zona_ha": {
+  "gsw_quitar": 1275.29,
+  "osm_quitar": 1267.97
+ },
+ "zona_sobre_ems_ha": {
+  "gsw_quitar": 3.3,
+  "osm_quitar": 0.47
+ },
+ "escalas": {
+  "sin": {
+   "filter_scale_m": 60.0,
+   "igual_temprano": {
+    "fuego": true,
+    "f1": true,
+    "oe": true
+   },
+   "f1": {
+    "marcado_ha": 18735.46,
+    "acierta_ha": 17968.75,
+    "en_agua_del_dia_ha": 8.14,
+    "en_vaso_ha": 20.24,
+    "cerca_agua_ha": 86.2,
+    "orilla_sobra_ha": 8.79
+   },
+   "f1_oe": {
+    "marcado_ha": 18714.04,
+    "acierta_ha": 17965.39,
+    "en_agua_del_dia_ha": 4.31,
+    "en_vaso_ha": 11.15,
+    "cerca_agua_ha": 64.9,
+    "orilla_sobra_ha": 5.19
+   },
+   "gsw_quitar@sola": {
+    "perdida_pct": 0.0128,
+    "pasa": true,
+    "perdida_pct_de_f1": 0.0128,
+    "perdida_ha": 2.3,
+    "quitada_ha": 22.77,
+    "anadida_ha": 0.0,
+    "sobra_quitada_ha": 6.25,
+    "agua_u_orilla_quitada_ha": 22.77,
+    "orilla_quitada_ha": 6.25,
+    "quitada_en_agua_del_dia_ha": 6.08,
+    "quitada_en_vaso_ha": 13.75,
+    "quitada_lejos_del_agua_ha": 0.0,
+    "queda": {
+     "marcado_ha": 18712.68,
+     "acierta_ha": 17966.45,
+     "en_agua_del_dia_ha": 2.07,
+     "en_vaso_ha": 6.49,
+     "cerca_agua_ha": 63.43,
+     "orilla_sobra_ha": 2.54
+    }
+   },
+   "gsw_quitar@sumada": {
+    "perdida_pct": 0.0076,
+    "pasa": true,
+    "perdida_pct_de_f1": 0.0076,
+    "perdida_ha": 1.36,
+    "quitada_ha": 12.15,
+    "anadida_ha": 0.0,
+    "sobra_quitada_ha": 3.6,
+    "agua_u_orilla_quitada_ha": 12.15,
+    "orilla_quitada_ha": 3.6,
+    "quitada_en_agua_del_dia_ha": 3.25,
+    "quitada_en_vaso_ha": 7.32,
+    "quitada_lejos_del_agua_ha": 0.0,
+    "queda": {
+     "marcado_ha": 18701.89,
+     "acierta_ha": 17964.03,
+     "en_agua_del_dia_ha": 1.06,
+     "en_vaso_ha": 3.84,
+     "cerca_agua_ha": 52.75,
+     "orilla_sobra_ha": 1.59
+    }
+   },
+   "osm_quitar@sola": {
+    "perdida_pct": 0.0112,
+    "pasa": true,
+    "perdida_pct_de_f1": 0.0112,
+    "perdida_ha": 2.01,
+    "quitada_ha": 27.79,
+    "anadida_ha": 0.0,
+    "sobra_quitada_ha": 4.37,
+    "agua_u_orilla_quitada_ha": 27.79,
+    "orilla_quitada_ha": 4.37,
+    "quitada_en_agua_del_dia_ha": 5.96,
+    "quitada_en_vaso_ha": 13.16,
+    "quitada_lejos_del_agua_ha": 0.0,
+    "queda": {
+     "marcado_ha": 18707.67,
+     "acierta_ha": 17966.74,
+     "en_agua_del_dia_ha": 2.18,
+     "en_vaso_ha": 7.08,
+     "cerca_agua_ha": 58.41,
+     "orilla_sobra_ha": 4.43
+    }
+   },
+   "osm_quitar@sumada": {
+    "perdida_pct": 0.0066,
+    "pasa": true,
+    "perdida_pct_de_f1": 0.0066,
+    "perdida_ha": 1.18,
+    "quitada_ha": 14.46,
+    "anadida_ha": 0.0,
+    "sobra_quitada_ha": 2.6,
+    "agua_u_orilla_quitada_ha": 14.46,
+    "orilla_quitada_ha": 2.6,
+    "quitada_en_agua_del_dia_ha": 3.19,
+    "quitada_en_vaso_ha": 6.55,
+    "quitada_lejos_del_agua_ha": 0.0,
+    "queda": {
+     "marcado_ha": 18699.58,
+     "acierta_ha": 17964.21,
+     "en_agua_del_dia_ha": 1.12,
+     "en_vaso_ha": 4.6,
+     "cerca_agua_ha": 50.45,
+     "orilla_sobra_ha": 2.6
+    }
+   }
+  },
+  "reg": {
+   "filter_scale_m": 24.29,
+   "igual_temprano": {
+    "fuego": true,
+    "f1": true,
+    "oe": true
+   },
+   "f1": {
+    "marcado_ha": 20019.3,
+    "acierta_ha": 18847.26,
+    "en_agua_del_dia_ha": 10.97,
+    "en_vaso_ha": 29.97,
+    "cerca_agua_ha": 109.33,
+    "orilla_sobra_ha": 11.68
+   },
+   "f1_oe": {
+    "marcado_ha": 19972.69,
+    "acierta_ha": 18840.3,
+    "en_agua_del_dia_ha": 3.3,
+    "en_vaso_ha": 10.27,
+    "cerca_agua_ha": 63.25,
+    "orilla_sobra_ha": 3.36
+   },
+   "gsw_quitar@sola": {
+    "perdida_pct": 0.0169,
+    "pasa": true,
+    "perdida_pct_de_f1": 0.0169,
+    "perdida_ha": 3.19,
+    "quitada_ha": 37.05,
+    "anadida_ha": 0.0,
+    "sobra_quitada_ha": 8.32,
+    "agua_u_orilla_quitada_ha": 37.05,
+    "orilla_quitada_ha": 8.32,
+    "quitada_en_agua_del_dia_ha": 8.73,
+    "quitada_en_vaso_ha": 22.36,
+    "quitada_lejos_del_agua_ha": 0.0,
+    "queda": {
+     "marcado_ha": 19982.25,
+     "acierta_ha": 18844.08,
+     "en_agua_del_dia_ha": 2.24,
+     "en_vaso_ha": 7.61,
+     "cerca_agua_ha": 72.28,
+     "orilla_sobra_ha": 3.36
+    }
+   },
+   "gsw_quitar@sumada": {
+    "perdida_pct": 0.0056,
+    "pasa": true,
+    "perdida_pct_de_f1": 0.0056,
+    "perdida_ha": 1.06,
+    "quitada_ha": 9.74,
+    "anadida_ha": 0.0,
+    "sobra_quitada_ha": 2.36,
+    "agua_u_orilla_quitada_ha": 9.74,
+    "orilla_quitada_ha": 2.36,
+    "quitada_en_agua_del_dia_ha": 2.42,
+    "quitada_en_vaso_ha": 6.08,
+    "quitada_lejos_del_agua_ha": 0.0,
+    "queda": {
+     "marcado_ha": 19962.96,
+     "acierta_ha": 18839.24,
+     "en_agua_del_dia_ha": 0.89,
+     "en_vaso_ha": 4.19,
+     "cerca_agua_ha": 53.51,
+     "orilla_sobra_ha": 1.0
+    }
+   },
+   "osm_quitar@sola": {
+    "perdida_pct": 0.0194,
+    "pasa": true,
+    "perdida_pct_de_f1": 0.0194,
+    "perdida_ha": 3.66,
+    "quitada_ha": 44.25,
+    "anadida_ha": 0.0,
+    "sobra_quitada_ha": 6.79,
+    "agua_u_orilla_quitada_ha": 43.72,
+    "orilla_quitada_ha": 6.79,
+    "quitada_en_agua_del_dia_ha": 8.61,
+    "quitada_en_vaso_ha": 22.01,
+    "quitada_lejos_del_agua_ha": 0.53,
+    "queda": {
+     "marcado_ha": 19975.05,
+     "acierta_ha": 18843.6,
+     "en_agua_del_dia_ha": 2.36,
+     "en_vaso_ha": 7.97,
+     "cerca_agua_ha": 65.61,
+     "orilla_sobra_ha": 4.9
+    }
+   },
+   "osm_quitar@sumada": {
+    "perdida_pct": 0.0085,
+    "pasa": true,
+    "perdida_pct_de_f1": 0.0085,
+    "perdida_ha": 1.59,
+    "quitada_ha": 13.92,
+    "anadida_ha": 0.0,
+    "sobra_quitada_ha": 1.95,
+    "agua_u_orilla_quitada_ha": 13.45,
+    "orilla_quitada_ha": 1.95,
+    "quitada_en_agua_del_dia_ha": 2.71,
+    "quitada_en_vaso_ha": 6.2,
+    "quitada_lejos_del_agua_ha": 0.47,
+    "queda": {
+     "marcado_ha": 19958.77,
+     "acierta_ha": 18838.71,
+     "en_agua_del_dia_ha": 0.59,
+     "en_vaso_ha": 4.07,
+     "cerca_agua_ha": 49.8,
+     "orilla_sobra_ha": 1.42
+    }
+   }
+  }
+ },
+ "masas": [
+  {
+   "id": 33,
+   "nombre_osm": "Embalse de Alcorlo",
+   "nombre_temprano": "sin nombre en OSM; municipio: La Toba",
+   "lon": -3.0334,
+   "lat": 41.0337,
+   "caja_px": [
+    1244,
+    931,
+    1428,
+    1167
+   ],
+   "agua_ha": 448.87,
+   "en_gsw_ha": 414.83,
+   "en_osm_ha": 401.02,
+   "f1@sin": [
+    75.23,
+    8.73
+   ],
+   "f1_oe@sin": [
+    55.17,
+    5.13
+   ],
+   "gsw_quitar@sola@sin": [
+    53.22,
+    2.54
+   ],
+   "gsw_quitar@sumada@sin": [
+    43.54,
+    1.59
+   ],
+   "osm_quitar@sola@sin": [
+    49.32,
+    4.43
+   ],
+   "osm_quitar@sumada@sin": [
+    41.71,
+    2.6
+   ],
+   "f1@reg": [
+    94.16,
+    11.62
+   ],
+   "f1_oe@reg": [
+    49.56,
+    3.3
+   ],
+   "gsw_quitar@sola@reg": [
+    58.29,
+    3.36
+   ],
+   "gsw_quitar@sumada@reg": [
+    40.65,
+    1.0
+   ],
+   "osm_quitar@sola@reg": [
+    54.63,
+    4.9
+   ],
+   "osm_quitar@sumada@reg": [
+    39.41,
+    1.42
+   ]
+  },
+  {
+   "id": 60,
+   "nombre_osm": "Embalse de Beleña",
+   "nombre_temprano": "sin nombre en OSM; municipio: Tamajón",
+   "lon": -3.2022,
+   "lat": 40.9514,
+   "caja_px": [
+    721,
+    1344,
+    786,
+    1508
+   ],
+   "agua_ha": 197.47,
+   "en_gsw_ha": 185.44,
+   "en_osm_ha": 188.68,
+   "f1@sin": [
+    5.19,
+    0.06
+   ],
+   "f1_oe@sin": [
+    4.84,
+    0.06
+   ],
+   "gsw_quitar@sola@sin": [
+    4.78,
+    0.0
+   ],
+   "gsw_quitar@sumada@sin": [
+    4.6,
+    0.0
+   ],
+   "osm_quitar@sola@sin": [
+    4.6,
+    0.0
+   ],
+   "osm_quitar@sumada@sin": [
+    4.6,
+    0.0
+   ],
+   "f1@reg": [
+    5.9,
+    0.06
+   ],
+   "f1_oe@reg": [
+    5.13,
+    0.06
+   ],
+   "gsw_quitar@sola@reg": [
+    5.49,
+    0.0
+   ],
+   "gsw_quitar@sumada@reg": [
+    5.07,
+    0.0
+   ],
+   "osm_quitar@sola@reg": [
+    5.25,
+    0.0
+   ],
+   "osm_quitar@sumada@reg": [
+    5.07,
+    0.0
+   ]
+  },
+  {
+   "id": 57,
+   "nombre_osm": "Embalse de Beleña",
+   "nombre_temprano": "sin nombre en OSM; municipio: Tamajón",
+   "lon": -3.1964,
+   "lat": 40.9754,
+   "caja_px": [
+    755,
+    1289,
+    792,
+    1343
+   ],
+   "agua_ha": 15.99,
+   "en_gsw_ha": 11.74,
+   "en_osm_ha": 10.56,
+   "f1@sin": [
+    3.07,
+    0.0
+   ],
+   "f1_oe@sin": [
+    2.83,
+    0.0
+   ],
+   "gsw_quitar@sola@sin": [
+    3.07,
+    0.0
+   ],
+   "gsw_quitar@sumada@sin": [
+    2.83,
+    0.0
+   ],
+   "osm_quitar@sola@sin": [
+    2.71,
+    0.0
+   ],
+   "osm_quitar@sumada@sin": [
+    2.48,
+    0.0
+   ],
+   "f1@reg": [
+    4.01,
+    0.0
+   ],
+   "f1_oe@reg": [
+    3.3,
+    0.0
+   ],
+   "gsw_quitar@sola@reg": [
+    4.01,
+    0.0
+   ],
+   "gsw_quitar@sumada@reg": [
+    3.3,
+    0.0
+   ],
+   "osm_quitar@sola@reg": [
+    3.36,
+    0.0
+   ],
+   "osm_quitar@sumada@reg": [
+    2.95,
+    0.0
+   ]
+  },
+  {
+   "id": 30,
+   "nombre_osm": "Embalse de Alcorlo",
+   "nombre_temprano": "sin nombre en OSM; municipio: Hiendelaencina",
+   "lon": -3.0201,
+   "lat": 41.0622,
+   "caja_px": [
+    1379,
+    911,
+    1385,
+    926
+   ],
+   "agua_ha": 1.83,
+   "en_gsw_ha": 0.77,
+   "en_osm_ha": 1.42,
+   "f1@sin": [
+    1.42,
+    0.0
+   ],
+   "f1_oe@sin": [
+    0.94,
+    0.0
+   ],
+   "gsw_quitar@sola@sin": [
+    1.06,
+    0.0
+   ],
+   "gsw_quitar@sumada@sin": [
+    0.65,
+    0.0
+   ],
+   "osm_quitar@sola@sin": [
+    0.71,
+    0.0
+   ],
+   "osm_quitar@sumada@sin": [
+    0.59,
+    0.0
+   ],
+   "f1@reg": [
+    3.3,
+    0.0
+   ],
+   "f1_oe@reg": [
+    3.3,
+    0.0
+   ],
+   "gsw_quitar@sola@reg": [
+    2.54,
+    0.0
+   ],
+   "gsw_quitar@sumada@reg": [
+    2.54,
+    0.0
+   ],
+   "osm_quitar@sola@reg": [
+    0.83,
+    0.0
+   ],
+   "osm_quitar@sumada@reg": [
+    0.83,
+    0.0
+   ]
+  },
+  {
+   "id": 49,
+   "nombre_osm": null,
+   "nombre_temprano": "sin nombre en OSM; municipio: Zarzuela de Jadraque",
+   "lon": -3.0558,
+   "lat": 41.0264,
+   "caja_px": [
+    1258,
+    1082,
+    1259,
+    1083
+   ],
+   "agua_ha": 0.06,
+   "en_gsw_ha": 0.0,
+   "en_osm_ha": 0.0,
+   "f1@sin": [
+    0.3,
+    0.0
+   ],
+   "f1_oe@sin": [
+    0.3,
+    0.0
+   ],
+   "gsw_quitar@sola@sin": [
+    0.3,
+    0.0
+   ],
+   "gsw_quitar@sumada@sin": [
+    0.3,
+    0.0
+   ],
+   "osm_quitar@sola@sin": [
+    0.3,
+    0.0
+   ],
+   "osm_quitar@sumada@sin": [
+    0.3,
+    0.0
+   ],
+   "f1@reg": [
+    0.77,
+    0.0
+   ],
+   "f1_oe@reg": [
+    0.77,
+    0.0
+   ],
+   "gsw_quitar@sola@reg": [
+    0.77,
+    0.0
+   ],
+   "gsw_quitar@sumada@reg": [
+    0.77,
+    0.0
+   ],
+   "osm_quitar@sola@reg": [
+    0.77,
+    0.0
+   ],
+   "osm_quitar@sumada@reg": [
+    0.77,
+    0.0
+   ]
+  },
+  {
+   "id": 32,
+   "nombre_osm": "Embalse de Alcorlo",
+   "nombre_temprano": "sin nombre en OSM; municipio: Hiendelaencina",
+   "lon": -3.0192,
+   "lat": 41.0601,
+   "caja_px": [
+    1384,
+    927,
+    1386,
+    930
+   ],
+   "agua_ha": 0.18,
+   "en_gsw_ha": 0.0,
+   "en_osm_ha": 0.12,
+   "f1@sin": [
+    0.3,
+    0.0
+   ],
+   "f1_oe@sin": [
+    0.12,
+    0.0
+   ],
+   "gsw_quitar@sola@sin": [
+    0.3,
+    0.0
+   ],
+   "gsw_quitar@sumada@sin": [
+    0.12,
+    0.0
+   ],
+   "osm_quitar@sola@sin": [
+    0.06,
+    0.0
+   ],
+   "osm_quitar@sumada@sin": [
+    0.06,
+    0.0
+   ],
+   "f1@reg": [
+    0.47,
+    0.0
+   ],
+   "f1_oe@reg": [
+    0.47,
+    0.0
+   ],
+   "gsw_quitar@sola@reg": [
+    0.47,
+    0.0
+   ],
+   "gsw_quitar@sumada@reg": [
+    0.47,
+    0.0
+   ],
+   "osm_quitar@sola@reg": [
+    0.06,
+    0.0
+   ],
+   "osm_quitar@sumada@reg": [
+    0.06,
+    0.0
+   ]
+  },
+  {
+   "id": 35,
+   "nombre_osm": null,
+   "nombre_temprano": "sin nombre en OSM; municipio: Semillas",
+   "lon": -3.0984,
+   "lat": 41.058,
+   "caja_px": [
+    1110,
+    937,
+    1113,
+    939
+   ],
+   "agua_ha": 0.35,
+   "en_gsw_ha": 0.35,
+   "en_osm_ha": 0.0,
+   "f1@sin": [
+    0.47,
+    0.0
+   ],
+   "f1_oe@sin": [
+    0.47,
+    0.0
+   ],
+   "gsw_quitar@sola@sin": [
+    0.47,
+    0.0
+   ],
+   "gsw_quitar@sumada@sin": [
+    0.47,
+    0.0
+   ],
+   "osm_quitar@sola@sin": [
+    0.47,
+    0.0
+   ],
+   "osm_quitar@sumada@sin": [
+    0.47,
+    0.0
+   ],
+   "f1@reg": [
+    0.47,
+    0.0
+   ],
+   "f1_oe@reg": [
+    0.47,
+    0.0
+   ],
+   "gsw_quitar@sola@reg": [
+    0.47,
+    0.0
+   ],
+   "gsw_quitar@sumada@reg": [
+    0.47,
+    0.0
+   ],
+   "osm_quitar@sola@reg": [
+    0.47,
+    0.0
+   ],
+   "osm_quitar@sumada@reg": [
+    0.47,
+    0.0
+   ]
+  },
+  {
+   "id": 50,
+   "nombre_osm": null,
+   "nombre_temprano": "sin nombre en OSM; municipio: Zarzuela de Jadraque",
+   "lon": -3.056,
+   "lat": 41.0252,
+   "caja_px": [
+    1256,
+    1084,
+    1260,
+    1092
+   ],
+   "agua_ha": 0.65,
+   "en_gsw_ha": 0.0,
+   "en_osm_ha": 0.0,
+   "f1@sin": [
+    0.18,
+    0.0
+   ],
+   "f1_oe@sin": [
+    0.18,
+    0.0
+   ],
+   "gsw_quitar@sola@sin": [
+    0.18,
+    0.0
+   ],
+   "gsw_quitar@sumada@sin": [
+    0.18,
+    0.0
+   ],
+   "osm_quitar@sola@sin": [
+    0.18,
+    0.0
+   ],
+   "osm_quitar@sumada@sin": [
+    0.18,
+    0.0
+   ],
+   "f1@reg": [
+    0.18,
+    0.0
+   ],
+   "f1_oe@reg": [
+    0.18,
+    0.0
+   ],
+   "gsw_quitar@sola@reg": [
+    0.18,
+    0.0
+   ],
+   "gsw_quitar@sumada@reg": [
+    0.18,
+    0.0
+   ],
+   "osm_quitar@sola@reg": [
+    0.18,
+    0.0
+   ],
+   "osm_quitar@sumada@reg": [
+    0.18,
+    0.0
+   ]
+  }
+ ],
+ "nota_masas": "por masa y escala: [ha marcadas a ≤ 60 m del agua conocida, de ellas a más de 100 m de EMS]",
+ "segundos": 15.5
+}

@@ -1,0 +1,435 @@
+{
+ "_leeme": "Cajas (oeste, sur, este, norte; lon/lat) de los sitios de cada batería, con el nombre de sitio del arnés. Las oficiales son aproximadas.",
+ "sitios": {
+  "sierra-oeste-2026": {
+   "caja": [
+    -4.95,
+    40.15,
+    -4.05,
+    40.6
+   ],
+   "baterias": [
+    "sierra",
+    "nubladas"
+   ]
+  },
+  "tres-cantos-2025": {
+   "caja": [
+    -3.82,
+    40.54,
+    -3.52,
+    40.72
+   ],
+   "baterias": [
+    "tres-cantos"
+   ]
+  },
+  "huelva-2026": {
+   "caja": [
+    -7.19,
+    37.335,
+    -6.9,
+    37.575
+   ],
+   "baterias": [
+    "r16"
+   ]
+  },
+  "aragon-2026": {
+   "caja": [
+    -1.225,
+    42.2,
+    -0.89,
+    42.46
+   ],
+   "baterias": [
+    "r16"
+   ]
+  },
+  "castellon-2026": {
+   "caja": [
+    -0.41,
+    39.77,
+    -0.115,
+    40.01
+   ],
+   "baterias": [
+    "r16"
+   ]
+  },
+  "trancoso-2025": {
+   "caja": [
+    -7.52,
+    40.635,
+    -7.165,
+    40.96
+   ],
+   "baterias": [
+    "r16"
+   ]
+  },
+  "ferreruela-2025": {
+   "caja": [
+    -6.255,
+    41.66,
+    -5.99,
+    41.905
+   ],
+   "baterias": [
+    "r16"
+   ]
+  },
+  "varnavas-2024": {
+   "caja": [
+    23.835,
+    37.975,
+    24.01,
+    38.275
+   ],
+   "baterias": [
+    "r16"
+   ]
+  },
+  "evros-2023": {
+   "caja": [
+    25.79,
+    40.76,
+    26.195,
+    41.03
+   ],
+   "baterias": [
+    "r16"
+   ]
+  },
+  "tenerife-2023": {
+   "caja": [
+    -16.53,
+    28.31,
+    -16.325,
+    28.475
+   ],
+   "baterias": [
+    "r16"
+   ]
+  },
+  "huelva-refineria": {
+   "caja": [
+    -7.005,
+    37.13,
+    -6.855,
+    37.25
+   ],
+   "baterias": [
+    "r22"
+   ]
+  },
+  "escombreras": {
+   "caja": [
+    -1.015,
+    37.51,
+    -0.865,
+    37.63
+   ],
+   "baterias": [
+    "r22"
+   ]
+  },
+  "tarragona": {
+   "caja": [
+    1.115,
+    41.08,
+    1.265,
+    41.2
+   ],
+   "baterias": [
+    "r22"
+   ]
+  },
+  "sines": {
+   "caja": [
+    -8.905,
+    37.89,
+    -8.755,
+    38.01
+   ],
+   "baterias": [
+    "r22"
+   ]
+  },
+  "solar-usagre": {
+   "caja": [
+    -6.235,
+    38.31,
+    -6.085,
+    38.43
+   ],
+   "baterias": [
+    "r22"
+   ]
+  },
+  "solar-sanlucar": {
+   "caja": [
+    -6.325,
+    37.38,
+    -6.175,
+    37.5
+   ],
+   "baterias": [
+    "r22"
+   ]
+  },
+  "solar-guadix": {
+   "caja": [
+    -3.145,
+    37.16,
+    -2.995,
+    37.28
+   ],
+   "baterias": [
+    "r22"
+   ]
+  },
+  "almeria-invernaderos": {
+   "caja": [
+    -2.865,
+    36.7,
+    -2.715,
+    36.82
+   ],
+   "baterias": [
+    "r22"
+   ]
+  },
+  "riotinto": {
+   "caja": [
+    -6.655,
+    37.65,
+    -6.505,
+    37.77
+   ],
+   "baterias": [
+    "r22"
+   ]
+  },
+  "torrevieja": {
+   "caja": [
+    -0.775,
+    37.94,
+    -0.625,
+    38.06
+   ],
+   "baterias": [
+    "r22"
+   ]
+  },
+  "madrid": {
+   "caja": [
+    -3.765,
+    40.36,
+    -3.615,
+    40.48
+   ],
+   "baterias": [
+    "r22"
+   ]
+  },
+  "buendia": {
+   "caja": [
+    -2.845,
+    40.34,
+    -2.695,
+    40.46
+   ],
+   "baterias": [
+    "r22"
+   ]
+  },
+  "cadiz": {
+   "caja": [
+    -6.295,
+    36.44,
+    -6.145,
+    36.56
+   ],
+   "baterias": [
+    "r22"
+   ]
+  },
+  "pirineo": {
+   "caja": [
+    0.575,
+    42.58,
+    0.725,
+    42.7
+   ],
+   "baterias": [
+    "r22"
+   ]
+  },
+  "nubes-iberico": {
+   "caja": [
+    -1.175,
+    40.34,
+    -1.025,
+    40.46
+   ],
+   "baterias": [
+    "r22"
+   ]
+  },
+  "valmojado-2025": {
+   "caja": [
+    -4.209,
+    40.198,
+    -3.988,
+    40.312
+   ],
+   "baterias": [
+    "madrid"
+   ]
+  },
+  "loeches-2024": {
+   "caja": [
+    -3.482,
+    40.332,
+    -3.331,
+    40.421
+   ],
+   "baterias": [
+    "madrid"
+   ]
+  },
+  "zarzalejo-2020": {
+   "caja": [
+    -4.269,
+    40.441,
+    -4.153,
+    40.587
+   ],
+   "baterias": [
+    "madrid"
+   ]
+  },
+  "vegas-de-matute-2026": {
+   "caja": [
+    -4.353,
+    40.714,
+    -4.21,
+    40.831
+   ],
+   "baterias": [
+    "madrid"
+   ]
+  },
+  "puentes-viejas-2026": {
+   "caja": [
+    -3.676,
+    40.912,
+    -3.555,
+    41.023
+   ],
+   "baterias": [
+    "madrid"
+   ]
+  },
+  "la-mierla-2026": {
+   "caja": [
+    -3.293,
+    40.903,
+    -2.872,
+    41.269
+   ],
+   "baterias": [
+    "madrid"
+   ]
+  },
+  "brieva-2026": {
+   "caja": [
+    -4.089,
+    40.999,
+    -3.89,
+    41.134
+   ],
+   "baterias": [
+    "madrid"
+   ]
+  },
+  "toledo-2019": {
+   "caja": [
+    -4.226,
+    39.816,
+    -4.02,
+    39.919
+   ],
+   "baterias": [
+    "madrid"
+   ]
+  },
+  "cadalso-2019": {
+   "caja": [
+    -4.543,
+    40.212,
+    -4.342,
+    40.337
+   ],
+   "baterias": [
+    "madrid"
+   ]
+  },
+  "valdepenas-2022": {
+   "caja": [
+    -3.454,
+    40.832,
+    -3.304,
+    40.983
+   ],
+   "baterias": [
+    "madrid"
+   ]
+  },
+  "colmenar-viejo-2024": {
+   "caja": [
+    -3.742,
+    40.594,
+    -3.619,
+    40.69
+   ],
+   "baterias": [
+    "madrid"
+   ]
+  },
+  "oficial-avila-madrid": {
+   "caja": [
+    -4.85,
+    40.05,
+    -3.4,
+    40.85
+   ],
+   "baterias": [
+    "oficiales"
+   ]
+  },
+  "oficial-niebla": {
+   "caja": [
+    -6.95,
+    37.2,
+    -6.45,
+    37.5
+   ],
+   "baterias": [
+    "oficiales"
+   ]
+  },
+  "oficial-la-mierla": {
+   "caja": [
+    -3.293,
+    40.903,
+    -2.872,
+    41.269
+   ],
+   "baterias": [
+    "oficiales"
+   ]
+  }
+ }
+}

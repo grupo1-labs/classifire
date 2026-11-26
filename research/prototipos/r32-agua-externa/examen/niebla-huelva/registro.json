@@ -1,0 +1,107 @@
+{
+ "par": "niebla-huelva",
+ "forma": [
+  1546,
+  2500
+ ],
+ "intentos": [
+  {
+   "referencia": "data/external/r32-agua/examen/niebla-huelva/sentinel2/2026-08-08_S2A",
+   "preparar_s": 10.7,
+   "segundos": 4.5,
+   "intentos": [
+    {
+     "imagen": "swir",
+     "inliers": 5,
+     "aceptado": false
+    },
+    {
+     "imagen": "true_color",
+     "inliers": 5,
+     "aceptado": false
+    }
+   ],
+   "aceptado": false,
+   "motivo": "no reconozco la zona (mejor candidata: 2026-08-08_S2A, con 5 inliers)"
+  },
+  {
+   "referencia": "data/external/r32-agua/examen/niebla-huelva/sentinel2/2026-08-08_S2B",
+   "preparar_s": 14.6,
+   "segundos": 3.5,
+   "intentos": [
+    {
+     "imagen": "swir",
+     "inliers": 1474,
+     "aceptado": true
+    }
+   ],
+   "aceptado": true,
+   "crs": "EPSG:4326",
+   "transform": [
+    0.00014488308966488346,
+    4.276248097810631e-09,
+    -6.84122437022639,
+    -4.6160666417836977e-10,
+    -0.00011497655881354679,
+    37.577375271942245
+   ],
+   "residuo_m": 6.85,
+   "inliers": 4711,
+   "imagen": "swir",
+   "px_m_x": 12.815,
+   "px_m_y": 12.762,
+   "px_m": 12.789,
+   "esquinas_lonlat": [
+    [
+     -6.84122,
+     37.57738
+    ],
+    [
+     -6.47902,
+     37.57737
+    ],
+    [
+     -6.47901,
+     37.39962
+    ],
+    [
+     -6.84122,
+     37.39962
+    ]
+   ]
+  }
+ ],
+ "crs": "EPSG:4326",
+ "transform": [
+  0.00014488308966488346,
+  4.276248097810631e-09,
+  -6.84122437022639,
+  -4.6160666417836977e-10,
+  -0.00011497655881354679,
+  37.577375271942245
+ ],
+ "residuo_m": 6.85,
+ "inliers": 4711,
+ "px_m": 12.789,
+ "px_m_x": 12.815,
+ "px_m_y": 12.762,
+ "esquinas_lonlat": [
+  [
+   -6.84122,
+   37.57738
+  ],
+  [
+   -6.47902,
+   37.57737
+  ],
+  [
+   -6.47901,
+   37.39962
+  ],
+  [
+   -6.84122,
+   37.39962
+  ]
+ ],
+ "referencia": "data/external/r32-agua/examen/niebla-huelva/sentinel2/2026-08-08_S2B"
+}

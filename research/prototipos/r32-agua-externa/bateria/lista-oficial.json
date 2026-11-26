@@ -1,0 +1,164 @@
+{
+ "escenas": [
+  {
+   "sitio": "odelouca-2018",
+   "tipo": "incendio",
+   "fecha": "2018-08-18",
+   "plataforma": "S2A",
+   "embalse": "Odelouca (Silves); probable",
+   "referencia": null,
+   "tipo_referencia": "effis",
+   "caja_lonlat": [
+    -8.64,
+    37.17,
+    -8.327,
+    37.428
+   ],
+   "notas": "caja_lonlat es la caja del sitio, desplazada como dice lagos.centro_ventana (solo La Peña se mueve). Sin referencia para generar.py, que así centra la ventana en ella; la referencia la pone lagos.py en bateria.json."
+  },
+  {
+   "sitio": "sil-a-rua-2025",
+   "tipo": "incendio",
+   "fecha": "2025-09-05",
+   "plataforma": "S2B",
+   "embalse": "San Martiño, Sil (A Rúa); probable",
+   "referencia": null,
+   "tipo_referencia": "ems",
+   "caja_lonlat": [
+    -7.323,
+    42.252,
+    -6.958,
+    42.523
+   ],
+   "notas": "caja_lonlat es la caja del sitio, desplazada como dice lagos.centro_ventana (solo La Peña se mueve). Sin referencia para generar.py, que así centra la ventana en ella; la referencia la pone lagos.py en bateria.json."
+  },
+  {
+   "sitio": "almendra-2025",
+   "tipo": "incendio",
+   "fecha": "2025-08-26",
+   "plataforma": "S2B",
+   "embalse": "Almendra, Tormes (Villaseco de los Reyes); probable",
+   "referencia": null,
+   "tipo_referencia": "ems",
+   "caja_lonlat": [
+    -6.316,
+    41.037,
+    -5.958,
+    41.308
+   ],
+   "notas": "caja_lonlat es la caja del sitio, desplazada como dice lagos.centro_ventana (solo La Peña se mueve). Sin referencia para generar.py, que así centra la ventana en ella; la referencia la pone lagos.py en bateria.json."
+  },
+  {
+   "sitio": "tabua-2024",
+   "tipo": "incendio",
+   "fecha": "2024-09-30",
+   "plataforma": "S2B",
+   "embalse": "Aguieira, Mondego (Póvoa de Midões); probable",
+   "referencia": null,
+   "tipo_referencia": "ems",
+   "caja_lonlat": [
+    -8.178,
+    40.259,
+    -7.824,
+    40.53
+   ],
+   "notas": "caja_lonlat es la caja del sitio, desplazada como dice lagos.centro_ventana (solo La Peña se mueve). Sin referencia para generar.py, que así centra la ventana en ella; la referencia la pone lagos.py en bateria.json."
+  },
+  {
+   "sitio": "touvedo-2025",
+   "tipo": "incendio",
+   "fecha": "2025-08-06",
+   "plataforma": "S2A",
+   "embalse": "Touvedo, Lima (Entre Ambos-os-Rios); probable",
+   "referencia": null,
+   "tipo_referencia": "ems",
+   "caja_lonlat": [
+    -8.401,
+    41.726,
+    -8.16,
+    41.907
+   ],
+   "notas": "caja_lonlat es la caja del sitio, desplazada como dice lagos.centro_ventana (solo La Peña se mueve). Sin referencia para generar.py, que así centra la ventana en ella; la referencia la pone lagos.py en bateria.json."
+  },
+  {
+   "sitio": "la-pena-2026",
+   "tipo": "incendio",
+   "fecha": "2026-08-19",
+   "plataforma": "S2A",
+   "embalse": "La Peña, Gállego (Las Peñas de Riglos)",
+   "referencia": null,
+   "tipo_referencia": "ems",
+   "caja_lonlat": [
+    -0.838,
+    42.331786076292786,
+    -0.547,
+    42.54578607629279
+   ],
+   "notas": "caja_lonlat es la caja del sitio, desplazada como dice lagos.centro_ventana (solo La Peña se mueve). Sin referencia para generar.py, que así centra la ventana en ella; la referencia la pone lagos.py en bateria.json."
+  },
+  {
+   "sitio": "bornos-2023",
+   "tipo": "sequia",
+   "fecha": "2023-09-28",
+   "plataforma": "S2A",
+   "embalse": "Bornos, Guadalete",
+   "referencia": null,
+   "tipo_referencia": "ninguna",
+   "caja_lonlat": [
+    -5.84,
+    36.717,
+    -5.56,
+    36.943
+   ],
+   "notas": "caja_lonlat es la caja del sitio, desplazada como dice lagos.centro_ventana (solo La Peña se mueve). Sin referencia para generar.py, que así centra la ventana en ella; la referencia la pone lagos.py en bateria.json."
+  },
+  {
+   "sitio": "vinuela-2023",
+   "tipo": "sequia",
+   "fecha": "2023-10-15",
+   "plataforma": "S2A",
+   "embalse": "La Viñuela, Guaro/Vélez",
+   "referencia": null,
+   "tipo_referencia": "ninguna",
+   "caja_lonlat": [
+    -4.31,
+    36.767,
+    -4.03,
+    36.993
+   ],
+   "notas": "caja_lonlat es la caja del sitio, desplazada como dice lagos.centro_ventana (solo La Peña se mueve). Sin referencia para generar.py, que así centra la ventana en ella; la referencia la pone lagos.py en bateria.json."
+  },
+  {
+   "sitio": "cijara-2023",
+   "tipo": "sequia",
+   "fecha": "2023-10-03",
+   "plataforma": "S2B",
+   "embalse": "Cíjara, Guadiana",
+   "referencia": null,
+   "tipo_referencia": "ninguna",
+   "caja_lonlat": [
+    -4.995,
+    39.257,
+    -4.705,
+    39.483
+   ],
+   "notas": "caja_lonlat es la caja del sitio, desplazada como dice lagos.centro_ventana (solo La Peña se mueve). Sin referencia para generar.py, que así centra la ventana en ella; la referencia la pone lagos.py en bateria.json."
+  },
+  {
+   "sitio": "sau-2023",
+   "tipo": "sequia",
+   "fecha": "2023-10-09",
+   "plataforma": "S2A",
+   "embalse": "Sau, Ter",
+   "referencia": null,
+   "tipo_referencia": "ninguna",
+   "caja_lonlat": [
+    2.249,
+    41.862,
+    2.551,
+    42.088
+   ],
+   "notas": "caja_lonlat es la caja del sitio, desplazada como dice lagos.centro_ventana (solo La Peña se mueve). Sin referencia para generar.py, que así centra la ventana en ella; la referencia la pone lagos.py en bateria.json."
+  }
+ ]
+}

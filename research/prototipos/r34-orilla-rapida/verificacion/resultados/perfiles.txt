@@ -1,0 +1,55 @@
+== perfil mar61@12.346  13:38:28 up 9 days, 15:19,  1 user,  load average: 4,99, 4,28, 3,52
+mar61@12.346 rápida en frío: 4.777 s
+con cProfile: 5.06 s
+  agua_rapida      llamadas   1  acumulado   1.875 s
+  _cerca           llamadas   2  acumulado   1.678 s
+  _masas           llamadas   2  acumulado   1.401 s
+  _franjas         llamadas   1  acumulado   0.832 s
+  _borde           llamadas   3  acumulado   0.720 s
+  nubes_rapidas    llamadas   1  acumulado   0.086 s
+  lejos            llamadas   3  acumulado   0.038 s
+lo que más pesa por dentro (tiempo propio):
+    1.277 s  reglas_rapidas.py:_cerca
+    1.077 s  reglas_rapidas.py:_masas
+    0.720 s  reglas_rapidas.py:_borde
+    0.453 s  reglas_rapidas.py:orilla_estricta_rapida
+    0.420 s  reglas_rapidas.py:agua_rapida
+    0.352 s  _kdtree.py:query
+    0.268 s  _measurements.py:label
+    0.199 s  ~:<method 'nonzero' of 'numpy.ndarray' objects>
+    0.119 s  reglas_rapidas.py:_franjas
+    0.056 s  ~:<method 'reduce' of 'numpy.ufunc' objects>
+    0.045 s  ~:<method 'copy' of 'numpy.ndarray' objects>
+    0.041 s  numeric.py:zeros_like
+== perfil nube61@60  13:38:41 up 9 days, 15:19,  1 user,  load average: 4,49, 4,20, 3,50
+nube61@60 rápida en frío: 8.145 s
+con cProfile: 8.238 s
+  _cerca           llamadas   2  acumulado   4.586 s
+  nubes_rapidas    llamadas   1  acumulado   2.376 s
+  _masas           llamadas   2  acumulado   2.299 s
+  agua_rapida      llamadas   1  acumulado   1.020 s
+  _borde           llamadas   3  acumulado   0.947 s
+  _franjas         llamadas   1  acumulado   0.076 s
+  lejos            llamadas   3  acumulado   0.037 s
+lo que más pesa por dentro (tiempo propio):
+    2.895 s  _kdtree.py:query
+    1.600 s  reglas_rapidas.py:_masas
+    0.947 s  reglas_rapidas.py:_borde
+    0.617 s  reglas_rapidas.py:_cerca
+    0.592 s  _measurements.py:label
+    0.457 s  reglas_rapidas.py:nubes_rapidas
+    0.256 s  reglas_rapidas.py:agua_rapida
+    0.250 s  reglas_v2.py:nubes
+    0.183 s  ~:<method 'nonzero' of 'numpy.ndarray' objects>
+    0.127 s  ~:<method 'reduce' of 'numpy.ufunc' objects>
+    0.104 s  _kdtree.py:__init__
+    0.089 s  reglas_rapidas.py:orilla_estricta_rapida
+== perfil avila@reg original  13:39:03 up 9 days, 15:20,  1 user,  load average: 4,68, 4,28, 3,55
+orilla_estricta con cProfile: 10.221 s
+  distance_transform_edt         llamadas   3  acumulado   7.574 s  (74%)
+  agua_lejos_de_nubes_estrictas  llamadas   1  acumulado   4.470 s  (44%)
+  agua_v2                        llamadas   1  acumulado   1.067 s  (10%)
+  nubes_estrictas                llamadas   1  acumulado   1.011 s  (10%)
+  label                          llamadas   2  acumulado   0.384 s  (4%)
+  nubes                          llamadas   1  acumulado   0.356 s  (3%)
+== FIN  13:39:25 up 9 days, 15:20,  1 user,  load average: 4,08, 4,18, 3,53

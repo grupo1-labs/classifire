@@ -1,0 +1,325 @@
+{
+ "EMSR921-AOI01_DEL_M1": [
+  {
+   "fecha": "2026-08-17",
+   "sat": "sentinel-2c",
+   "ids": [
+    "S2C_T30TXM_20260817T105109_L2A",
+    "S2C_T31TBG_20260817T105109_L2A",
+    "S2C_T30TYM_20260817T105109_L2A",
+    "S2C_T30TXN_20260817T105109_L2A",
+    "S2C_T30TYN_20260817T105109_L2A"
+   ],
+   "nubes": 10.22,
+   "sin_dato": 0.0,
+   "vaso_ha": 224.3,
+   "vaso_visto_pct": 96.6,
+   "vaso_seco_pct": 32.0,
+   "pasa": false
+  },
+  {
+   "fecha": "2026-08-19",
+   "sat": "sentinel-2a",
+   "ids": [
+    "S2A_T30TXM_20260819T105257_L2A",
+    "S2A_T31TBG_20260819T105257_L2A",
+    "S2A_T30TYM_20260819T105257_L2A",
+    "S2A_T30TXN_20260819T105257_L2A",
+    "S2A_T30TYN_20260819T105257_L2A"
+   ],
+   "nubes": 0.0,
+   "sin_dato": 0.0,
+   "vaso_ha": 224.3,
+   "vaso_visto_pct": 99.9,
+   "vaso_seco_pct": 34.9,
+   "pasa": true
+  }
+ ],
+ "effis-pedrogao-2017-585": [
+  {
+   "sin_escenas": true
+  }
+ ],
+ "effis-pedrogao-2017-10165": [
+  {
+   "sin_escenas": true
+  }
+ ],
+ "effis-pedrogao-2017-12120": [
+  {
+   "sin_escenas": true
+  }
+ ],
+ "effis-pedrogao-2017-12221": [
+  {
+   "sin_escenas": true
+  }
+ ],
+ "effis-pedrogao-2017-11033": [
+  {
+   "sin_escenas": true
+  }
+ ],
+ "effis-aguieira-2017-10170": [
+  {
+   "sin_escenas": true
+  }
+ ],
+ "effis-monchique-2018-14031": [
+  {
+   "fecha": "2018-08-18",
+   "sat": "sentinel-2a",
+   "ids": [
+    "S2A_T29SNB_20180818T112627_L2A"
+   ],
+   "nubes": 0.0,
+   "sin_dato": 0.0,
+   "vaso_ha": 445.2,
+   "vaso_visto_pct": 100.0,
+   "vaso_seco_pct": 32.9,
+   "pasa": true
+  }
+ ],
+ "effis-valdeorras-2022-206648": [
+  {
+   "sin_escenas": true
+  }
+ ],
+ "EMSR837-AOI01_DEL_M9": [
+  {
+   "fecha": "2025-08-31",
+   "sat": "sentinel-2c",
+   "ids": [
+    "S2C_T29TPG_20250831T112804_L2A",
+    "S2C_T29TPH_20250831T112804_L2A"
+   ],
+   "nubes": 88.37,
+   "sin_dato": 0.0,
+   "vaso_ha": 119.5,
+   "vaso_visto_pct": 2.9,
+   "vaso_seco_pct": 93.3,
+   "pasa": false
+  },
+  {
+   "fecha": "2025-09-02",
+   "sat": "sentinel-2a",
+   "nubes_tesela": 99.607289
+  },
+  {
+   "fecha": "2025-09-05",
+   "sat": "sentinel-2b",
+   "ids": [
+    "S2B_T29TPG_20250905T112112_L2A",
+    "S2B_T29TPH_20250905T112112_L2A"
+   ],
+   "nubes": 0.2,
+   "sin_dato": 0.0,
+   "vaso_ha": 119.5,
+   "vaso_visto_pct": 95.0,
+   "vaso_seco_pct": 22.9,
+   "pasa": true
+  }
+ ],
+ "EMSR837-AOI14_DEL_M0": [
+  {
+   "fecha": "2025-08-26",
+   "sat": "sentinel-2b",
+   "ids": [
+    "S2B_T29TPG_20250826T112114_L2A",
+    "S2B_T29TPH_20250826T112114_L2A"
+   ],
+   "nubes": 0.83,
+   "sin_dato": 0.0,
+   "vaso_ha": 80.1,
+   "vaso_visto_pct": 90.2,
+   "vaso_seco_pct": 46.6,
+   "pasa": true
+  }
+ ],
+ "EMSR837-AOI17_DEL_M0": [
+  {
+   "fecha": "2025-08-26",
+   "sat": "sentinel-2b",
+   "ids": [
+    "S2B_T29TQF_20250826T112114_L2A",
+    "S2B_T30TTL_20250826T112114_L2A"
+   ],
+   "nubes": 0.22,
+   "sin_dato": 0.0,
+   "vaso_ha": 527.1,
+   "vaso_visto_pct": 100.0,
+   "vaso_seco_pct": 36.6,
+   "pasa": true
+  }
+ ],
+ "EMSR824-AOI01_DEL_M2": [
+  {
+   "fecha": "2025-08-01",
+   "sat": "sentinel-2c",
+   "ids": [
+    "S2C_T29TNF_20250801T112807_L2A"
+   ],
+   "nubes": 0.0,
+   "sin_dato": 0.0,
+   "vaso_ha": 512.5,
+   "vaso_visto_pct": 100.0,
+   "vaso_seco_pct": 19.7,
+   "pasa": true
+  }
+ ],
+ "EMSR824-AOI02_DEL_M6": [
+  {
+   "fecha": "2025-08-06",
+   "sat": "sentinel-2a",
+   "ids": [
+    "S2A_T29TNG_20250806T113906_L2A"
+   ],
+   "nubes": 0.35,
+   "sin_dato": 0.0,
+   "vaso_ha": 101.9,
+   "vaso_visto_pct": 100.0,
+   "vaso_seco_pct": 25.3,
+   "pasa": true
+  }
+ ],
+ "EMSR760-AOI01_DEL_M3": [
+  {
+   "fecha": "2024-09-23",
+   "sat": "sentinel-2b",
+   "ids": [
+    "S2B_T29TNE_20240923T113315_L2A",
+    "S2B_T29TNF_20240923T113315_L2A"
+   ],
+   "nubes": 2.67,
+   "sin_dato": 0.0,
+   "vaso_ha": 30.2,
+   "vaso_visto_pct": 100.0,
+   "vaso_seco_pct": 100.0,
+   "pasa": true
+  }
+ ],
+ "EMSR760-AOI02_DEL_M2": [
+  {
+   "fecha": "2024-09-30",
+   "sat": "sentinel-2b",
+   "ids": [
+    "S2B_T29TNF_20240930T112114_L2A"
+   ],
+   "nubes": 0.0,
+   "sin_dato": 0.0,
+   "vaso_ha": 984.2,
+   "vaso_visto_pct": 100.0,
+   "vaso_seco_pct": 8.2,
+   "pasa": true
+  }
+ ],
+ "EMSR760-AOI03_DEL_M1": [
+  {
+   "fecha": "2024-09-25",
+   "sat": "sentinel-2a",
+   "nubes_tesela": 99.775356
+  },
+  {
+   "fecha": "2024-09-30",
+   "sat": "sentinel-2b",
+   "ids": [
+    "S2B_T29TNE_20240930T112114_L2A"
+   ],
+   "nubes": 0.0,
+   "sin_dato": 0.0,
+   "vaso_ha": 111.4,
+   "vaso_visto_pct": 100.0,
+   "vaso_seco_pct": 29.3,
+   "pasa": true
+  }
+ ],
+ "EMSR760-AOI04_DEL_M1": [
+  {
+   "fecha": "2024-09-23",
+   "sat": "sentinel-2b",
+   "ids": [
+    "S2B_T29TNF_20240923T113315_L2A",
+    "S2B_T29TNG_20240923T113315_L2A"
+   ],
+   "nubes": 0.85,
+   "sin_dato": 88.25,
+   "vaso_ha": 217.5,
+   "vaso_visto_pct": 0.0,
+   "vaso_seco_pct": 0.0,
+   "pasa": false
+  },
+  {
+   "fecha": "2024-09-25",
+   "sat": "sentinel-2a",
+   "nubes_tesela": 96.705532
+  },
+  {
+   "fecha": "2024-09-28",
+   "sat": "sentinel-2a",
+   "ids": [
+    "S2A_T29TNF_20240928T113418_L2A",
+    "S2A_T29TNG_20240928T113418_L2A"
+   ],
+   "nubes": 3.02,
+   "sin_dato": 90.91,
+   "vaso_ha": 217.5,
+   "vaso_visto_pct": 0.0,
+   "vaso_seco_pct": 0.0,
+   "pasa": false
+  },
+  {
+   "fecha": "2024-09-30",
+   "sat": "sentinel-2b",
+   "ids": [
+    "S2B_T29TNF_20240930T112114_L2A",
+    "S2B_T29TPF_20240930T112114_L2A",
+    "S2B_T29TNG_20240930T112114_L2A",
+    "S2B_T29TPG_20240930T112114_L2A"
+   ],
+   "nubes": 4.98,
+   "sin_dato": 0.0,
+   "vaso_ha": 217.5,
+   "vaso_visto_pct": 100.0,
+   "vaso_seco_pct": 32.0,
+   "pasa": true
+  }
+ ],
+ "EMSR656-AOI01_DEL_M2": [
+  {
+   "fecha": "2023-03-31",
+   "sat": "sentinel-2b",
+   "nubes_tesela": 60.961336
+  },
+  {
+   "fecha": "2023-04-05",
+   "sat": "sentinel-2a",
+   "ids": [
+    "S2A_T30TXK_20230405T105909_L2A",
+    "S2A_T30TYK_20230405T105909_L2A",
+    "S2A_T31TBE_20230405T105909_L2A"
+   ],
+   "nubes": 1.02,
+   "sin_dato": 0.0,
+   "vaso_ha": 237.5,
+   "vaso_visto_pct": 97.7,
+   "vaso_seco_pct": 12.8,
+   "pasa": true
+  }
+ ],
+ "EMSR831-AOI02_DEL_M10": [
+  {
+   "fecha": "2025-08-26",
+   "sat": "sentinel-2b",
+   "ids": [
+    "S2B_T29TNE_20250826T112114_L2A",
+    "S2B_T29TPE_20250826T112114_L2A"
+   ],
+   "nubes": 0.0,
+   "sin_dato": 0.0,
+   "vaso_ha": 159.5,
+   "vaso_visto_pct": 100.0,
+   "vaso_seco_pct": 26.5,
+   "pasa": true
+  }
+ ]
+}

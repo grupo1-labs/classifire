@@ -1,0 +1,2601 @@
+{
+ "filas": [
+  {
+   "clave": "sierra-oeste-2026/2026-07-16/png-lineal@sin-escala",
+   "incendio": "sierra-oeste-2026",
+   "fecha": "2026-07-16",
+   "papel": "control",
+   "aparte": null,
+   "muestra": "en muestra",
+   "formato": "png-lineal",
+   "escala_m": null,
+   "referencia": "EFFIS",
+   "segundos_carga_y_detectores": 0.94,
+   "iou": null,
+   "ce": 1.0,
+   "oe": null,
+   "error_area_pct": null,
+   "detectado_ha": 215.24,
+   "referencia_ha": 0.0,
+   "acierto_ha": 0.0,
+   "sobra_ha": 215.24,
+   "sobra_borde_ha": 0.0,
+   "sobra_lejos_ha": 215.24,
+   "falta_ha": 0.0,
+   "falta_bajo_humo_ha": 0.0,
+   "fuera_del_dominio_ha": 275.72,
+   "catalogo": {
+    "trozos": 372,
+    "ha": 215.24,
+    "probable_pct": 32.0,
+    "cierre_pct": 11.9,
+    "menos_de_1ha": {
+     "trozos_pct": 91.4,
+     "ha": 47.08
+    },
+    "por_tamano_ha": {
+     "<1": 47.08,
+     "1-5": 60.0,
+     ">=5": 108.16
+    },
+    "por_tipo_ha": {
+     "arbolado": 0.28,
+     "arderá después (EFFIS)": 91.88,
+     "cultivo": 13.36,
+     "matorral": 3.6,
+     "orilla de agua": 37.36,
+     "pasto": 57.04,
+     "urbano": 11.72
+    },
+    "por_worldcover_ha": {
+     "arbolado": 18.4,
+     "matorral": 21.88,
+     "pasto": 112.6,
+     "cultivo": 14.28,
+     "urbano": 12.24,
+     "suelo desnudo": 1.6,
+     "agua": 34.24
+    },
+    "todo_posible_ha": 75.52
+   },
+   "trozos": [
+    {
+     "ha": 83.76,
+     "probable_pct": 68.2,
+     "tipo": "arderá después (EFFIS)",
+     "worldcover": "pasto",
+     "lat": 40.44413,
+     "lon": -4.61638,
+     "fila": 894,
+     "col": 1451
+    },
+    {
+     "ha": 17.72,
+     "probable_pct": 11.3,
+     "tipo": "orilla de agua",
+     "worldcover": "agua",
+     "lat": 40.44685,
+     "lon": -4.56401,
+     "fila": 883,
+     "col": 1673
+    },
+    {
+     "ha": 6.68,
+     "probable_pct": 26.3,
+     "tipo": "pasto",
+     "worldcover": "pasto",
+     "lat": 40.54317,
+     "lon": -4.15281,
+     "fila": 375,
+     "col": 3423
+    },
+    {
+     "ha": 4.32,
+     "probable_pct": 0.0,
+     "tipo": "arderá después (EFFIS)",
+     "worldcover": "pasto",
+     "lat": 40.43069,
+     "lon": -4.32833,
+     "fila": 989,
+     "col": 2671
+    },
+    {
+     "ha": 3.92,
+     "probable_pct": 35.7,
+     "tipo": "pasto",
+     "worldcover": "pasto",
+     "lat": 40.23473,
+     "lon": -4.30741,
+     "fila": 2078,
+     "col": 2744
+    },
+    {
+     "ha": 3.8,
+     "probable_pct": 0.0,
+     "tipo": "pasto",
+     "worldcover": "pasto",
+     "lat": 40.42194,
+     "lon": -4.87128,
+     "fila": 996,
+     "col": 367
+    },
+    {
+     "ha": 3.6,
+     "probable_pct": 0.0,
+     "tipo": "pasto",
+     "worldcover": "pasto",
+     "lat": 40.40603,
+     "lon": -4.88484,
+     "fila": 1083,
+     "col": 308
+    },
+    {
+     "ha": 3.56,
+     "probable_pct": 67.4,
+     "tipo": "pasto",
+     "worldcover": "pasto",
+     "lat": 40.22523,
+     "lon": -4.06179,
+     "fila": 2145,
+     "col": 3788
+    },
+    {
+     "ha": 2.76,
+     "probable_pct": 0.0,
+     "tipo": "pasto",
+     "worldcover": "pasto",
+     "lat": 40.36885,
+     "lon": -4.11817,
+     "fila": 1345,
+     "col": 3558
+    },
+    {
+     "ha": 2.64,
+     "probable_pct": 0.0,
+     "tipo": "pasto",
+     "worldcover": "pasto",
+     "lat": 40.42098,
+     "lon": -4.8645,
+     "fila": 1002,
+     "col": 396
+    }
+   ],
+   "fuego": {
+    "px": 221,
+    "ha": 8.84,
+    "en_referencia_px": 0,
+    "lejos_px": 221,
+    "lejos_trozos": 2
+   },
+   "avisos": [
+    "1704 trozos lejanos (4850 px) fuera del incendio principal"
+   ],
+   "regla": {
+    "sobra_quitada_ha": 1.76,
+    "sobra_lejos_quitada_ha": 1.76,
+    "sobra_anadida_ha": 0.0,
+    "referencia_perdida_ha": 0.0,
+    "referencia_ganada_ha": 0.0,
+    "referencia_perdida_pct": null,
+    "fuera_del_dominio_quitada_ha": 0.0
+   }
+  },
+  {
+   "clave": "sierra-oeste-2026/2026-07-16/png-lineal@20m",
+   "incendio": "sierra-oeste-2026",
+   "fecha": "2026-07-16",
+   "papel": "control",
+   "aparte": null,
+   "muestra": "en muestra",
+   "formato": "png-lineal",
+   "escala_m": 20.0,
+   "referencia": "EFFIS",
+   "segundos_carga_y_detectores": 0.95,
+   "iou": null,
+   "ce": 1.0,
+   "oe": null,
+   "error_area_pct": null,
+   "detectado_ha": 219.96,
+   "referencia_ha": 0.0,
+   "acierto_ha": 0.0,
+   "sobra_ha": 219.96,
+   "sobra_borde_ha": 0.0,
+   "sobra_lejos_ha": 219.96,
+   "falta_ha": 0.0,
+   "falta_bajo_humo_ha": 0.0,
+   "fuera_del_dominio_ha": 258.12,
+   "catalogo": {
+    "trozos": 276,
+    "ha": 219.96,
+    "probable_pct": 29.7,
+    "cierre_pct": 25.7,
+    "menos_de_1ha": {
+     "trozos_pct": 91.7,
+     "ha": 43.76
+    },
+    "por_tamano_ha": {
+     "<1": 43.76,
+     "1-5": 46.24,
+     ">=5": 129.96
+    },
+    "por_tipo_ha": {
+     "arderá después (EFFIS)": 87.12,
+     "cultivo": 0.6,
+     "matorral": 3.12,
+     "orilla de agua": 96.08,
+     "pasto": 32.28,
+     "urbano": 0.76
+    },
+    "por_worldcover_ha": {
+     "arbolado": 18.44,
+     "matorral": 21.44,
+     "pasto": 89.48,
+     "cultivo": 1.28,
+     "urbano": 1.0,
+     "suelo desnudo": 2.6,
+     "agua": 85.72
+    },
+    "todo_posible_ha": 53.84
+   },
+   "trozos": [
+    {
+     "ha": 86.76,
+     "probable_pct": 65.9,
+     "tipo": "arderá después (EFFIS)",
+     "worldcover": "pasto",
+     "lat": 40.44417,
+     "lon": -4.61645,
+     "fila": 894,
+     "col": 1450
+    },
+    {
+     "ha": 28.56,
+     "probable_pct": 9.4,
+     "tipo": "orilla de agua",
+     "worldcover": "agua",
+     "lat": 40.44851,
+     "lon": -4.56377,
+     "fila": 874,
+     "col": 1674
+    },
+    {
+     "ha": 14.64,
+     "probable_pct": 14.5,
+     "tipo": "orilla de agua",
+     "worldcover": "agua",
+     "lat": 40.41587,
+     "lon": -4.6513,
+     "fila": 1048,
+     "col": 1300
+    },
+    {
+     "ha": 4.64,
+     "probable_pct": 1.7,
+     "tipo": "orilla de agua",
+     "worldcover": "agua",
+     "lat": 40.42989,
+     "lon": -4.60851,
+     "fila": 974,
+     "col": 1482
+    },
+    {
+     "ha": 4.16,
+     "probable_pct": 0.0,
+     "tipo": "pasto",
+     "worldcover": "pasto",
+     "lat": 40.42193,
+     "lon": -4.87125,
+     "fila": 996,
+     "col": 367
+    },
+    {
+     "ha": 3.96,
+     "probable_pct": 7.1,
+     "tipo": "orilla de agua",
+     "worldcover": "agua",
+     "lat": 40.41972,
+     "lon": -4.59202,
+     "fila": 1031,
+     "col": 1551
+    },
+    {
+     "ha": 3.76,
+     "probable_pct": 0.0,
+     "tipo": "pasto",
+     "worldcover": "pasto",
+     "lat": 40.40603,
+     "lon": -4.88478,
+     "fila": 1083,
+     "col": 308
+    },
+    {
+     "ha": 3.6,
+     "probable_pct": 0.0,
+     "tipo": "pasto",
+     "worldcover": "pasto",
+     "lat": 40.37195,
+     "lon": -4.91816,
+     "fila": 1269,
+     "col": 162
+    },
+    {
+     "ha": 2.92,
+     "probable_pct": 0.0,
+     "tipo": "pasto",
+     "worldcover": "pasto",
+     "lat": 40.42096,
+     "lon": -4.86453,
+     "fila": 1002,
+     "col": 396
+    },
+    {
+     "ha": 2.76,
+     "probable_pct": 7.2,
+     "tipo": "orilla de agua",
+     "worldcover": "agua",
+     "lat": 40.43105,
+     "lon": -4.61565,
+     "fila": 967,
+     "col": 1452
+    }
+   ],
+   "fuego": {
+    "px": 221,
+    "ha": 8.84,
+    "en_referencia_px": 0,
+    "lejos_px": 221,
+    "lejos_trozos": 2
+   },
+   "avisos": [
+    "1707 trozos lejanos (6085 px) fuera del incendio principal"
+   ],
+   "regla": {
+    "sobra_quitada_ha": 0.04,
+    "sobra_lejos_quitada_ha": 0.04,
+    "sobra_anadida_ha": 0.0,
+    "referencia_perdida_ha": 0.0,
+    "referencia_ganada_ha": 0.0,
+    "referencia_perdida_pct": null,
+    "fuera_del_dominio_quitada_ha": 0.0
+   }
+  },
+  {
+   "clave": "sierra-oeste-2026/2026-07-24/png-lineal@sin-escala",
+   "incendio": "sierra-oeste-2026",
+   "fecha": "2026-07-24",
+   "papel": "incendio",
+   "aparte": null,
+   "muestra": "en muestra",
+   "formato": "png-lineal",
+   "escala_m": null,
+   "referencia": "EMS AOI03_DEL_M0",
+   "segundos_carga_y_detectores": 1.1,
+   "iou": 0.7646,
+   "ce": 0.1168,
+   "oe": 0.1494,
+   "error_area_pct": -2.25,
+   "detectado_ha": 7971.88,
+   "referencia_ha": 8155.15,
+   "acierto_ha": 7040.76,
+   "sobra_ha": 931.12,
+   "sobra_borde_ha": 718.88,
+   "sobra_lejos_ha": 212.24,
+   "falta_ha": 1236.92,
+   "falta_bajo_humo_ha": 277.68,
+   "fuera_del_dominio_ha": 5504.2,
+   "catalogo": {
+    "trozos": 450,
+    "ha": 212.24,
+    "probable_pct": 6.6,
+    "cierre_pct": 17.3,
+    "menos_de_1ha": {
+     "trozos_pct": 90.0,
+     "ha": 62.72
+    },
+    "por_tamano_ha": {
+     "<1": 62.72,
+     "1-5": 72.48,
+     ">=5": 77.04
+    },
+    "por_tipo_ha": {
+     "arbolado": 16.44,
+     "cultivo": 3.36,
+     "matorral": 3.96,
+     "orilla de agua": 45.48,
+     "pasto": 135.48,
+     "suelo desnudo": 3.08,
+     "urbano": 4.44
+    },
+    "por_worldcover_ha": {
+     "arbolado": 21.16,
+     "matorral": 8.92,
+     "pasto": 131.12,
+     "cultivo": 2.84,
+     "urbano": 4.2,
+     "suelo desnudo": 10.28,
+     "agua": 33.72
+    },
+    "todo_posible_ha": 111.28
+   },
+   "trozos": [
+    {
+     "ha": 16.56,
+     "probable_pct": 24.4,
+     "tipo": "pasto",
+     "worldcover": "pasto",
+     "lat": 40.3513,
+     "lon": -4.71743,
+     "fila": 1401,
+     "col": 1012
+    },
+    {
+     "ha": 13.64,
+     "probable_pct": 0.3,
+     "tipo": "pasto",
+     "worldcover": "pasto",
+     "lat": 40.37961,
+     "lon": -4.60428,
+     "fila": 1253,
+     "col": 1495
+    },
+    {
+     "ha": 10.76,
+     "probable_pct": 0.0,
+     "tipo": "pasto",
+     "worldcover": "pasto",
+     "lat": 40.35297,
+     "lon": -4.74296,
+     "fila": 1390,
+     "col": 904
+    },
+    {
+     "ha": 7.8,
+     "probable_pct": 12.3,
+     "tipo": "pasto",
+     "worldcover": "pasto",
+     "lat": 40.35751,
+     "lon": -4.61685,
+     "fila": 1375,
+     "col": 1440
+    },
+    {
+     "ha": 6.56,
+     "probable_pct": 0.0,
+     "tipo": "orilla de agua",
+     "worldcover": "agua",
+     "lat": 40.42235,
+     "lon": -4.60651,
+     "fila": 1016,
+     "col": 1490
+    },
+    {
+     "ha": 5.72,
+     "probable_pct": 5.6,
+     "tipo": "arbolado",
+     "worldcover": "arbolado",
+     "lat": 40.33884,
+     "lon": -4.33581,
+     "fila": 1498,
+     "col": 2631
+    },
+    {
+     "ha": 5.56,
+     "probable_pct": 27.3,
+     "tipo": "arbolado",
+     "worldcover": "arbolado",
+     "lat": 40.33688,
+     "lon": -4.35887,
+     "fila": 1508,
+     "col": 2533
+    },
+    {
+     "ha": 5.44,
+     "probable_pct": 0.0,
+     "tipo": "pasto",
+     "worldcover": "pasto",
+     "lat": 40.35185,
+     "lon": -4.75558,
+     "fila": 1395,
+     "col": 850
+    },
+    {
+     "ha": 5.0,
+     "probable_pct": 43.2,
+     "tipo": "pasto",
+     "worldcover": "pasto",
+     "lat": 40.35607,
+     "lon": -4.66722,
+     "fila": 1379,
+     "col": 1226
+    },
+    {
+     "ha": 4.6,
+     "probable_pct": 0.9,
+     "tipo": "orilla de agua",
+     "worldcover": "agua",
+     "lat": 40.43099,
+     "lon": -4.56068,
+     "fila": 971,
+     "col": 1685
+    }
+   ],
+   "fuego": {
+    "px": 3886,
+    "ha": 155.44,
+    "en_referencia_px": 1729,
+    "lejos_px": 1,
+    "lejos_trozos": 1,
+    "llamas_ems": {
+     "n": 9,
+     "vistas_40m": 8
+    }
+   },
+   "avisos": [
+    "267 trozos lejanos (681 px) fuera del incendio principal"
+   ],
+   "regla": {
+    "sobra_quitada_ha": 1.88,
+    "sobra_lejos_quitada_ha": 1.88,
+    "sobra_anadida_ha": 0.0,
+    "referencia_perdida_ha": 0.0,
+    "referencia_ganada_ha": 0.0,
+    "referencia_perdida_pct": 0.0,
+    "fuera_del_dominio_quitada_ha": 0.0
+   }
+  },
+  {
+   "clave": "sierra-oeste-2026/2026-07-24/png-lineal@20m",
+   "incendio": "sierra-oeste-2026",
+   "fecha": "2026-07-24",
+   "papel": "incendio",
+   "aparte": null,
+   "muestra": "en muestra",
+   "formato": "png-lineal",
+   "escala_m": 20.0,
+   "referencia": "EMS AOI03_DEL_M0",
+   "segundos_carga_y_detectores": 1.15,
+   "iou": 0.7831,
+   "ce": 0.1335,
+   "oe": 0.1095,
+   "error_area_pct": 4.32,
+   "detectado_ha": 8507.72,
+   "referencia_ha": 8155.15,
+   "acierto_ha": 7371.6,
+   "sobra_ha": 1136.12,
+   "sobra_borde_ha": 862.28,
+   "sobra_lejos_ha": 273.84,
+   "falta_ha": 906.08,
+   "falta_bajo_humo_ha": 183.88,
+   "fuera_del_dominio_ha": 5931.32,
+   "catalogo": {
+    "trozos": 502,
+    "ha": 273.84,
+    "probable_pct": 5.2,
+    "cierre_pct": 35.1,
+    "menos_de_1ha": {
+     "trozos_pct": 89.2,
+     "ha": 72.32
+    },
+    "por_tamano_ha": {
+     "<1": 72.32,
+     "1-5": 92.6,
+     ">=5": 108.92
+    },
+    "por_tipo_ha": {
+     "arbolado": 20.68,
+     "cultivo": 4.44,
+     "matorral": 4.32,
+     "orilla de agua": 59.04,
+     "pasto": 183.2,
+     "suelo desnudo": 0.68,
+     "urbano": 1.48
+    },
+    "por_worldcover_ha": {
+     "arbolado": 28.12,
+     "matorral": 11.2,
+     "pasto": 169.0,
+     "cultivo": 3.88,
+     "urbano": 6.08,
+     "suelo desnudo": 11.28,
+     "agua": 44.28
+    },
+    "todo_posible_ha": 157.6
+   },
+   "trozos": [
+    {
+     "ha": 18.76,
+     "probable_pct": 21.5,
+     "tipo": "pasto",
+     "worldcover": "pasto",
+     "lat": 40.35129,
+     "lon": -4.7175,
+     "fila": 1401,
+     "col": 1012
+    },
+    {
+     "ha": 14.2,
+     "probable_pct": 0.3,
+     "tipo": "pasto",
+     "worldcover": "pasto",
+     "lat": 40.37971,
+     "lon": -4.60424,
+     "fila": 1253,
+     "col": 1496
+    },
+    {
+     "ha": 12.12,
+     "probable_pct": 0.0,
+     "tipo": "pasto",
+     "worldcover": "pasto",
+     "lat": 40.3529,
+     "lon": -4.74305,
+     "fila": 1390,
+     "col": 903
+    },
+    {
+     "ha": 10.04,
+     "probable_pct": 0.0,
+     "tipo": "orilla de agua",
+     "worldcover": "agua",
+     "lat": 40.42241,
+     "lon": -4.60487,
+     "fila": 1016,
+     "col": 1497
+    },
+    {
+     "ha": 9.28,
+     "probable_pct": 10.3,
+     "tipo": "pasto",
+     "worldcover": "pasto",
+     "lat": 40.35733,
+     "lon": -4.61669,
+     "fila": 1376,
+     "col": 1440
+    },
+    {
+     "ha": 7.52,
+     "probable_pct": 3.7,
+     "tipo": "orilla de agua",
+     "worldcover": "agua",
+     "lat": 40.41564,
+     "lon": -4.65498,
+     "fila": 1049,
+     "col": 1284
+    },
+    {
+     "ha": 7.28,
+     "probable_pct": 0.0,
+     "tipo": "pasto",
+     "worldcover": "pasto",
+     "lat": 40.35164,
+     "lon": -4.75589,
+     "fila": 1396,
+     "col": 849
+    },
+    {
+     "ha": 6.48,
+     "probable_pct": 0.6,
+     "tipo": "orilla de agua",
+     "worldcover": "agua",
+     "lat": 40.43099,
+     "lon": -4.55997,
+     "fila": 971,
+     "col": 1688
+    },
+    {
+     "ha": 6.08,
+     "probable_pct": 25.0,
+     "tipo": "arbolado",
+     "worldcover": "arbolado",
+     "lat": 40.33694,
+     "lon": -4.35875,
+     "fila": 1507,
+     "col": 2534
+    },
+    {
+     "ha": 5.88,
+     "probable_pct": 5.4,
+     "tipo": "arbolado",
+     "worldcover": "arbolado",
+     "lat": 40.33883,
+     "lon": -4.33592,
+     "fila": 1498,
+     "col": 2631
+    }
+   ],
+   "fuego": {
+    "px": 3886,
+    "ha": 155.44,
+    "en_referencia_px": 1729,
+    "lejos_px": 1,
+    "lejos_trozos": 1,
+    "llamas_ems": {
+     "n": 9,
+     "vistas_40m": 8
+    }
+   },
+   "avisos": [
+    "202 trozos lejanos (1333 px) fuera del incendio principal"
+   ],
+   "regla": {
+    "sobra_quitada_ha": 0.4,
+    "sobra_lejos_quitada_ha": 0.4,
+    "sobra_anadida_ha": 0.0,
+    "referencia_perdida_ha": 0.0,
+    "referencia_ganada_ha": 0.0,
+    "referencia_perdida_pct": 0.0,
+    "fuera_del_dominio_quitada_ha": 0.08
+   }
+  },
+  {
+   "clave": "sierra-oeste-2026/2026-07-26/png-lineal@sin-escala",
+   "incendio": "sierra-oeste-2026",
+   "fecha": "2026-07-26",
+   "papel": "incendio",
+   "aparte": null,
+   "muestra": "en muestra",
+   "formato": "png-lineal",
+   "escala_m": null,
+   "referencia": "EMS AOI02_DEL_M2+AOI03_DEL_M2",
+   "segundos_carga_y_detectores": 0.88,
+   "iou": 0.7905,
+   "ce": 0.092,
+   "oe": 0.1406,
+   "error_area_pct": -1.86,
+   "detectado_ha": 14369.88,
+   "referencia_ha": 14641.71,
+   "acierto_ha": 13048.16,
+   "sobra_ha": 1321.72,
+   "sobra_borde_ha": 1134.96,
+   "sobra_lejos_ha": 186.76,
+   "falta_ha": 2135.44,
+   "falta_bajo_humo_ha": 1331.32,
+   "fuera_del_dominio_ha": 3071.56,
+   "catalogo": {
+    "trozos": 731,
+    "ha": 186.76,
+    "probable_pct": 5.2,
+    "cierre_pct": 19.7,
+    "menos_de_1ha": {
+     "trozos_pct": 96.9,
+     "ha": 87.2
+    },
+    "por_tamano_ha": {
+     "<1": 87.2,
+     "1-5": 32.48,
+     ">=5": 67.08
+    },
+    "por_tipo_ha": {
+     "arbolado": 15.68,
+     "cultivo": 10.12,
+     "matorral": 1.32,
+     "orilla de agua": 16.08,
+     "pasto": 72.2,
+     "urbano": 71.36
+    },
+    "por_worldcover_ha": {
+     "arbolado": 19.64,
+     "matorral": 1.64,
+     "pasto": 74.52,
+     "cultivo": 11.76,
+     "urbano": 68.96,
+     "suelo desnudo": 1.76,
+     "agua": 8.48
+    },
+    "todo_posible_ha": 102.96
+   },
+   "trozos": [
+    {
+     "ha": 35.84,
+     "probable_pct": 0.1,
+     "tipo": "urbano",
+     "worldcover": "urbano",
+     "lat": 40.27575,
+     "lon": -4.30422,
+     "fila": 1851,
+     "col": 2760
+    },
+    {
+     "ha": 18.16,
+     "probable_pct": 2.2,
+     "tipo": "urbano",
+     "worldcover": "urbano",
+     "lat": 40.36215,
+     "lon": -4.39828,
+     "fila": 1365,
+     "col": 2368
+    },
+    {
+     "ha": 7.76,
+     "probable_pct": 0.0,
+     "tipo": "pasto",
+     "worldcover": "pasto",
+     "lat": 40.32015,
+     "lon": -4.26465,
+     "fila": 1607,
+     "col": 2932
+    },
+    {
+     "ha": 5.32,
+     "probable_pct": 0.0,
+     "tipo": "urbano",
+     "worldcover": "urbano",
+     "lat": 40.38276,
+     "lon": -4.21439,
+     "fila": 1262,
+     "col": 3151
+    },
+    {
+     "ha": 3.64,
+     "probable_pct": 0.0,
+     "tipo": "pasto",
+     "worldcover": "pasto",
+     "lat": 40.36699,
+     "lon": -4.38238,
+     "fila": 1339,
+     "col": 2436
+    },
+    {
+     "ha": 2.64,
+     "probable_pct": 1.5,
+     "tipo": "cultivo",
+     "worldcover": "cultivo",
+     "lat": 40.37963,
+     "lon": -4.22365,
+     "fila": 1279,
+     "col": 3111
+    },
+    {
+     "ha": 2.6,
+     "probable_pct": 0.0,
+     "tipo": "pasto",
+     "worldcover": "pasto",
+     "lat": 40.37198,
+     "lon": -4.35522,
+     "fila": 1313,
+     "col": 2552
+    },
+    {
+     "ha": 2.24,
+     "probable_pct": 0.0,
+     "tipo": "pasto",
+     "worldcover": "pasto",
+     "lat": 40.41307,
+     "lon": -4.34329,
+     "fila": 1086,
+     "col": 2606
+    },
+    {
+     "ha": 2.2,
+     "probable_pct": 1.8,
+     "tipo": "urbano",
+     "worldcover": "urbano",
+     "lat": 40.27538,
+     "lon": -4.31236,
+     "fila": 1852,
+     "col": 2726
+    },
+    {
+     "ha": 2.2,
+     "probable_pct": 25.5,
+     "tipo": "orilla de agua",
+     "worldcover": "arbolado",
+     "lat": 40.40631,
+     "lon": -4.37601,
+     "fila": 1121,
+     "col": 2467
+    }
+   ],
+   "fuego": {
+    "px": 613,
+    "ha": 24.52,
+    "en_referencia_px": 464,
+    "lejos_px": 0,
+    "lejos_trozos": 0,
+    "llamas_ems": {
+     "n": 19,
+     "vistas_40m": 2
+    }
+   },
+   "avisos": [
+    "725 trozos lejanos (6956 px) fuera del incendio principal"
+   ],
+   "regla": {
+    "sobra_quitada_ha": 2.6,
+    "sobra_lejos_quitada_ha": 1.48,
+    "sobra_anadida_ha": 0.0,
+    "referencia_perdida_ha": 10.36,
+    "referencia_ganada_ha": 0.0,
+    "referencia_perdida_pct": 0.079,
+    "fuera_del_dominio_quitada_ha": 9.64
+   }
+  },
+  {
+   "clave": "sierra-oeste-2026/2026-07-26/png-lineal@20m",
+   "incendio": "sierra-oeste-2026",
+   "fecha": "2026-07-26",
+   "papel": "incendio",
+   "aparte": null,
+   "muestra": "en muestra",
+   "formato": "png-lineal",
+   "escala_m": 20.0,
+   "referencia": "EMS AOI02_DEL_M2+AOI03_DEL_M2",
+   "segundos_carga_y_detectores": 0.92,
+   "iou": 0.7883,
+   "ce": 0.1431,
+   "oe": 0.0922,
+   "error_area_pct": 9.87,
+   "detectado_ha": 16086.16,
+   "referencia_ha": 14641.71,
+   "acierto_ha": 13784.16,
+   "sobra_ha": 2302.0,
+   "sobra_borde_ha": 2002.24,
+   "sobra_lejos_ha": 299.76,
+   "falta_ha": 1399.44,
+   "falta_bajo_humo_ha": 931.72,
+   "fuera_del_dominio_ha": 3303.24,
+   "catalogo": {
+    "trozos": 999,
+    "ha": 299.76,
+    "probable_pct": 3.2,
+    "cierre_pct": 47.9,
+    "menos_de_1ha": {
+     "trozos_pct": 95.5,
+     "ha": 143.76
+    },
+    "por_tamano_ha": {
+     "<1": 143.76,
+     "1-5": 76.28,
+     ">=5": 79.72
+    },
+    "por_tipo_ha": {
+     "arbolado": 33.0,
+     "cultivo": 13.68,
+     "matorral": 1.56,
+     "orilla de agua": 23.16,
+     "pasto": 140.0,
+     "urbano": 88.36
+    },
+    "por_worldcover_ha": {
+     "arbolado": 44.44,
+     "matorral": 3.4,
+     "pasto": 137.36,
+     "cultivo": 17.68,
+     "urbano": 83.56,
+     "suelo desnudo": 2.32,
+     "agua": 11.0
+    },
+    "todo_posible_ha": 193.4
+   },
+   "trozos": [
+    {
+     "ha": 41.48,
+     "probable_pct": 0.1,
+     "tipo": "urbano",
+     "worldcover": "urbano",
+     "lat": 40.27566,
+     "lon": -4.30419,
+     "fila": 1851,
+     "col": 2761
+    },
+    {
+     "ha": 22.24,
+     "probable_pct": 1.8,
+     "tipo": "urbano",
+     "worldcover": "urbano",
+     "lat": 40.3622,
+     "lon": -4.39809,
+     "fila": 1365,
+     "col": 2369
+    },
+    {
+     "ha": 8.8,
+     "probable_pct": 0.0,
+     "tipo": "pasto",
+     "worldcover": "pasto",
+     "lat": 40.32017,
+     "lon": -4.26471,
+     "fila": 1606,
+     "col": 2932
+    },
+    {
+     "ha": 7.2,
+     "probable_pct": 0.0,
+     "tipo": "urbano",
+     "worldcover": "urbano",
+     "lat": 40.38252,
+     "lon": -4.21443,
+     "fila": 1263,
+     "col": 3150
+    },
+    {
+     "ha": 4.2,
+     "probable_pct": 1.0,
+     "tipo": "pasto",
+     "worldcover": "pasto",
+     "lat": 40.37983,
+     "lon": -4.224,
+     "fila": 1278,
+     "col": 3109
+    },
+    {
+     "ha": 4.12,
+     "probable_pct": 0.0,
+     "tipo": "pasto",
+     "worldcover": "pasto",
+     "lat": 40.36698,
+     "lon": -4.38248,
+     "fila": 1339,
+     "col": 2436
+    },
+    {
+     "ha": 3.8,
+     "probable_pct": 1.1,
+     "tipo": "urbano",
+     "worldcover": "urbano",
+     "lat": 40.27538,
+     "lon": -4.31174,
+     "fila": 1852,
+     "col": 2728
+    },
+    {
+     "ha": 3.16,
+     "probable_pct": 0.0,
+     "tipo": "pasto",
+     "worldcover": "pasto",
+     "lat": 40.41323,
+     "lon": -4.34344,
+     "fila": 1085,
+     "col": 2605
+    },
+    {
+     "ha": 2.92,
+     "probable_pct": 20.5,
+     "tipo": "orilla de agua",
+     "worldcover": "arbolado",
+     "lat": 40.40663,
+     "lon": -4.37602,
+     "fila": 1120,
+     "col": 2467
+    },
+    {
+     "ha": 2.76,
+     "probable_pct": 0.0,
+     "tipo": "cultivo",
+     "worldcover": "cultivo",
+     "lat": 40.31267,
+     "lon": -4.28558,
+     "fila": 1647,
+     "col": 2843
+    }
+   ],
+   "fuego": {
+    "px": 613,
+    "ha": 24.52,
+    "en_referencia_px": 464,
+    "lejos_px": 0,
+    "lejos_trozos": 0,
+    "llamas_ems": {
+     "n": 19,
+     "vistas_40m": 2
+    }
+   },
+   "avisos": [
+    "524 trozos lejanos (6101 px) fuera del incendio principal"
+   ],
+   "regla": {
+    "sobra_quitada_ha": 1.48,
+    "sobra_lejos_quitada_ha": 1.32,
+    "sobra_anadida_ha": 0.0,
+    "referencia_perdida_ha": 1.16,
+    "referencia_ganada_ha": 0.0,
+    "referencia_perdida_pct": 0.008,
+    "fuera_del_dominio_quitada_ha": 1.6
+   }
+  },
+  {
+   "clave": "sierra-oeste-2026/2026-07-29/png-lineal@sin-escala",
+   "incendio": "sierra-oeste-2026",
+   "fecha": "2026-07-29",
+   "papel": "incendio",
+   "aparte": null,
+   "muestra": "fuera de muestra",
+   "formato": "png-lineal",
+   "escala_m": null,
+   "referencia": "EMS AOI02_DEL_M0+AOI02_DEL_M1+AOI02_DEL_M2+AOI03_DEL_M0+AOI03_DEL_M1+AOI03_DEL_M2+AOI03_DEL_M3+AOI03_DEL_M4",
+   "segundos_carga_y_detectores": 1.48,
+   "iou": 0.6968,
+   "ce": 0.0457,
+   "oe": 0.2792,
+   "error_area_pct": -23.33,
+   "detectado_ha": 34366.92,
+   "referencia_ha": 44822.56,
+   "acierto_ha": 32795.56,
+   "sobra_ha": 1571.36,
+   "sobra_borde_ha": 1185.68,
+   "sobra_lejos_ha": 385.68,
+   "falta_ha": 12702.4,
+   "falta_bajo_humo_ha": 0.0,
+   "fuera_del_dominio_ha": 5800.68,
+   "catalogo": {
+    "trozos": 552,
+    "ha": 385.68,
+    "probable_pct": 19.2,
+    "cierre_pct": 18.5,
+    "menos_de_1ha": {
+     "trozos_pct": 95.7,
+     "ha": 69.28
+    },
+    "por_tamano_ha": {
+     "<1": 69.28,
+     "1-5": 44.52,
+     ">=5": 271.88
+    },
+    "por_tipo_ha": {
+     "arbolado": 278.88,
+     "cultivo": 5.32,
+     "matorral": 5.96,
+     "orilla de agua": 45.24,
+     "pasto": 36.68,
+     "suelo desnudo": 0.64,
+     "urbano": 12.96
+    },
+    "por_worldcover_ha": {
+     "arbolado": 124.84,
+     "matorral": 93.64,
+     "pasto": 106.12,
+     "cultivo": 4.56,
+     "urbano": 12.6,
+     "suelo desnudo": 3.08,
+     "agua": 40.84
+    },
+    "todo_posible_ha": 75.68
+   },
+   "trozos": [
+    {
+     "ha": 271.88,
+     "probable_pct": 25.7,
+     "tipo": "arbolado",
+     "worldcover": "arbolado",
+     "lat": 40.29567,
+     "lon": -4.34089,
+     "fila": 1738,
+     "col": 2606
+    },
+    {
+     "ha": 4.16,
+     "probable_pct": 1.0,
+     "tipo": "orilla de agua",
+     "worldcover": "agua",
+     "lat": 40.43904,
+     "lon": -4.56666,
+     "fila": 926,
+     "col": 1661
+    },
+    {
+     "ha": 4.12,
+     "probable_pct": 15.5,
+     "tipo": "orilla de agua",
+     "worldcover": "agua",
+     "lat": 40.41523,
+     "lon": -4.65716,
+     "fila": 1051,
+     "col": 1275
+    },
+    {
+     "ha": 3.32,
+     "probable_pct": 0.0,
+     "tipo": "urbano",
+     "worldcover": "urbano",
+     "lat": 40.38166,
+     "lon": -4.21656,
+     "fila": 1268,
+     "col": 3141
+    },
+    {
+     "ha": 2.76,
+     "probable_pct": 5.8,
+     "tipo": "matorral",
+     "worldcover": "matorral",
+     "lat": 40.28804,
+     "lon": -4.35285,
+     "fila": 1779,
+     "col": 2555
+    },
+    {
+     "ha": 2.68,
+     "probable_pct": 1.5,
+     "tipo": "cultivo",
+     "worldcover": "cultivo",
+     "lat": 40.37962,
+     "lon": -4.22374,
+     "fila": 1279,
+     "col": 3111
+    },
+    {
+     "ha": 2.56,
+     "probable_pct": 4.7,
+     "tipo": "orilla de agua",
+     "worldcover": "agua",
+     "lat": 40.43924,
+     "lon": -4.56276,
+     "fila": 925,
+     "col": 1677
+    },
+    {
+     "ha": 2.24,
+     "probable_pct": 1.8,
+     "tipo": "orilla de agua",
+     "worldcover": "agua",
+     "lat": 40.41922,
+     "lon": -4.57059,
+     "fila": 1036,
+     "col": 1642
+    },
+    {
+     "ha": 2.12,
+     "probable_pct": 1.9,
+     "tipo": "orilla de agua",
+     "worldcover": "agua",
+     "lat": 40.42,
+     "lon": -4.59056,
+     "fila": 1030,
+     "col": 1558
+    },
+    {
+     "ha": 1.88,
+     "probable_pct": 0.0,
+     "tipo": "urbano",
+     "worldcover": "urbano",
+     "lat": 40.38151,
+     "lon": -4.2204,
+     "fila": 1269,
+     "col": 3125
+    }
+   ],
+   "fuego": {
+    "px": 4,
+    "ha": 0.16,
+    "en_referencia_px": 0,
+    "lejos_px": 0,
+    "lejos_trozos": 0,
+    "llamas_ems": {
+     "n": 39,
+     "vistas_40m": 0
+    }
+   },
+   "avisos": [
+    "240 trozos lejanos (538 px) fuera del incendio principal"
+   ],
+   "regla": {
+    "sobra_quitada_ha": 0.08,
+    "sobra_lejos_quitada_ha": 0.04,
+    "sobra_anadida_ha": 0.0,
+    "referencia_perdida_ha": 0.0,
+    "referencia_ganada_ha": 0.0,
+    "referencia_perdida_pct": 0.0,
+    "fuera_del_dominio_quitada_ha": 0.0
+   }
+  },
+  {
+   "clave": "sierra-oeste-2026/2026-07-29/png-lineal@20m",
+   "incendio": "sierra-oeste-2026",
+   "fecha": "2026-07-29",
+   "papel": "incendio",
+   "aparte": null,
+   "muestra": "fuera de muestra",
+   "formato": "png-lineal",
+   "escala_m": 20.0,
+   "referencia": "EMS AOI02_DEL_M0+AOI02_DEL_M1+AOI02_DEL_M2+AOI03_DEL_M0+AOI03_DEL_M1+AOI03_DEL_M2+AOI03_DEL_M3+AOI03_DEL_M4",
+   "segundos_carga_y_detectores": 1.47,
+   "iou": 0.7339,
+   "ce": 0.0689,
+   "oe": 0.224,
+   "error_area_pct": -15.39,
+   "detectado_ha": 37922.44,
+   "referencia_ha": 44822.56,
+   "acierto_ha": 35308.24,
+   "sobra_ha": 2614.2,
+   "sobra_borde_ha": 2118.36,
+   "sobra_lejos_ha": 495.84,
+   "falta_ha": 10189.72,
+   "falta_bajo_humo_ha": 0.0,
+   "fuera_del_dominio_ha": 6171.92,
+   "catalogo": {
+    "trozos": 693,
+    "ha": 495.84,
+    "probable_pct": 15.0,
+    "cierre_pct": 36.4,
+    "menos_de_1ha": {
+     "trozos_pct": 94.5,
+     "ha": 92.84
+    },
+    "por_tamano_ha": {
+     "<1": 92.84,
+     "1-5": 71.96,
+     ">=5": 331.04
+    },
+    "por_tipo_ha": {
+     "arbolado": 340.0,
+     "cultivo": 4.24,
+     "matorral": 5.8,
+     "orilla de agua": 60.24,
+     "pasto": 67.16,
+     "suelo desnudo": 0.72,
+     "urbano": 17.68
+    },
+    "por_worldcover_ha": {
+     "arbolado": 172.64,
+     "matorral": 100.76,
+     "pasto": 141.12,
+     "cultivo": 6.64,
+     "urbano": 17.24,
+     "suelo desnudo": 3.88,
+     "agua": 53.56
+    },
+    "todo_posible_ha": 115.6
+   },
+   "trozos": [
+    {
+     "ha": 331.04,
+     "probable_pct": 21.2,
+     "tipo": "arbolado",
+     "worldcover": "arbolado",
+     "lat": 40.29515,
+     "lon": -4.34107,
+     "fila": 1741,
+     "col": 2605
+    },
+    {
+     "ha": 4.8,
+     "probable_pct": 13.3,
+     "tipo": "orilla de agua",
+     "worldcover": "agua",
+     "lat": 40.41526,
+     "lon": -4.65702,
+     "fila": 1051,
+     "col": 1275
+    },
+    {
+     "ha": 4.72,
+     "probable_pct": 0.8,
+     "tipo": "orilla de agua",
+     "worldcover": "agua",
+     "lat": 40.43907,
+     "lon": -4.56662,
+     "fila": 926,
+     "col": 1661
+    },
+    {
+     "ha": 3.96,
+     "probable_pct": 0.0,
+     "tipo": "urbano",
+     "worldcover": "urbano",
+     "lat": 40.38154,
+     "lon": -4.21647,
+     "fila": 1269,
+     "col": 3142
+    },
+    {
+     "ha": 3.8,
+     "probable_pct": 1.1,
+     "tipo": "pasto",
+     "worldcover": "pasto",
+     "lat": 40.37974,
+     "lon": -4.22406,
+     "fila": 1278,
+     "col": 3109
+    },
+    {
+     "ha": 3.08,
+     "probable_pct": 1.3,
+     "tipo": "orilla de agua",
+     "worldcover": "agua",
+     "lat": 40.42003,
+     "lon": -4.59077,
+     "fila": 1030,
+     "col": 1557
+    },
+    {
+     "ha": 3.04,
+     "probable_pct": 5.3,
+     "tipo": "matorral",
+     "worldcover": "matorral",
+     "lat": 40.28812,
+     "lon": -4.35277,
+     "fila": 1779,
+     "col": 2555
+    },
+    {
+     "ha": 2.84,
+     "probable_pct": 4.2,
+     "tipo": "orilla de agua",
+     "worldcover": "agua",
+     "lat": 40.43914,
+     "lon": -4.5628,
+     "fila": 926,
+     "col": 1677
+    },
+    {
+     "ha": 2.52,
+     "probable_pct": 1.6,
+     "tipo": "orilla de agua",
+     "worldcover": "agua",
+     "lat": 40.42171,
+     "lon": -4.56511,
+     "fila": 1022,
+     "col": 1666
+    },
+    {
+     "ha": 2.24,
+     "probable_pct": 1.8,
+     "tipo": "orilla de agua",
+     "worldcover": "agua",
+     "lat": 40.41922,
+     "lon": -4.57059,
+     "fila": 1036,
+     "col": 1642
+    }
+   ],
+   "fuego": {
+    "px": 4,
+    "ha": 0.16,
+    "en_referencia_px": 0,
+    "lejos_px": 0,
+    "lejos_trozos": 0,
+    "llamas_ems": {
+     "n": 39,
+     "vistas_40m": 0
+    }
+   },
+   "avisos": [
+    "199 trozos lejanos (641 px) fuera del incendio principal"
+   ],
+   "regla": {
+    "sobra_quitada_ha": 0.0,
+    "sobra_lejos_quitada_ha": 0.0,
+    "sobra_anadida_ha": 0.0,
+    "referencia_perdida_ha": 0.0,
+    "referencia_ganada_ha": 0.0,
+    "referencia_perdida_pct": 0.0,
+    "fuera_del_dominio_quitada_ha": 0.24
+   }
+  },
+  {
+   "clave": "sierra-oeste-2026/2026-08-02/png-lineal@sin-escala",
+   "incendio": "sierra-oeste-2026",
+   "fecha": "2026-08-02",
+   "papel": "incendio",
+   "aparte": null,
+   "muestra": "fuera de muestra",
+   "formato": "png-lineal",
+   "escala_m": null,
+   "referencia": "EMS AOI02_DEL_M0+AOI02_DEL_M1+AOI02_DEL_M2+AOI03_DEL_M0+AOI03_DEL_M1+AOI03_DEL_M2+AOI03_DEL_M3+AOI03_DEL_M4",
+   "segundos_carga_y_detectores": 0.89,
+   "iou": 0.7384,
+   "ce": 0.0667,
+   "oe": 0.2204,
+   "error_area_pct": -14.84,
+   "detectado_ha": 16441.2,
+   "referencia_ha": 19306.09,
+   "acierto_ha": 15344.36,
+   "sobra_ha": 1096.84,
+   "sobra_borde_ha": 711.36,
+   "sobra_lejos_ha": 385.48,
+   "falta_ha": 4338.92,
+   "falta_bajo_humo_ha": 0.0,
+   "fuera_del_dominio_ha": 3227.16,
+   "catalogo": {
+    "trozos": 513,
+    "ha": 385.48,
+    "probable_pct": 23.9,
+    "cierre_pct": 18.6,
+    "menos_de_1ha": {
+     "trozos_pct": 95.9,
+     "ha": 53.4
+    },
+    "por_tamano_ha": {
+     "<1": 53.4,
+     "1-5": 43.6,
+     ">=5": 288.48
+    },
+    "por_tipo_ha": {
+     "arbolado": 212.96,
+     "cultivo": 6.76,
+     "matorral": 80.96,
+     "orilla de agua": 5.2,
+     "pasto": 31.72,
+     "suelo desnudo": 0.04,
+     "urbano": 47.84
+    },
+    "por_worldcover_ha": {
+     "arbolado": 131.12,
+     "matorral": 96.6,
+     "pasto": 98.4,
+     "cultivo": 6.6,
+     "urbano": 47.72,
+     "suelo desnudo": 0.52,
+     "agua": 4.52
+    },
+    "todo_posible_ha": 88.08
+   },
+   "trozos": [
+    {
+     "ha": 200.68,
+     "probable_pct": 36.2,
+     "tipo": "arbolado",
+     "worldcover": "arbolado",
+     "lat": 40.2987,
+     "lon": -4.34335,
+     "fila": 1721,
+     "col": 2596
+    },
+    {
+     "ha": 74.04,
+     "probable_pct": 18.1,
+     "tipo": "matorral",
+     "worldcover": "matorral",
+     "lat": 40.28751,
+     "lon": -4.33432,
+     "fila": 1783,
+     "col": 2634
+    },
+    {
+     "ha": 8.68,
+     "probable_pct": 0.0,
+     "tipo": "urbano",
+     "worldcover": "urbano",
+     "lat": 40.36192,
+     "lon": -4.39875,
+     "fila": 1366,
+     "col": 2366
+    },
+    {
+     "ha": 5.08,
+     "probable_pct": 0.8,
+     "tipo": "urbano",
+     "worldcover": "urbano",
+     "lat": 40.36058,
+     "lon": -4.40925,
+     "fila": 1373,
+     "col": 2321
+    },
+    {
+     "ha": 4.96,
+     "probable_pct": 0.0,
+     "tipo": "urbano",
+     "worldcover": "urbano",
+     "lat": 40.38466,
+     "lon": -4.25224,
+     "fila": 1249,
+     "col": 2990
+    },
+    {
+     "ha": 4.76,
+     "probable_pct": 0.0,
+     "tipo": "pasto",
+     "worldcover": "pasto",
+     "lat": 40.44513,
+     "lon": -4.35621,
+     "fila": 907,
+     "col": 2554
+    },
+    {
+     "ha": 4.12,
+     "probable_pct": 63.1,
+     "tipo": "arbolado",
+     "worldcover": "arbolado",
+     "lat": 40.33032,
+     "lon": -4.34064,
+     "fila": 1545,
+     "col": 2610
+    },
+    {
+     "ha": 3.2,
+     "probable_pct": 0.0,
+     "tipo": "urbano",
+     "worldcover": "urbano",
+     "lat": 40.27689,
+     "lon": -4.30588,
+     "fila": 1844,
+     "col": 2754
+    },
+    {
+     "ha": 3.08,
+     "probable_pct": 13.0,
+     "tipo": "matorral",
+     "worldcover": "matorral",
+     "lat": 40.28801,
+     "lon": -4.35284,
+     "fila": 1779,
+     "col": 2555
+    },
+    {
+     "ha": 2.6,
+     "probable_pct": 40.0,
+     "tipo": "arbolado",
+     "worldcover": "arbolado",
+     "lat": 40.40572,
+     "lon": -4.39305,
+     "fila": 1123,
+     "col": 2394
+    }
+   ],
+   "fuego": {
+    "px": 0,
+    "ha": 0.0,
+    "en_referencia_px": 0,
+    "lejos_px": 0,
+    "lejos_trozos": 0,
+    "llamas_ems": {
+     "n": 25,
+     "vistas_40m": 0
+    }
+   },
+   "avisos": [
+    "2439 trozos lejanos (23377 px) fuera del incendio principal"
+   ],
+   "regla": {
+    "sobra_quitada_ha": 42.56,
+    "sobra_lejos_quitada_ha": 40.68,
+    "sobra_anadida_ha": 0.0,
+    "referencia_perdida_ha": 1.56,
+    "referencia_ganada_ha": 0.0,
+    "referencia_perdida_pct": 0.01,
+    "fuera_del_dominio_quitada_ha": 32.12
+   }
+  },
+  {
+   "clave": "sierra-oeste-2026/2026-08-02/png-lineal@20m",
+   "incendio": "sierra-oeste-2026",
+   "fecha": "2026-08-02",
+   "papel": "incendio",
+   "aparte": null,
+   "muestra": "fuera de muestra",
+   "formato": "png-lineal",
+   "escala_m": 20.0,
+   "referencia": "EMS AOI02_DEL_M0+AOI02_DEL_M1+AOI02_DEL_M2+AOI03_DEL_M0+AOI03_DEL_M1+AOI03_DEL_M2+AOI03_DEL_M3+AOI03_DEL_M4",
+   "segundos_carga_y_detectores": 0.97,
+   "iou": 0.7703,
+   "ce": 0.1051,
+   "oe": 0.1532,
+   "error_area_pct": -3.53,
+   "detectado_ha": 18625.48,
+   "referencia_ha": 19306.09,
+   "acierto_ha": 16668.64,
+   "sobra_ha": 1956.84,
+   "sobra_borde_ha": 1444.72,
+   "sobra_lejos_ha": 512.12,
+   "falta_ha": 3014.64,
+   "falta_bajo_humo_ha": 0.0,
+   "fuera_del_dominio_ha": 3554.84,
+   "catalogo": {
+    "trozos": 635,
+    "ha": 512.12,
+    "probable_pct": 18.0,
+    "cierre_pct": 37.7,
+    "menos_de_1ha": {
+     "trozos_pct": 96.1,
+     "ha": 76.04
+    },
+    "por_tamano_ha": {
+     "<1": 76.04,
+     "1-5": 38.68,
+     ">=5": 397.4
+    },
+    "por_tipo_ha": {
+     "arbolado": 345.64,
+     "cultivo": 10.44,
+     "matorral": 4.48,
+     "orilla de agua": 7.64,
+     "pasto": 60.84,
+     "suelo desnudo": 0.04,
+     "urbano": 83.04
+    },
+    "por_worldcover_ha": {
+     "arbolado": 173.96,
+     "matorral": 103.0,
+     "pasto": 135.88,
+     "cultivo": 10.36,
+     "urbano": 81.8,
+     "suelo desnudo": 0.96,
+     "agua": 6.16
+    },
+    "todo_posible_ha": 152.36
+   },
+   "trozos": [
+    {
+     "ha": 333.32,
+     "probable_pct": 25.9,
+     "tipo": "arbolado",
+     "worldcover": "arbolado",
+     "lat": 40.29508,
+     "lon": -4.34078,
+     "fila": 1741,
+     "col": 2607
+    },
+    {
+     "ha": 20.72,
+     "probable_pct": 0.0,
+     "tipo": "urbano",
+     "worldcover": "urbano",
+     "lat": 40.27641,
+     "lon": -4.30449,
+     "fila": 1847,
+     "col": 2759
+    },
+    {
+     "ha": 14.84,
+     "probable_pct": 0.0,
+     "tipo": "urbano",
+     "worldcover": "urbano",
+     "lat": 40.36197,
+     "lon": -4.3987,
+     "fila": 1366,
+     "col": 2366
+    },
+    {
+     "ha": 9.76,
+     "probable_pct": 0.4,
+     "tipo": "urbano",
+     "worldcover": "urbano",
+     "lat": 40.36064,
+     "lon": -4.40909,
+     "fila": 1373,
+     "col": 2322
+    },
+    {
+     "ha": 6.72,
+     "probable_pct": 0.0,
+     "tipo": "urbano",
+     "worldcover": "urbano",
+     "lat": 40.3846,
+     "lon": -4.25255,
+     "fila": 1250,
+     "col": 2989
+    },
+    {
+     "ha": 6.44,
+     "probable_pct": 0.0,
+     "tipo": "pasto",
+     "worldcover": "pasto",
+     "lat": 40.44534,
+     "lon": -4.35635,
+     "fila": 906,
+     "col": 2553
+    },
+    {
+     "ha": 5.6,
+     "probable_pct": 0.0,
+     "tipo": "urbano",
+     "worldcover": "urbano",
+     "lat": 40.38159,
+     "lon": -4.21608,
+     "fila": 1268,
+     "col": 3143
+    },
+    {
+     "ha": 4.36,
+     "probable_pct": 59.6,
+     "tipo": "arbolado",
+     "worldcover": "arbolado",
+     "lat": 40.33038,
+     "lon": -4.34062,
+     "fila": 1545,
+     "col": 2610
+    },
+    {
+     "ha": 3.12,
+     "probable_pct": 33.3,
+     "tipo": "arbolado",
+     "worldcover": "arbolado",
+     "lat": 40.40585,
+     "lon": -4.39301,
+     "fila": 1123,
+     "col": 2394
+    },
+    {
+     "ha": 3.08,
+     "probable_pct": 13.0,
+     "tipo": "matorral",
+     "worldcover": "matorral",
+     "lat": 40.28801,
+     "lon": -4.35284,
+     "fila": 1779,
+     "col": 2555
+    }
+   ],
+   "fuego": {
+    "px": 0,
+    "ha": 0.0,
+    "en_referencia_px": 0,
+    "lejos_px": 0,
+    "lejos_trozos": 0,
+    "llamas_ems": {
+     "n": 25,
+     "vistas_40m": 0
+    }
+   },
+   "avisos": [
+    "1998 trozos lejanos (21455 px) fuera del incendio principal"
+   ],
+   "regla": {
+    "sobra_quitada_ha": 56.08,
+    "sobra_lejos_quitada_ha": 53.8,
+    "sobra_anadida_ha": 0.0,
+    "referencia_perdida_ha": 2.24,
+    "referencia_ganada_ha": 0.0,
+    "referencia_perdida_pct": 0.013,
+    "fuera_del_dominio_quitada_ha": 91.68
+   }
+  },
+  {
+   "clave": "sierra-oeste-2026/2026-08-08/png-lineal@sin-escala",
+   "incendio": "sierra-oeste-2026",
+   "fecha": "2026-08-08",
+   "papel": "incendio",
+   "aparte": null,
+   "muestra": "fuera de muestra",
+   "formato": "png-lineal",
+   "escala_m": null,
+   "referencia": "EMS AOI02_DEL_M0+AOI02_DEL_M1+AOI02_DEL_M2+AOI03_DEL_M0+AOI03_DEL_M1+AOI03_DEL_M2+AOI03_DEL_M3+AOI03_DEL_M4",
+   "segundos_carga_y_detectores": 1.25,
+   "iou": 0.6905,
+   "ce": 0.0611,
+   "oe": 0.277,
+   "error_area_pct": -21.83,
+   "detectado_ha": 35035.72,
+   "referencia_ha": 44822.24,
+   "acierto_ha": 32895.72,
+   "sobra_ha": 2140.0,
+   "sobra_borde_ha": 1364.64,
+   "sobra_lejos_ha": 775.36,
+   "falta_ha": 12602.0,
+   "falta_bajo_humo_ha": 0.0,
+   "fuera_del_dominio_ha": 5951.52,
+   "catalogo": {
+    "trozos": 1237,
+    "ha": 775.36,
+    "probable_pct": 17.6,
+    "cierre_pct": 20.3,
+    "menos_de_1ha": {
+     "trozos_pct": 93.7,
+     "ha": 158.16
+    },
+    "por_tamano_ha": {
+     "<1": 158.16,
+     "1-5": 133.32,
+     ">=5": 483.88
+    },
+    "por_tipo_ha": {
+     "arbolado": 372.88,
+     "cultivo": 18.24,
+     "matorral": 8.72,
+     "orilla de agua": 82.24,
+     "pasto": 92.52,
+     "suelo desnudo": 1.8,
+     "urbano": 198.96
+    },
+    "por_worldcover_ha": {
+     "arbolado": 190.48,
+     "matorral": 102.32,
+     "pasto": 174.32,
+     "cultivo": 30.8,
+     "urbano": 195.36,
+     "suelo desnudo": 5.76,
+     "agua": 76.32
+    },
+    "todo_posible_ha": 348.96
+   },
+   "trozos": [
+    {
+     "ha": 289.4,
+     "probable_pct": 35.1,
+     "tipo": "arbolado",
+     "worldcover": "arbolado",
+     "lat": 40.29556,
+     "lon": -4.34073,
+     "fila": 1738,
+     "col": 2607
+    },
+    {
+     "ha": 50.24,
+     "probable_pct": 42.4,
+     "tipo": "arbolado",
+     "worldcover": "arbolado",
+     "lat": 40.28133,
+     "lon": -4.65914,
+     "fila": 1794,
+     "col": 1252
+    },
+    {
+     "ha": 30.28,
+     "probable_pct": 0.0,
+     "tipo": "urbano",
+     "worldcover": "urbano",
+     "lat": 40.41448,
+     "lon": -4.50243,
+     "fila": 1067,
+     "col": 1931
+    },
+    {
+     "ha": 16.84,
+     "probable_pct": 0.0,
+     "tipo": "urbano",
+     "worldcover": "urbano",
+     "lat": 40.45502,
+     "lon": -4.46364,
+     "fila": 845,
+     "col": 2099
+    },
+    {
+     "ha": 15.52,
+     "probable_pct": 0.3,
+     "tipo": "urbano",
+     "worldcover": "urbano",
+     "lat": 40.36202,
+     "lon": -4.39884,
+     "fila": 1366,
+     "col": 2366
+    },
+    {
+     "ha": 13.56,
+     "probable_pct": 0.0,
+     "tipo": "urbano",
+     "worldcover": "urbano",
+     "lat": 40.27734,
+     "lon": -4.3056,
+     "fila": 1842,
+     "col": 2755
+    },
+    {
+     "ha": 8.44,
+     "probable_pct": 0.0,
+     "tipo": "urbano",
+     "worldcover": "urbano",
+     "lat": 40.38474,
+     "lon": -4.25219,
+     "fila": 1249,
+     "col": 2990
+    },
+    {
+     "ha": 7.88,
+     "probable_pct": 37.6,
+     "tipo": "arbolado",
+     "worldcover": "arbolado",
+     "lat": 40.28129,
+     "lon": -4.67303,
+     "fila": 1793,
+     "col": 1193
+    },
+    {
+     "ha": 7.4,
+     "probable_pct": 0.0,
+     "tipo": "urbano",
+     "worldcover": "urbano",
+     "lat": 40.28115,
+     "lon": -4.76648,
+     "fila": 1787,
+     "col": 796
+    },
+    {
+     "ha": 7.24,
+     "probable_pct": 0.0,
+     "tipo": "urbano",
+     "worldcover": "urbano",
+     "lat": 40.2746,
+     "lon": -4.30229,
+     "fila": 1857,
+     "col": 2769
+    }
+   ],
+   "fuego": {
+    "px": 0,
+    "ha": 0.0,
+    "en_referencia_px": 0,
+    "lejos_px": 0,
+    "lejos_trozos": 0,
+    "llamas_ems": {
+     "n": 39,
+     "vistas_40m": 0
+    }
+   },
+   "avisos": [
+    "6107 trozos lejanos (57517 px) fuera del incendio principal"
+   ],
+   "regla": {
+    "sobra_quitada_ha": 104.96,
+    "sobra_lejos_quitada_ha": 101.32,
+    "sobra_anadida_ha": 0.0,
+    "referencia_perdida_ha": 1.68,
+    "referencia_ganada_ha": 0.0,
+    "referencia_perdida_pct": 0.005,
+    "fuera_del_dominio_quitada_ha": 40.48
+   }
+  },
+  {
+   "clave": "sierra-oeste-2026/2026-08-08/png-lineal@20m",
+   "incendio": "sierra-oeste-2026",
+   "fecha": "2026-08-08",
+   "papel": "incendio",
+   "aparte": null,
+   "muestra": "fuera de muestra",
+   "formato": "png-lineal",
+   "escala_m": 20.0,
+   "referencia": "EMS AOI02_DEL_M0+AOI02_DEL_M1+AOI02_DEL_M2+AOI03_DEL_M0+AOI03_DEL_M1+AOI03_DEL_M2+AOI03_DEL_M3+AOI03_DEL_M4",
+   "segundos_carga_y_detectores": 1.43,
+   "iou": 0.7274,
+   "ce": 0.091,
+   "oe": 0.2155,
+   "error_area_pct": -12.4,
+   "detectado_ha": 39264.68,
+   "referencia_ha": 44822.24,
+   "acierto_ha": 35692.52,
+   "sobra_ha": 3572.16,
+   "sobra_borde_ha": 2497.28,
+   "sobra_lejos_ha": 1074.88,
+   "falta_ha": 9805.2,
+   "falta_bajo_humo_ha": 0.0,
+   "fuera_del_dominio_ha": 6987.64,
+   "catalogo": {
+    "trozos": 1369,
+    "ha": 1074.88,
+    "probable_pct": 12.7,
+    "cierre_pct": 39.2,
+    "menos_de_1ha": {
+     "trozos_pct": 92.0,
+     "ha": 192.24
+    },
+    "por_tamano_ha": {
+     "<1": 192.24,
+     "1-5": 187.4,
+     ">=5": 695.24
+    },
+    "por_tipo_ha": {
+     "arbolado": 448.52,
+     "cultivo": 25.36,
+     "matorral": 5.76,
+     "orilla de agua": 104.6,
+     "pasto": 176.4,
+     "suelo desnudo": 2.68,
+     "urbano": 311.56
+    },
+    "por_worldcover_ha": {
+     "arbolado": 260.52,
+     "matorral": 108.32,
+     "pasto": 264.96,
+     "cultivo": 42.68,
+     "urbano": 294.68,
+     "suelo desnudo": 8.4,
+     "agua": 95.32
+    },
+    "todo_posible_ha": 496.48
+   },
+   "trozos": [
+    {
+     "ha": 352.12,
+     "probable_pct": 29.0,
+     "tipo": "arbolado",
+     "worldcover": "arbolado",
+     "lat": 40.29494,
+     "lon": -4.34077,
+     "fila": 1742,
+     "col": 2607
+    },
+    {
+     "ha": 70.48,
+     "probable_pct": 34.4,
+     "tipo": "arbolado",
+     "worldcover": "arbolado",
+     "lat": 40.28127,
+     "lon": -4.66125,
+     "fila": 1795,
+     "col": 1243
+    },
+    {
+     "ha": 47.84,
+     "probable_pct": 0.3,
+     "tipo": "urbano",
+     "worldcover": "urbano",
+     "lat": 40.41424,
+     "lon": -4.50221,
+     "fila": 1069,
+     "col": 1932
+    },
+    {
+     "ha": 38.68,
+     "probable_pct": 0.0,
+     "tipo": "urbano",
+     "worldcover": "urbano",
+     "lat": 40.27578,
+     "lon": -4.30418,
+     "fila": 1850,
+     "col": 2761
+    },
+    {
+     "ha": 22.08,
+     "probable_pct": 0.2,
+     "tipo": "urbano",
+     "worldcover": "urbano",
+     "lat": 40.36217,
+     "lon": -4.39848,
+     "fila": 1365,
+     "col": 2367
+    },
+    {
+     "ha": 21.52,
+     "probable_pct": 0.0,
+     "tipo": "urbano",
+     "worldcover": "urbano",
+     "lat": 40.45488,
+     "lon": -4.46351,
+     "fila": 846,
+     "col": 2100
+    },
+    {
+     "ha": 15.52,
+     "probable_pct": 0.5,
+     "tipo": "urbano",
+     "worldcover": "urbano",
+     "lat": 40.36109,
+     "lon": -4.40799,
+     "fila": 1370,
+     "col": 2327
+    },
+    {
+     "ha": 12.24,
+     "probable_pct": 1.6,
+     "tipo": "orilla de agua",
+     "worldcover": "agua",
+     "lat": 40.43922,
+     "lon": -4.56474,
+     "fila": 925,
+     "col": 1669
+    },
+    {
+     "ha": 11.48,
+     "probable_pct": 0.0,
+     "tipo": "urbano",
+     "worldcover": "urbano",
+     "lat": 40.38489,
+     "lon": -4.25253,
+     "fila": 1248,
+     "col": 2989
+    },
+    {
+     "ha": 11.08,
+     "probable_pct": 0.0,
+     "tipo": "urbano",
+     "worldcover": "urbano",
+     "lat": 40.22437,
+     "lon": -4.80809,
+     "fila": 2098,
+     "col": 613
+    }
+   ],
+   "fuego": {
+    "px": 0,
+    "ha": 0.0,
+    "en_referencia_px": 0,
+    "lejos_px": 0,
+    "lejos_trozos": 0,
+    "llamas_ems": {
+     "n": 39,
+     "vistas_40m": 0
+    }
+   },
+   "avisos": [
+    "4802 trozos lejanos (46319 px) fuera del incendio principal"
+   ],
+   "regla": {
+    "sobra_quitada_ha": 81.2,
+    "sobra_lejos_quitada_ha": 76.72,
+    "sobra_anadida_ha": 0.0,
+    "referencia_perdida_ha": 1.36,
+    "referencia_ganada_ha": 0.0,
+    "referencia_perdida_pct": 0.004,
+    "fuera_del_dominio_quitada_ha": 425.32
+   }
+  },
+  {
+   "clave": "tres-cantos-2025/2025-08-13/png-lineal@sin-escala",
+   "incendio": "tres-cantos-2025",
+   "fecha": "2025-08-13",
+   "papel": "incendio",
+   "aparte": null,
+   "muestra": "fuera de muestra",
+   "formato": "png-lineal",
+   "escala_m": null,
+   "referencia": "EFFIS",
+   "segundos_carga_y_detectores": 0.27,
+   "iou": 0.8264,
+   "ce": 0.0452,
+   "oe": 0.1399,
+   "error_area_pct": -9.78,
+   "detectado_ha": 1537.36,
+   "referencia_ha": 1704.02,
+   "acierto_ha": 1467.8,
+   "sobra_ha": 69.56,
+   "sobra_borde_ha": 22.2,
+   "sobra_lejos_ha": 47.36,
+   "falta_ha": 238.8,
+   "falta_bajo_humo_ha": 0.0,
+   "fuera_del_dominio_ha": 327.24,
+   "catalogo": {
+    "trozos": 156,
+    "ha": 47.36,
+    "probable_pct": 4.8,
+    "cierre_pct": 17.6,
+    "menos_de_1ha": {
+     "trozos_pct": 93.6,
+     "ha": 20.48
+    },
+    "por_tamano_ha": {
+     "<1": 20.48,
+     "1-5": 16.6,
+     ">=5": 10.28
+    },
+    "por_tipo_ha": {
+     "arbolado": 0.52,
+     "cultivo": 0.48,
+     "matorral": 0.04,
+     "orilla de agua": 0.4,
+     "pasto": 10.52,
+     "suelo desnudo": 2.24,
+     "urbano": 33.16
+    },
+    "por_worldcover_ha": {
+     "arbolado": 1.04,
+     "matorral": 0.24,
+     "pasto": 9.28,
+     "cultivo": 1.96,
+     "urbano": 32.68,
+     "suelo desnudo": 2.08,
+     "agua": 0.08
+    },
+    "todo_posible_ha": 26.72
+   },
+   "trozos": [
+    {
+     "ha": 5.2,
+     "probable_pct": 0.0,
+     "tipo": "urbano",
+     "worldcover": "urbano",
+     "lat": 40.61679,
+     "lon": -3.70003,
+     "fila": 577,
+     "col": 512
+    },
+    {
+     "ha": 5.08,
+     "probable_pct": 3.1,
+     "tipo": "pasto",
+     "worldcover": "pasto",
+     "lat": 40.60059,
+     "lon": -3.65584,
+     "fila": 668,
+     "col": 698
+    },
+    {
+     "ha": 4.6,
+     "probable_pct": 13.0,
+     "tipo": "urbano",
+     "worldcover": "urbano",
+     "lat": 40.5982,
+     "lon": -3.70577,
+     "fila": 680,
+     "col": 487
+    },
+    {
+     "ha": 2.44,
+     "probable_pct": 18.0,
+     "tipo": "pasto",
+     "worldcover": "pasto",
+     "lat": 40.57803,
+     "lon": -3.69294,
+     "fila": 792,
+     "col": 540
+    },
+    {
+     "ha": 2.12,
+     "probable_pct": 3.8,
+     "tipo": "urbano",
+     "worldcover": "urbano",
+     "lat": 40.63904,
+     "lon": -3.72693,
+     "fila": 452,
+     "col": 399
+    },
+    {
+     "ha": 2.0,
+     "probable_pct": 10.0,
+     "tipo": "urbano",
+     "worldcover": "urbano",
+     "lat": 40.59933,
+     "lon": -3.70947,
+     "fila": 673,
+     "col": 471
+    },
+    {
+     "ha": 1.68,
+     "probable_pct": 0.0,
+     "tipo": "suelo desnudo",
+     "worldcover": "suelo desnudo",
+     "lat": 40.62146,
+     "lon": -3.72849,
+     "fila": 550,
+     "col": 392
+    },
+    {
+     "ha": 1.52,
+     "probable_pct": 2.6,
+     "tipo": "urbano",
+     "worldcover": "urbano",
+     "lat": 40.61297,
+     "lon": -3.70184,
+     "fila": 598,
+     "col": 504
+    },
+    {
+     "ha": 1.2,
+     "probable_pct": 0.0,
+     "tipo": "urbano",
+     "worldcover": "urbano",
+     "lat": 40.60522,
+     "lon": -3.69865,
+     "fila": 641,
+     "col": 517
+    },
+    {
+     "ha": 1.04,
+     "probable_pct": 0.0,
+     "tipo": "urbano",
+     "worldcover": "urbano",
+     "lat": 40.60954,
+     "lon": -3.69836,
+     "fila": 617,
+     "col": 519
+    }
+   ],
+   "fuego": {
+    "px": 0,
+    "ha": 0.0,
+    "en_referencia_px": 0,
+    "lejos_px": 0,
+    "lejos_trozos": 0
+   },
+   "avisos": [
+    "1471 trozos lejanos (11708 px) fuera del incendio principal"
+   ],
+   "regla": {
+    "sobra_quitada_ha": 18.56,
+    "sobra_lejos_quitada_ha": 18.52,
+    "sobra_anadida_ha": 0.0,
+    "referencia_perdida_ha": 0.0,
+    "referencia_ganada_ha": 0.0,
+    "referencia_perdida_pct": 0.0,
+    "fuera_del_dominio_quitada_ha": 1.12
+   }
+  },
+  {
+   "clave": "tres-cantos-2025/2025-08-13/png-lineal@20m",
+   "incendio": "tres-cantos-2025",
+   "fecha": "2025-08-13",
+   "papel": "incendio",
+   "aparte": null,
+   "muestra": "fuera de muestra",
+   "formato": "png-lineal",
+   "escala_m": 20.0,
+   "referencia": "EFFIS",
+   "segundos_carga_y_detectores": 0.21,
+   "iou": 0.7841,
+   "ce": 0.1549,
+   "oe": 0.0843,
+   "error_area_pct": 8.51,
+   "detectado_ha": 1849.04,
+   "referencia_ha": 1704.02,
+   "acierto_ha": 1562.68,
+   "sobra_ha": 286.36,
+   "sobra_borde_ha": 26.32,
+   "sobra_lejos_ha": 260.04,
+   "falta_ha": 143.92,
+   "falta_bajo_humo_ha": 0.0,
+   "fuera_del_dominio_ha": 325.68,
+   "catalogo": {
+    "trozos": 418,
+    "ha": 260.04,
+    "probable_pct": 2.3,
+    "cierre_pct": 33.8,
+    "menos_de_1ha": {
+     "trozos_pct": 89.5,
+     "ha": 58.76
+    },
+    "por_tamano_ha": {
+     "<1": 58.76,
+     "1-5": 77.32,
+     ">=5": 123.96
+    },
+    "por_tipo_ha": {
+     "arbolado": 0.84,
+     "cultivo": 34.2,
+     "orilla de agua": 1.4,
+     "pasto": 28.2,
+     "suelo desnudo": 3.48,
+     "urbano": 191.92
+    },
+    "por_worldcover_ha": {
+     "arbolado": 2.68,
+     "matorral": 0.52,
+     "pasto": 29.04,
+     "cultivo": 32.16,
+     "urbano": 191.96,
+     "suelo desnudo": 3.48,
+     "agua": 0.2
+    },
+    "todo_posible_ha": 141.76
+   },
+   "trozos": [
+    {
+     "ha": 46.48,
+     "probable_pct": 1.3,
+     "tipo": "urbano",
+     "worldcover": "urbano",
+     "lat": 40.54813,
+     "lon": -3.62729,
+     "fila": 960,
+     "col": 817
+    },
+    {
+     "ha": 24.56,
+     "probable_pct": 0.5,
+     "tipo": "urbano",
+     "worldcover": "urbano",
+     "lat": 40.54339,
+     "lon": -3.63898,
+     "fila": 986,
+     "col": 767
+    },
+    {
+     "ha": 12.12,
+     "probable_pct": 0.0,
+     "tipo": "cultivo",
+     "worldcover": "cultivo",
+     "lat": 40.58788,
+     "lon": -3.5773,
+     "fila": 741,
+     "col": 1030
+    },
+    {
+     "ha": 10.4,
+     "probable_pct": 0.0,
+     "tipo": "urbano",
+     "worldcover": "urbano",
+     "lat": 40.61606,
+     "lon": -3.70018,
+     "fila": 581,
+     "col": 511
+    },
+    {
+     "ha": 9.24,
+     "probable_pct": 7.4,
+     "tipo": "urbano",
+     "worldcover": "urbano",
+     "lat": 40.65443,
+     "lon": -3.75644,
+     "fila": 366,
+     "col": 275
+    },
+    {
+     "ha": 5.68,
+     "probable_pct": 10.6,
+     "tipo": "urbano",
+     "worldcover": "urbano",
+     "lat": 40.59804,
+     "lon": -3.70578,
+     "fila": 681,
+     "col": 487
+    },
+    {
+     "ha": 5.2,
+     "probable_pct": 3.1,
+     "tipo": "pasto",
+     "worldcover": "pasto",
+     "lat": 40.60068,
+     "lon": -3.65576,
+     "fila": 668,
+     "col": 698
+    },
+    {
+     "ha": 5.16,
+     "probable_pct": 0.8,
+     "tipo": "urbano",
+     "worldcover": "urbano",
+     "lat": 40.58475,
+     "lon": -3.58074,
+     "fila": 758,
+     "col": 1015
+    },
+    {
+     "ha": 5.12,
+     "probable_pct": 0.0,
+     "tipo": "pasto",
+     "worldcover": "pasto",
+     "lat": 40.66806,
+     "lon": -3.70809,
+     "fila": 292,
+     "col": 480
+    },
+    {
+     "ha": 4.28,
+     "probable_pct": 0.0,
+     "tipo": "urbano",
+     "worldcover": "urbano",
+     "lat": 40.55111,
+     "lon": -3.63715,
+     "fila": 943,
+     "col": 775
+    }
+   ],
+   "fuego": {
+    "px": 0,
+    "ha": 0.0,
+    "en_referencia_px": 0,
+    "lejos_px": 0,
+    "lejos_trozos": 0
+   },
+   "avisos": [
+    "1025 trozos lejanos (8691 px) fuera del incendio principal"
+   ],
+   "regla": {
+    "sobra_quitada_ha": 120.84,
+    "sobra_lejos_quitada_ha": 120.84,
+    "sobra_anadida_ha": 0.0,
+    "referencia_perdida_ha": 0.0,
+    "referencia_ganada_ha": 0.0,
+    "referencia_perdida_pct": 0.0,
+    "fuera_del_dominio_quitada_ha": 0.56
+   }
+  }
+ ],
+ "effis_frente_a_ems": {
+  "sierra-oeste-2026/2026-07-24": {
+   "ems_ha": 8277.68,
+   "effis_ha": 22268.68,
+   "iou": 0.3637,
+   "effis_fuera_de_ems_ha": 14121.16,
+   "ems_fuera_de_effis_ha": 130.16
+  },
+  "sierra-oeste-2026/2026-07-26": {
+   "ems_ha": 15183.6,
+   "effis_ha": 24817.44,
+   "iou": 0.6011,
+   "effis_fuera_de_ems_ha": 9800.08,
+   "ems_fuera_de_effis_ha": 166.24
+  },
+  "sierra-oeste-2026/2026-07-29": {
+   "ems_ha": 45497.96,
+   "effis_ha": 57325.72,
+   "iou": 0.7765,
+   "effis_fuera_de_ems_ha": 12383.48,
+   "ems_fuera_de_effis_ha": 555.72
+  },
+  "sierra-oeste-2026/2026-08-02": {
+   "ems_ha": 19683.28,
+   "effis_ha": 25090.68,
+   "iou": 0.7675,
+   "effis_fuera_de_ems_ha": 5648.52,
+   "ems_fuera_de_effis_ha": 241.12
+  },
+  "sierra-oeste-2026/2026-08-08": {
+   "ems_ha": 45497.72,
+   "effis_ha": 57320.88,
+   "iou": 0.7765,
+   "effis_fuera_de_ems_ha": 12378.84,
+   "ems_fuera_de_effis_ha": 555.68
+  }
+ },
+ "regla": "../research/prototipos/r25-madrid/regla_trozos_claros.py:trozos_claros_mas_20",
+ "formatos": [
+  "png-lineal"
+ ]
+}

@@ -1,0 +1,7 @@
+caso,descripcion,verdad_ems,iou,dice,precision,recall,nuestra_ha,ems_ha,error_area_pct,iou_sin_2px_borde,iou_solo_probable,precision_solo_probable,frente_exhaustividad_40m,llamas_recall_40m,llamas_ems,fuego_en_dominio_ha,lejos_ems_100m_ha,lejos_ems_pct
+oficial,"Imagen oficial Ávila-Madrid 26 jul, JPEG 9930 px, 12,35 m/px, situada por registro","AOI02_DEL_M2+AOI03_DEL_M2 (26 jul, S2B)",0.7105,0.8308,0.9015,0.7703,15007,17518,-14.33,0.8389,0.3407,0.9865,0.75,0.27,22,122.8,1319,4.0
+s2a-registro,"Nuestra escena S2A 26 jul, cb-por-defecto-jpg 20 m, situada por registro","AOI02_DEL_M2+AOI03_DEL_M2 (26 jul, S2B)",0.7103,0.8306,0.8996,0.7714,15101,17534,-13.88,0.8594,0.3346,0.9864,0.72,0.27,22,130.0,,
+s2b-registro,"Nuestra escena S2B 26 jul, cb-por-defecto-jpg 20 m, situada por registro","AOI02_DEL_M2+AOI03_DEL_M2 (26 jul, S2B)",0.7724,0.8716,0.8838,0.8597,17146,17518,-2.13,0.9289,0.4101,0.9830,0.72,0.36,22,143.6,523,3.0
+s2b-caja-real,"Nuestra escena S2B 26 jul, cb-por-defecto-jpg 20 m, caja real (= línea base f1)","AOI02_DEL_M2+AOI03_DEL_M2 (26 jul, S2B)",0.7768,0.8744,0.9009,0.8494,17145,17558,-2.35,0.9284,0.3984,0.9845,0.72,0.36,22,143.6,,
+oficial-AOI03_DEL_M1,Imagen oficial frente al producto del 25 jul,"AOI03_DEL_M1 (25 jul, VHR 1,5 m)",0.7205,0.8376,0.8028,0.8754,21036,19208,+9.52,0.8106,0.5691,0.9387,,0.00,2,73.3,,
+oficial-AOI03_DEL_M3,Imagen oficial frente al producto del 27 jul,"AOI03_DEL_M3 (27 jul, VHR 2 m)",0.6510,0.7886,0.9160,0.6923,27182,35722,-23.91,0.7672,0.4183,0.9835,,0.00,2,134.7,,

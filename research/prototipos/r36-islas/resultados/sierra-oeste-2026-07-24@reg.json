@@ -1,0 +1,143 @@
+{
+ "par": "sierra-oeste-2026-07-24",
+ "escala": "reg",
+ "scale_m": 20.0,
+ "filter_scale_m": 20.0,
+ "px_ha": 0.04,
+ "ems": {
+  "quemado_ha": 8373.9,
+  "perimetro_ha": 8942.8,
+  "islas_ha": 568.9,
+  "islas_n": 1284,
+  "inciertas_ha": 0.0,
+  "k": 4
+ },
+ "app": {
+  "quemado_ha": 8684.0,
+  "dentro_linea_ha": 10461.3,
+  "huecos_linea_ha": 1827.4,
+  "error_vs_ems_quemado_pct": 3.7,
+  "error_vs_ems_perimetro_pct": -2.9,
+  "linea_vs_ems_perimetro_pct": 17.0,
+  "linea_vs_ems_quemado_pct": 24.9,
+  "recall_quemado": 0.888,
+  "precision_quemado": 0.856
+ },
+ "islas": {
+  "recall": 0.261,
+  "precision": 0.136,
+  "sin_marcar_dentro_perimetro_ems_ha": 1088.7,
+  "precision_huecos_linea": 0.65,
+  "por_clase": {
+   "< 1 ha": {
+    "n": 1198,
+    "ha": 191.0,
+    "sin_marcar_ha": 34.0,
+    "recall": 0.178,
+    "marcado_por": {
+     "probable": 7.0,
+     "posible": 100.8,
+     "suelto": 0.1,
+     "cierre": 49.0
+    },
+    "nbr_crudo_ha": 108.2,
+    "sin_marcar_dentro_linea_ha": 25.8,
+    "encontradas": 235
+   },
+   "1–10 ha": {
+    "n": 78,
+    "ha": 211.4,
+    "sin_marcar_ha": 78.9,
+    "recall": 0.373,
+    "marcado_por": {
+     "probable": 2.5,
+     "posible": 89.2,
+     "suelto": 0.0,
+     "cierre": 40.8
+    },
+    "nbr_crudo_ha": 91.9,
+    "sin_marcar_dentro_linea_ha": 68.4,
+    "encontradas": 26
+   },
+   "10–50 ha": {
+    "n": 8,
+    "ha": 166.6,
+    "sin_marcar_ha": 35.6,
+    "recall": 0.214,
+    "marcado_por": {
+     "probable": 0.8,
+     "posible": 82.4,
+     "suelto": 0.0,
+     "cierre": 47.7
+    },
+    "nbr_crudo_ha": 83.6,
+    "sin_marcar_dentro_linea_ha": 35.6,
+    "encontradas": 1
+   },
+   "≥ 50 ha": {
+    "n": 0,
+    "ha": 0.0,
+    "sin_marcar_ha": 0.0,
+    "recall": null,
+    "marcado_por": {
+     "probable": 0.0,
+     "posible": 0.0,
+     "suelto": 0.0,
+     "cierre": 0.0
+    },
+    "nbr_crudo_ha": 0.0,
+    "sin_marcar_dentro_linea_ha": 0.0,
+    "encontradas": 0
+   }
+  }
+ },
+ "propuestas": {
+  "P1": {
+   "islas_ha": 2051.5,
+   "precision": 0.684,
+   "precision_isla": 0.063,
+   "cobertura": 0.228,
+   "vs_ems_islas_pct": 260.6,
+   "islas_n_1ha": 192
+  },
+  "P2": {
+   "islas_ha": 878.8,
+   "precision": 0.72,
+   "precision_isla": 0.076,
+   "cobertura": 0.118,
+   "vs_ems_islas_pct": 54.5,
+   "islas_n_1ha": 212
+  },
+  "P4": {
+   "islas_ha": 1199.3,
+   "precision": 0.975,
+   "precision_isla": 0.147,
+   "cobertura": 0.31,
+   "vs_ems_islas_pct": 110.8,
+   "recall_islas": 0.486,
+   "quemado_ha": 8283.2,
+   "error_vs_ems_quemado_pct": -1.1,
+   "pierde_acierto_pct": 0.19,
+   "quita_ha": 400.8,
+   "previa": "data/external/sentinel2/sierra-oeste-2026/2026-07-16_S2A",
+   "sin_previa_dentro_pct": 0.0
+  },
+  "P3": {
+   "islas_ha": 1002.7,
+   "precision": 0.684,
+   "precision_isla": 0.091,
+   "cobertura": 0.16,
+   "vs_ems_islas_pct": 76.3,
+   "recall_islas": 0.304,
+   "quemado_ha": 8558.8,
+   "error_vs_ems_quemado_pct": 2.2,
+   "pierde_acierto_pct": 0.96,
+   "quita_ha": 125.2
+  }
+ },
+ "tiempos": {
+  "ems_s": 1.3,
+  "linea_s": 0.09,
+  "total_s": 3.9
+ }
+}

@@ -1,0 +1,5360 @@
+{
+ "16jul": {
+  "png-lineal": {
+   "muestra": "en muestra",
+   "escala_m": 20.0,
+   "segundos_deteccion": 1.8,
+   "quemado_ha": 478.1,
+   "fuego_ha": 8.8,
+   "referencia_detectada_ha": 0.0,
+   "sobrante_ha": 478.1,
+   "focos": {
+    "mismo_dia": 2,
+    "30_dias": 19,
+    "anios_anteriores": 325
+   },
+   "sobrante_por_etiqueta": {
+    "cicatriz de un año anterior (EFFIS)": 179.8,
+    "otro incendio de este año (EFFIS)": 154.4,
+    "orilla o vaso de embalse (GSW 1-49 % de los meses)": 55.7,
+    "sin nombre externo: pasto": 34.5,
+    "agua (GSW ≥ 50 % de los meses)": 30.5,
+    "sin nombre externo: cultivo": 7.1,
+    "sin nombre externo: agua": 7.0,
+    "sin nombre externo: matorral": 4.2,
+    "foco térmico de los 30 días previos": 2.6,
+    "sin nombre externo: suelo desnudo": 0.8,
+    "sin nombre externo: urbano": 0.6,
+    "sin nombre externo: sin dato": 0.5,
+    "foco térmico de un año anterior": 0.2,
+    "sin nombre externo: arbolado": 0.1
+   },
+   "sobrante_por_etiqueta_por_componente": {
+    "cicatriz de un año anterior (EFFIS)": 179.8,
+    "otro incendio de este año (EFFIS)": 165.9,
+    "orilla o vaso de embalse (GSW 1-49 % de los meses)": 79.9,
+    "sin nombre externo: pasto": 31.6,
+    "agua (GSW ≥ 50 % de los meses)": 13.6,
+    "sin nombre externo: matorral": 4.2,
+    "sin nombre externo: agua": 1.9,
+    "sin nombre externo: sin dato": 0.5,
+    "sin nombre externo: cultivo": 0.2,
+    "sin nombre externo: suelo desnudo": 0.2,
+    "foco térmico de un año anterior": 0.2,
+    "sin nombre externo: urbano": 0.1
+   },
+   "sobrante_trozos": 288,
+   "perimetros_en_el_sobrante_ha": {
+    "sin municipio 2025-08-08 (1593 ha, GWIS NRT) [cicatriz]": 175.8,
+    "Navas del Marqués, Las 2025-08-08 (792 ha, EFFIS) [cicatriz]": 175.0,
+    "sin municipio 2026-07-10 (211 ha, GWIS NRT) [otro incendio]": 91.0,
+    "Barraco, El 2026-07-10 (76 ha, EFFIS) [otro incendio]": 66.8,
+    "Navalosa 2017-08-26 (977 ha, EFFIS) [cicatriz]": 1.4
+   },
+   "fuego_fuera": {
+    "ha": 8.84,
+    "con_foco_mismo_dia_a_1km_ha": 8.84,
+    "en_perimetro_effis_de_este_anio_ha": 8.84,
+    "sin_nombre_ha": 0.0
+   },
+   "fuego_total_con_foco_mismo_dia_a_1km_pct": 100.0,
+   "reglas": {
+    "cicatriz_effis_holgura_0m": {
+     "quita_ha": 179.8,
+     "sobrante_quitado_ha": 179.8,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "cicatriz_effis_holgura_40m": {
+     "quita_ha": 179.8,
+     "sobrante_quitado_ha": 179.8,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "cicatriz_effis_holgura_100m": {
+     "quita_ha": 179.8,
+     "sobrante_quitado_ha": 179.8,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "cicatriz_effis_sin_guarda": {
+     "quita_ha": 179.8,
+     "sobrante_quitado_ha": 179.8,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "cicatriz_effis_por_componente": {
+     "quita_ha": 179.8,
+     "sobrante_quitado_ha": 179.8,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "agua_gsw_1": {
+     "quita_ha": 86.2,
+     "sobrante_quitado_ha": 86.2,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "agua_gsw_5": {
+     "quita_ha": 84.6,
+     "sobrante_quitado_ha": 84.6,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "agua_gsw_10": {
+     "quita_ha": 82.8,
+     "sobrante_quitado_ha": 82.8,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "agua_gsw_25": {
+     "quita_ha": 74.0,
+     "sobrante_quitado_ha": 74.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "agua_gsw_50": {
+     "quita_ha": 30.5,
+     "sobrante_quitado_ha": 30.5,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "agua_gsw_1_por_componente": {
+     "quita_ha": 94.4,
+     "sobrante_quitado_ha": 94.4,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "agua_worldcover_80": {
+     "quita_ha": 85.7,
+     "sobrante_quitado_ha": 85.7,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "agua_gsw_10_fuera_de_worldcover_80": {
+     "quita_ha": 6.8,
+     "sobrante_quitado_ha": 6.8,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "urbano_worldcover_50": {
+     "quita_ha": 1.8,
+     "sobrante_quitado_ha": 1.8,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "cicatriz_0m_y_gsw_1": {
+     "quita_ha": 266.1,
+     "sobrante_quitado_ha": 266.1,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "cicatriz_0m_y_gsw_10": {
+     "quita_ha": 262.7,
+     "sobrante_quitado_ha": 262.7,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    }
+   },
+   "segundos_total": 16.7
+  },
+  "cb-por-defecto": {
+   "muestra": "en muestra",
+   "escala_m": 20.0,
+   "segundos_deteccion": 2.6,
+   "quemado_ha": 476.1,
+   "fuego_ha": 27.8,
+   "referencia_detectada_ha": 0.0,
+   "sobrante_ha": 476.1,
+   "focos": {
+    "mismo_dia": 2,
+    "30_dias": 19,
+    "anios_anteriores": 325
+   },
+   "sobrante_por_etiqueta": {
+    "cicatriz de un año anterior (EFFIS)": 179.8,
+    "otro incendio de este año (EFFIS)": 154.6,
+    "orilla o vaso de embalse (GSW 1-49 % de los meses)": 55.5,
+    "sin nombre externo: pasto": 33.9,
+    "agua (GSW ≥ 50 % de los meses)": 29.7,
+    "sin nombre externo: cultivo": 7.0,
+    "sin nombre externo: agua": 6.6,
+    "sin nombre externo: matorral": 4.2,
+    "foco térmico de los 30 días previos": 2.6,
+    "sin nombre externo: suelo desnudo": 0.8,
+    "sin nombre externo: urbano": 0.6,
+    "sin nombre externo: sin dato": 0.5,
+    "sin nombre externo: arbolado": 0.1,
+    "foco térmico de un año anterior": 0.1
+   },
+   "sobrante_por_etiqueta_por_componente": {
+    "cicatriz de un año anterior (EFFIS)": 179.8,
+    "otro incendio de este año (EFFIS)": 166.1,
+    "orilla o vaso de embalse (GSW 1-49 % de los meses)": 80.2,
+    "sin nombre externo: pasto": 31.0,
+    "agua (GSW ≥ 50 % de los meses)": 12.3,
+    "sin nombre externo: matorral": 4.2,
+    "sin nombre externo: agua": 1.6,
+    "sin nombre externo: sin dato": 0.5,
+    "sin nombre externo: suelo desnudo": 0.2,
+    "sin nombre externo: urbano": 0.1,
+    "foco térmico de un año anterior": 0.1
+   },
+   "sobrante_trozos": 273,
+   "perimetros_en_el_sobrante_ha": {
+    "sin municipio 2026-07-10 (211 ha, GWIS NRT) [otro incendio]": 91.2,
+    "Barraco, El 2026-07-10 (76 ha, EFFIS) [otro incendio]": 66.8
+   },
+   "fuego_fuera": {
+    "ha": 27.84,
+    "con_foco_mismo_dia_a_1km_ha": 27.84,
+    "en_perimetro_effis_de_este_anio_ha": 27.36,
+    "sin_nombre_ha": 0.0
+   },
+   "fuego_total_con_foco_mismo_dia_a_1km_pct": 100.0,
+   "reglas": {
+    "cicatriz_effis_holgura_0m": {
+     "quita_ha": 179.8,
+     "sobrante_quitado_ha": 179.8,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "cicatriz_effis_holgura_40m": {
+     "quita_ha": 179.8,
+     "sobrante_quitado_ha": 179.8,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "cicatriz_effis_holgura_100m": {
+     "quita_ha": 179.8,
+     "sobrante_quitado_ha": 179.8,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "cicatriz_effis_sin_guarda": {
+     "quita_ha": 179.8,
+     "sobrante_quitado_ha": 179.8,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "cicatriz_effis_por_componente": {
+     "quita_ha": 179.8,
+     "sobrante_quitado_ha": 179.8,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "agua_gsw_1": {
+     "quita_ha": 85.2,
+     "sobrante_quitado_ha": 85.2,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "agua_gsw_5": {
+     "quita_ha": 83.7,
+     "sobrante_quitado_ha": 83.7,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "agua_gsw_10": {
+     "quita_ha": 81.8,
+     "sobrante_quitado_ha": 81.8,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "agua_gsw_25": {
+     "quita_ha": 73.1,
+     "sobrante_quitado_ha": 73.1,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "agua_gsw_50": {
+     "quita_ha": 29.7,
+     "sobrante_quitado_ha": 29.7,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "agua_gsw_1_por_componente": {
+     "quita_ha": 93.4,
+     "sobrante_quitado_ha": 93.4,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "agua_worldcover_80": {
+     "quita_ha": 84.6,
+     "sobrante_quitado_ha": 84.6,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "agua_gsw_10_fuera_de_worldcover_80": {
+     "quita_ha": 6.5,
+     "sobrante_quitado_ha": 6.5,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "urbano_worldcover_50": {
+     "quita_ha": 1.8,
+     "sobrante_quitado_ha": 1.8,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "cicatriz_0m_y_gsw_1": {
+     "quita_ha": 265.1,
+     "sobrante_quitado_ha": 265.1,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "cicatriz_0m_y_gsw_10": {
+     "quita_ha": 261.6,
+     "sobrante_quitado_ha": 261.6,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    }
+   },
+   "segundos_total": 12.0
+  },
+  "jpg": {
+   "muestra": "en muestra",
+   "escala_m": 20.0,
+   "segundos_deteccion": 1.1,
+   "quemado_ha": 375.8,
+   "fuego_ha": 5.1,
+   "referencia_detectada_ha": 0.0,
+   "sobrante_ha": 375.8,
+   "focos": {
+    "mismo_dia": 2,
+    "30_dias": 19,
+    "anios_anteriores": 325
+   },
+   "sobrante_por_etiqueta": {
+    "cicatriz de un año anterior (EFFIS)": 157.1,
+    "otro incendio de este año (EFFIS)": 148.4,
+    "agua (GSW ≥ 50 % de los meses)": 28.8,
+    "orilla o vaso de embalse (GSW 1-49 % de los meses)": 27.8,
+    "sin nombre externo: cultivo": 6.2,
+    "foco térmico de los 30 días previos": 2.5,
+    "sin nombre externo: pasto": 2.2,
+    "sin nombre externo: agua": 1.9,
+    "sin nombre externo: urbano": 0.6,
+    "sin nombre externo: suelo desnudo": 0.1,
+    "sin nombre externo: arbolado": 0.0,
+    "sin nombre externo: matorral": 0.0
+   },
+   "sobrante_por_etiqueta_por_componente": {
+    "otro incendio de este año (EFFIS)": 159.0,
+    "cicatriz de un año anterior (EFFIS)": 157.1,
+    "agua (GSW ≥ 50 % de los meses)": 37.3,
+    "orilla o vaso de embalse (GSW 1-49 % de los meses)": 20.0,
+    "sin nombre externo: agua": 1.6,
+    "sin nombre externo: pasto": 0.5,
+    "sin nombre externo: urbano": 0.1,
+    "sin nombre externo: suelo desnudo": 0.1,
+    "sin nombre externo: matorral": 0.0,
+    "sin nombre externo: cultivo": 0.0
+   },
+   "sobrante_trozos": 113,
+   "perimetros_en_el_sobrante_ha": {
+    "sin municipio 2026-07-10 (211 ha, GWIS NRT) [otro incendio]": 85.6,
+    "Barraco, El 2026-07-10 (76 ha, EFFIS) [otro incendio]": 65.7
+   },
+   "fuego_fuera": {
+    "ha": 5.08,
+    "con_foco_mismo_dia_a_1km_ha": 5.08,
+    "en_perimetro_effis_de_este_anio_ha": 5.08,
+    "sin_nombre_ha": 0.0
+   },
+   "fuego_total_con_foco_mismo_dia_a_1km_pct": 100.0,
+   "reglas": {
+    "cicatriz_effis_holgura_0m": {
+     "quita_ha": 157.1,
+     "sobrante_quitado_ha": 157.1,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "cicatriz_effis_holgura_40m": {
+     "quita_ha": 157.1,
+     "sobrante_quitado_ha": 157.1,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "cicatriz_effis_holgura_100m": {
+     "quita_ha": 157.1,
+     "sobrante_quitado_ha": 157.1,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "cicatriz_effis_sin_guarda": {
+     "quita_ha": 157.1,
+     "sobrante_quitado_ha": 157.1,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "cicatriz_effis_por_componente": {
+     "quita_ha": 157.1,
+     "sobrante_quitado_ha": 157.1,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "agua_gsw_1": {
+     "quita_ha": 56.6,
+     "sobrante_quitado_ha": 56.6,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "agua_gsw_5": {
+     "quita_ha": 56.2,
+     "sobrante_quitado_ha": 56.2,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "agua_gsw_10": {
+     "quita_ha": 55.7,
+     "sobrante_quitado_ha": 55.7,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "agua_gsw_25": {
+     "quita_ha": 52.8,
+     "sobrante_quitado_ha": 52.8,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "agua_gsw_50": {
+     "quita_ha": 28.8,
+     "sobrante_quitado_ha": 28.8,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "agua_gsw_1_por_componente": {
+     "quita_ha": 59.0,
+     "sobrante_quitado_ha": 59.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "agua_worldcover_80": {
+     "quita_ha": 55.8,
+     "sobrante_quitado_ha": 55.8,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "agua_gsw_10_fuera_de_worldcover_80": {
+     "quita_ha": 2.5,
+     "sobrante_quitado_ha": 2.5,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "urbano_worldcover_50": {
+     "quita_ha": 1.5,
+     "sobrante_quitado_ha": 1.5,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "cicatriz_0m_y_gsw_1": {
+     "quita_ha": 213.8,
+     "sobrante_quitado_ha": 213.8,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "cicatriz_0m_y_gsw_10": {
+     "quita_ha": 212.8,
+     "sobrante_quitado_ha": 212.8,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    }
+   },
+   "segundos_total": 8.1
+  },
+  "cb-por-defecto-60m": {
+   "muestra": "en muestra",
+   "escala_m": 60.0,
+   "segundos_deteccion": 0.3,
+   "quemado_ha": 645.5,
+   "fuego_ha": 31.3,
+   "referencia_detectada_ha": 0.0,
+   "sobrante_ha": 645.5,
+   "focos": {
+    "mismo_dia": 2,
+    "30_dias": 19,
+    "anios_anteriores": 325
+   },
+   "sobrante_por_etiqueta": {
+    "cicatriz de un año anterior (EFFIS)": 426.6,
+    "otro incendio de este año (EFFIS)": 155.9,
+    "orilla o vaso de embalse (GSW 1-49 % de los meses)": 25.2,
+    "agua (GSW ≥ 50 % de los meses)": 23.8,
+    "sin nombre externo: cultivo": 7.2,
+    "sin nombre externo: agua": 2.9,
+    "foco térmico de los 30 días previos": 2.2,
+    "sin nombre externo: pasto": 1.4,
+    "sin nombre externo: urbano": 0.4
+   },
+   "sobrante_por_etiqueta_por_componente": {
+    "cicatriz de un año anterior (EFFIS)": 426.6,
+    "otro incendio de este año (EFFIS)": 167.0,
+    "agua (GSW ≥ 50 % de los meses)": 33.5,
+    "orilla o vaso de embalse (GSW 1-49 % de los meses)": 18.0,
+    "sin nombre externo: agua": 0.4
+   },
+   "sobrante_trozos": 48,
+   "perimetros_en_el_sobrante_ha": {
+    "sin municipio 2026-07-10 (211 ha, GWIS NRT) [otro incendio]": 93.6,
+    "Barraco, El 2026-07-10 (76 ha, EFFIS) [otro incendio]": 65.5
+   },
+   "fuego_fuera": {
+    "ha": 31.32,
+    "con_foco_mismo_dia_a_1km_ha": 31.32,
+    "en_perimetro_effis_de_este_anio_ha": 31.32,
+    "sin_nombre_ha": 0.0
+   },
+   "fuego_total_con_foco_mismo_dia_a_1km_pct": 100.0,
+   "reglas": {
+    "cicatriz_effis_holgura_0m": {
+     "quita_ha": 426.6,
+     "sobrante_quitado_ha": 426.6,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "cicatriz_effis_holgura_40m": {
+     "quita_ha": 426.6,
+     "sobrante_quitado_ha": 426.6,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "cicatriz_effis_holgura_100m": {
+     "quita_ha": 426.6,
+     "sobrante_quitado_ha": 426.6,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "cicatriz_effis_sin_guarda": {
+     "quita_ha": 426.6,
+     "sobrante_quitado_ha": 426.6,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "cicatriz_effis_por_componente": {
+     "quita_ha": 426.6,
+     "sobrante_quitado_ha": 426.6,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "agua_gsw_1": {
+     "quita_ha": 49.0,
+     "sobrante_quitado_ha": 49.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "agua_gsw_5": {
+     "quita_ha": 48.6,
+     "sobrante_quitado_ha": 48.6,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "agua_gsw_10": {
+     "quita_ha": 47.5,
+     "sobrante_quitado_ha": 47.5,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "agua_gsw_25": {
+     "quita_ha": 45.0,
+     "sobrante_quitado_ha": 45.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "agua_gsw_50": {
+     "quita_ha": 23.8,
+     "sobrante_quitado_ha": 23.8,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "agua_gsw_1_por_componente": {
+     "quita_ha": 51.5,
+     "sobrante_quitado_ha": 51.5,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "agua_worldcover_80": {
+     "quita_ha": 50.4,
+     "sobrante_quitado_ha": 50.4,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "agua_gsw_10_fuera_de_worldcover_80": {
+     "quita_ha": 1.1,
+     "sobrante_quitado_ha": 1.1,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "urbano_worldcover_50": {
+     "quita_ha": 0.7,
+     "sobrante_quitado_ha": 0.7,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "cicatriz_0m_y_gsw_1": {
+     "quita_ha": 475.6,
+     "sobrante_quitado_ha": 475.6,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    },
+    "cicatriz_0m_y_gsw_10": {
+     "quita_ha": 474.1,
+     "sobrante_quitado_ha": 474.1,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": null
+    }
+   },
+   "segundos_total": 2.1
+  }
+ },
+ "24jul": {
+  "png-lineal": {
+   "muestra": "en muestra",
+   "escala_m": 20.0,
+   "segundos_deteccion": 1.6,
+   "quemado_ha": 14439.0,
+   "fuego_ha": 155.4,
+   "referencia_detectada_ha": 13441.0,
+   "sobrante_ha": 136.3,
+   "focos": {
+    "mismo_dia": 2210,
+    "30_dias": 3592,
+    "anios_anteriores": 325
+   },
+   "sobrante_por_etiqueta": {
+    "cicatriz de un año anterior (EFFIS)": 95.2,
+    "sin nombre externo: pasto": 24.4,
+    "perímetro EFFIS del propio incendio (fuera de la referencia)": 9.4,
+    "sin nombre externo: urbano": 2.1,
+    "sin nombre externo: agua": 1.3,
+    "foco térmico de los 30 días previos": 1.1,
+    "sin nombre externo: arbolado": 1.0,
+    "sin nombre externo: cultivo": 1.0,
+    "orilla o vaso de embalse (GSW 1-49 % de los meses)": 0.5,
+    "sin nombre externo: suelo desnudo": 0.2,
+    "agua (GSW ≥ 50 % de los meses)": 0.1
+   },
+   "sobrante_por_etiqueta_por_componente": {
+    "cicatriz de un año anterior (EFFIS)": 102.8,
+    "sin nombre externo: pasto": 16.6,
+    "perímetro EFFIS del propio incendio (fuera de la referencia)": 12.4,
+    "sin nombre externo: agua": 1.3,
+    "foco térmico de los 30 días previos": 1.1,
+    "sin nombre externo: arbolado": 0.9,
+    "orilla o vaso de embalse (GSW 1-49 % de los meses)": 0.7,
+    "sin nombre externo: cultivo": 0.2,
+    "sin nombre externo: suelo desnudo": 0.2,
+    "sin nombre externo: urbano": 0.1,
+    "agua (GSW ≥ 50 % de los meses)": 0.0
+   },
+   "sobrante_trozos": 59,
+   "perimetros_en_el_sobrante_ha": {
+    "Cebreros 2021-08-06 (763 ha, EFFIS) [cicatriz]": 92.0,
+    "sin municipio 2021-08-06 (899 ha, GWIS NRT) [cicatriz]": 56.1,
+    "sin municipio 2026-07-22 (66098 ha, GWIS NRT) [principal]": 8.6,
+    "Navas del Rey 2026-07-23 (19939 ha, EFFIS) [principal]": 1.8
+   },
+   "dominio": {
+    "productos": [
+     "AOI03_DEL_M0"
+    ],
+    "sobrante_lejos_del_borde_ha": 379.1,
+    "sobrante_en_el_borde_ha": 871.3,
+    "por_etiqueta": {
+     "perímetro EFFIS del propio incendio (fuera de la referencia)": 255.9,
+     "cicatriz de un año anterior (EFFIS)": 97.8,
+     "orilla o vaso de embalse (GSW 1-49 % de los meses)": 12.4,
+     "agua (GSW ≥ 50 % de los meses)": 3.6,
+     "sin nombre externo: pasto": 3.2,
+     "sin nombre externo: agua": 3.2,
+     "sin nombre externo: suelo desnudo": 1.3,
+     "sin nombre externo: arbolado": 1.2,
+     "sin nombre externo: urbano": 0.5,
+     "foco térmico de un año anterior": 0.0
+    }
+   },
+   "fuego_fuera": {
+    "ha": 0.0,
+    "con_foco_mismo_dia_a_1km_ha": 0.0,
+    "en_perimetro_effis_de_este_anio_ha": 0.0,
+    "sin_nombre_ha": 0.0
+   },
+   "fuego_total_con_foco_mismo_dia_a_1km_pct": 99.9,
+   "reglas": {
+    "cicatriz_effis_holgura_0m": {
+     "quita_ha": 130.5,
+     "sobrante_quitado_ha": 95.2,
+     "sobrante_dominio_quitado_ha": 97.8,
+     "referencia_perdida_ha": 0.2,
+     "referencia_perdida_pct": 0.001
+    },
+    "cicatriz_effis_holgura_40m": {
+     "quita_ha": 133.4,
+     "sobrante_quitado_ha": 96.2,
+     "sobrante_dominio_quitado_ha": 97.8,
+     "referencia_perdida_ha": 0.2,
+     "referencia_perdida_pct": 0.002
+    },
+    "cicatriz_effis_holgura_100m": {
+     "quita_ha": 137.3,
+     "sobrante_quitado_ha": 98.4,
+     "sobrante_dominio_quitado_ha": 97.8,
+     "referencia_perdida_ha": 0.4,
+     "referencia_perdida_pct": 0.003
+    },
+    "cicatriz_effis_sin_guarda": {
+     "quita_ha": 342.2,
+     "sobrante_quitado_ha": 95.2,
+     "sobrante_dominio_quitado_ha": 101.0,
+     "referencia_perdida_ha": 199.0,
+     "referencia_perdida_pct": 1.48
+    },
+    "cicatriz_effis_por_componente": {
+     "quita_ha": 137.3,
+     "sobrante_quitado_ha": 102.8,
+     "sobrante_dominio_quitado_ha": 98.7,
+     "referencia_perdida_ha": 0.4,
+     "referencia_perdida_pct": 0.003
+    },
+    "agua_gsw_1": {
+     "quita_ha": 53.8,
+     "sobrante_quitado_ha": 0.6,
+     "sobrante_dominio_quitado_ha": 42.5,
+     "referencia_perdida_ha": 3.3,
+     "referencia_perdida_pct": 0.025
+    },
+    "agua_gsw_5": {
+     "quita_ha": 50.3,
+     "sobrante_quitado_ha": 0.6,
+     "sobrante_dominio_quitado_ha": 40.3,
+     "referencia_perdida_ha": 3.1,
+     "referencia_perdida_pct": 0.023
+    },
+    "agua_gsw_10": {
+     "quita_ha": 47.7,
+     "sobrante_quitado_ha": 0.3,
+     "sobrante_dominio_quitado_ha": 39.0,
+     "referencia_perdida_ha": 2.9,
+     "referencia_perdida_pct": 0.022
+    },
+    "agua_gsw_25": {
+     "quita_ha": 39.2,
+     "sobrante_quitado_ha": 0.3,
+     "sobrante_dominio_quitado_ha": 32.7,
+     "referencia_perdida_ha": 2.8,
+     "referencia_perdida_pct": 0.021
+    },
+    "agua_gsw_50": {
+     "quita_ha": 14.7,
+     "sobrante_quitado_ha": 0.1,
+     "sobrante_dominio_quitado_ha": 11.3,
+     "referencia_perdida_ha": 1.2,
+     "referencia_perdida_pct": 0.009
+    },
+    "agua_gsw_1_por_componente": {
+     "quita_ha": 30.7,
+     "sobrante_quitado_ha": 0.8,
+     "sobrante_dominio_quitado_ha": 29.0,
+     "referencia_perdida_ha": 1.5,
+     "referencia_perdida_pct": 0.011
+    },
+    "agua_worldcover_80": {
+     "quita_ha": 61.5,
+     "sobrante_quitado_ha": 2.1,
+     "sobrante_dominio_quitado_ha": 44.8,
+     "referencia_perdida_ha": 4.5,
+     "referencia_perdida_pct": 0.034
+    },
+    "agua_gsw_10_fuera_de_worldcover_80": {
+     "quita_ha": 5.6,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": 4.0,
+     "referencia_perdida_ha": 0.4,
+     "referencia_perdida_pct": 0.003
+    },
+    "urbano_worldcover_50": {
+     "quita_ha": 157.2,
+     "sobrante_quitado_ha": 10.7,
+     "sobrante_dominio_quitado_ha": 8.0,
+     "referencia_perdida_ha": 40.1,
+     "referencia_perdida_pct": 0.298
+    },
+    "cicatriz_0m_y_gsw_1": {
+     "quita_ha": 184.3,
+     "sobrante_quitado_ha": 95.8,
+     "sobrante_dominio_quitado_ha": 140.3,
+     "referencia_perdida_ha": 3.5,
+     "referencia_perdida_pct": 0.026
+    },
+    "cicatriz_0m_y_gsw_10": {
+     "quita_ha": 178.2,
+     "sobrante_quitado_ha": 95.5,
+     "sobrante_dominio_quitado_ha": 136.8,
+     "referencia_perdida_ha": 3.1,
+     "referencia_perdida_pct": 0.023
+    }
+   },
+   "segundos_total": 15.1
+  },
+  "cb-por-defecto": {
+   "muestra": "en muestra",
+   "escala_m": 20.0,
+   "segundos_deteccion": 3.0,
+   "quemado_ha": 14537.4,
+   "fuego_ha": 839.6,
+   "referencia_detectada_ha": 13499.2,
+   "sobrante_ha": 141.4,
+   "focos": {
+    "mismo_dia": 2210,
+    "30_dias": 3592,
+    "anios_anteriores": 325
+   },
+   "sobrante_por_etiqueta": {
+    "cicatriz de un año anterior (EFFIS)": 96.7,
+    "sin nombre externo: pasto": 25.5,
+    "perímetro EFFIS del propio incendio (fuera de la referencia)": 9.4,
+    "sin nombre externo: urbano": 2.4,
+    "foco térmico de un año anterior": 1.9,
+    "sin nombre externo: arbolado": 1.4,
+    "sin nombre externo: agua": 1.3,
+    "foco térmico de los 30 días previos": 1.1,
+    "sin nombre externo: cultivo": 1.0,
+    "orilla o vaso de embalse (GSW 1-49 % de los meses)": 0.5,
+    "sin nombre externo: suelo desnudo": 0.2,
+    "agua (GSW ≥ 50 % de los meses)": 0.1
+   },
+   "sobrante_por_etiqueta_por_componente": {
+    "cicatriz de un año anterior (EFFIS)": 104.3,
+    "sin nombre externo: pasto": 17.7,
+    "perímetro EFFIS del propio incendio (fuera de la referencia)": 12.4,
+    "foco térmico de un año anterior": 1.9,
+    "sin nombre externo: agua": 1.3,
+    "sin nombre externo: arbolado": 1.2,
+    "foco térmico de los 30 días previos": 1.1,
+    "orilla o vaso de embalse (GSW 1-49 % de los meses)": 0.7,
+    "sin nombre externo: urbano": 0.4,
+    "sin nombre externo: cultivo": 0.2,
+    "sin nombre externo: suelo desnudo": 0.2,
+    "agua (GSW ≥ 50 % de los meses)": 0.0
+   },
+   "sobrante_trozos": 64,
+   "perimetros_en_el_sobrante_ha": {
+    "sin municipio 2026-07-22 (66098 ha, GWIS NRT) [principal]": 8.6,
+    "Navas del Rey 2026-07-23 (19939 ha, EFFIS) [principal]": 1.8
+   },
+   "dominio": {
+    "productos": [
+     "AOI03_DEL_M0"
+    ],
+    "sobrante_lejos_del_borde_ha": 381.2,
+    "sobrante_en_el_borde_ha": 884.7,
+    "por_etiqueta": {
+     "perímetro EFFIS del propio incendio (fuera de la referencia)": 256.2,
+     "cicatriz de un año anterior (EFFIS)": 99.2,
+     "orilla o vaso de embalse (GSW 1-49 % de los meses)": 12.4,
+     "sin nombre externo: pasto": 3.6,
+     "agua (GSW ≥ 50 % de los meses)": 3.6,
+     "sin nombre externo: agua": 3.2,
+     "sin nombre externo: suelo desnudo": 1.3,
+     "sin nombre externo: arbolado": 1.2,
+     "sin nombre externo: urbano": 0.5,
+     "foco térmico de un año anterior": 0.0
+    }
+   },
+   "fuego_fuera": {
+    "ha": 0.2,
+    "con_foco_mismo_dia_a_1km_ha": 0.0,
+    "en_perimetro_effis_de_este_anio_ha": 0.0,
+    "sin_nombre_ha": 0.2
+   },
+   "fuego_total_con_foco_mismo_dia_a_1km_pct": 99.9,
+   "reglas": {
+    "cicatriz_effis_holgura_0m": {
+     "quita_ha": 132.0,
+     "sobrante_quitado_ha": 96.7,
+     "sobrante_dominio_quitado_ha": 99.2,
+     "referencia_perdida_ha": 0.2,
+     "referencia_perdida_pct": 0.001
+    },
+    "cicatriz_effis_holgura_40m": {
+     "quita_ha": 134.9,
+     "sobrante_quitado_ha": 97.6,
+     "sobrante_dominio_quitado_ha": 99.2,
+     "referencia_perdida_ha": 0.2,
+     "referencia_perdida_pct": 0.002
+    },
+    "cicatriz_effis_holgura_100m": {
+     "quita_ha": 138.8,
+     "sobrante_quitado_ha": 99.8,
+     "sobrante_dominio_quitado_ha": 99.2,
+     "referencia_perdida_ha": 0.4,
+     "referencia_perdida_pct": 0.003
+    },
+    "cicatriz_effis_sin_guarda": {
+     "quita_ha": 363.7,
+     "sobrante_quitado_ha": 96.7,
+     "sobrante_dominio_quitado_ha": 103.0,
+     "referencia_perdida_ha": 217.0,
+     "referencia_perdida_pct": 1.607
+    },
+    "cicatriz_effis_por_componente": {
+     "quita_ha": 138.8,
+     "sobrante_quitado_ha": 104.3,
+     "sobrante_dominio_quitado_ha": 100.1,
+     "referencia_perdida_ha": 0.4,
+     "referencia_perdida_pct": 0.003
+    },
+    "agua_gsw_1": {
+     "quita_ha": 51.9,
+     "sobrante_quitado_ha": 0.6,
+     "sobrante_dominio_quitado_ha": 40.5,
+     "referencia_perdida_ha": 3.3,
+     "referencia_perdida_pct": 0.024
+    },
+    "agua_gsw_5": {
+     "quita_ha": 48.4,
+     "sobrante_quitado_ha": 0.6,
+     "sobrante_dominio_quitado_ha": 38.3,
+     "referencia_perdida_ha": 3.1,
+     "referencia_perdida_pct": 0.023
+    },
+    "agua_gsw_10": {
+     "quita_ha": 45.8,
+     "sobrante_quitado_ha": 0.3,
+     "sobrante_dominio_quitado_ha": 37.0,
+     "referencia_perdida_ha": 2.9,
+     "referencia_perdida_pct": 0.021
+    },
+    "agua_gsw_25": {
+     "quita_ha": 37.2,
+     "sobrante_quitado_ha": 0.3,
+     "sobrante_dominio_quitado_ha": 30.6,
+     "referencia_perdida_ha": 2.7,
+     "referencia_perdida_pct": 0.02
+    },
+    "agua_gsw_50": {
+     "quita_ha": 14.0,
+     "sobrante_quitado_ha": 0.1,
+     "sobrante_dominio_quitado_ha": 10.7,
+     "referencia_perdida_ha": 1.2,
+     "referencia_perdida_pct": 0.009
+    },
+    "agua_gsw_1_por_componente": {
+     "quita_ha": 28.7,
+     "sobrante_quitado_ha": 0.8,
+     "sobrante_dominio_quitado_ha": 27.0,
+     "referencia_perdida_ha": 1.5,
+     "referencia_perdida_pct": 0.011
+    },
+    "agua_worldcover_80": {
+     "quita_ha": 59.7,
+     "sobrante_quitado_ha": 2.1,
+     "sobrante_dominio_quitado_ha": 42.8,
+     "referencia_perdida_ha": 4.5,
+     "referencia_perdida_pct": 0.033
+    },
+    "agua_gsw_10_fuera_de_worldcover_80": {
+     "quita_ha": 5.7,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": 4.0,
+     "referencia_perdida_ha": 0.4,
+     "referencia_perdida_pct": 0.003
+    },
+    "urbano_worldcover_50": {
+     "quita_ha": 159.8,
+     "sobrante_quitado_ha": 12.9,
+     "sobrante_dominio_quitado_ha": 8.1,
+     "referencia_perdida_ha": 40.3,
+     "referencia_perdida_pct": 0.298
+    },
+    "cicatriz_0m_y_gsw_1": {
+     "quita_ha": 183.8,
+     "sobrante_quitado_ha": 97.3,
+     "sobrante_dominio_quitado_ha": 139.6,
+     "referencia_perdida_ha": 3.5,
+     "referencia_perdida_pct": 0.026
+    },
+    "cicatriz_0m_y_gsw_10": {
+     "quita_ha": 177.8,
+     "sobrante_quitado_ha": 97.0,
+     "sobrante_dominio_quitado_ha": 136.2,
+     "referencia_perdida_ha": 3.1,
+     "referencia_perdida_pct": 0.023
+    }
+   },
+   "segundos_total": 14.0
+  },
+  "jpg": {
+   "muestra": "en muestra",
+   "escala_m": 20.0,
+   "segundos_deteccion": 1.3,
+   "quemado_ha": 13027.7,
+   "fuego_ha": 108.1,
+   "referencia_detectada_ha": 12291.0,
+   "sobrante_ha": 75.4,
+   "focos": {
+    "mismo_dia": 2210,
+    "30_dias": 3592,
+    "anios_anteriores": 325
+   },
+   "sobrante_por_etiqueta": {
+    "cicatriz de un año anterior (EFFIS)": 42.3,
+    "sin nombre externo: pasto": 18.6,
+    "perímetro EFFIS del propio incendio (fuera de la referencia)": 4.7,
+    "orilla o vaso de embalse (GSW 1-49 % de los meses)": 2.4,
+    "sin nombre externo: urbano": 1.8,
+    "agua (GSW ≥ 50 % de los meses)": 1.8,
+    "sin nombre externo: arbolado": 1.5,
+    "sin nombre externo: cultivo": 1.0,
+    "sin nombre externo: agua": 0.7,
+    "foco térmico de los 30 días previos": 0.4,
+    "sin nombre externo: suelo desnudo": 0.1
+   },
+   "sobrante_por_etiqueta_por_componente": {
+    "cicatriz de un año anterior (EFFIS)": 42.0,
+    "sin nombre externo: pasto": 19.2,
+    "orilla o vaso de embalse (GSW 1-49 % de los meses)": 4.0,
+    "perímetro EFFIS del propio incendio (fuera de la referencia)": 3.9,
+    "sin nombre externo: urbano": 2.3,
+    "sin nombre externo: arbolado": 1.6,
+    "sin nombre externo: cultivo": 1.0,
+    "agua (GSW ≥ 50 % de los meses)": 0.5,
+    "sin nombre externo: agua": 0.4,
+    "foco térmico de los 30 días previos": 0.4,
+    "sin nombre externo: suelo desnudo": 0.1
+   },
+   "sobrante_trozos": 56,
+   "perimetros_en_el_sobrante_ha": {
+    "sin municipio 2026-07-22 (66098 ha, GWIS NRT) [principal]": 4.7
+   },
+   "dominio": {
+    "productos": [
+     "AOI03_DEL_M0"
+    ],
+    "sobrante_lejos_del_borde_ha": 271.2,
+    "sobrante_en_el_borde_ha": 728.7,
+    "por_etiqueta": {
+     "perímetro EFFIS del propio incendio (fuera de la referencia)": 207.9,
+     "cicatriz de un año anterior (EFFIS)": 41.4,
+     "orilla o vaso de embalse (GSW 1-49 % de los meses)": 11.9,
+     "agua (GSW ≥ 50 % de los meses)": 4.3,
+     "sin nombre externo: agua": 3.0,
+     "sin nombre externo: pasto": 1.7,
+     "sin nombre externo: suelo desnudo": 0.5,
+     "sin nombre externo: arbolado": 0.2,
+     "sin nombre externo: cultivo": 0.2
+    }
+   },
+   "fuego_fuera": {
+    "ha": 0.0,
+    "con_foco_mismo_dia_a_1km_ha": 0.0,
+    "en_perimetro_effis_de_este_anio_ha": 0.0,
+    "sin_nombre_ha": 0.0
+   },
+   "fuego_total_con_foco_mismo_dia_a_1km_pct": 100.0,
+   "reglas": {
+    "cicatriz_effis_holgura_0m": {
+     "quita_ha": 53.0,
+     "sobrante_quitado_ha": 42.3,
+     "sobrante_dominio_quitado_ha": 41.4,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "cicatriz_effis_holgura_40m": {
+     "quita_ha": 55.1,
+     "sobrante_quitado_ha": 43.4,
+     "sobrante_dominio_quitado_ha": 41.7,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "cicatriz_effis_holgura_100m": {
+     "quita_ha": 57.7,
+     "sobrante_quitado_ha": 45.3,
+     "sobrante_dominio_quitado_ha": 41.9,
+     "referencia_perdida_ha": 0.2,
+     "referencia_perdida_pct": 0.001
+    },
+    "cicatriz_effis_sin_guarda": {
+     "quita_ha": 230.8,
+     "sobrante_quitado_ha": 42.3,
+     "sobrante_dominio_quitado_ha": 41.9,
+     "referencia_perdida_ha": 171.9,
+     "referencia_perdida_pct": 1.398
+    },
+    "cicatriz_effis_por_componente": {
+     "quita_ha": 52.8,
+     "sobrante_quitado_ha": 42.0,
+     "sobrante_dominio_quitado_ha": 41.4,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_gsw_1": {
+     "quita_ha": 57.8,
+     "sobrante_quitado_ha": 4.2,
+     "sobrante_dominio_quitado_ha": 47.1,
+     "referencia_perdida_ha": 2.6,
+     "referencia_perdida_pct": 0.021
+    },
+    "agua_gsw_5": {
+     "quita_ha": 55.6,
+     "sobrante_quitado_ha": 4.2,
+     "sobrante_dominio_quitado_ha": 45.6,
+     "referencia_perdida_ha": 2.4,
+     "referencia_perdida_pct": 0.02
+    },
+    "agua_gsw_10": {
+     "quita_ha": 53.7,
+     "sobrante_quitado_ha": 4.1,
+     "sobrante_dominio_quitado_ha": 44.6,
+     "referencia_perdida_ha": 2.3,
+     "referencia_perdida_pct": 0.019
+    },
+    "agua_gsw_25": {
+     "quita_ha": 47.1,
+     "sobrante_quitado_ha": 3.5,
+     "sobrante_dominio_quitado_ha": 40.1,
+     "referencia_perdida_ha": 2.1,
+     "referencia_perdida_pct": 0.017
+    },
+    "agua_gsw_50": {
+     "quita_ha": 25.4,
+     "sobrante_quitado_ha": 1.8,
+     "sobrante_dominio_quitado_ha": 22.2,
+     "referencia_perdida_ha": 1.0,
+     "referencia_perdida_pct": 0.008
+    },
+    "agua_gsw_1_por_componente": {
+     "quita_ha": 30.5,
+     "sobrante_quitado_ha": 4.5,
+     "sobrante_dominio_quitado_ha": 24.9,
+     "referencia_perdida_ha": 1.4,
+     "referencia_perdida_pct": 0.011
+    },
+    "agua_worldcover_80": {
+     "quita_ha": 63.0,
+     "sobrante_quitado_ha": 5.0,
+     "sobrante_dominio_quitado_ha": 48.8,
+     "referencia_perdida_ha": 3.3,
+     "referencia_perdida_pct": 0.027
+    },
+    "agua_gsw_10_fuera_de_worldcover_80": {
+     "quita_ha": 3.6,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": 2.4,
+     "referencia_perdida_ha": 0.3,
+     "referencia_perdida_pct": 0.002
+    },
+    "urbano_worldcover_50": {
+     "quita_ha": 132.0,
+     "sobrante_quitado_ha": 6.3,
+     "sobrante_dominio_quitado_ha": 5.1,
+     "referencia_perdida_ha": 33.1,
+     "referencia_perdida_pct": 0.269
+    },
+    "cicatriz_0m_y_gsw_1": {
+     "quita_ha": 110.8,
+     "sobrante_quitado_ha": 46.6,
+     "sobrante_dominio_quitado_ha": 88.5,
+     "referencia_perdida_ha": 2.7,
+     "referencia_perdida_pct": 0.022
+    },
+    "cicatriz_0m_y_gsw_10": {
+     "quita_ha": 106.6,
+     "sobrante_quitado_ha": 46.4,
+     "sobrante_dominio_quitado_ha": 86.0,
+     "referencia_perdida_ha": 2.3,
+     "referencia_perdida_pct": 0.019
+    }
+   },
+   "segundos_total": 13.2
+  },
+  "cb-por-defecto-60m": {
+   "muestra": "en muestra",
+   "escala_m": 60.0,
+   "segundos_deteccion": 0.7,
+   "quemado_ha": 14160.2,
+   "fuego_ha": 963.7,
+   "referencia_detectada_ha": 13278.6,
+   "sobrante_ha": 90.4,
+   "focos": {
+    "mismo_dia": 2210,
+    "30_dias": 3592,
+    "anios_anteriores": 325
+   },
+   "sobrante_por_etiqueta": {
+    "cicatriz de un año anterior (EFFIS)": 52.9,
+    "sin nombre externo: pasto": 22.3,
+    "perímetro EFFIS del propio incendio (fuera de la referencia)": 10.8,
+    "sin nombre externo: urbano": 2.2,
+    "sin nombre externo: arbolado": 1.4,
+    "sin nombre externo: agua": 0.4,
+    "foco térmico de los 30 días previos": 0.4
+   },
+   "sobrante_por_etiqueta_por_componente": {
+    "cicatriz de un año anterior (EFFIS)": 50.8,
+    "sin nombre externo: pasto": 23.8,
+    "perímetro EFFIS del propio incendio (fuera de la referencia)": 13.7,
+    "sin nombre externo: arbolado": 1.4,
+    "sin nombre externo: agua": 0.4,
+    "foco térmico de los 30 días previos": 0.4
+   },
+   "sobrante_trozos": 22,
+   "perimetros_en_el_sobrante_ha": {
+    "sin municipio 2026-07-22 (66098 ha, GWIS NRT) [principal]": 9.7,
+    "Navas del Rey 2026-07-23 (19939 ha, EFFIS) [principal]": 1.8
+   },
+   "dominio": {
+    "productos": [
+     "AOI03_DEL_M0"
+    ],
+    "sobrante_lejos_del_borde_ha": 1153.4,
+    "sobrante_en_el_borde_ha": 0.0,
+    "por_etiqueta": {
+     "perímetro EFFIS del propio incendio (fuera de la referencia)": 1064.9,
+     "cicatriz de un año anterior (EFFIS)": 53.3,
+     "orilla o vaso de embalse (GSW 1-49 % de los meses)": 16.2,
+     "sin nombre externo: agua": 7.2,
+     "agua (GSW ≥ 50 % de los meses)": 5.0,
+     "sin nombre externo: pasto": 2.5,
+     "sin nombre externo: arbolado": 2.2,
+     "sin nombre externo: cultivo": 1.4,
+     "sin nombre externo: suelo desnudo": 0.7
+    }
+   },
+   "fuego_fuera": {
+    "ha": 0.0,
+    "con_foco_mismo_dia_a_1km_ha": 0.0,
+    "en_perimetro_effis_de_este_anio_ha": 0.0,
+    "sin_nombre_ha": 0.0
+   },
+   "fuego_total_con_foco_mismo_dia_a_1km_pct": 100.0,
+   "reglas": {
+    "cicatriz_effis_holgura_0m": {
+     "quita_ha": 72.7,
+     "sobrante_quitado_ha": 52.9,
+     "sobrante_dominio_quitado_ha": 53.3,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "cicatriz_effis_holgura_40m": {
+     "quita_ha": 72.7,
+     "sobrante_quitado_ha": 52.9,
+     "sobrante_dominio_quitado_ha": 53.3,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "cicatriz_effis_holgura_100m": {
+     "quita_ha": 75.6,
+     "sobrante_quitado_ha": 54.4,
+     "sobrante_dominio_quitado_ha": 53.3,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "cicatriz_effis_sin_guarda": {
+     "quita_ha": 300.6,
+     "sobrante_quitado_ha": 52.9,
+     "sobrante_dominio_quitado_ha": 73.8,
+     "referencia_perdida_ha": 212.4,
+     "referencia_perdida_pct": 1.6
+    },
+    "cicatriz_effis_por_componente": {
+     "quita_ha": 71.6,
+     "sobrante_quitado_ha": 50.8,
+     "sobrante_dominio_quitado_ha": 53.3,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_gsw_1": {
+     "quita_ha": 51.8,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": 50.0,
+     "referencia_perdida_ha": 1.4,
+     "referencia_perdida_pct": 0.011
+    },
+    "agua_gsw_5": {
+     "quita_ha": 47.2,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": 45.4,
+     "referencia_perdida_ha": 1.4,
+     "referencia_perdida_pct": 0.011
+    },
+    "agua_gsw_10": {
+     "quita_ha": 44.3,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": 42.5,
+     "referencia_perdida_ha": 1.1,
+     "referencia_perdida_pct": 0.008
+    },
+    "agua_gsw_25": {
+     "quita_ha": 38.2,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": 36.7,
+     "referencia_perdida_ha": 1.1,
+     "referencia_perdida_pct": 0.008
+    },
+    "agua_gsw_50": {
+     "quita_ha": 17.3,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": 16.2,
+     "referencia_perdida_ha": 0.7,
+     "referencia_perdida_pct": 0.005
+    },
+    "agua_gsw_1_por_componente": {
+     "quita_ha": 13.3,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": 13.0,
+     "referencia_perdida_ha": 0.4,
+     "referencia_perdida_pct": 0.003
+    },
+    "agua_worldcover_80": {
+     "quita_ha": 59.4,
+     "sobrante_quitado_ha": 0.4,
+     "sobrante_dominio_quitado_ha": 56.2,
+     "referencia_perdida_ha": 3.2,
+     "referencia_perdida_pct": 0.024
+    },
+    "agua_gsw_10_fuera_de_worldcover_80": {
+     "quita_ha": 2.2,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": 2.2,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "urbano_worldcover_50": {
+     "quita_ha": 133.6,
+     "sobrante_quitado_ha": 11.5,
+     "sobrante_dominio_quitado_ha": 16.9,
+     "referencia_perdida_ha": 20.2,
+     "referencia_perdida_pct": 0.152
+    },
+    "cicatriz_0m_y_gsw_1": {
+     "quita_ha": 124.6,
+     "sobrante_quitado_ha": 52.9,
+     "sobrante_dominio_quitado_ha": 103.3,
+     "referencia_perdida_ha": 1.4,
+     "referencia_perdida_pct": 0.011
+    },
+    "cicatriz_0m_y_gsw_10": {
+     "quita_ha": 117.0,
+     "sobrante_quitado_ha": 52.9,
+     "sobrante_dominio_quitado_ha": 95.8,
+     "referencia_perdida_ha": 1.1,
+     "referencia_perdida_pct": 0.008
+    }
+   },
+   "segundos_total": 3.6
+  }
+ },
+ "26jul": {
+  "png-lineal": {
+   "muestra": "en muestra",
+   "escala_m": 20.0,
+   "segundos_deteccion": 1.7,
+   "quemado_ha": 19389.4,
+   "fuego_ha": 24.5,
+   "referencia_detectada_ha": 17711.1,
+   "sobrante_ha": 82.9,
+   "focos": {
+    "mismo_dia": 3247,
+    "30_dias": 10511,
+    "anios_anteriores": 325
+   },
+   "sobrante_por_etiqueta": {
+    "sin nombre externo: pasto": 44.8,
+    "cicatriz de un año anterior (EFFIS)": 12.5,
+    "sin nombre externo: urbano": 11.2,
+    "perímetro EFFIS del propio incendio (fuera de la referencia)": 5.1,
+    "sin nombre externo: arbolado": 2.2,
+    "sin nombre externo: cultivo": 2.0,
+    "foco térmico de los 30 días previos": 1.6,
+    "sin nombre externo: suelo desnudo": 1.3,
+    "sin nombre externo: agua": 1.0,
+    "orilla o vaso de embalse (GSW 1-49 % de los meses)": 0.6,
+    "sin nombre externo: matorral": 0.5,
+    "otro incendio de este año (EFFIS)": 0.1,
+    "agua (GSW ≥ 50 % de los meses)": 0.0
+   },
+   "sobrante_por_etiqueta_por_componente": {
+    "sin nombre externo: pasto": 45.8,
+    "sin nombre externo: urbano": 11.4,
+    "cicatriz de un año anterior (EFFIS)": 11.2,
+    "perímetro EFFIS del propio incendio (fuera de la referencia)": 5.1,
+    "sin nombre externo: arbolado": 2.2,
+    "sin nombre externo: cultivo": 2.0,
+    "foco térmico de los 30 días previos": 1.6,
+    "sin nombre externo: agua": 1.5,
+    "sin nombre externo: suelo desnudo": 1.3,
+    "sin nombre externo: matorral": 0.6,
+    "otro incendio de este año (EFFIS)": 0.1
+   },
+   "sobrante_trozos": 234,
+   "perimetros_en_el_sobrante_ha": {
+    "sin municipio 2019-06-28 (3911 ha, GWIS NRT) [cicatriz]": 10.9,
+    "Cadalso de los Vidrios 2019-06-29 (3157 ha, EFFIS) [cicatriz]": 8.7,
+    "sin municipio 2026-07-22 (66098 ha, GWIS NRT) [principal]": 4.3
+   },
+   "dominio": {
+    "productos": [
+     "AOI02_DEL_M2",
+     "AOI03_DEL_M2"
+    ],
+    "sobrante_lejos_del_borde_ha": 329.1,
+    "sobrante_en_el_borde_ha": 2308.9,
+    "por_etiqueta": {
+     "perímetro EFFIS del propio incendio (fuera de la referencia)": 254.9,
+     "sin nombre externo: urbano": 51.2,
+     "sin nombre externo: pasto": 16.0,
+     "sin nombre externo: cultivo": 4.2,
+     "sin nombre externo: arbolado": 1.7,
+     "cicatriz de un año anterior (EFFIS)": 0.4,
+     "orilla o vaso de embalse (GSW 1-49 % de los meses)": 0.3,
+     "sin nombre externo: matorral": 0.1,
+     "sin nombre externo: suelo desnudo": 0.1,
+     "sin nombre externo: agua": 0.1,
+     "otro incendio de este año (EFFIS)": 0.1
+    }
+   },
+   "fuego_fuera": {
+    "ha": 0.0,
+    "con_foco_mismo_dia_a_1km_ha": 0.0,
+    "en_perimetro_effis_de_este_anio_ha": 0.0,
+    "sin_nombre_ha": 0.0
+   },
+   "fuego_total_con_foco_mismo_dia_a_1km_pct": 99.2,
+   "reglas": {
+    "cicatriz_effis_holgura_0m": {
+     "quita_ha": 14.0,
+     "sobrante_quitado_ha": 12.5,
+     "sobrante_dominio_quitado_ha": 0.4,
+     "referencia_perdida_ha": 0.6,
+     "referencia_perdida_pct": 0.003
+    },
+    "cicatriz_effis_holgura_40m": {
+     "quita_ha": 15.7,
+     "sobrante_quitado_ha": 13.4,
+     "sobrante_dominio_quitado_ha": 1.0,
+     "referencia_perdida_ha": 0.8,
+     "referencia_perdida_pct": 0.005
+    },
+    "cicatriz_effis_holgura_100m": {
+     "quita_ha": 17.7,
+     "sobrante_quitado_ha": 14.9,
+     "sobrante_dominio_quitado_ha": 1.3,
+     "referencia_perdida_ha": 1.0,
+     "referencia_perdida_pct": 0.006
+    },
+    "cicatriz_effis_sin_guarda": {
+     "quita_ha": 1212.0,
+     "sobrante_quitado_ha": 12.5,
+     "sobrante_dominio_quitado_ha": 2.2,
+     "referencia_perdida_ha": 1174.7,
+     "referencia_perdida_pct": 6.632
+    },
+    "cicatriz_effis_por_componente": {
+     "quita_ha": 11.5,
+     "sobrante_quitado_ha": 11.2,
+     "sobrante_dominio_quitado_ha": 0.1,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_gsw_1": {
+     "quita_ha": 16.1,
+     "sobrante_quitado_ha": 0.8,
+     "sobrante_dominio_quitado_ha": 11.4,
+     "referencia_perdida_ha": 0.8,
+     "referencia_perdida_pct": 0.005
+    },
+    "agua_gsw_5": {
+     "quita_ha": 14.7,
+     "sobrante_quitado_ha": 0.6,
+     "sobrante_dominio_quitado_ha": 10.3,
+     "referencia_perdida_ha": 0.8,
+     "referencia_perdida_pct": 0.004
+    },
+    "agua_gsw_10": {
+     "quita_ha": 13.4,
+     "sobrante_quitado_ha": 0.2,
+     "sobrante_dominio_quitado_ha": 9.8,
+     "referencia_perdida_ha": 0.7,
+     "referencia_perdida_pct": 0.004
+    },
+    "agua_gsw_25": {
+     "quita_ha": 9.9,
+     "sobrante_quitado_ha": 0.2,
+     "sobrante_dominio_quitado_ha": 7.6,
+     "referencia_perdida_ha": 0.5,
+     "referencia_perdida_pct": 0.003
+    },
+    "agua_gsw_50": {
+     "quita_ha": 2.4,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": 1.5,
+     "referencia_perdida_ha": 0.3,
+     "referencia_perdida_pct": 0.002
+    },
+    "agua_gsw_1_por_componente": {
+     "quita_ha": 10.3,
+     "sobrante_quitado_ha": 1.1,
+     "sobrante_dominio_quitado_ha": 9.1,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_worldcover_80": {
+     "quita_ha": 22.8,
+     "sobrante_quitado_ha": 1.9,
+     "sobrante_dominio_quitado_ha": 15.0,
+     "referencia_perdida_ha": 1.2,
+     "referencia_perdida_pct": 0.007
+    },
+    "agua_gsw_10_fuera_de_worldcover_80": {
+     "quita_ha": 3.5,
+     "sobrante_quitado_ha": 0.1,
+     "sobrante_dominio_quitado_ha": 2.0,
+     "referencia_perdida_ha": 0.5,
+     "referencia_perdida_pct": 0.003
+    },
+    "urbano_worldcover_50": {
+     "quita_ha": 226.2,
+     "sobrante_quitado_ha": 11.4,
+     "sobrante_dominio_quitado_ha": 86.6,
+     "referencia_perdida_ha": 100.3,
+     "referencia_perdida_pct": 0.566
+    },
+    "cicatriz_0m_y_gsw_1": {
+     "quita_ha": 30.0,
+     "sobrante_quitado_ha": 13.2,
+     "sobrante_dominio_quitado_ha": 11.7,
+     "referencia_perdida_ha": 1.4,
+     "referencia_perdida_pct": 0.008
+    },
+    "cicatriz_0m_y_gsw_10": {
+     "quita_ha": 27.4,
+     "sobrante_quitado_ha": 12.7,
+     "sobrante_dominio_quitado_ha": 10.2,
+     "referencia_perdida_ha": 1.3,
+     "referencia_perdida_pct": 0.007
+    }
+   },
+   "segundos_total": 23.5
+  },
+  "cb-por-defecto": {
+   "muestra": "en muestra",
+   "escala_m": 20.0,
+   "segundos_deteccion": 2.1,
+   "quemado_ha": 19301.9,
+   "fuego_ha": 209.8,
+   "referencia_detectada_ha": 17676.4,
+   "sobrante_ha": 58.6,
+   "focos": {
+    "mismo_dia": 3247,
+    "30_dias": 10511,
+    "anios_anteriores": 325
+   },
+   "sobrante_por_etiqueta": {
+    "sin nombre externo: pasto": 29.3,
+    "sin nombre externo: urbano": 10.3,
+    "cicatriz de un año anterior (EFFIS)": 5.3,
+    "perímetro EFFIS del propio incendio (fuera de la referencia)": 5.1,
+    "sin nombre externo: arbolado": 2.1,
+    "sin nombre externo: cultivo": 1.6,
+    "foco térmico de los 30 días previos": 1.6,
+    "sin nombre externo: suelo desnudo": 1.2,
+    "sin nombre externo: agua": 1.0,
+    "orilla o vaso de embalse (GSW 1-49 % de los meses)": 0.6,
+    "sin nombre externo: matorral": 0.4,
+    "otro incendio de este año (EFFIS)": 0.1,
+    "agua (GSW ≥ 50 % de los meses)": 0.0
+   },
+   "sobrante_por_etiqueta_por_componente": {
+    "sin nombre externo: pasto": 29.4,
+    "sin nombre externo: urbano": 10.5,
+    "cicatriz de un año anterior (EFFIS)": 5.1,
+    "perímetro EFFIS del propio incendio (fuera de la referencia)": 5.1,
+    "sin nombre externo: arbolado": 2.1,
+    "sin nombre externo: cultivo": 1.6,
+    "foco térmico de los 30 días previos": 1.6,
+    "sin nombre externo: agua": 1.5,
+    "sin nombre externo: suelo desnudo": 1.2,
+    "sin nombre externo: matorral": 0.4,
+    "otro incendio de este año (EFFIS)": 0.1
+   },
+   "sobrante_trozos": 160,
+   "perimetros_en_el_sobrante_ha": {
+    "sin municipio 2026-07-22 (66098 ha, GWIS NRT) [principal]": 4.4
+   },
+   "dominio": {
+    "productos": [
+     "AOI02_DEL_M2",
+     "AOI03_DEL_M2"
+    ],
+    "sobrante_lejos_del_borde_ha": 312.5,
+    "sobrante_en_el_borde_ha": 2281.2,
+    "por_etiqueta": {
+     "perímetro EFFIS del propio incendio (fuera de la referencia)": 244.2,
+     "sin nombre externo: urbano": 49.9,
+     "sin nombre externo: pasto": 12.0,
+     "sin nombre externo: cultivo": 3.6,
+     "sin nombre externo: arbolado": 1.7,
+     "cicatriz de un año anterior (EFFIS)": 0.4,
+     "orilla o vaso de embalse (GSW 1-49 % de los meses)": 0.3,
+     "sin nombre externo: matorral": 0.1,
+     "sin nombre externo: suelo desnudo": 0.1,
+     "sin nombre externo: agua": 0.1,
+     "otro incendio de este año (EFFIS)": 0.1
+    }
+   },
+   "fuego_fuera": {
+    "ha": 0.04,
+    "con_foco_mismo_dia_a_1km_ha": 0.04,
+    "en_perimetro_effis_de_este_anio_ha": 0.04,
+    "sin_nombre_ha": 0.0
+   },
+   "fuego_total_con_foco_mismo_dia_a_1km_pct": 99.8,
+   "reglas": {
+    "cicatriz_effis_holgura_0m": {
+     "quita_ha": 6.8,
+     "sobrante_quitado_ha": 5.3,
+     "sobrante_dominio_quitado_ha": 0.4,
+     "referencia_perdida_ha": 0.6,
+     "referencia_perdida_pct": 0.003
+    },
+    "cicatriz_effis_holgura_40m": {
+     "quita_ha": 8.0,
+     "sobrante_quitado_ha": 5.7,
+     "sobrante_dominio_quitado_ha": 0.9,
+     "referencia_perdida_ha": 0.8,
+     "referencia_perdida_pct": 0.005
+    },
+    "cicatriz_effis_holgura_100m": {
+     "quita_ha": 9.2,
+     "sobrante_quitado_ha": 6.4,
+     "sobrante_dominio_quitado_ha": 1.2,
+     "referencia_perdida_ha": 1.0,
+     "referencia_perdida_pct": 0.006
+    },
+    "cicatriz_effis_sin_guarda": {
+     "quita_ha": 1204.5,
+     "sobrante_quitado_ha": 5.3,
+     "sobrante_dominio_quitado_ha": 2.2,
+     "referencia_perdida_ha": 1174.3,
+     "referencia_perdida_pct": 6.643
+    },
+    "cicatriz_effis_por_componente": {
+     "quita_ha": 5.4,
+     "sobrante_quitado_ha": 5.1,
+     "sobrante_dominio_quitado_ha": 0.1,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_gsw_1": {
+     "quita_ha": 16.0,
+     "sobrante_quitado_ha": 0.8,
+     "sobrante_dominio_quitado_ha": 11.3,
+     "referencia_perdida_ha": 0.8,
+     "referencia_perdida_pct": 0.005
+    },
+    "agua_gsw_5": {
+     "quita_ha": 14.6,
+     "sobrante_quitado_ha": 0.6,
+     "sobrante_dominio_quitado_ha": 10.3,
+     "referencia_perdida_ha": 0.8,
+     "referencia_perdida_pct": 0.004
+    },
+    "agua_gsw_10": {
+     "quita_ha": 13.3,
+     "sobrante_quitado_ha": 0.2,
+     "sobrante_dominio_quitado_ha": 9.8,
+     "referencia_perdida_ha": 0.7,
+     "referencia_perdida_pct": 0.004
+    },
+    "agua_gsw_25": {
+     "quita_ha": 9.9,
+     "sobrante_quitado_ha": 0.2,
+     "sobrante_dominio_quitado_ha": 7.6,
+     "referencia_perdida_ha": 0.5,
+     "referencia_perdida_pct": 0.003
+    },
+    "agua_gsw_50": {
+     "quita_ha": 2.4,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": 1.5,
+     "referencia_perdida_ha": 0.3,
+     "referencia_perdida_pct": 0.002
+    },
+    "agua_gsw_1_por_componente": {
+     "quita_ha": 10.3,
+     "sobrante_quitado_ha": 1.1,
+     "sobrante_dominio_quitado_ha": 9.1,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_worldcover_80": {
+     "quita_ha": 22.6,
+     "sobrante_quitado_ha": 1.9,
+     "sobrante_dominio_quitado_ha": 15.0,
+     "referencia_perdida_ha": 1.2,
+     "referencia_perdida_pct": 0.007
+    },
+    "agua_gsw_10_fuera_de_worldcover_80": {
+     "quita_ha": 3.4,
+     "sobrante_quitado_ha": 0.1,
+     "sobrante_dominio_quitado_ha": 2.0,
+     "referencia_perdida_ha": 0.5,
+     "referencia_perdida_pct": 0.003
+    },
+    "urbano_worldcover_50": {
+     "quita_ha": 224.1,
+     "sobrante_quitado_ha": 10.5,
+     "sobrante_dominio_quitado_ha": 85.8,
+     "referencia_perdida_ha": 99.7,
+     "referencia_perdida_pct": 0.564
+    },
+    "cicatriz_0m_y_gsw_1": {
+     "quita_ha": 22.6,
+     "sobrante_quitado_ha": 6.0,
+     "sobrante_dominio_quitado_ha": 11.6,
+     "referencia_perdida_ha": 1.4,
+     "referencia_perdida_pct": 0.008
+    },
+    "cicatriz_0m_y_gsw_10": {
+     "quita_ha": 20.0,
+     "sobrante_quitado_ha": 5.5,
+     "sobrante_dominio_quitado_ha": 10.1,
+     "referencia_perdida_ha": 1.3,
+     "referencia_perdida_pct": 0.007
+    }
+   },
+   "segundos_total": 20.5
+  },
+  "jpg": {
+   "muestra": "en muestra",
+   "escala_m": 20.0,
+   "segundos_deteccion": 1.2,
+   "quemado_ha": 16860.4,
+   "fuego_ha": 14.4,
+   "referencia_detectada_ha": 15946.4,
+   "sobrante_ha": 33.8,
+   "focos": {
+    "mismo_dia": 3247,
+    "30_dias": 10511,
+    "anios_anteriores": 325
+   },
+   "sobrante_por_etiqueta": {
+    "sin nombre externo: pasto": 22.3,
+    "perímetro EFFIS del propio incendio (fuera de la referencia)": 3.1,
+    "cicatriz de un año anterior (EFFIS)": 3.0,
+    "sin nombre externo: urbano": 2.1,
+    "sin nombre externo: arbolado": 0.9,
+    "sin nombre externo: suelo desnudo": 0.6,
+    "foco térmico de los 30 días previos": 0.6,
+    "sin nombre externo: matorral": 0.4,
+    "sin nombre externo: cultivo": 0.4,
+    "sin nombre externo: agua": 0.3,
+    "orilla o vaso de embalse (GSW 1-49 % de los meses)": 0.3
+   },
+   "sobrante_por_etiqueta_por_componente": {
+    "sin nombre externo: pasto": 22.3,
+    "perímetro EFFIS del propio incendio (fuera de la referencia)": 3.1,
+    "cicatriz de un año anterior (EFFIS)": 2.9,
+    "sin nombre externo: urbano": 2.0,
+    "sin nombre externo: arbolado": 0.9,
+    "sin nombre externo: suelo desnudo": 0.6,
+    "foco térmico de los 30 días previos": 0.6,
+    "orilla o vaso de embalse (GSW 1-49 % de los meses)": 0.5,
+    "sin nombre externo: matorral": 0.4,
+    "sin nombre externo: cultivo": 0.4,
+    "sin nombre externo: agua": 0.3
+   },
+   "sobrante_trozos": 58,
+   "perimetros_en_el_sobrante_ha": {
+    "sin municipio 2026-07-22 (66098 ha, GWIS NRT) [principal]": 2.8
+   },
+   "dominio": {
+    "productos": [
+     "AOI02_DEL_M2",
+     "AOI03_DEL_M2"
+    ],
+    "sobrante_lejos_del_borde_ha": 114.6,
+    "sobrante_en_el_borde_ha": 1425.9,
+    "por_etiqueta": {
+     "perímetro EFFIS del propio incendio (fuera de la referencia)": 86.8,
+     "sin nombre externo: urbano": 20.3,
+     "sin nombre externo: pasto": 5.0,
+     "sin nombre externo: cultivo": 1.7,
+     "sin nombre externo: arbolado": 0.7,
+     "orilla o vaso de embalse (GSW 1-49 % de los meses)": 0.0
+    }
+   },
+   "fuego_fuera": {
+    "ha": 0.0,
+    "con_foco_mismo_dia_a_1km_ha": 0.0,
+    "en_perimetro_effis_de_este_anio_ha": 0.0,
+    "sin_nombre_ha": 0.0
+   },
+   "fuego_total_con_foco_mismo_dia_a_1km_pct": 100.0,
+   "reglas": {
+    "cicatriz_effis_holgura_0m": {
+     "quita_ha": 3.6,
+     "sobrante_quitado_ha": 3.0,
+     "sobrante_dominio_quitado_ha": 0.0,
+     "referencia_perdida_ha": 0.2,
+     "referencia_perdida_pct": 0.002
+    },
+    "cicatriz_effis_holgura_40m": {
+     "quita_ha": 3.9,
+     "sobrante_quitado_ha": 3.2,
+     "sobrante_dominio_quitado_ha": 0.1,
+     "referencia_perdida_ha": 0.2,
+     "referencia_perdida_pct": 0.002
+    },
+    "cicatriz_effis_holgura_100m": {
+     "quita_ha": 4.2,
+     "sobrante_quitado_ha": 3.4,
+     "sobrante_dominio_quitado_ha": 0.1,
+     "referencia_perdida_ha": 0.4,
+     "referencia_perdida_pct": 0.002
+    },
+    "cicatriz_effis_sin_guarda": {
+     "quita_ha": 1114.0,
+     "sobrante_quitado_ha": 3.0,
+     "sobrante_dominio_quitado_ha": 0.7,
+     "referencia_perdida_ha": 1093.6,
+     "referencia_perdida_pct": 6.858
+    },
+    "cicatriz_effis_por_componente": {
+     "quita_ha": 3.0,
+     "sobrante_quitado_ha": 2.9,
+     "sobrante_dominio_quitado_ha": 0.0,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_gsw_1": {
+     "quita_ha": 6.8,
+     "sobrante_quitado_ha": 0.4,
+     "sobrante_dominio_quitado_ha": 2.6,
+     "referencia_perdida_ha": 1.0,
+     "referencia_perdida_pct": 0.006
+    },
+    "agua_gsw_5": {
+     "quita_ha": 6.4,
+     "sobrante_quitado_ha": 0.3,
+     "sobrante_dominio_quitado_ha": 2.4,
+     "referencia_perdida_ha": 1.0,
+     "referencia_perdida_pct": 0.006
+    },
+    "agua_gsw_10": {
+     "quita_ha": 5.4,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": 2.2,
+     "referencia_perdida_ha": 0.9,
+     "referencia_perdida_pct": 0.006
+    },
+    "agua_gsw_25": {
+     "quita_ha": 4.2,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": 1.7,
+     "referencia_perdida_ha": 0.8,
+     "referencia_perdida_pct": 0.005
+    },
+    "agua_gsw_50": {
+     "quita_ha": 1.8,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": 0.6,
+     "referencia_perdida_ha": 0.4,
+     "referencia_perdida_pct": 0.003
+    },
+    "agua_gsw_1_por_componente": {
+     "quita_ha": 1.0,
+     "sobrante_quitado_ha": 0.5,
+     "sobrante_dominio_quitado_ha": 0.5,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_worldcover_80": {
+     "quita_ha": 10.4,
+     "sobrante_quitado_ha": 0.7,
+     "sobrante_dominio_quitado_ha": 3.9,
+     "referencia_perdida_ha": 1.2,
+     "referencia_perdida_pct": 0.008
+    },
+    "agua_gsw_10_fuera_de_worldcover_80": {
+     "quita_ha": 1.3,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": 0.3,
+     "referencia_perdida_ha": 0.6,
+     "referencia_perdida_pct": 0.004
+    },
+    "urbano_worldcover_50": {
+     "quita_ha": 134.6,
+     "sobrante_quitado_ha": 2.1,
+     "sobrante_dominio_quitado_ha": 24.4,
+     "referencia_perdida_ha": 83.9,
+     "referencia_perdida_pct": 0.526
+    },
+    "cicatriz_0m_y_gsw_1": {
+     "quita_ha": 10.3,
+     "sobrante_quitado_ha": 3.3,
+     "sobrante_dominio_quitado_ha": 2.6,
+     "referencia_perdida_ha": 1.2,
+     "referencia_perdida_pct": 0.008
+    },
+    "cicatriz_0m_y_gsw_10": {
+     "quita_ha": 9.0,
+     "sobrante_quitado_ha": 3.0,
+     "sobrante_dominio_quitado_ha": 2.2,
+     "referencia_perdida_ha": 1.2,
+     "referencia_perdida_pct": 0.007
+    }
+   },
+   "segundos_total": 15.7
+  },
+  "cb-por-defecto-60m": {
+   "muestra": "en muestra",
+   "escala_m": 60.0,
+   "segundos_deteccion": 0.4,
+   "quemado_ha": 18346.7,
+   "fuego_ha": 239.4,
+   "referencia_detectada_ha": 17077.7,
+   "sobrante_ha": 47.9,
+   "focos": {
+    "mismo_dia": 3247,
+    "30_dias": 10511,
+    "anios_anteriores": 325
+   },
+   "sobrante_por_etiqueta": {
+    "sin nombre externo: pasto": 28.1,
+    "cicatriz de un año anterior (EFFIS)": 6.5,
+    "perímetro EFFIS del propio incendio (fuera de la referencia)": 4.7,
+    "sin nombre externo: urbano": 2.2,
+    "sin nombre externo: agua": 2.2,
+    "foco térmico de los 30 días previos": 1.4,
+    "sin nombre externo: arbolado": 1.1,
+    "sin nombre externo: cultivo": 1.1,
+    "sin nombre externo: matorral": 0.4,
+    "orilla o vaso de embalse (GSW 1-49 % de los meses)": 0.4
+   },
+   "sobrante_por_etiqueta_por_componente": {
+    "sin nombre externo: pasto": 28.1,
+    "cicatriz de un año anterior (EFFIS)": 6.5,
+    "perímetro EFFIS del propio incendio (fuera de la referencia)": 4.7,
+    "sin nombre externo: urbano": 2.2,
+    "sin nombre externo: agua": 1.8,
+    "foco térmico de los 30 días previos": 1.4,
+    "sin nombre externo: arbolado": 1.1,
+    "sin nombre externo: cultivo": 1.1,
+    "orilla o vaso de embalse (GSW 1-49 % de los meses)": 0.7,
+    "sin nombre externo: matorral": 0.4
+   },
+   "sobrante_trozos": 37,
+   "perimetros_en_el_sobrante_ha": {
+    "sin municipio 2026-07-22 (66098 ha, GWIS NRT) [principal]": 4.0
+   },
+   "dominio": {
+    "productos": [
+     "AOI02_DEL_M2",
+     "AOI03_DEL_M2"
+    ],
+    "sobrante_lejos_del_borde_ha": 2232.7,
+    "sobrante_en_el_borde_ha": 0.0,
+    "por_etiqueta": {
+     "perímetro EFFIS del propio incendio (fuera de la referencia)": 2102.8,
+     "sin nombre externo: urbano": 61.6,
+     "sin nombre externo: pasto": 53.3,
+     "sin nombre externo: cultivo": 9.7,
+     "sin nombre externo: arbolado": 5.0,
+     "sin nombre externo: agua": 0.4
+    }
+   },
+   "fuego_fuera": {
+    "ha": 0.0,
+    "con_foco_mismo_dia_a_1km_ha": 0.0,
+    "en_perimetro_effis_de_este_anio_ha": 0.0,
+    "sin_nombre_ha": 0.0
+   },
+   "fuego_total_con_foco_mismo_dia_a_1km_pct": 100.0,
+   "reglas": {
+    "cicatriz_effis_holgura_0m": {
+     "quita_ha": 7.2,
+     "sobrante_quitado_ha": 6.5,
+     "sobrante_dominio_quitado_ha": 0.0,
+     "referencia_perdida_ha": 0.7,
+     "referencia_perdida_pct": 0.004
+    },
+    "cicatriz_effis_holgura_40m": {
+     "quita_ha": 7.2,
+     "sobrante_quitado_ha": 6.5,
+     "sobrante_dominio_quitado_ha": 0.0,
+     "referencia_perdida_ha": 0.7,
+     "referencia_perdida_pct": 0.004
+    },
+    "cicatriz_effis_holgura_100m": {
+     "quita_ha": 8.3,
+     "sobrante_quitado_ha": 6.8,
+     "sobrante_dominio_quitado_ha": 0.7,
+     "referencia_perdida_ha": 0.7,
+     "referencia_perdida_pct": 0.004
+    },
+    "cicatriz_effis_sin_guarda": {
+     "quita_ha": 1179.0,
+     "sobrante_quitado_ha": 6.5,
+     "sobrante_dominio_quitado_ha": 64.8,
+     "referencia_perdida_ha": 1155.2,
+     "referencia_perdida_pct": 6.765
+    },
+    "cicatriz_effis_por_componente": {
+     "quita_ha": 6.5,
+     "sobrante_quitado_ha": 6.5,
+     "sobrante_dominio_quitado_ha": 0.0,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_gsw_1": {
+     "quita_ha": 16.2,
+     "sobrante_quitado_ha": 0.4,
+     "sobrante_dominio_quitado_ha": 15.8,
+     "referencia_perdida_ha": 0.7,
+     "referencia_perdida_pct": 0.004
+    },
+    "agua_gsw_5": {
+     "quita_ha": 14.4,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": 14.4,
+     "referencia_perdida_ha": 0.7,
+     "referencia_perdida_pct": 0.004
+    },
+    "agua_gsw_10": {
+     "quita_ha": 14.0,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": 14.0,
+     "referencia_perdida_ha": 0.7,
+     "referencia_perdida_pct": 0.004
+    },
+    "agua_gsw_25": {
+     "quita_ha": 10.8,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": 10.8,
+     "referencia_perdida_ha": 0.4,
+     "referencia_perdida_pct": 0.002
+    },
+    "agua_gsw_50": {
+     "quita_ha": 6.5,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": 6.5,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_gsw_1_por_componente": {
+     "quita_ha": 2.9,
+     "sobrante_quitado_ha": 0.7,
+     "sobrante_dominio_quitado_ha": 2.2,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_worldcover_80": {
+     "quita_ha": 29.9,
+     "sobrante_quitado_ha": 2.9,
+     "sobrante_dominio_quitado_ha": 26.6,
+     "referencia_perdida_ha": 3.2,
+     "referencia_perdida_pct": 0.019
+    },
+    "agua_gsw_10_fuera_de_worldcover_80": {
+     "quita_ha": 1.8,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": 1.8,
+     "referencia_perdida_ha": 0.4,
+     "referencia_perdida_pct": 0.002
+    },
+    "urbano_worldcover_50": {
+     "quita_ha": 156.2,
+     "sobrante_quitado_ha": 2.2,
+     "sobrante_dominio_quitado_ha": 103.7,
+     "referencia_perdida_ha": 55.8,
+     "referencia_perdida_pct": 0.327
+    },
+    "cicatriz_0m_y_gsw_1": {
+     "quita_ha": 23.4,
+     "sobrante_quitado_ha": 6.8,
+     "sobrante_dominio_quitado_ha": 15.8,
+     "referencia_perdida_ha": 1.4,
+     "referencia_perdida_pct": 0.008
+    },
+    "cicatriz_0m_y_gsw_10": {
+     "quita_ha": 21.2,
+     "sobrante_quitado_ha": 6.5,
+     "sobrante_dominio_quitado_ha": 14.0,
+     "referencia_perdida_ha": 1.4,
+     "referencia_perdida_pct": 0.008
+    }
+   },
+   "segundos_total": 6.1
+  }
+ },
+ "29jul": {
+  "png-lineal": {
+   "muestra": "fuera de muestra",
+   "escala_m": 20.0,
+   "segundos_deteccion": 2.0,
+   "quemado_ha": 44094.4,
+   "fuego_ha": 0.2,
+   "referencia_detectada_ha": 41685.2,
+   "sobrante_ha": 15.3,
+   "focos": {
+    "mismo_dia": 1,
+    "30_dias": 11783,
+    "anios_anteriores": 325
+   },
+   "sobrante_por_etiqueta": {
+    "sin nombre externo: urbano": 5.0,
+    "orilla o vaso de embalse (GSW 1-49 % de los meses)": 3.1,
+    "sin nombre externo: agua": 2.2,
+    "sin nombre externo: pasto": 1.2,
+    "foco térmico de los 30 días previos": 1.2,
+    "sin nombre externo: suelo desnudo": 0.7,
+    "cicatriz de un año anterior (EFFIS)": 0.7,
+    "agua (GSW ≥ 50 % de los meses)": 0.6,
+    "perímetro EFFIS del propio incendio (fuera de la referencia)": 0.5,
+    "sin nombre externo: arbolado": 0.0
+   },
+   "sobrante_por_etiqueta_por_componente": {
+    "sin nombre externo: urbano": 5.1,
+    "orilla o vaso de embalse (GSW 1-49 % de los meses)": 3.7,
+    "sin nombre externo: agua": 2.2,
+    "sin nombre externo: pasto": 1.2,
+    "foco térmico de los 30 días previos": 1.2,
+    "sin nombre externo: suelo desnudo": 0.7,
+    "cicatriz de un año anterior (EFFIS)": 0.7,
+    "perímetro EFFIS del propio incendio (fuera de la referencia)": 0.5,
+    "sin nombre externo: arbolado": 0.0
+   },
+   "sobrante_trozos": 61,
+   "perimetros_en_el_sobrante_ha": {},
+   "fuego_fuera": {
+    "ha": 0.0,
+    "con_foco_mismo_dia_a_1km_ha": 0.0,
+    "en_perimetro_effis_de_este_anio_ha": 0.0,
+    "sin_nombre_ha": 0.0
+   },
+   "fuego_total_con_foco_mismo_dia_a_1km_pct": 0.0,
+   "reglas": {
+    "cicatriz_effis_holgura_0m": {
+     "quita_ha": 5.6,
+     "sobrante_quitado_ha": 0.7,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 2.0,
+     "referencia_perdida_pct": 0.005
+    },
+    "cicatriz_effis_holgura_40m": {
+     "quita_ha": 7.2,
+     "sobrante_quitado_ha": 1.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 2.5,
+     "referencia_perdida_pct": 0.006
+    },
+    "cicatriz_effis_holgura_100m": {
+     "quita_ha": 8.7,
+     "sobrante_quitado_ha": 1.5,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 3.2,
+     "referencia_perdida_pct": 0.008
+    },
+    "cicatriz_effis_sin_guarda": {
+     "quita_ha": 2147.4,
+     "sobrante_quitado_ha": 0.7,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 2054.0,
+     "referencia_perdida_pct": 4.927
+    },
+    "cicatriz_effis_por_componente": {
+     "quita_ha": 1.4,
+     "sobrante_quitado_ha": 0.7,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.5,
+     "referencia_perdida_pct": 0.001
+    },
+    "agua_gsw_1": {
+     "quita_ha": 105.6,
+     "sobrante_quitado_ha": 3.8,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 7.0,
+     "referencia_perdida_pct": 0.017
+    },
+    "agua_gsw_5": {
+     "quita_ha": 99.5,
+     "sobrante_quitado_ha": 3.6,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 6.6,
+     "referencia_perdida_pct": 0.016
+    },
+    "agua_gsw_10": {
+     "quita_ha": 95.3,
+     "sobrante_quitado_ha": 3.3,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 6.3,
+     "referencia_perdida_pct": 0.015
+    },
+    "agua_gsw_25": {
+     "quita_ha": 79.6,
+     "sobrante_quitado_ha": 2.9,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 5.2,
+     "referencia_perdida_pct": 0.012
+    },
+    "agua_gsw_50": {
+     "quita_ha": 35.2,
+     "sobrante_quitado_ha": 0.7,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 2.2,
+     "referencia_perdida_pct": 0.005
+    },
+    "agua_gsw_1_por_componente": {
+     "quita_ha": 21.3,
+     "sobrante_quitado_ha": 3.8,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.1,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_worldcover_80": {
+     "quita_ha": 124.0,
+     "sobrante_quitado_ha": 6.3,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 9.5,
+     "referencia_perdida_pct": 0.023
+    },
+    "agua_gsw_10_fuera_de_worldcover_80": {
+     "quita_ha": 13.1,
+     "sobrante_quitado_ha": 0.1,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 2.3,
+     "referencia_perdida_pct": 0.006
+    },
+    "urbano_worldcover_50": {
+     "quita_ha": 194.5,
+     "sobrante_quitado_ha": 5.2,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 127.1,
+     "referencia_perdida_pct": 0.305
+    },
+    "cicatriz_0m_y_gsw_1": {
+     "quita_ha": 111.1,
+     "sobrante_quitado_ha": 4.5,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 9.0,
+     "referencia_perdida_pct": 0.022
+    },
+    "cicatriz_0m_y_gsw_10": {
+     "quita_ha": 100.9,
+     "sobrante_quitado_ha": 4.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 8.4,
+     "referencia_perdida_pct": 0.02
+    }
+   },
+   "segundos_total": 13.2
+  },
+  "cb-por-defecto": {
+   "muestra": "fuera de muestra",
+   "escala_m": 20.0,
+   "segundos_deteccion": 2.6,
+   "quemado_ha": 44388.8,
+   "fuego_ha": 2.6,
+   "referencia_detectada_ha": 41866.9,
+   "sobrante_ha": 16.5,
+   "focos": {
+    "mismo_dia": 1,
+    "30_dias": 11783,
+    "anios_anteriores": 325
+   },
+   "sobrante_por_etiqueta": {
+    "sin nombre externo: urbano": 6.9,
+    "sin nombre externo: cultivo": 2.3,
+    "sin nombre externo: agua": 1.9,
+    "sin nombre externo: pasto": 1.6,
+    "foco térmico de los 30 días previos": 1.2,
+    "sin nombre externo: suelo desnudo": 0.7,
+    "cicatriz de un año anterior (EFFIS)": 0.7,
+    "orilla o vaso de embalse (GSW 1-49 % de los meses)": 0.5,
+    "perímetro EFFIS del propio incendio (fuera de la referencia)": 0.5,
+    "agua (GSW ≥ 50 % de los meses)": 0.1,
+    "sin nombre externo: arbolado": 0.0
+   },
+   "sobrante_por_etiqueta_por_componente": {
+    "sin nombre externo: urbano": 7.0,
+    "sin nombre externo: cultivo": 2.3,
+    "sin nombre externo: agua": 2.2,
+    "sin nombre externo: pasto": 1.6,
+    "foco térmico de los 30 días previos": 1.2,
+    "sin nombre externo: suelo desnudo": 0.7,
+    "cicatriz de un año anterior (EFFIS)": 0.7,
+    "perímetro EFFIS del propio incendio (fuera de la referencia)": 0.5,
+    "orilla o vaso de embalse (GSW 1-49 % de los meses)": 0.2,
+    "sin nombre externo: arbolado": 0.0,
+    "agua (GSW ≥ 50 % de los meses)": 0.0
+   },
+   "sobrante_trozos": 65,
+   "perimetros_en_el_sobrante_ha": {},
+   "fuego_fuera": {
+    "ha": 0.16,
+    "con_foco_mismo_dia_a_1km_ha": 0.0,
+    "en_perimetro_effis_de_este_anio_ha": 0.0,
+    "sin_nombre_ha": 0.16
+   },
+   "fuego_total_con_foco_mismo_dia_a_1km_pct": 0.0,
+   "reglas": {
+    "cicatriz_effis_holgura_0m": {
+     "quita_ha": 5.6,
+     "sobrante_quitado_ha": 0.7,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 2.0,
+     "referencia_perdida_pct": 0.005
+    },
+    "cicatriz_effis_holgura_40m": {
+     "quita_ha": 7.2,
+     "sobrante_quitado_ha": 1.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 2.5,
+     "referencia_perdida_pct": 0.006
+    },
+    "cicatriz_effis_holgura_100m": {
+     "quita_ha": 8.7,
+     "sobrante_quitado_ha": 1.5,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 3.2,
+     "referencia_perdida_pct": 0.008
+    },
+    "cicatriz_effis_sin_guarda": {
+     "quita_ha": 2147.8,
+     "sobrante_quitado_ha": 0.7,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 2054.3,
+     "referencia_perdida_pct": 4.907
+    },
+    "cicatriz_effis_por_componente": {
+     "quita_ha": 1.4,
+     "sobrante_quitado_ha": 0.7,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.5,
+     "referencia_perdida_pct": 0.001
+    },
+    "agua_gsw_1": {
+     "quita_ha": 109.3,
+     "sobrante_quitado_ha": 0.7,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 7.0,
+     "referencia_perdida_pct": 0.017
+    },
+    "agua_gsw_5": {
+     "quita_ha": 102.9,
+     "sobrante_quitado_ha": 0.6,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 6.6,
+     "referencia_perdida_pct": 0.016
+    },
+    "agua_gsw_10": {
+     "quita_ha": 98.4,
+     "sobrante_quitado_ha": 0.4,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 6.3,
+     "referencia_perdida_pct": 0.015
+    },
+    "agua_gsw_25": {
+     "quita_ha": 81.7,
+     "sobrante_quitado_ha": 0.3,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 5.2,
+     "referencia_perdida_pct": 0.012
+    },
+    "agua_gsw_50": {
+     "quita_ha": 35.4,
+     "sobrante_quitado_ha": 0.1,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 2.2,
+     "referencia_perdida_pct": 0.005
+    },
+    "agua_gsw_1_por_componente": {
+     "quita_ha": 18.0,
+     "sobrante_quitado_ha": 0.3,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.2,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_worldcover_80": {
+     "quita_ha": 127.2,
+     "sobrante_quitado_ha": 2.8,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 9.6,
+     "referencia_perdida_pct": 0.023
+    },
+    "agua_gsw_10_fuera_de_worldcover_80": {
+     "quita_ha": 14.0,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 2.3,
+     "referencia_perdida_pct": 0.006
+    },
+    "urbano_worldcover_50": {
+     "quita_ha": 211.6,
+     "sobrante_quitado_ha": 7.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 127.4,
+     "referencia_perdida_pct": 0.304
+    },
+    "cicatriz_0m_y_gsw_1": {
+     "quita_ha": 114.8,
+     "sobrante_quitado_ha": 1.3,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 9.0,
+     "referencia_perdida_pct": 0.022
+    },
+    "cicatriz_0m_y_gsw_10": {
+     "quita_ha": 104.0,
+     "sobrante_quitado_ha": 1.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 8.4,
+     "referencia_perdida_pct": 0.02
+    }
+   },
+   "segundos_total": 11.1
+  },
+  "jpg": {
+   "muestra": "fuera de muestra",
+   "escala_m": 20.0,
+   "segundos_deteccion": 1.5,
+   "quemado_ha": 39835.6,
+   "fuego_ha": 0.0,
+   "referencia_detectada_ha": 37462.8,
+   "sobrante_ha": 541.6,
+   "focos": {
+    "mismo_dia": 1,
+    "30_dias": 11783,
+    "anios_anteriores": 325
+   },
+   "sobrante_por_etiqueta": {
+    "cicatriz de un año anterior (EFFIS)": 260.2,
+    "sin nombre externo: pasto": 91.4,
+    "sin nombre externo: urbano": 80.6,
+    "sin nombre externo: cultivo": 56.2,
+    "perímetro EFFIS del propio incendio (fuera de la referencia)": 19.5,
+    "agua (GSW ≥ 50 % de los meses)": 9.7,
+    "sin nombre externo: suelo desnudo": 7.8,
+    "orilla o vaso de embalse (GSW 1-49 % de los meses)": 6.7,
+    "sin nombre externo: arbolado": 5.7,
+    "foco térmico de los 30 días previos": 1.5,
+    "sin nombre externo: matorral": 0.8,
+    "foco térmico de un año anterior": 0.8,
+    "sin nombre externo: agua": 0.6
+   },
+   "sobrante_por_etiqueta_por_componente": {
+    "cicatriz de un año anterior (EFFIS)": 263.7,
+    "sin nombre externo: pasto": 90.6,
+    "sin nombre externo: urbano": 81.4,
+    "sin nombre externo: cultivo": 53.8,
+    "perímetro EFFIS del propio incendio (fuera de la referencia)": 19.4,
+    "agua (GSW ≥ 50 % de los meses)": 16.2,
+    "sin nombre externo: suelo desnudo": 7.8,
+    "sin nombre externo: arbolado": 4.6,
+    "foco térmico de los 30 días previos": 1.9,
+    "sin nombre externo: matorral": 0.8,
+    "orilla o vaso de embalse (GSW 1-49 % de los meses)": 0.7,
+    "foco térmico de un año anterior": 0.4,
+    "sin nombre externo: agua": 0.3
+   },
+   "sobrante_trozos": 392,
+   "perimetros_en_el_sobrante_ha": {
+    "sin municipio 2026-07-22 (66098 ha, GWIS NRT) [principal]": 9.9,
+    "sin municipio 2026-07-22 (384 ha, GWIS NRT) [principal]": 5.7,
+    "sin municipio 2026-07-25 (351 ha, GWIS NRT) [principal]": 3.1
+   },
+   "fuego_fuera": {
+    "ha": 0.0,
+    "con_foco_mismo_dia_a_1km_ha": 0.0,
+    "en_perimetro_effis_de_este_anio_ha": 0.0,
+    "sin_nombre_ha": 0.0
+   },
+   "fuego_total_con_foco_mismo_dia_a_1km_pct": null,
+   "reglas": {
+    "cicatriz_effis_holgura_0m": {
+     "quita_ha": 264.9,
+     "sobrante_quitado_ha": 260.2,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 1.3,
+     "referencia_perdida_pct": 0.003
+    },
+    "cicatriz_effis_holgura_40m": {
+     "quita_ha": 267.9,
+     "sobrante_quitado_ha": 262.7,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 1.5,
+     "referencia_perdida_pct": 0.004
+    },
+    "cicatriz_effis_holgura_100m": {
+     "quita_ha": 274.9,
+     "sobrante_quitado_ha": 269.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 2.2,
+     "referencia_perdida_pct": 0.006
+    },
+    "cicatriz_effis_sin_guarda": {
+     "quita_ha": 2167.2,
+     "sobrante_quitado_ha": 262.4,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 1837.3,
+     "referencia_perdida_pct": 4.904
+    },
+    "cicatriz_effis_por_componente": {
+     "quita_ha": 265.5,
+     "sobrante_quitado_ha": 263.7,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.4,
+     "referencia_perdida_pct": 0.001
+    },
+    "agua_gsw_1": {
+     "quita_ha": 124.3,
+     "sobrante_quitado_ha": 16.5,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 8.8,
+     "referencia_perdida_pct": 0.023
+    },
+    "agua_gsw_5": {
+     "quita_ha": 120.3,
+     "sobrante_quitado_ha": 16.2,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 8.4,
+     "referencia_perdida_pct": 0.022
+    },
+    "agua_gsw_10": {
+     "quita_ha": 117.2,
+     "sobrante_quitado_ha": 15.9,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 8.3,
+     "referencia_perdida_pct": 0.022
+    },
+    "agua_gsw_25": {
+     "quita_ha": 103.2,
+     "sobrante_quitado_ha": 15.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 7.0,
+     "referencia_perdida_pct": 0.019
+    },
+    "agua_gsw_50": {
+     "quita_ha": 54.0,
+     "sobrante_quitado_ha": 9.7,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 2.2,
+     "referencia_perdida_pct": 0.006
+    },
+    "agua_gsw_1_por_componente": {
+     "quita_ha": 39.2,
+     "sobrante_quitado_ha": 16.9,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 2.0,
+     "referencia_perdida_pct": 0.005
+    },
+    "agua_worldcover_80": {
+     "quita_ha": 135.0,
+     "sobrante_quitado_ha": 16.4,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 10.0,
+     "referencia_perdida_pct": 0.027
+    },
+    "agua_gsw_10_fuera_de_worldcover_80": {
+     "quita_ha": 11.5,
+     "sobrante_quitado_ha": 0.6,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 2.2,
+     "referencia_perdida_pct": 0.006
+    },
+    "urbano_worldcover_50": {
+     "quita_ha": 340.6,
+     "sobrante_quitado_ha": 93.1,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 107.2,
+     "referencia_perdida_pct": 0.286
+    },
+    "cicatriz_0m_y_gsw_1": {
+     "quita_ha": 389.1,
+     "sobrante_quitado_ha": 276.7,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 10.0,
+     "referencia_perdida_pct": 0.027
+    },
+    "cicatriz_0m_y_gsw_10": {
+     "quita_ha": 382.0,
+     "sobrante_quitado_ha": 276.1,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 9.6,
+     "referencia_perdida_pct": 0.026
+    }
+   },
+   "segundos_total": 10.1
+  },
+  "cb-por-defecto-60m": {
+   "muestra": "fuera de muestra",
+   "escala_m": 60.0,
+   "segundos_deteccion": 0.4,
+   "quemado_ha": 42023.2,
+   "fuego_ha": 2.2,
+   "referencia_detectada_ha": 40059.4,
+   "sobrante_ha": 9.7,
+   "focos": {
+    "mismo_dia": 1,
+    "30_dias": 11783,
+    "anios_anteriores": 325
+   },
+   "sobrante_por_etiqueta": {
+    "agua (GSW ≥ 50 % de los meses)": 2.5,
+    "sin nombre externo: urbano": 2.2,
+    "sin nombre externo: agua": 1.8,
+    "orilla o vaso de embalse (GSW 1-49 % de los meses)": 1.4,
+    "foco térmico de los 30 días previos": 1.1,
+    "sin nombre externo: suelo desnudo": 0.4,
+    "cicatriz de un año anterior (EFFIS)": 0.4
+   },
+   "sobrante_por_etiqueta_por_componente": {
+    "agua (GSW ≥ 50 % de los meses)": 4.0,
+    "sin nombre externo: urbano": 2.2,
+    "sin nombre externo: agua": 1.8,
+    "foco térmico de los 30 días previos": 1.1,
+    "cicatriz de un año anterior (EFFIS)": 0.4,
+    "orilla o vaso de embalse (GSW 1-49 % de los meses)": 0.4
+   },
+   "sobrante_trozos": 8,
+   "perimetros_en_el_sobrante_ha": {},
+   "fuego_fuera": {
+    "ha": 0.0,
+    "con_foco_mismo_dia_a_1km_ha": 0.0,
+    "en_perimetro_effis_de_este_anio_ha": 0.0,
+    "sin_nombre_ha": 0.0
+   },
+   "fuego_total_con_foco_mismo_dia_a_1km_pct": 0.0,
+   "reglas": {
+    "cicatriz_effis_holgura_0m": {
+     "quita_ha": 6.8,
+     "sobrante_quitado_ha": 0.4,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 2.2,
+     "referencia_perdida_pct": 0.005
+    },
+    "cicatriz_effis_holgura_40m": {
+     "quita_ha": 6.8,
+     "sobrante_quitado_ha": 0.4,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 2.2,
+     "referencia_perdida_pct": 0.005
+    },
+    "cicatriz_effis_holgura_100m": {
+     "quita_ha": 9.0,
+     "sobrante_quitado_ha": 0.7,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 3.2,
+     "referencia_perdida_pct": 0.008
+    },
+    "cicatriz_effis_sin_guarda": {
+     "quita_ha": 2058.8,
+     "sobrante_quitado_ha": 0.4,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 1968.5,
+     "referencia_perdida_pct": 4.914
+    },
+    "cicatriz_effis_por_componente": {
+     "quita_ha": 0.7,
+     "sobrante_quitado_ha": 0.4,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.4,
+     "referencia_perdida_pct": 0.001
+    },
+    "agua_gsw_1": {
+     "quita_ha": 84.6,
+     "sobrante_quitado_ha": 4.3,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 3.6,
+     "referencia_perdida_pct": 0.009
+    },
+    "agua_gsw_5": {
+     "quita_ha": 80.3,
+     "sobrante_quitado_ha": 4.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 3.2,
+     "referencia_perdida_pct": 0.008
+    },
+    "agua_gsw_10": {
+     "quita_ha": 74.9,
+     "sobrante_quitado_ha": 4.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 2.9,
+     "referencia_perdida_pct": 0.007
+    },
+    "agua_gsw_25": {
+     "quita_ha": 61.6,
+     "sobrante_quitado_ha": 3.6,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 1.4,
+     "referencia_perdida_pct": 0.004
+    },
+    "agua_gsw_50": {
+     "quita_ha": 29.5,
+     "sobrante_quitado_ha": 2.5,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_gsw_1_por_componente": {
+     "quita_ha": 5.8,
+     "sobrante_quitado_ha": 0.7,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_worldcover_80": {
+     "quita_ha": 99.7,
+     "sobrante_quitado_ha": 5.8,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 5.8,
+     "referencia_perdida_pct": 0.014
+    },
+    "agua_gsw_10_fuera_de_worldcover_80": {
+     "quita_ha": 9.4,
+     "sobrante_quitado_ha": 0.4,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 1.8,
+     "referencia_perdida_pct": 0.004
+    },
+    "urbano_worldcover_50": {
+     "quita_ha": 120.2,
+     "sobrante_quitado_ha": 2.2,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 59.4,
+     "referencia_perdida_pct": 0.148
+    },
+    "cicatriz_0m_y_gsw_1": {
+     "quita_ha": 91.1,
+     "sobrante_quitado_ha": 4.3,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 5.8,
+     "referencia_perdida_pct": 0.014
+    },
+    "cicatriz_0m_y_gsw_10": {
+     "quita_ha": 81.4,
+     "sobrante_quitado_ha": 4.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 5.0,
+     "referencia_perdida_pct": 0.013
+    }
+   },
+   "segundos_total": 2.5
+  }
+ },
+ "02ago": {
+  "png-lineal": {
+   "muestra": "fuera de muestra",
+   "escala_m": 20.0,
+   "segundos_deteccion": 1.3,
+   "quemado_ha": 22180.3,
+   "fuego_ha": 0.0,
+   "referencia_detectada_ha": 20390.1,
+   "sobrante_ha": 197.8,
+   "focos": {
+    "mismo_dia": 0,
+    "30_dias": 11806,
+    "anios_anteriores": 325
+   },
+   "sobrante_por_etiqueta": {
+    "sin nombre externo: pasto": 55.0,
+    "sin nombre externo: urbano": 44.9,
+    "sin nombre externo: cultivo": 37.5,
+    "cicatriz de un año anterior (EFFIS)": 36.8,
+    "perímetro EFFIS del propio incendio (fuera de la referencia)": 11.9,
+    "sin nombre externo: arbolado": 4.6,
+    "foco térmico de los 30 días previos": 2.0,
+    "sin nombre externo: suelo desnudo": 1.5,
+    "sin nombre externo: agua": 1.4,
+    "foco térmico de un año anterior": 1.4,
+    "sin nombre externo: matorral": 0.4,
+    "orilla o vaso de embalse (GSW 1-49 % de los meses)": 0.3,
+    "agua (GSW ≥ 50 % de los meses)": 0.0
+   },
+   "sobrante_por_etiqueta_por_componente": {
+    "sin nombre externo: pasto": 55.9,
+    "sin nombre externo: urbano": 44.1,
+    "cicatriz de un año anterior (EFFIS)": 38.6,
+    "sin nombre externo: cultivo": 35.6,
+    "perímetro EFFIS del propio incendio (fuera de la referencia)": 13.9,
+    "sin nombre externo: arbolado": 3.3,
+    "foco térmico de los 30 días previos": 1.7,
+    "sin nombre externo: suelo desnudo": 1.5,
+    "sin nombre externo: agua": 1.2,
+    "foco térmico de un año anterior": 0.8,
+    "orilla o vaso de embalse (GSW 1-49 % de los meses)": 0.6,
+    "sin nombre externo: matorral": 0.4
+   },
+   "sobrante_trozos": 489,
+   "perimetros_en_el_sobrante_ha": {
+    "Cadalso de los Vidrios 2019-06-29 (3157 ha, EFFIS) [cicatriz]": 18.0,
+    "sin municipio 2019-06-28 (3911 ha, GWIS NRT) [cicatriz]": 17.2,
+    "sin municipio 2020-02-19 (191 ha, GWIS NRT) [cicatriz]": 13.9,
+    "sin municipio 2026-07-22 (384 ha, GWIS NRT) [principal]": 5.9,
+    "sin municipio 2026-07-22 (66098 ha, GWIS NRT) [principal]": 4.7,
+    "Villa del Prado 2025-06-30 (123 ha, EFFIS) [cicatriz]": 2.9
+   },
+   "fuego_fuera": {
+    "ha": 0.0,
+    "con_foco_mismo_dia_a_1km_ha": 0.0,
+    "en_perimetro_effis_de_este_anio_ha": 0.0,
+    "sin_nombre_ha": 0.0
+   },
+   "fuego_total_con_foco_mismo_dia_a_1km_pct": null,
+   "reglas": {
+    "cicatriz_effis_holgura_0m": {
+     "quita_ha": 38.0,
+     "sobrante_quitado_ha": 36.8,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 1.1,
+     "referencia_perdida_pct": 0.005
+    },
+    "cicatriz_effis_holgura_40m": {
+     "quita_ha": 41.6,
+     "sobrante_quitado_ha": 40.2,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 1.2,
+     "referencia_perdida_pct": 0.006
+    },
+    "cicatriz_effis_holgura_100m": {
+     "quita_ha": 47.4,
+     "sobrante_quitado_ha": 45.4,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 1.5,
+     "referencia_perdida_pct": 0.007
+    },
+    "cicatriz_effis_sin_guarda": {
+     "quita_ha": 1222.2,
+     "sobrante_quitado_ha": 39.1,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 1159.6,
+     "referencia_perdida_pct": 5.687
+    },
+    "cicatriz_effis_por_componente": {
+     "quita_ha": 39.3,
+     "sobrante_quitado_ha": 38.6,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.5,
+     "referencia_perdida_pct": 0.003
+    },
+    "agua_gsw_1": {
+     "quita_ha": 18.5,
+     "sobrante_quitado_ha": 0.4,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 2.1,
+     "referencia_perdida_pct": 0.01
+    },
+    "agua_gsw_5": {
+     "quita_ha": 17.0,
+     "sobrante_quitado_ha": 0.3,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 1.8,
+     "referencia_perdida_pct": 0.009
+    },
+    "agua_gsw_10": {
+     "quita_ha": 15.8,
+     "sobrante_quitado_ha": 0.1,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 1.8,
+     "referencia_perdida_pct": 0.009
+    },
+    "agua_gsw_25": {
+     "quita_ha": 13.0,
+     "sobrante_quitado_ha": 0.1,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 1.5,
+     "referencia_perdida_pct": 0.007
+    },
+    "agua_gsw_50": {
+     "quita_ha": 6.0,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.8,
+     "referencia_perdida_pct": 0.004
+    },
+    "agua_gsw_1_por_componente": {
+     "quita_ha": 5.1,
+     "sobrante_quitado_ha": 0.6,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.2,
+     "referencia_perdida_pct": 0.001
+    },
+    "agua_worldcover_80": {
+     "quita_ha": 28.8,
+     "sobrante_quitado_ha": 1.9,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 3.2,
+     "referencia_perdida_pct": 0.015
+    },
+    "agua_gsw_10_fuera_de_worldcover_80": {
+     "quita_ha": 3.5,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 1.0,
+     "referencia_perdida_pct": 0.005
+    },
+    "urbano_worldcover_50": {
+     "quita_ha": 233.4,
+     "sobrante_quitado_ha": 49.6,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 84.2,
+     "referencia_perdida_pct": 0.413
+    },
+    "cicatriz_0m_y_gsw_1": {
+     "quita_ha": 56.5,
+     "sobrante_quitado_ha": 37.2,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 3.2,
+     "referencia_perdida_pct": 0.015
+    },
+    "cicatriz_0m_y_gsw_10": {
+     "quita_ha": 53.8,
+     "sobrante_quitado_ha": 36.9,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 2.8,
+     "referencia_perdida_pct": 0.014
+    }
+   },
+   "segundos_total": 11.5
+  },
+  "cb-por-defecto": {
+   "muestra": "fuera de muestra",
+   "escala_m": 20.0,
+   "segundos_deteccion": 1.8,
+   "quemado_ha": 22298.0,
+   "fuego_ha": 0.0,
+   "referencia_detectada_ha": 20392.9,
+   "sobrante_ha": 283.3,
+   "focos": {
+    "mismo_dia": 0,
+    "30_dias": 11806,
+    "anios_anteriores": 325
+   },
+   "sobrante_por_etiqueta": {
+    "sin nombre externo: cultivo": 87.0,
+    "sin nombre externo: pasto": 68.4,
+    "sin nombre externo: urbano": 50.4,
+    "cicatriz de un año anterior (EFFIS)": 47.7,
+    "perímetro EFFIS del propio incendio (fuera de la referencia)": 12.4,
+    "sin nombre externo: arbolado": 9.2,
+    "sin nombre externo: suelo desnudo": 2.5,
+    "foco térmico de los 30 días previos": 2.0,
+    "foco térmico de un año anterior": 1.6,
+    "sin nombre externo: agua": 1.4,
+    "sin nombre externo: matorral": 0.4,
+    "orilla o vaso de embalse (GSW 1-49 % de los meses)": 0.3,
+    "agua (GSW ≥ 50 % de los meses)": 0.0
+   },
+   "sobrante_por_etiqueta_por_componente": {
+    "sin nombre externo: cultivo": 82.6,
+    "sin nombre externo: pasto": 68.6,
+    "cicatriz de un año anterior (EFFIS)": 56.6,
+    "sin nombre externo: urbano": 49.3,
+    "perímetro EFFIS del propio incendio (fuera de la referencia)": 14.8,
+    "sin nombre externo: arbolado": 4.2,
+    "sin nombre externo: suelo desnudo": 2.5,
+    "foco térmico de los 30 días previos": 1.7,
+    "sin nombre externo: agua": 1.2,
+    "foco térmico de un año anterior": 1.0,
+    "orilla o vaso de embalse (GSW 1-49 % de los meses)": 0.6,
+    "sin nombre externo: matorral": 0.4
+   },
+   "sobrante_trozos": 545,
+   "perimetros_en_el_sobrante_ha": {
+    "sin municipio 2026-07-22 (384 ha, GWIS NRT) [principal]": 5.9,
+    "sin municipio 2026-07-22 (66098 ha, GWIS NRT) [principal]": 5.2
+   },
+   "fuego_fuera": {
+    "ha": 0.0,
+    "con_foco_mismo_dia_a_1km_ha": 0.0,
+    "en_perimetro_effis_de_este_anio_ha": 0.0,
+    "sin_nombre_ha": 0.0
+   },
+   "fuego_total_con_foco_mismo_dia_a_1km_pct": null,
+   "reglas": {
+    "cicatriz_effis_holgura_0m": {
+     "quita_ha": 48.9,
+     "sobrante_quitado_ha": 47.7,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 1.1,
+     "referencia_perdida_pct": 0.005
+    },
+    "cicatriz_effis_holgura_40m": {
+     "quita_ha": 53.8,
+     "sobrante_quitado_ha": 52.4,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 1.2,
+     "referencia_perdida_pct": 0.006
+    },
+    "cicatriz_effis_holgura_100m": {
+     "quita_ha": 62.3,
+     "sobrante_quitado_ha": 60.3,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 1.5,
+     "referencia_perdida_pct": 0.007
+    },
+    "cicatriz_effis_sin_guarda": {
+     "quita_ha": 1233.0,
+     "sobrante_quitado_ha": 50.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 1159.6,
+     "referencia_perdida_pct": 5.686
+    },
+    "cicatriz_effis_por_componente": {
+     "quita_ha": 57.3,
+     "sobrante_quitado_ha": 56.6,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.5,
+     "referencia_perdida_pct": 0.003
+    },
+    "agua_gsw_1": {
+     "quita_ha": 18.5,
+     "sobrante_quitado_ha": 0.4,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 2.1,
+     "referencia_perdida_pct": 0.01
+    },
+    "agua_gsw_5": {
+     "quita_ha": 17.0,
+     "sobrante_quitado_ha": 0.3,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 1.8,
+     "referencia_perdida_pct": 0.009
+    },
+    "agua_gsw_10": {
+     "quita_ha": 15.8,
+     "sobrante_quitado_ha": 0.1,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 1.8,
+     "referencia_perdida_pct": 0.009
+    },
+    "agua_gsw_25": {
+     "quita_ha": 13.0,
+     "sobrante_quitado_ha": 0.1,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 1.5,
+     "referencia_perdida_pct": 0.007
+    },
+    "agua_gsw_50": {
+     "quita_ha": 6.0,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.8,
+     "referencia_perdida_pct": 0.004
+    },
+    "agua_gsw_1_por_componente": {
+     "quita_ha": 5.1,
+     "sobrante_quitado_ha": 0.6,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.2,
+     "referencia_perdida_pct": 0.001
+    },
+    "agua_worldcover_80": {
+     "quita_ha": 28.8,
+     "sobrante_quitado_ha": 2.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 3.2,
+     "referencia_perdida_pct": 0.015
+    },
+    "agua_gsw_10_fuera_de_worldcover_80": {
+     "quita_ha": 3.5,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 1.0,
+     "referencia_perdida_pct": 0.005
+    },
+    "urbano_worldcover_50": {
+     "quita_ha": 248.3,
+     "sobrante_quitado_ha": 58.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 84.4,
+     "referencia_perdida_pct": 0.414
+    },
+    "cicatriz_0m_y_gsw_1": {
+     "quita_ha": 67.4,
+     "sobrante_quitado_ha": 48.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 3.2,
+     "referencia_perdida_pct": 0.015
+    },
+    "cicatriz_0m_y_gsw_10": {
+     "quita_ha": 64.7,
+     "sobrante_quitado_ha": 47.8,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 2.8,
+     "referencia_perdida_pct": 0.014
+    }
+   },
+   "segundos_total": 10.0
+  },
+  "jpg": {
+   "muestra": "fuera de muestra",
+   "escala_m": 20.0,
+   "segundos_deteccion": 1.2,
+   "quemado_ha": 18870.8,
+   "fuego_ha": 0.0,
+   "referencia_detectada_ha": 17967.4,
+   "sobrante_ha": 73.7,
+   "focos": {
+    "mismo_dia": 0,
+    "30_dias": 11806,
+    "anios_anteriores": 325
+   },
+   "sobrante_por_etiqueta": {
+    "sin nombre externo: pasto": 20.7,
+    "cicatriz de un año anterior (EFFIS)": 13.8,
+    "sin nombre externo: cultivo": 13.7,
+    "sin nombre externo: urbano": 13.3,
+    "perímetro EFFIS del propio incendio (fuera de la referencia)": 7.7,
+    "sin nombre externo: arbolado": 1.8,
+    "foco térmico de los 30 días previos": 1.0,
+    "sin nombre externo: suelo desnudo": 0.6,
+    "sin nombre externo: matorral": 0.3,
+    "foco térmico de un año anterior": 0.3,
+    "orilla o vaso de embalse (GSW 1-49 % de los meses)": 0.3,
+    "sin nombre externo: agua": 0.2
+   },
+   "sobrante_por_etiqueta_por_componente": {
+    "sin nombre externo: pasto": 20.6,
+    "sin nombre externo: cultivo": 15.4,
+    "sin nombre externo: urbano": 13.2,
+    "cicatriz de un año anterior (EFFIS)": 11.8,
+    "perímetro EFFIS del propio incendio (fuera de la referencia)": 8.4,
+    "sin nombre externo: arbolado": 1.8,
+    "foco térmico de los 30 días previos": 1.0,
+    "sin nombre externo: suelo desnudo": 0.6,
+    "orilla o vaso de embalse (GSW 1-49 % de los meses)": 0.4,
+    "sin nombre externo: matorral": 0.3,
+    "sin nombre externo: agua": 0.1
+   },
+   "sobrante_trozos": 129,
+   "perimetros_en_el_sobrante_ha": {
+    "sin municipio 2026-07-22 (384 ha, GWIS NRT) [principal]": 5.0,
+    "sin municipio 2026-07-22 (66098 ha, GWIS NRT) [principal]": 2.2
+   },
+   "fuego_fuera": {
+    "ha": 0.0,
+    "con_foco_mismo_dia_a_1km_ha": 0.0,
+    "en_perimetro_effis_de_este_anio_ha": 0.0,
+    "sin_nombre_ha": 0.0
+   },
+   "fuego_total_con_foco_mismo_dia_a_1km_pct": null,
+   "reglas": {
+    "cicatriz_effis_holgura_0m": {
+     "quita_ha": 14.6,
+     "sobrante_quitado_ha": 13.8,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.6,
+     "referencia_perdida_pct": 0.003
+    },
+    "cicatriz_effis_holgura_40m": {
+     "quita_ha": 15.8,
+     "sobrante_quitado_ha": 15.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.6,
+     "referencia_perdida_pct": 0.003
+    },
+    "cicatriz_effis_holgura_100m": {
+     "quita_ha": 17.8,
+     "sobrante_quitado_ha": 16.8,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.7,
+     "referencia_perdida_pct": 0.004
+    },
+    "cicatriz_effis_sin_guarda": {
+     "quita_ha": 1097.0,
+     "sobrante_quitado_ha": 15.6,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 1065.5,
+     "referencia_perdida_pct": 5.93
+    },
+    "cicatriz_effis_por_componente": {
+     "quita_ha": 12.2,
+     "sobrante_quitado_ha": 11.8,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.4,
+     "referencia_perdida_pct": 0.002
+    },
+    "agua_gsw_1": {
+     "quita_ha": 9.4,
+     "sobrante_quitado_ha": 0.3,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 2.0,
+     "referencia_perdida_pct": 0.011
+    },
+    "agua_gsw_5": {
+     "quita_ha": 8.6,
+     "sobrante_quitado_ha": 0.2,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 1.9,
+     "referencia_perdida_pct": 0.01
+    },
+    "agua_gsw_10": {
+     "quita_ha": 7.8,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 1.8,
+     "referencia_perdida_pct": 0.01
+    },
+    "agua_gsw_25": {
+     "quita_ha": 6.6,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 1.6,
+     "referencia_perdida_pct": 0.009
+    },
+    "agua_gsw_50": {
+     "quita_ha": 3.3,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.9,
+     "referencia_perdida_pct": 0.005
+    },
+    "agua_gsw_1_por_componente": {
+     "quita_ha": 2.0,
+     "sobrante_quitado_ha": 0.4,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_worldcover_80": {
+     "quita_ha": 16.2,
+     "sobrante_quitado_ha": 0.4,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 3.3,
+     "referencia_perdida_pct": 0.018
+    },
+    "agua_gsw_10_fuera_de_worldcover_80": {
+     "quita_ha": 1.8,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.9,
+     "referencia_perdida_pct": 0.005
+    },
+    "urbano_worldcover_50": {
+     "quita_ha": 116.9,
+     "sobrante_quitado_ha": 15.6,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 65.9,
+     "referencia_perdida_pct": 0.367
+    },
+    "cicatriz_0m_y_gsw_1": {
+     "quita_ha": 23.9,
+     "sobrante_quitado_ha": 14.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 2.6,
+     "referencia_perdida_pct": 0.015
+    },
+    "cicatriz_0m_y_gsw_10": {
+     "quita_ha": 22.4,
+     "sobrante_quitado_ha": 13.8,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 2.4,
+     "referencia_perdida_pct": 0.013
+    }
+   },
+   "segundos_total": 9.3
+  },
+  "cb-por-defecto-60m": {
+   "muestra": "fuera de muestra",
+   "escala_m": 60.0,
+   "segundos_deteccion": 0.3,
+   "quemado_ha": 20752.9,
+   "fuego_ha": 0.0,
+   "referencia_detectada_ha": 19480.7,
+   "sobrante_ha": 124.6,
+   "focos": {
+    "mismo_dia": 0,
+    "30_dias": 11806,
+    "anios_anteriores": 325
+   },
+   "sobrante_por_etiqueta": {
+    "sin nombre externo: cultivo": 43.2,
+    "sin nombre externo: pasto": 26.3,
+    "cicatriz de un año anterior (EFFIS)": 19.1,
+    "sin nombre externo: urbano": 15.8,
+    "perímetro EFFIS del propio incendio (fuera de la referencia)": 9.0,
+    "sin nombre externo: arbolado": 4.7,
+    "sin nombre externo: agua": 1.8,
+    "foco térmico de los 30 días previos": 1.8,
+    "sin nombre externo: suelo desnudo": 1.4,
+    "foco térmico de un año anterior": 0.7,
+    "sin nombre externo: matorral": 0.4,
+    "orilla o vaso de embalse (GSW 1-49 % de los meses)": 0.4
+   },
+   "sobrante_por_etiqueta_por_componente": {
+    "sin nombre externo: cultivo": 42.5,
+    "sin nombre externo: pasto": 26.3,
+    "cicatriz de un año anterior (EFFIS)": 19.8,
+    "sin nombre externo: urbano": 15.8,
+    "perímetro EFFIS del propio incendio (fuera de la referencia)": 9.4,
+    "sin nombre externo: arbolado": 4.7,
+    "sin nombre externo: agua": 1.8,
+    "foco térmico de los 30 días previos": 1.8,
+    "sin nombre externo: suelo desnudo": 1.4,
+    "sin nombre externo: matorral": 0.4,
+    "foco térmico de un año anterior": 0.4,
+    "orilla o vaso de embalse (GSW 1-49 % de los meses)": 0.4
+   },
+   "sobrante_trozos": 84,
+   "perimetros_en_el_sobrante_ha": {
+    "sin municipio 2026-07-22 (384 ha, GWIS NRT) [principal]": 4.7,
+    "sin municipio 2026-07-22 (66098 ha, GWIS NRT) [principal]": 4.0
+   },
+   "fuego_fuera": {
+    "ha": 0.0,
+    "con_foco_mismo_dia_a_1km_ha": 0.0,
+    "en_perimetro_effis_de_este_anio_ha": 0.0,
+    "sin_nombre_ha": 0.0
+   },
+   "fuego_total_con_foco_mismo_dia_a_1km_pct": null,
+   "reglas": {
+    "cicatriz_effis_holgura_0m": {
+     "quita_ha": 20.5,
+     "sobrante_quitado_ha": 19.1,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 1.1,
+     "referencia_perdida_pct": 0.006
+    },
+    "cicatriz_effis_holgura_40m": {
+     "quita_ha": 20.5,
+     "sobrante_quitado_ha": 19.1,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 1.1,
+     "referencia_perdida_pct": 0.006
+    },
+    "cicatriz_effis_holgura_100m": {
+     "quita_ha": 26.6,
+     "sobrante_quitado_ha": 24.8,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 1.1,
+     "referencia_perdida_pct": 0.006
+    },
+    "cicatriz_effis_sin_guarda": {
+     "quita_ha": 1179.7,
+     "sobrante_quitado_ha": 21.6,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 1140.8,
+     "referencia_perdida_pct": 5.856
+    },
+    "cicatriz_effis_por_componente": {
+     "quita_ha": 20.5,
+     "sobrante_quitado_ha": 19.8,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.4,
+     "referencia_perdida_pct": 0.002
+    },
+    "agua_gsw_1": {
+     "quita_ha": 21.6,
+     "sobrante_quitado_ha": 0.4,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.7,
+     "referencia_perdida_pct": 0.004
+    },
+    "agua_gsw_5": {
+     "quita_ha": 18.7,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.4,
+     "referencia_perdida_pct": 0.002
+    },
+    "agua_gsw_10": {
+     "quita_ha": 18.4,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.4,
+     "referencia_perdida_pct": 0.002
+    },
+    "agua_gsw_25": {
+     "quita_ha": 15.5,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_gsw_50": {
+     "quita_ha": 11.9,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_gsw_1_por_componente": {
+     "quita_ha": 1.8,
+     "sobrante_quitado_ha": 0.4,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_worldcover_80": {
+     "quita_ha": 36.4,
+     "sobrante_quitado_ha": 2.2,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 3.2,
+     "referencia_perdida_pct": 0.017
+    },
+    "agua_gsw_10_fuera_de_worldcover_80": {
+     "quita_ha": 1.1,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "urbano_worldcover_50": {
+     "quita_ha": 97.9,
+     "sobrante_quitado_ha": 21.2,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 33.8,
+     "referencia_perdida_pct": 0.174
+    },
+    "cicatriz_0m_y_gsw_1": {
+     "quita_ha": 42.1,
+     "sobrante_quitado_ha": 19.4,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 1.8,
+     "referencia_perdida_pct": 0.009
+    },
+    "cicatriz_0m_y_gsw_10": {
+     "quita_ha": 38.9,
+     "sobrante_quitado_ha": 19.1,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 1.4,
+     "referencia_perdida_pct": 0.007
+    }
+   },
+   "segundos_total": 2.4
+  }
+ },
+ "08ago": {
+  "png-lineal": {
+   "muestra": "fuera de muestra",
+   "escala_m": 20.0,
+   "segundos_deteccion": 2.2,
+   "quemado_ha": 46252.3,
+   "fuego_ha": 0.0,
+   "referencia_detectada_ha": 42218.4,
+   "sobrante_ha": 803.6,
+   "focos": {
+    "mismo_dia": 0,
+    "30_dias": 11805,
+    "anios_anteriores": 325
+   },
+   "sobrante_por_etiqueta": {
+    "cicatriz de un año anterior (EFFIS)": 319.2,
+    "sin nombre externo: urbano": 150.9,
+    "sin nombre externo: pasto": 133.7,
+    "sin nombre externo: cultivo": 110.2,
+    "perímetro EFFIS del propio incendio (fuera de la referencia)": 35.8,
+    "sin nombre externo: suelo desnudo": 14.5,
+    "agua (GSW ≥ 50 % de los meses)": 11.1,
+    "sin nombre externo: arbolado": 10.8,
+    "orilla o vaso de embalse (GSW 1-49 % de los meses)": 9.6,
+    "foco térmico de los 30 días previos": 3.2,
+    "sin nombre externo: agua": 2.2,
+    "foco térmico de un año anterior": 1.5,
+    "sin nombre externo: matorral": 0.8
+   },
+   "sobrante_por_etiqueta_por_componente": {
+    "cicatriz de un año anterior (EFFIS)": 325.8,
+    "sin nombre externo: urbano": 150.1,
+    "sin nombre externo: pasto": 134.0,
+    "sin nombre externo: cultivo": 106.7,
+    "perímetro EFFIS del propio incendio (fuera de la referencia)": 38.1,
+    "sin nombre externo: agua": 21.2,
+    "sin nombre externo: suelo desnudo": 14.8,
+    "sin nombre externo: arbolado": 6.9,
+    "foco térmico de los 30 días previos": 3.7,
+    "foco térmico de un año anterior": 1.0,
+    "sin nombre externo: matorral": 0.9,
+    "agua (GSW ≥ 50 % de los meses)": 0.2,
+    "orilla o vaso de embalse (GSW 1-49 % de los meses)": 0.1
+   },
+   "sobrante_trozos": 944,
+   "perimetros_en_el_sobrante_ha": {
+    "Navaluenga 2025-07-18 (1615 ha, EFFIS) [cicatriz]": 256.1,
+    "Cadalso de los Vidrios 2019-06-29 (3157 ha, EFFIS) [cicatriz]": 23.1,
+    "sin municipio 2019-06-28 (3911 ha, GWIS NRT) [cicatriz]": 22.6,
+    "sin municipio 2026-07-22 (66098 ha, GWIS NRT) [principal]": 22.5,
+    "sin municipio 2020-02-19 (191 ha, GWIS NRT) [cicatriz]": 20.5,
+    "sin municipio 2025-07-18 (727 ha, GWIS NRT) [cicatriz]": 8.3,
+    "sin municipio 2015-04-07 (304 ha, GWIS NRT) [cicatriz]": 8.2,
+    "sin municipio 2026-07-22 (384 ha, GWIS NRT) [principal]": 5.9,
+    "sin municipio 2026-07-25 (351 ha, GWIS NRT) [principal]": 5.6,
+    "Cebreros 2022-07-16 (4460 ha, EFFIS) [cicatriz]": 3.4,
+    "sin municipio 2022-07-16 (3220 ha, GWIS NRT) [cicatriz]": 3.1,
+    "Villa del Prado 2025-06-30 (123 ha, EFFIS) [cicatriz]": 2.9,
+    "sin municipio 2026-07-25 (2530 ha, GWIS NRT) [principal]": 1.4
+   },
+   "fuego_fuera": {
+    "ha": 0.0,
+    "con_foco_mismo_dia_a_1km_ha": 0.0,
+    "en_perimetro_effis_de_este_anio_ha": 0.0,
+    "sin_nombre_ha": 0.0
+   },
+   "fuego_total_con_foco_mismo_dia_a_1km_pct": null,
+   "reglas": {
+    "cicatriz_effis_holgura_0m": {
+     "quita_ha": 326.4,
+     "sobrante_quitado_ha": 319.2,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 2.2,
+     "referencia_perdida_pct": 0.005
+    },
+    "cicatriz_effis_holgura_40m": {
+     "quita_ha": 333.7,
+     "sobrante_quitado_ha": 325.1,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 2.8,
+     "referencia_perdida_pct": 0.007
+    },
+    "cicatriz_effis_holgura_100m": {
+     "quita_ha": 347.4,
+     "sobrante_quitado_ha": 337.4,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 3.6,
+     "referencia_perdida_pct": 0.008
+    },
+    "cicatriz_effis_sin_guarda": {
+     "quita_ha": 2448.0,
+     "sobrante_quitado_ha": 321.6,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 2027.2,
+     "referencia_perdida_pct": 4.802
+    },
+    "cicatriz_effis_por_componente": {
+     "quita_ha": 328.5,
+     "sobrante_quitado_ha": 325.8,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.5,
+     "referencia_perdida_pct": 0.001
+    },
+    "agua_gsw_1": {
+     "quita_ha": 188.0,
+     "sobrante_quitado_ha": 21.1,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 12.1,
+     "referencia_perdida_pct": 0.029
+    },
+    "agua_gsw_5": {
+     "quita_ha": 180.2,
+     "sobrante_quitado_ha": 20.4,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 11.6,
+     "referencia_perdida_pct": 0.027
+    },
+    "agua_gsw_10": {
+     "quita_ha": 175.0,
+     "sobrante_quitado_ha": 19.9,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 11.3,
+     "referencia_perdida_pct": 0.027
+    },
+    "agua_gsw_25": {
+     "quita_ha": 153.3,
+     "sobrante_quitado_ha": 18.1,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 9.6,
+     "referencia_perdida_pct": 0.023
+    },
+    "agua_gsw_50": {
+     "quita_ha": 81.1,
+     "sobrante_quitado_ha": 11.2,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 3.7,
+     "referencia_perdida_pct": 0.009
+    },
+    "agua_gsw_1_por_componente": {
+     "quita_ha": 36.4,
+     "sobrante_quitado_ha": 23.2,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.1,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_worldcover_80": {
+     "quita_ha": 207.5,
+     "sobrante_quitado_ha": 22.1,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 13.9,
+     "referencia_perdida_pct": 0.033
+    },
+    "agua_gsw_10_fuera_de_worldcover_80": {
+     "quita_ha": 17.8,
+     "sobrante_quitado_ha": 1.1,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 3.0,
+     "referencia_perdida_pct": 0.007
+    },
+    "urbano_worldcover_50": {
+     "quita_ha": 630.8,
+     "sobrante_quitado_ha": 177.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 138.9,
+     "referencia_perdida_pct": 0.329
+    },
+    "cicatriz_0m_y_gsw_1": {
+     "quita_ha": 514.0,
+     "sobrante_quitado_ha": 339.9,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 14.3,
+     "referencia_perdida_pct": 0.034
+    },
+    "cicatriz_0m_y_gsw_10": {
+     "quita_ha": 501.1,
+     "sobrante_quitado_ha": 338.8,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 13.5,
+     "referencia_perdida_pct": 0.032
+    }
+   },
+   "segundos_total": 15.4
+  },
+  "cb-por-defecto": {
+   "muestra": "fuera de muestra",
+   "escala_m": 20.0,
+   "segundos_deteccion": 2.9,
+   "quemado_ha": 46374.7,
+   "fuego_ha": 0.0,
+   "referencia_detectada_ha": 42221.1,
+   "sobrante_ha": 883.8,
+   "focos": {
+    "mismo_dia": 0,
+    "30_dias": 11805,
+    "anios_anteriores": 325
+   },
+   "sobrante_por_etiqueta": {
+    "cicatriz de un año anterior (EFFIS)": 324.6,
+    "sin nombre externo: urbano": 155.4,
+    "sin nombre externo: pasto": 152.0,
+    "sin nombre externo: cultivo": 149.5,
+    "perímetro EFFIS del propio incendio (fuera de la referencia)": 36.6,
+    "sin nombre externo: suelo desnudo": 17.7,
+    "orilla o vaso de embalse (GSW 1-49 % de los meses)": 15.2,
+    "sin nombre externo: arbolado": 12.8,
+    "agua (GSW ≥ 50 % de los meses)": 11.3,
+    "foco térmico de los 30 días previos": 3.5,
+    "sin nombre externo: agua": 2.8,
+    "foco térmico de un año anterior": 1.6,
+    "sin nombre externo: matorral": 0.8
+   },
+   "sobrante_por_etiqueta_por_componente": {
+    "cicatriz de un año anterior (EFFIS)": 333.2,
+    "sin nombre externo: urbano": 154.6,
+    "sin nombre externo: pasto": 151.9,
+    "sin nombre externo: cultivo": 144.8,
+    "perímetro EFFIS del propio incendio (fuera de la referencia)": 38.9,
+    "sin nombre externo: agua": 25.8,
+    "sin nombre externo: suelo desnudo": 19.6,
+    "sin nombre externo: arbolado": 8.6,
+    "foco térmico de los 30 días previos": 4.1,
+    "foco térmico de un año anterior": 1.0,
+    "sin nombre externo: matorral": 0.9,
+    "agua (GSW ≥ 50 % de los meses)": 0.2,
+    "orilla o vaso de embalse (GSW 1-49 % de los meses)": 0.1
+   },
+   "sobrante_trozos": 994,
+   "perimetros_en_el_sobrante_ha": {
+    "sin municipio 2026-07-22 (66098 ha, GWIS NRT) [principal]": 23.1,
+    "sin municipio 2026-07-22 (384 ha, GWIS NRT) [principal]": 5.9,
+    "sin municipio 2026-07-25 (351 ha, GWIS NRT) [principal]": 5.7,
+    "sin municipio 2026-07-25 (2530 ha, GWIS NRT) [principal]": 1.5
+   },
+   "fuego_fuera": {
+    "ha": 0.0,
+    "con_foco_mismo_dia_a_1km_ha": 0.0,
+    "en_perimetro_effis_de_este_anio_ha": 0.0,
+    "sin_nombre_ha": 0.0
+   },
+   "fuego_total_con_foco_mismo_dia_a_1km_pct": null,
+   "reglas": {
+    "cicatriz_effis_holgura_0m": {
+     "quita_ha": 332.0,
+     "sobrante_quitado_ha": 324.6,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 2.2,
+     "referencia_perdida_pct": 0.005
+    },
+    "cicatriz_effis_holgura_40m": {
+     "quita_ha": 340.0,
+     "sobrante_quitado_ha": 331.2,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 2.8,
+     "referencia_perdida_pct": 0.007
+    },
+    "cicatriz_effis_holgura_100m": {
+     "quita_ha": 354.6,
+     "sobrante_quitado_ha": 344.4,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 3.6,
+     "referencia_perdida_pct": 0.008
+    },
+    "cicatriz_effis_sin_guarda": {
+     "quita_ha": 2453.6,
+     "sobrante_quitado_ha": 327.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 2027.2,
+     "referencia_perdida_pct": 4.801
+    },
+    "cicatriz_effis_por_componente": {
+     "quita_ha": 336.1,
+     "sobrante_quitado_ha": 333.2,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.5,
+     "referencia_perdida_pct": 0.001
+    },
+    "agua_gsw_1": {
+     "quita_ha": 197.1,
+     "sobrante_quitado_ha": 26.9,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 12.1,
+     "referencia_perdida_pct": 0.029
+    },
+    "agua_gsw_5": {
+     "quita_ha": 189.0,
+     "sobrante_quitado_ha": 26.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 11.6,
+     "referencia_perdida_pct": 0.027
+    },
+    "agua_gsw_10": {
+     "quita_ha": 183.1,
+     "sobrante_quitado_ha": 25.2,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 11.3,
+     "referencia_perdida_pct": 0.027
+    },
+    "agua_gsw_25": {
+     "quita_ha": 159.3,
+     "sobrante_quitado_ha": 21.8,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 9.6,
+     "referencia_perdida_pct": 0.023
+    },
+    "agua_gsw_50": {
+     "quita_ha": 81.8,
+     "sobrante_quitado_ha": 11.5,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 3.7,
+     "referencia_perdida_pct": 0.009
+    },
+    "agua_gsw_1_por_componente": {
+     "quita_ha": 13.7,
+     "sobrante_quitado_ha": 0.6,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.1,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_worldcover_80": {
+     "quita_ha": 215.4,
+     "sobrante_quitado_ha": 26.8,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 14.0,
+     "referencia_perdida_pct": 0.033
+    },
+    "agua_gsw_10_fuera_de_worldcover_80": {
+     "quita_ha": 19.9,
+     "sobrante_quitado_ha": 2.6,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 3.0,
+     "referencia_perdida_pct": 0.007
+    },
+    "urbano_worldcover_50": {
+     "quita_ha": 642.7,
+     "sobrante_quitado_ha": 184.3,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 138.9,
+     "referencia_perdida_pct": 0.329
+    },
+    "cicatriz_0m_y_gsw_1": {
+     "quita_ha": 528.7,
+     "sobrante_quitado_ha": 351.1,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 14.3,
+     "referencia_perdida_pct": 0.034
+    },
+    "cicatriz_0m_y_gsw_10": {
+     "quita_ha": 514.8,
+     "sobrante_quitado_ha": 349.5,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 13.5,
+     "referencia_perdida_pct": 0.032
+    }
+   },
+   "segundos_total": 12.3
+  },
+  "jpg": {
+   "muestra": "fuera de muestra",
+   "escala_m": 20.0,
+   "segundos_deteccion": 2.1,
+   "quemado_ha": 39559.5,
+   "fuego_ha": 0.0,
+   "referencia_detectada_ha": 37307.8,
+   "sobrante_ha": 367.2,
+   "focos": {
+    "mismo_dia": 0,
+    "30_dias": 11805,
+    "anios_anteriores": 325
+   },
+   "sobrante_por_etiqueta": {
+    "cicatriz de un año anterior (EFFIS)": 166.3,
+    "sin nombre externo: urbano": 57.2,
+    "sin nombre externo: cultivo": 56.4,
+    "sin nombre externo: pasto": 44.9,
+    "perímetro EFFIS del propio incendio (fuera de la referencia)": 17.3,
+    "agua (GSW ≥ 50 % de los meses)": 10.7,
+    "orilla o vaso de embalse (GSW 1-49 % de los meses)": 4.7,
+    "sin nombre externo: suelo desnudo": 4.6,
+    "sin nombre externo: arbolado": 2.3,
+    "foco térmico de los 30 días previos": 1.3,
+    "sin nombre externo: agua": 0.8,
+    "foco térmico de un año anterior": 0.4,
+    "sin nombre externo: matorral": 0.3
+   },
+   "sobrante_por_etiqueta_por_componente": {
+    "cicatriz de un año anterior (EFFIS)": 163.7,
+    "sin nombre externo: cultivo": 58.4,
+    "sin nombre externo: urbano": 56.4,
+    "sin nombre externo: pasto": 45.2,
+    "perímetro EFFIS del propio incendio (fuera de la referencia)": 18.7,
+    "agua (GSW ≥ 50 % de los meses)": 15.6,
+    "sin nombre externo: suelo desnudo": 4.6,
+    "sin nombre externo: arbolado": 2.3,
+    "foco térmico de los 30 días previos": 1.4,
+    "sin nombre externo: agua": 0.4,
+    "sin nombre externo: matorral": 0.3,
+    "foco térmico de un año anterior": 0.1,
+    "orilla o vaso de embalse (GSW 1-49 % de los meses)": 0.0
+   },
+   "sobrante_trozos": 304,
+   "perimetros_en_el_sobrante_ha": {
+    "sin municipio 2026-07-22 (66098 ha, GWIS NRT) [principal]": 8.8,
+    "sin municipio 2026-07-22 (384 ha, GWIS NRT) [principal]": 4.7,
+    "sin municipio 2026-07-25 (351 ha, GWIS NRT) [principal]": 3.2
+   },
+   "fuego_fuera": {
+    "ha": 0.0,
+    "con_foco_mismo_dia_a_1km_ha": 0.0,
+    "en_perimetro_effis_de_este_anio_ha": 0.0,
+    "sin_nombre_ha": 0.0
+   },
+   "fuego_total_con_foco_mismo_dia_a_1km_pct": null,
+   "reglas": {
+    "cicatriz_effis_holgura_0m": {
+     "quita_ha": 170.8,
+     "sobrante_quitado_ha": 166.3,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 1.4,
+     "referencia_perdida_pct": 0.004
+    },
+    "cicatriz_effis_holgura_40m": {
+     "quita_ha": 173.3,
+     "sobrante_quitado_ha": 168.1,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 1.6,
+     "referencia_perdida_pct": 0.004
+    },
+    "cicatriz_effis_holgura_100m": {
+     "quita_ha": 178.6,
+     "sobrante_quitado_ha": 172.5,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 2.3,
+     "referencia_perdida_pct": 0.006
+    },
+    "cicatriz_effis_sin_guarda": {
+     "quita_ha": 2052.7,
+     "sobrante_quitado_ha": 168.1,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 1821.0,
+     "referencia_perdida_pct": 4.881
+    },
+    "cicatriz_effis_por_componente": {
+     "quita_ha": 164.9,
+     "sobrante_quitado_ha": 163.7,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.2,
+     "referencia_perdida_pct": 0.001
+    },
+    "agua_gsw_1": {
+     "quita_ha": 155.3,
+     "sobrante_quitado_ha": 15.5,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 9.8,
+     "referencia_perdida_pct": 0.026
+    },
+    "agua_gsw_5": {
+     "quita_ha": 150.5,
+     "sobrante_quitado_ha": 15.2,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 9.4,
+     "referencia_perdida_pct": 0.025
+    },
+    "agua_gsw_10": {
+     "quita_ha": 146.9,
+     "sobrante_quitado_ha": 15.1,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 9.3,
+     "referencia_perdida_pct": 0.025
+    },
+    "agua_gsw_25": {
+     "quita_ha": 131.8,
+     "sobrante_quitado_ha": 14.5,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 8.0,
+     "referencia_perdida_pct": 0.022
+    },
+    "agua_gsw_50": {
+     "quita_ha": 78.9,
+     "sobrante_quitado_ha": 10.8,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 3.2,
+     "referencia_perdida_pct": 0.009
+    },
+    "agua_gsw_1_por_componente": {
+     "quita_ha": 30.2,
+     "sobrante_quitado_ha": 15.7,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.1,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_worldcover_80": {
+     "quita_ha": 170.0,
+     "sobrante_quitado_ha": 15.9,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 12.0,
+     "referencia_perdida_pct": 0.032
+    },
+    "agua_gsw_10_fuera_de_worldcover_80": {
+     "quita_ha": 12.4,
+     "sobrante_quitado_ha": 0.3,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 2.2,
+     "referencia_perdida_pct": 0.006
+    },
+    "urbano_worldcover_50": {
+     "quita_ha": 319.9,
+     "sobrante_quitado_ha": 68.4,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 106.6,
+     "referencia_perdida_pct": 0.286
+    },
+    "cicatriz_0m_y_gsw_1": {
+     "quita_ha": 326.0,
+     "sobrante_quitado_ha": 181.7,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 11.2,
+     "referencia_perdida_pct": 0.03
+    },
+    "cicatriz_0m_y_gsw_10": {
+     "quita_ha": 317.6,
+     "sobrante_quitado_ha": 181.4,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 10.7,
+     "referencia_perdida_pct": 0.029
+    }
+   },
+   "segundos_total": 13.6
+  },
+  "cb-por-defecto-60m": {
+   "muestra": "fuera de muestra",
+   "escala_m": 60.0,
+   "segundos_deteccion": 0.5,
+   "quemado_ha": 43031.5,
+   "fuego_ha": 0.0,
+   "referencia_detectada_ha": 40190.4,
+   "sobrante_ha": 494.6,
+   "focos": {
+    "mismo_dia": 0,
+    "30_dias": 11805,
+    "anios_anteriores": 325
+   },
+   "sobrante_por_etiqueta": {
+    "cicatriz de un año anterior (EFFIS)": 213.1,
+    "sin nombre externo: cultivo": 95.8,
+    "sin nombre externo: pasto": 60.5,
+    "sin nombre externo: urbano": 60.5,
+    "perímetro EFFIS del propio incendio (fuera de la referencia)": 21.2,
+    "agua (GSW ≥ 50 % de los meses)": 15.5,
+    "orilla o vaso de embalse (GSW 1-49 % de los meses)": 12.2,
+    "sin nombre externo: suelo desnudo": 6.5,
+    "sin nombre externo: arbolado": 5.0,
+    "foco térmico de los 30 días previos": 2.2,
+    "sin nombre externo: agua": 1.4,
+    "sin nombre externo: matorral": 0.4,
+    "foco térmico de un año anterior": 0.4
+   },
+   "sobrante_por_etiqueta_por_componente": {
+    "cicatriz de un año anterior (EFFIS)": 221.0,
+    "sin nombre externo: cultivo": 91.1,
+    "sin nombre externo: pasto": 61.2,
+    "sin nombre externo: urbano": 60.5,
+    "agua (GSW ≥ 50 % de los meses)": 30.6,
+    "perímetro EFFIS del propio incendio (fuera de la referencia)": 21.6,
+    "sin nombre externo: suelo desnudo": 4.3,
+    "foco térmico de los 30 días previos": 2.2,
+    "sin nombre externo: arbolado": 1.8,
+    "sin nombre externo: matorral": 0.4
+   },
+   "sobrante_trozos": 178,
+   "perimetros_en_el_sobrante_ha": {
+    "sin municipio 2026-07-22 (66098 ha, GWIS NRT) [principal]": 11.9,
+    "sin municipio 2026-07-22 (384 ha, GWIS NRT) [principal]": 5.0,
+    "sin municipio 2026-07-25 (351 ha, GWIS NRT) [principal]": 3.6
+   },
+   "fuego_fuera": {
+    "ha": 0.0,
+    "con_foco_mismo_dia_a_1km_ha": 0.0,
+    "en_perimetro_effis_de_este_anio_ha": 0.0,
+    "sin_nombre_ha": 0.0
+   },
+   "fuego_total_con_foco_mismo_dia_a_1km_pct": null,
+   "reglas": {
+    "cicatriz_effis_holgura_0m": {
+     "quita_ha": 221.8,
+     "sobrante_quitado_ha": 213.1,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 2.2,
+     "referencia_perdida_pct": 0.005
+    },
+    "cicatriz_effis_holgura_40m": {
+     "quita_ha": 221.8,
+     "sobrante_quitado_ha": 213.1,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 2.2,
+     "referencia_perdida_pct": 0.005
+    },
+    "cicatriz_effis_holgura_100m": {
+     "quita_ha": 231.5,
+     "sobrante_quitado_ha": 220.3,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 3.2,
+     "referencia_perdida_pct": 0.008
+    },
+    "cicatriz_effis_sin_guarda": {
+     "quita_ha": 2274.1,
+     "sobrante_quitado_ha": 215.6,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 1962.7,
+     "referencia_perdida_pct": 4.884
+    },
+    "cicatriz_effis_por_componente": {
+     "quita_ha": 222.1,
+     "sobrante_quitado_ha": 221.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.4,
+     "referencia_perdida_pct": 0.001
+    },
+    "agua_gsw_1": {
+     "quita_ha": 194.8,
+     "sobrante_quitado_ha": 27.7,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 5.0,
+     "referencia_perdida_pct": 0.013
+    },
+    "agua_gsw_5": {
+     "quita_ha": 187.6,
+     "sobrante_quitado_ha": 27.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 4.7,
+     "referencia_perdida_pct": 0.012
+    },
+    "agua_gsw_10": {
+     "quita_ha": 181.4,
+     "sobrante_quitado_ha": 26.6,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 4.3,
+     "referencia_perdida_pct": 0.011
+    },
+    "agua_gsw_25": {
+     "quita_ha": 162.0,
+     "sobrante_quitado_ha": 24.5,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 2.5,
+     "referencia_perdida_pct": 0.006
+    },
+    "agua_gsw_50": {
+     "quita_ha": 99.0,
+     "sobrante_quitado_ha": 15.5,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.4,
+     "referencia_perdida_pct": 0.001
+    },
+    "agua_gsw_1_por_componente": {
+     "quita_ha": 38.2,
+     "sobrante_quitado_ha": 30.6,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_worldcover_80": {
+     "quita_ha": 214.9,
+     "sobrante_quitado_ha": 27.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 9.0,
+     "referencia_perdida_pct": 0.022
+    },
+    "agua_gsw_10_fuera_de_worldcover_80": {
+     "quita_ha": 13.0,
+     "sobrante_quitado_ha": 1.4,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 2.2,
+     "referencia_perdida_pct": 0.005
+    },
+    "urbano_worldcover_50": {
+     "quita_ha": 313.2,
+     "sobrante_quitado_ha": 77.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 63.7,
+     "referencia_perdida_pct": 0.159
+    },
+    "cicatriz_0m_y_gsw_1": {
+     "quita_ha": 416.5,
+     "sobrante_quitado_ha": 240.8,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 7.2,
+     "referencia_perdida_pct": 0.018
+    },
+    "cicatriz_0m_y_gsw_10": {
+     "quita_ha": 403.2,
+     "sobrante_quitado_ha": 239.8,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 6.5,
+     "referencia_perdida_pct": 0.016
+    }
+   },
+   "segundos_total": 2.9
+  }
+ },
+ "tc13ago": {
+  "png-lineal": {
+   "muestra": "fuera de muestra",
+   "escala_m": 20.0,
+   "segundos_deteccion": 0.5,
+   "quemado_ha": 2174.7,
+   "fuego_ha": 0.0,
+   "referencia_detectada_ha": 1880.9,
+   "sobrante_ha": 248.2,
+   "focos": {
+    "mismo_dia": 0,
+    "30_dias": 18,
+    "anios_anteriores": 24
+   },
+   "sobrante_por_etiqueta": {
+    "sin nombre externo: urbano": 176.8,
+    "sin nombre externo: cultivo": 30.3,
+    "sin nombre externo: pasto": 21.4,
+    "foco térmico de un año anterior": 11.3,
+    "sin nombre externo: suelo desnudo": 3.3,
+    "sin nombre externo: arbolado": 2.2,
+    "sin nombre externo: sin dato": 1.4,
+    "cicatriz de un año anterior (EFFIS)": 0.6,
+    "sin nombre externo: matorral": 0.5,
+    "orilla o vaso de embalse (GSW 1-49 % de los meses)": 0.2,
+    "sin nombre externo: agua": 0.1
+   },
+   "sobrante_por_etiqueta_por_componente": {
+    "sin nombre externo: urbano": 174.8,
+    "sin nombre externo: cultivo": 30.3,
+    "sin nombre externo: pasto": 21.4,
+    "foco térmico de un año anterior": 13.3,
+    "sin nombre externo: suelo desnudo": 3.3,
+    "sin nombre externo: arbolado": 2.2,
+    "sin nombre externo: sin dato": 1.4,
+    "cicatriz de un año anterior (EFFIS)": 0.6,
+    "sin nombre externo: matorral": 0.5,
+    "sin nombre externo: agua": 0.2,
+    "orilla o vaso de embalse (GSW 1-49 % de los meses)": 0.2
+   },
+   "sobrante_trozos": 404,
+   "perimetros_en_el_sobrante_ha": {},
+   "fuego_fuera": {
+    "ha": 0.0,
+    "con_foco_mismo_dia_a_1km_ha": 0.0,
+    "en_perimetro_effis_de_este_anio_ha": 0.0,
+    "sin_nombre_ha": 0.0
+   },
+   "fuego_total_con_foco_mismo_dia_a_1km_pct": null,
+   "reglas": {
+    "cicatriz_effis_holgura_0m": {
+     "quita_ha": 5.6,
+     "sobrante_quitado_ha": 0.6,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.3,
+     "referencia_perdida_pct": 0.015
+    },
+    "cicatriz_effis_holgura_40m": {
+     "quita_ha": 6.9,
+     "sobrante_quitado_ha": 0.6,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.3,
+     "referencia_perdida_pct": 0.015
+    },
+    "cicatriz_effis_holgura_100m": {
+     "quita_ha": 9.5,
+     "sobrante_quitado_ha": 1.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.3,
+     "referencia_perdida_pct": 0.017
+    },
+    "cicatriz_effis_sin_guarda": {
+     "quita_ha": 309.7,
+     "sobrante_quitado_ha": 0.6,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 304.4,
+     "referencia_perdida_pct": 16.184
+    },
+    "cicatriz_effis_por_componente": {
+     "quita_ha": 0.2,
+     "sobrante_quitado_ha": 0.2,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_gsw_1": {
+     "quita_ha": 0.2,
+     "sobrante_quitado_ha": 0.2,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_gsw_5": {
+     "quita_ha": 0.2,
+     "sobrante_quitado_ha": 0.2,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_gsw_10": {
+     "quita_ha": 0.2,
+     "sobrante_quitado_ha": 0.2,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_gsw_25": {
+     "quita_ha": 0.0,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_gsw_50": {
+     "quita_ha": 0.0,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_gsw_1_por_componente": {
+     "quita_ha": 0.2,
+     "sobrante_quitado_ha": 0.2,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_worldcover_80": {
+     "quita_ha": 0.3,
+     "sobrante_quitado_ha": 0.2,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.1,
+     "referencia_perdida_pct": 0.004
+    },
+    "agua_gsw_10_fuera_de_worldcover_80": {
+     "quita_ha": 0.1,
+     "sobrante_quitado_ha": 0.1,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "urbano_worldcover_50": {
+     "quita_ha": 197.6,
+     "sobrante_quitado_ha": 187.3,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 4.3,
+     "referencia_perdida_pct": 0.228
+    },
+    "cicatriz_0m_y_gsw_1": {
+     "quita_ha": 5.8,
+     "sobrante_quitado_ha": 0.8,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.3,
+     "referencia_perdida_pct": 0.015
+    },
+    "cicatriz_0m_y_gsw_10": {
+     "quita_ha": 5.8,
+     "sobrante_quitado_ha": 0.8,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.3,
+     "referencia_perdida_pct": 0.015
+    }
+   },
+   "segundos_total": 1.9
+  },
+  "cb-por-defecto": {
+   "muestra": "fuera de muestra",
+   "escala_m": 20.0,
+   "segundos_deteccion": 0.5,
+   "quemado_ha": 2230.1,
+   "fuego_ha": 0.2,
+   "referencia_detectada_ha": 1880.9,
+   "sobrante_ha": 303.1,
+   "focos": {
+    "mismo_dia": 0,
+    "30_dias": 18,
+    "anios_anteriores": 24
+   },
+   "sobrante_por_etiqueta": {
+    "sin nombre externo: urbano": 197.5,
+    "sin nombre externo: cultivo": 40.7,
+    "sin nombre externo: pasto": 37.6,
+    "foco térmico de un año anterior": 17.1,
+    "sin nombre externo: suelo desnudo": 4.7,
+    "sin nombre externo: arbolado": 2.5,
+    "sin nombre externo: sin dato": 1.5,
+    "sin nombre externo: matorral": 0.5,
+    "cicatriz de un año anterior (EFFIS)": 0.4,
+    "orilla o vaso de embalse (GSW 1-49 % de los meses)": 0.3,
+    "sin nombre externo: agua": 0.2,
+    "agua (GSW ≥ 50 % de los meses)": 0.0
+   },
+   "sobrante_por_etiqueta_por_componente": {
+    "sin nombre externo: urbano": 195.3,
+    "sin nombre externo: cultivo": 40.7,
+    "sin nombre externo: pasto": 37.6,
+    "foco térmico de un año anterior": 19.3,
+    "sin nombre externo: suelo desnudo": 4.7,
+    "sin nombre externo: arbolado": 2.5,
+    "sin nombre externo: sin dato": 1.5,
+    "sin nombre externo: matorral": 0.5,
+    "cicatriz de un año anterior (EFFIS)": 0.4,
+    "sin nombre externo: agua": 0.3,
+    "orilla o vaso de embalse (GSW 1-49 % de los meses)": 0.3
+   },
+   "sobrante_trozos": 523,
+   "perimetros_en_el_sobrante_ha": {},
+   "fuego_fuera": {
+    "ha": 0.2,
+    "con_foco_mismo_dia_a_1km_ha": 0.0,
+    "en_perimetro_effis_de_este_anio_ha": 0.0,
+    "sin_nombre_ha": 0.2
+   },
+   "fuego_total_con_foco_mismo_dia_a_1km_pct": 0.0,
+   "reglas": {
+    "cicatriz_effis_holgura_0m": {
+     "quita_ha": 5.2,
+     "sobrante_quitado_ha": 0.4,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.3,
+     "referencia_perdida_pct": 0.015
+    },
+    "cicatriz_effis_holgura_40m": {
+     "quita_ha": 6.5,
+     "sobrante_quitado_ha": 0.4,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.3,
+     "referencia_perdida_pct": 0.015
+    },
+    "cicatriz_effis_holgura_100m": {
+     "quita_ha": 9.2,
+     "sobrante_quitado_ha": 0.9,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.3,
+     "referencia_perdida_pct": 0.017
+    },
+    "cicatriz_effis_sin_guarda": {
+     "quita_ha": 309.3,
+     "sobrante_quitado_ha": 0.4,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 304.4,
+     "referencia_perdida_pct": 16.182
+    },
+    "cicatriz_effis_por_componente": {
+     "quita_ha": 0.2,
+     "sobrante_quitado_ha": 0.2,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_gsw_1": {
+     "quita_ha": 0.4,
+     "sobrante_quitado_ha": 0.4,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_gsw_5": {
+     "quita_ha": 0.4,
+     "sobrante_quitado_ha": 0.4,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_gsw_10": {
+     "quita_ha": 0.3,
+     "sobrante_quitado_ha": 0.3,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_gsw_25": {
+     "quita_ha": 0.0,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_gsw_50": {
+     "quita_ha": 0.0,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_gsw_1_por_componente": {
+     "quita_ha": 0.4,
+     "sobrante_quitado_ha": 0.4,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_worldcover_80": {
+     "quita_ha": 0.4,
+     "sobrante_quitado_ha": 0.3,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.1,
+     "referencia_perdida_pct": 0.004
+    },
+    "agua_gsw_10_fuera_de_worldcover_80": {
+     "quita_ha": 0.2,
+     "sobrante_quitado_ha": 0.2,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "urbano_worldcover_50": {
+     "quita_ha": 222.7,
+     "sobrante_quitado_ha": 211.7,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 4.3,
+     "referencia_perdida_pct": 0.228
+    },
+    "cicatriz_0m_y_gsw_1": {
+     "quita_ha": 5.6,
+     "sobrante_quitado_ha": 0.8,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.3,
+     "referencia_perdida_pct": 0.015
+    },
+    "cicatriz_0m_y_gsw_10": {
+     "quita_ha": 5.5,
+     "sobrante_quitado_ha": 0.7,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.3,
+     "referencia_perdida_pct": 0.015
+    }
+   },
+   "segundos_total": 1.8
+  },
+  "jpg": {
+   "muestra": "fuera de muestra",
+   "escala_m": 20.0,
+   "segundos_deteccion": 0.3,
+   "quemado_ha": 1916.4,
+   "fuego_ha": 0.0,
+   "referencia_detectada_ha": 1773.2,
+   "sobrante_ha": 116.4,
+   "focos": {
+    "mismo_dia": 0,
+    "30_dias": 18,
+    "anios_anteriores": 24
+   },
+   "sobrante_por_etiqueta": {
+    "sin nombre externo: urbano": 85.6,
+    "sin nombre externo: cultivo": 15.0,
+    "sin nombre externo: pasto": 10.0,
+    "foco térmico de un año anterior": 2.6,
+    "sin nombre externo: suelo desnudo": 1.6,
+    "sin nombre externo: sin dato": 1.0,
+    "sin nombre externo: arbolado": 0.4,
+    "sin nombre externo: matorral": 0.3
+   },
+   "sobrante_por_etiqueta_por_componente": {
+    "sin nombre externo: urbano": 84.3,
+    "sin nombre externo: cultivo": 15.0,
+    "sin nombre externo: pasto": 10.0,
+    "foco térmico de un año anterior": 3.9,
+    "sin nombre externo: suelo desnudo": 1.6,
+    "sin nombre externo: sin dato": 1.0,
+    "sin nombre externo: arbolado": 0.4,
+    "sin nombre externo: matorral": 0.3
+   },
+   "sobrante_trozos": 116,
+   "perimetros_en_el_sobrante_ha": {},
+   "fuego_fuera": {
+    "ha": 0.0,
+    "con_foco_mismo_dia_a_1km_ha": 0.0,
+    "en_perimetro_effis_de_este_anio_ha": 0.0,
+    "sin_nombre_ha": 0.0
+   },
+   "fuego_total_con_foco_mismo_dia_a_1km_pct": null,
+   "reglas": {
+    "cicatriz_effis_holgura_0m": {
+     "quita_ha": 3.5,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.3,
+     "referencia_perdida_pct": 0.016
+    },
+    "cicatriz_effis_holgura_40m": {
+     "quita_ha": 4.6,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.3,
+     "referencia_perdida_pct": 0.016
+    },
+    "cicatriz_effis_holgura_100m": {
+     "quita_ha": 6.0,
+     "sobrante_quitado_ha": 0.1,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.3,
+     "referencia_perdida_pct": 0.018
+    },
+    "cicatriz_effis_sin_guarda": {
+     "quita_ha": 304.0,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 300.7,
+     "referencia_perdida_pct": 16.959
+    },
+    "cicatriz_effis_por_componente": {
+     "quita_ha": 0.2,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_gsw_1": {
+     "quita_ha": 0.0,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_gsw_5": {
+     "quita_ha": 0.0,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_gsw_10": {
+     "quita_ha": 0.0,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_gsw_25": {
+     "quita_ha": 0.0,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_gsw_50": {
+     "quita_ha": 0.0,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_gsw_1_por_componente": {
+     "quita_ha": 0.0,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_worldcover_80": {
+     "quita_ha": 0.0,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_gsw_10_fuera_de_worldcover_80": {
+     "quita_ha": 0.0,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "urbano_worldcover_50": {
+     "quita_ha": 93.9,
+     "sobrante_quitado_ha": 87.9,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 3.8,
+     "referencia_perdida_pct": 0.212
+    },
+    "cicatriz_0m_y_gsw_1": {
+     "quita_ha": 3.5,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.3,
+     "referencia_perdida_pct": 0.016
+    },
+    "cicatriz_0m_y_gsw_10": {
+     "quita_ha": 3.5,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.3,
+     "referencia_perdida_pct": 0.016
+    }
+   },
+   "segundos_total": 1.6
+  },
+  "cb-por-defecto-60m": {
+   "muestra": "fuera de muestra",
+   "escala_m": 60.0,
+   "segundos_deteccion": 0.1,
+   "quemado_ha": 2062.4,
+   "fuego_ha": 0.0,
+   "referencia_detectada_ha": 1878.5,
+   "sobrante_ha": 139.0,
+   "focos": {
+    "mismo_dia": 0,
+    "30_dias": 18,
+    "anios_anteriores": 24
+   },
+   "sobrante_por_etiqueta": {
+    "sin nombre externo: urbano": 102.2,
+    "sin nombre externo: cultivo": 15.5,
+    "sin nombre externo: pasto": 13.7,
+    "foco térmico de un año anterior": 4.0,
+    "sin nombre externo: suelo desnudo": 2.5,
+    "sin nombre externo: sin dato": 1.1
+   },
+   "sobrante_por_etiqueta_por_componente": {
+    "sin nombre externo: urbano": 103.3,
+    "sin nombre externo: cultivo": 15.5,
+    "sin nombre externo: pasto": 13.7,
+    "foco térmico de un año anterior": 2.9,
+    "sin nombre externo: suelo desnudo": 2.5,
+    "sin nombre externo: sin dato": 1.1
+   },
+   "sobrante_trozos": 84,
+   "perimetros_en_el_sobrante_ha": {},
+   "fuego_fuera": {
+    "ha": 0.0,
+    "con_foco_mismo_dia_a_1km_ha": 0.0,
+    "en_perimetro_effis_de_este_anio_ha": 0.0,
+    "sin_nombre_ha": 0.0
+   },
+   "fuego_total_con_foco_mismo_dia_a_1km_pct": null,
+   "reglas": {
+    "cicatriz_effis_holgura_0m": {
+     "quita_ha": 5.0,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.7,
+     "referencia_perdida_pct": 0.038
+    },
+    "cicatriz_effis_holgura_40m": {
+     "quita_ha": 5.0,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.7,
+     "referencia_perdida_pct": 0.038
+    },
+    "cicatriz_effis_holgura_100m": {
+     "quita_ha": 7.2,
+     "sobrante_quitado_ha": 0.4,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.7,
+     "referencia_perdida_pct": 0.038
+    },
+    "cicatriz_effis_sin_guarda": {
+     "quita_ha": 313.9,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 309.6,
+     "referencia_perdida_pct": 16.481
+    },
+    "cicatriz_effis_por_componente": {
+     "quita_ha": 0.0,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_gsw_1": {
+     "quita_ha": 0.0,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_gsw_5": {
+     "quita_ha": 0.0,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_gsw_10": {
+     "quita_ha": 0.0,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_gsw_25": {
+     "quita_ha": 0.0,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_gsw_50": {
+     "quita_ha": 0.0,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_gsw_1_por_componente": {
+     "quita_ha": 0.0,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_worldcover_80": {
+     "quita_ha": 0.0,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_gsw_10_fuera_de_worldcover_80": {
+     "quita_ha": 0.0,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "urbano_worldcover_50": {
+     "quita_ha": 109.1,
+     "sobrante_quitado_ha": 104.4,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 1.4,
+     "referencia_perdida_pct": 0.077
+    },
+    "cicatriz_0m_y_gsw_1": {
+     "quita_ha": 5.0,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.7,
+     "referencia_perdida_pct": 0.038
+    },
+    "cicatriz_0m_y_gsw_10": {
+     "quita_ha": 5.0,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": null,
+     "referencia_perdida_ha": 0.7,
+     "referencia_perdida_pct": 0.038
+    }
+   },
+   "segundos_total": 0.5
+  }
+ },
+ "24jul-cb": {
+  "analitica-png": {
+   "muestra": "en muestra",
+   "escala_m": 68.5,
+   "segundos_deteccion": 0.4,
+   "quemado_ha": 14330.3,
+   "fuego_ha": 959.6,
+   "referencia_detectada_ha": 13385.3,
+   "sobrante_ha": 131.5,
+   "focos": {
+    "mismo_dia": 2210,
+    "30_dias": 3592,
+    "anios_anteriores": 325
+   },
+   "sobrante_por_etiqueta": {
+    "cicatriz de un año anterior (EFFIS)": 78.4,
+    "sin nombre externo: pasto": 36.1,
+    "sin nombre externo: cultivo": 7.0,
+    "perímetro EFFIS del propio incendio (fuera de la referencia)": 5.2,
+    "sin nombre externo: arbolado": 1.9,
+    "sin nombre externo: suelo desnudo": 1.4,
+    "sin nombre externo: urbano": 0.9,
+    "sin nombre externo: agua": 0.5
+   },
+   "sobrante_por_etiqueta_por_componente": {
+    "cicatriz de un año anterior (EFFIS)": 106.1,
+    "sin nombre externo: pasto": 16.9,
+    "perímetro EFFIS del propio incendio (fuera de la referencia)": 5.2,
+    "sin nombre externo: arbolado": 1.9,
+    "sin nombre externo: urbano": 0.9,
+    "sin nombre externo: agua": 0.5
+   },
+   "sobrante_trozos": 18,
+   "perimetros_en_el_sobrante_ha": {
+    "sin municipio 2026-07-22 (66098 ha, GWIS NRT) [principal]": 5.2
+   },
+   "dominio": {
+    "productos": [
+     "AOI03_DEL_M0"
+    ],
+    "sobrante_lejos_del_borde_ha": 1271.8,
+    "sobrante_en_el_borde_ha": 0.0,
+    "por_etiqueta": {
+     "perímetro EFFIS del propio incendio (fuera de la referencia)": 1131.4,
+     "cicatriz de un año anterior (EFFIS)": 81.2,
+     "orilla o vaso de embalse (GSW 1-49 % de los meses)": 16.0,
+     "sin nombre externo: pasto": 15.5,
+     "sin nombre externo: cultivo": 8.5,
+     "agua (GSW ≥ 50 % de los meses)": 8.5,
+     "sin nombre externo: agua": 7.5,
+     "sin nombre externo: suelo desnudo": 1.9,
+     "sin nombre externo: arbolado": 1.4
+    }
+   },
+   "fuego_fuera": {
+    "ha": 0.0,
+    "con_foco_mismo_dia_a_1km_ha": 0.0,
+    "en_perimetro_effis_de_este_anio_ha": 0.0,
+    "sin_nombre_ha": 0.0
+   },
+   "fuego_total_con_foco_mismo_dia_a_1km_pct": 100.0,
+   "reglas": {
+    "cicatriz_effis_holgura_0m": {
+     "quita_ha": 103.8,
+     "sobrante_quitado_ha": 78.4,
+     "sobrante_dominio_quitado_ha": 81.2,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "cicatriz_effis_holgura_40m": {
+     "quita_ha": 103.8,
+     "sobrante_quitado_ha": 78.4,
+     "sobrante_dominio_quitado_ha": 81.2,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "cicatriz_effis_holgura_100m": {
+     "quita_ha": 119.2,
+     "sobrante_quitado_ha": 90.6,
+     "sobrante_dominio_quitado_ha": 91.1,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "cicatriz_effis_sin_guarda": {
+     "quita_ha": 324.9,
+     "sobrante_quitado_ha": 78.4,
+     "sobrante_dominio_quitado_ha": 100.5,
+     "referencia_perdida_ha": 206.1,
+     "referencia_perdida_pct": 1.54
+    },
+    "cicatriz_effis_por_componente": {
+     "quita_ha": 132.9,
+     "sobrante_quitado_ha": 106.1,
+     "sobrante_dominio_quitado_ha": 101.9,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_gsw_1": {
+     "quita_ha": 56.8,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": 55.4,
+     "referencia_perdida_ha": 2.8,
+     "referencia_perdida_pct": 0.021
+    },
+    "agua_gsw_5": {
+     "quita_ha": 53.1,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": 51.6,
+     "referencia_perdida_ha": 2.3,
+     "referencia_perdida_pct": 0.018
+    },
+    "agua_gsw_10": {
+     "quita_ha": 50.7,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": 49.3,
+     "referencia_perdida_ha": 2.3,
+     "referencia_perdida_pct": 0.018
+    },
+    "agua_gsw_25": {
+     "quita_ha": 40.8,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": 39.9,
+     "referencia_perdida_ha": 2.3,
+     "referencia_perdida_pct": 0.018
+    },
+    "agua_gsw_50": {
+     "quita_ha": 19.2,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": 18.3,
+     "referencia_perdida_ha": 1.4,
+     "referencia_perdida_pct": 0.011
+    },
+    "agua_gsw_1_por_componente": {
+     "quita_ha": 17.4,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": 16.9,
+     "referencia_perdida_ha": 0.9,
+     "referencia_perdida_pct": 0.007
+    },
+    "agua_worldcover_80": {
+     "quita_ha": 64.3,
+     "sobrante_quitado_ha": 0.5,
+     "sobrante_dominio_quitado_ha": 62.4,
+     "referencia_perdida_ha": 3.3,
+     "referencia_perdida_pct": 0.025
+    },
+    "agua_gsw_10_fuera_de_worldcover_80": {
+     "quita_ha": 3.3,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": 2.8,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "urbano_worldcover_50": {
+     "quita_ha": 124.4,
+     "sobrante_quitado_ha": 7.5,
+     "sobrante_dominio_quitado_ha": 16.4,
+     "referencia_perdida_ha": 16.9,
+     "referencia_perdida_pct": 0.126
+    },
+    "cicatriz_0m_y_gsw_1": {
+     "quita_ha": 160.6,
+     "sobrante_quitado_ha": 78.4,
+     "sobrante_dominio_quitado_ha": 136.6,
+     "referencia_perdida_ha": 2.8,
+     "referencia_perdida_pct": 0.021
+    },
+    "cicatriz_0m_y_gsw_10": {
+     "quita_ha": 154.5,
+     "sobrante_quitado_ha": 78.4,
+     "sobrante_dominio_quitado_ha": 130.5,
+     "referencia_perdida_ha": 2.3,
+     "referencia_perdida_pct": 0.018
+    }
+   },
+   "segundos_total": 223.3
+  },
+  "basica-png": {
+   "muestra": "en muestra",
+   "escala_m": 58.2,
+   "segundos_deteccion": 1.6,
+   "quemado_ha": 14868.1,
+   "fuego_ha": 879.2,
+   "referencia_detectada_ha": 13419.3,
+   "sobrante_ha": 153.4,
+   "focos": {
+    "mismo_dia": 2210,
+    "30_dias": 3592,
+    "anios_anteriores": 325
+   },
+   "sobrante_por_etiqueta": {
+    "cicatriz de un año anterior (EFFIS)": 105.6,
+    "sin nombre externo: pasto": 27.5,
+    "perímetro EFFIS del propio incendio (fuera de la referencia)": 14.3,
+    "sin nombre externo: urbano": 3.1,
+    "sin nombre externo: arbolado": 1.4,
+    "foco térmico de los 30 días previos": 1.0,
+    "orilla o vaso de embalse (GSW 1-49 % de los meses)": 0.7
+   },
+   "sobrante_por_etiqueta_por_componente": {
+    "cicatriz de un año anterior (EFFIS)": 114.4,
+    "sin nombre externo: pasto": 18.7,
+    "perímetro EFFIS del propio incendio (fuera de la referencia)": 14.3,
+    "sin nombre externo: urbano": 3.1,
+    "sin nombre externo: arbolado": 1.4,
+    "foco térmico de los 30 días previos": 1.0,
+    "orilla o vaso de embalse (GSW 1-49 % de los meses)": 0.7
+   },
+   "sobrante_trozos": 38,
+   "perimetros_en_el_sobrante_ha": {
+    "sin municipio 2026-07-22 (66098 ha, GWIS NRT) [principal]": 13.2,
+    "Navas del Rey 2026-07-23 (19939 ha, EFFIS) [principal]": 4.1
+   },
+   "dominio": {
+    "productos": [
+     "AOI03_DEL_M0"
+    ],
+    "sobrante_lejos_del_borde_ha": 1321.5,
+    "sobrante_en_el_borde_ha": 0.0,
+    "por_etiqueta": {
+     "perímetro EFFIS del propio incendio (fuera de la referencia)": 1214.9,
+     "cicatriz de un año anterior (EFFIS)": 69.3,
+     "orilla o vaso de embalse (GSW 1-49 % de los meses)": 12.2,
+     "sin nombre externo: agua": 8.1,
+     "sin nombre externo: pasto": 6.1,
+     "sin nombre externo: arbolado": 4.4,
+     "agua (GSW ≥ 50 % de los meses)": 4.4,
+     "sin nombre externo: cultivo": 1.7,
+     "sin nombre externo: urbano": 0.3
+    }
+   },
+   "fuego_fuera": {
+    "ha": 0.0,
+    "con_foco_mismo_dia_a_1km_ha": 0.0,
+    "en_perimetro_effis_de_este_anio_ha": 0.0,
+    "sin_nombre_ha": 0.0
+   },
+   "fuego_total_con_foco_mismo_dia_a_1km_pct": 99.9,
+   "reglas": {
+    "cicatriz_effis_holgura_0m": {
+     "quita_ha": 149.0,
+     "sobrante_quitado_ha": 105.6,
+     "sobrante_dominio_quitado_ha": 69.3,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "cicatriz_effis_holgura_40m": {
+     "quita_ha": 149.0,
+     "sobrante_quitado_ha": 105.6,
+     "sobrante_dominio_quitado_ha": 69.3,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "cicatriz_effis_holgura_100m": {
+     "quita_ha": 153.4,
+     "sobrante_quitado_ha": 108.6,
+     "sobrante_dominio_quitado_ha": 69.3,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "cicatriz_effis_sin_guarda": {
+     "quita_ha": 398.9,
+     "sobrante_quitado_ha": 105.6,
+     "sobrante_dominio_quitado_ha": 102.9,
+     "referencia_perdida_ha": 229.1,
+     "referencia_perdida_pct": 1.708
+    },
+    "cicatriz_effis_por_componente": {
+     "quita_ha": 158.5,
+     "sobrante_quitado_ha": 114.4,
+     "sobrante_dominio_quitado_ha": 70.9,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_gsw_1": {
+     "quita_ha": 53.0,
+     "sobrante_quitado_ha": 0.7,
+     "sobrante_dominio_quitado_ha": 48.2,
+     "referencia_perdida_ha": 1.7,
+     "referencia_perdida_pct": 0.013
+    },
+    "agua_gsw_5": {
+     "quita_ha": 48.9,
+     "sobrante_quitado_ha": 0.7,
+     "sobrante_dominio_quitado_ha": 44.1,
+     "referencia_perdida_ha": 1.7,
+     "referencia_perdida_pct": 0.013
+    },
+    "agua_gsw_10": {
+     "quita_ha": 47.2,
+     "sobrante_quitado_ha": 0.7,
+     "sobrante_dominio_quitado_ha": 42.4,
+     "referencia_perdida_ha": 1.7,
+     "referencia_perdida_pct": 0.013
+    },
+    "agua_gsw_25": {
+     "quita_ha": 41.8,
+     "sobrante_quitado_ha": 0.3,
+     "sobrante_dominio_quitado_ha": 37.3,
+     "referencia_perdida_ha": 1.4,
+     "referencia_perdida_pct": 0.01
+    },
+    "agua_gsw_50": {
+     "quita_ha": 19.3,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": 15.6,
+     "referencia_perdida_ha": 0.3,
+     "referencia_perdida_pct": 0.003
+    },
+    "agua_gsw_1_por_componente": {
+     "quita_ha": 16.3,
+     "sobrante_quitado_ha": 0.7,
+     "sobrante_dominio_quitado_ha": 14.9,
+     "referencia_perdida_ha": 1.0,
+     "referencia_perdida_pct": 0.008
+    },
+    "agua_worldcover_80": {
+     "quita_ha": 69.6,
+     "sobrante_quitado_ha": 0.7,
+     "sobrante_dominio_quitado_ha": 62.8,
+     "referencia_perdida_ha": 3.4,
+     "referencia_perdida_pct": 0.025
+    },
+    "agua_gsw_10_fuera_de_worldcover_80": {
+     "quita_ha": 2.7,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": 2.7,
+     "referencia_perdida_ha": 0.3,
+     "referencia_perdida_pct": 0.003
+    },
+    "urbano_worldcover_50": {
+     "quita_ha": 148.7,
+     "sobrante_quitado_ha": 13.6,
+     "sobrante_dominio_quitado_ha": 21.0,
+     "referencia_perdida_ha": 22.1,
+     "referencia_perdida_pct": 0.164
+    },
+    "cicatriz_0m_y_gsw_1": {
+     "quita_ha": 202.0,
+     "sobrante_quitado_ha": 106.3,
+     "sobrante_dominio_quitado_ha": 117.5,
+     "referencia_perdida_ha": 1.7,
+     "referencia_perdida_pct": 0.013
+    },
+    "cicatriz_0m_y_gsw_10": {
+     "quita_ha": 196.2,
+     "sobrante_quitado_ha": 106.3,
+     "sobrante_dominio_quitado_ha": 111.7,
+     "referencia_perdida_ha": 1.7,
+     "referencia_perdida_pct": 0.013
+    }
+   },
+   "segundos_total": 322.5
+  },
+  "basica-jpg": {
+   "muestra": "en muestra",
+   "escala_m": 58.2,
+   "segundos_deteccion": 1.3,
+   "quemado_ha": 12490.1,
+   "fuego_ha": 388.0,
+   "referencia_detectada_ha": 11630.3,
+   "sobrante_ha": 28.5,
+   "focos": {
+    "mismo_dia": 2210,
+    "30_dias": 3592,
+    "anios_anteriores": 325
+   },
+   "sobrante_por_etiqueta": {
+    "sin nombre externo: pasto": 12.2,
+    "cicatriz de un año anterior (EFFIS)": 7.8,
+    "perímetro EFFIS del propio incendio (fuera de la referencia)": 5.8,
+    "sin nombre externo: urbano": 2.4,
+    "agua (GSW ≥ 50 % de los meses)": 0.3
+   },
+   "sobrante_por_etiqueta_por_componente": {
+    "sin nombre externo: pasto": 12.6,
+    "cicatriz de un año anterior (EFFIS)": 7.5,
+    "perímetro EFFIS del propio incendio (fuera de la referencia)": 5.8,
+    "sin nombre externo: urbano": 2.4,
+    "agua (GSW ≥ 50 % de los meses)": 0.3
+   },
+   "sobrante_trozos": 7,
+   "perimetros_en_el_sobrante_ha": {
+    "sin municipio 2026-07-22 (66098 ha, GWIS NRT) [principal]": 5.8
+   },
+   "dominio": {
+    "productos": [
+     "AOI03_DEL_M0"
+    ],
+    "sobrante_lejos_del_borde_ha": 885.6,
+    "sobrante_en_el_borde_ha": 0.0,
+    "por_etiqueta": {
+     "perímetro EFFIS del propio incendio (fuera de la referencia)": 852.4,
+     "orilla o vaso de embalse (GSW 1-49 % de los meses)": 8.5,
+     "agua (GSW ≥ 50 % de los meses)": 7.8,
+     "sin nombre externo: agua": 6.4,
+     "cicatriz de un año anterior (EFFIS)": 5.8,
+     "sin nombre externo: arbolado": 1.7,
+     "sin nombre externo: pasto": 1.7,
+     "sin nombre externo: cultivo": 1.4
+    }
+   },
+   "fuego_fuera": {
+    "ha": 0.0,
+    "con_foco_mismo_dia_a_1km_ha": 0.0,
+    "en_perimetro_effis_de_este_anio_ha": 0.0,
+    "sin_nombre_ha": 0.0
+   },
+   "fuego_total_con_foco_mismo_dia_a_1km_pct": 100.0,
+   "reglas": {
+    "cicatriz_effis_holgura_0m": {
+     "quita_ha": 11.2,
+     "sobrante_quitado_ha": 7.8,
+     "sobrante_dominio_quitado_ha": 5.8,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "cicatriz_effis_holgura_40m": {
+     "quita_ha": 11.2,
+     "sobrante_quitado_ha": 7.8,
+     "sobrante_dominio_quitado_ha": 5.8,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "cicatriz_effis_holgura_100m": {
+     "quita_ha": 13.6,
+     "sobrante_quitado_ha": 10.2,
+     "sobrante_dominio_quitado_ha": 6.1,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "cicatriz_effis_sin_guarda": {
+     "quita_ha": 166.7,
+     "sobrante_quitado_ha": 7.8,
+     "sobrante_dominio_quitado_ha": 7.5,
+     "referencia_perdida_ha": 146.3,
+     "referencia_perdida_pct": 1.258
+    },
+    "cicatriz_effis_por_componente": {
+     "quita_ha": 10.9,
+     "sobrante_quitado_ha": 7.5,
+     "sobrante_dominio_quitado_ha": 6.1,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_gsw_1": {
+     "quita_ha": 35.6,
+     "sobrante_quitado_ha": 0.3,
+     "sobrante_dominio_quitado_ha": 31.2,
+     "referencia_perdida_ha": 0.3,
+     "referencia_perdida_pct": 0.003
+    },
+    "agua_gsw_5": {
+     "quita_ha": 35.0,
+     "sobrante_quitado_ha": 0.3,
+     "sobrante_dominio_quitado_ha": 30.9,
+     "referencia_perdida_ha": 0.3,
+     "referencia_perdida_pct": 0.003
+    },
+    "agua_gsw_10": {
+     "quita_ha": 33.9,
+     "sobrante_quitado_ha": 0.3,
+     "sobrante_dominio_quitado_ha": 29.9,
+     "referencia_perdida_ha": 0.3,
+     "referencia_perdida_pct": 0.003
+    },
+    "agua_gsw_25": {
+     "quita_ha": 30.9,
+     "sobrante_quitado_ha": 0.3,
+     "sobrante_dominio_quitado_ha": 27.5,
+     "referencia_perdida_ha": 0.3,
+     "referencia_perdida_pct": 0.003
+    },
+    "agua_gsw_50": {
+     "quita_ha": 19.7,
+     "sobrante_quitado_ha": 0.3,
+     "sobrante_dominio_quitado_ha": 17.7,
+     "referencia_perdida_ha": 0.3,
+     "referencia_perdida_pct": 0.003
+    },
+    "agua_gsw_1_por_componente": {
+     "quita_ha": 5.1,
+     "sobrante_quitado_ha": 0.3,
+     "sobrante_dominio_quitado_ha": 4.8,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "agua_worldcover_80": {
+     "quita_ha": 48.5,
+     "sobrante_quitado_ha": 0.3,
+     "sobrante_dominio_quitado_ha": 43.1,
+     "referencia_perdida_ha": 1.7,
+     "referencia_perdida_pct": 0.015
+    },
+    "agua_gsw_10_fuera_de_worldcover_80": {
+     "quita_ha": 1.4,
+     "sobrante_quitado_ha": 0.0,
+     "sobrante_dominio_quitado_ha": 0.7,
+     "referencia_perdida_ha": 0.0,
+     "referencia_perdida_pct": 0.0
+    },
+    "urbano_worldcover_50": {
+     "quita_ha": 95.4,
+     "sobrante_quitado_ha": 7.8,
+     "sobrante_dominio_quitado_ha": 12.2,
+     "referencia_perdida_ha": 16.0,
+     "referencia_perdida_pct": 0.137
+    },
+    "cicatriz_0m_y_gsw_1": {
+     "quita_ha": 46.8,
+     "sobrante_quitado_ha": 8.1,
+     "sobrante_dominio_quitado_ha": 37.0,
+     "referencia_perdida_ha": 0.3,
+     "referencia_perdida_pct": 0.003
+    },
+    "cicatriz_0m_y_gsw_10": {
+     "quita_ha": 45.1,
+     "sobrante_quitado_ha": 8.1,
+     "sobrante_dominio_quitado_ha": 35.6,
+     "referencia_perdida_ha": 0.3,
+     "referencia_perdida_pct": 0.003
+    }
+   },
+   "segundos_total": 169.7
+  }
+ }
+}

@@ -1,0 +1,218 @@
+{
+ "bateria": "oficial",
+ "caso": "toledo-2019/2019-07-01/oficial-10m",
+ "escala": "10",
+ "regla": "osm",
+ "r": 40.0,
+ "peor": {
+  "ang": 338.5,
+  "perdida_pct": 1.0026
+ },
+ "sobre_1": 2,
+ "filas": [
+  {
+   "ang": 325.0,
+   "perdida_pct": 0.7328
+  },
+  {
+   "ang": 325.5,
+   "perdida_pct": 0.7328
+  },
+  {
+   "ang": 326.0,
+   "perdida_pct": 0.7337
+  },
+  {
+   "ang": 326.5,
+   "perdida_pct": 0.7337
+  },
+  {
+   "ang": 327.0,
+   "perdida_pct": 0.7821
+  },
+  {
+   "ang": 327.5,
+   "perdida_pct": 0.783
+  },
+  {
+   "ang": 328.0,
+   "perdida_pct": 0.7839
+  },
+  {
+   "ang": 328.5,
+   "perdida_pct": 0.8249
+  },
+  {
+   "ang": 329.0,
+   "perdida_pct": 0.8249
+  },
+  {
+   "ang": 329.5,
+   "perdida_pct": 0.824
+  },
+  {
+   "ang": 330.0,
+   "perdida_pct": 0.8258
+  },
+  {
+   "ang": 330.5,
+   "perdida_pct": 0.8212
+  },
+  {
+   "ang": 331.0,
+   "perdida_pct": 0.8258
+  },
+  {
+   "ang": 331.5,
+   "perdida_pct": 0.8331
+  },
+  {
+   "ang": 332.0,
+   "perdida_pct": 0.8367
+  },
+  {
+   "ang": 332.5,
+   "perdida_pct": 0.8358
+  },
+  {
+   "ang": 333.0,
+   "perdida_pct": 0.8386
+  },
+  {
+   "ang": 333.5,
+   "perdida_pct": 0.834
+  },
+  {
+   "ang": 334.0,
+   "perdida_pct": 0.8677
+  },
+  {
+   "ang": 334.5,
+   "perdida_pct": 0.8741
+  },
+  {
+   "ang": 335.0,
+   "perdida_pct": 0.875
+  },
+  {
+   "ang": 335.5,
+   "perdida_pct": 0.8732
+  },
+  {
+   "ang": 336.0,
+   "perdida_pct": 0.9935
+  },
+  {
+   "ang": 336.5,
+   "perdida_pct": 0.9917
+  },
+  {
+   "ang": 337.0,
+   "perdida_pct": 0.9935
+  },
+  {
+   "ang": 337.5,
+   "perdida_pct": 0.9963
+  },
+  {
+   "ang": 338.0,
+   "perdida_pct": 1.0017
+  },
+  {
+   "ang": 338.5,
+   "perdida_pct": 1.0026
+  },
+  {
+   "ang": 339.0,
+   "perdida_pct": 0.9953
+  },
+  {
+   "ang": 339.5,
+   "perdida_pct": 0.9935
+  },
+  {
+   "ang": 340.0,
+   "perdida_pct": 0.9935
+  },
+  {
+   "ang": 340.5,
+   "perdida_pct": 0.9935
+  },
+  {
+   "ang": 341.0,
+   "perdida_pct": 0.9944
+  },
+  {
+   "ang": 341.5,
+   "perdida_pct": 0.9926
+  },
+  {
+   "ang": 342.0,
+   "perdida_pct": 0.9908
+  },
+  {
+   "ang": 342.5,
+   "perdida_pct": 0.989
+  },
+  {
+   "ang": 343.0,
+   "perdida_pct": 0.9881
+  },
+  {
+   "ang": 343.5,
+   "perdida_pct": 0.9871
+  },
+  {
+   "ang": 344.0,
+   "perdida_pct": 0.9862
+  },
+  {
+   "ang": 344.5,
+   "perdida_pct": 0.9853
+  },
+  {
+   "ang": 345.0,
+   "perdida_pct": 0.9844
+  },
+  {
+   "ang": 345.5,
+   "perdida_pct": 0.9844
+  },
+  {
+   "ang": 346.0,
+   "perdida_pct": 0.9835
+  },
+  {
+   "ang": 346.5,
+   "perdida_pct": 0.9835
+  },
+  {
+   "ang": 347.0,
+   "perdida_pct": 0.9798
+  },
+  {
+   "ang": 347.5,
+   "perdida_pct": 0.9835
+  },
+  {
+   "ang": 348.0,
+   "perdida_pct": 0.9835
+  },
+  {
+   "ang": 348.5,
+   "perdida_pct": 0.9853
+  },
+  {
+   "ang": 349.0,
+   "perdida_pct": 0.9908
+  },
+  {
+   "ang": 349.5,
+   "perdida_pct": 0.989
+  },
+  {
+   "ang": 350.0,
+   "perdida_pct": 0.9899
+  }
+ ]
+}

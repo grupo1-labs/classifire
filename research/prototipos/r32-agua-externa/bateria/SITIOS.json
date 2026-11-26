@@ -1,0 +1,520 @@
+{
+ "congelado": "2026-10-15 12:40 CEST",
+ "criterio": "CRITERIO.md de esta carpeta: escrito a las 11:40 antes de buscar, con enmiendas de las 11:46 (el vaso es GSW, Overpass caído) y de las 12:21 (zonas oficiales, pistas de antes de 2023 con EFFIS y la fecha de la escena de sequía), las dos antes de medir candidatos nuevos. Orden de ELECCION.md: entre los que pasan I1-I8, primero los que cumplen la preferencia de I4 (vaso ≥ 10 % al descubierto), luego más hectáreas quemadas a ≤ 60 m del vaso; en sequía, una por región y cuenca, y dentro de ella más lecho al descubierto; ninguna caja corta a otra de la batería. Nada de la cadena de detección se ejecutó.",
+ "sitios": [
+  {
+   "id": "odelouca-2018",
+   "tipo": "incendio",
+   "nombre": "Monchique (Algarve, Portugal), ago 2018",
+   "embalse": "Odelouca (Silves); probable",
+   "caja": [
+    -8.64,
+    37.17,
+    -8.327,
+    37.428
+   ],
+   "fecha": "2018-08-18",
+   "escena": {
+    "coleccion": "earth-search sentinel-2-c1-l2a",
+    "satelite": "sentinel-2a",
+    "items": [
+     "S2A_T29SNB_20180818T112627_L2A"
+    ],
+    "nubes_pct": 0.0,
+    "sin_dato_pct": 0.0
+   },
+   "vaso": {
+    "fuente": "GSW occurrence 1-100, trozo de ≥ 25 ha",
+    "ha": 445.2,
+    "caja": [
+     -8.4777,
+     37.2861,
+     -8.3762,
+     37.3458
+    ],
+    "visto_pct": 100.0,
+    "al_descubierto_pct": 32.9
+   },
+   "referencia": {
+    "fuente": "EFFIS (ms:modis.ba.poly)",
+    "effis_id": "14031",
+    "inicio": "2018-08-03",
+    "fin": "2018-08-10",
+    "ha": 27635.0,
+    "wfs": "https://maps.effis.emergency.copernicus.eu/effis?service=WFS&request=GetFeature&version=1.1.0&typename=ms:modis.ba.poly&bbox=37.17,-8.64,37.428,-8.327,EPSG:4326&outputformat=geojson  (filtrar id=14031)"
+   },
+   "cercania": {
+    "d_min_m": 0.0,
+    "ha_a_60m": 158.5,
+    "ha_dentro_del_vaso": 62.2,
+    "ha_a_300m": 893.9,
+    "ha_quemado": 27502.2,
+    "contacto": [
+     -8.4215,
+     37.2849
+    ]
+   },
+   "misma_orilla": true,
+   "candidato": "effis-monchique-2018-14031"
+  },
+  {
+   "id": "sil-a-rua-2025",
+   "tipo": "incendio",
+   "nombre": "Ourense (Valdeorras, Galicia), ago 2025",
+   "embalse": "San Martiño, Sil (A Rúa); probable",
+   "caja": [
+    -7.323,
+    42.252,
+    -6.958,
+    42.523
+   ],
+   "fecha": "2025-09-05",
+   "escena": {
+    "coleccion": "earth-search sentinel-2-c1-l2a",
+    "satelite": "sentinel-2b",
+    "items": [
+     "S2B_T29TPG_20250905T112112_L2A",
+     "S2B_T29TPH_20250905T112112_L2A"
+    ],
+    "nubes_pct": 0.2,
+    "sin_dato_pct": 0.0
+   },
+   "vaso": {
+    "fuente": "GSW occurrence 1-100, trozo de ≥ 25 ha",
+    "ha": 119.5,
+    "caja": [
+     -7.1737,
+     42.381,
+     -7.091,
+     42.393
+    ],
+    "visto_pct": 95.0,
+    "al_descubierto_pct": 22.9
+   },
+   "referencia": {
+    "fuente": "EMS rapid mapping (observedEventA)",
+    "activacion": "EMSR837",
+    "producto": "AOI01_DEL_M9",
+    "imagen": "2025-08-30",
+    "sensor": "WorldView-2",
+    "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR837/AOI01/DEL_MONIT09/EMSR837_AOI01_DEL_MONIT09_observedEventA_v2.json",
+    "zip": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR837/AOI01/DEL_MONIT09/EMSR837_AOI01_DEL_MONIT09_v2.zip"
+   },
+   "cercania": {
+    "d_min_m": 0.0,
+    "ha_a_60m": 32.8,
+    "ha_dentro_del_vaso": 0.7,
+    "ha_a_300m": 275.9,
+    "ha_quemado": 54827.4,
+    "contacto": [
+     -7.1408,
+     42.3874
+    ]
+   },
+   "misma_orilla": true,
+   "candidato": "EMSR837-AOI01_DEL_M9"
+  },
+  {
+   "id": "almendra-2025",
+   "tipo": "incendio",
+   "nombre": "San Cristóbal de los Mochuelos (Salamanca), ago 2025",
+   "embalse": "Almendra, Tormes (Villaseco de los Reyes); probable",
+   "caja": [
+    -6.316,
+    41.037,
+    -5.958,
+    41.308
+   ],
+   "fecha": "2025-08-26",
+   "escena": {
+    "coleccion": "earth-search sentinel-2-c1-l2a",
+    "satelite": "sentinel-2b",
+    "items": [
+     "S2B_T29TQF_20250826T112114_L2A",
+     "S2B_T30TTL_20250826T112114_L2A"
+    ],
+    "nubes_pct": 0.22,
+    "sin_dato_pct": 0.0
+   },
+   "vaso": {
+    "fuente": "GSW occurrence 1-100, trozo de ≥ 25 ha",
+    "ha": 527.1,
+    "caja": [
+     -6.1529,
+     41.1507,
+     -6.1127,
+     41.2007
+    ],
+    "visto_pct": 100.0,
+    "al_descubierto_pct": 36.6
+   },
+   "referencia": {
+    "fuente": "EMS rapid mapping (observedEventA)",
+    "activacion": "EMSR837",
+    "producto": "AOI17_DEL_M0",
+    "imagen": "2025-08-26",
+    "sensor": "Sentinel-2",
+    "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR837/AOI17/DEL_PRODUCT/EMSR837_AOI17_DEL_PRODUCT_observedEventA_v1.json",
+    "zip": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR837/AOI17/DEL_PRODUCT/EMSR837_AOI17_DEL_PRODUCT_v1.zip"
+   },
+   "cercania": {
+    "d_min_m": 21.0,
+    "ha_a_60m": 5.7,
+    "ha_dentro_del_vaso": 0.0,
+    "ha_a_300m": 51.6,
+    "ha_quemado": 9658.5,
+    "contacto": [
+     -6.137,
+     41.1728
+    ]
+   },
+   "misma_orilla": true,
+   "candidato": "EMSR837-AOI17_DEL_M0"
+  },
+  {
+   "id": "tabua-2024",
+   "tipo": "incendio",
+   "nombre": "Região Centro (Tábua, Portugal), sep 2024",
+   "embalse": "Aguieira, Mondego (Póvoa de Midões); probable",
+   "caja": [
+    -8.178,
+    40.259,
+    -7.824,
+    40.53
+   ],
+   "fecha": "2024-09-30",
+   "escena": {
+    "coleccion": "earth-search sentinel-2-c1-l2a",
+    "satelite": "sentinel-2b",
+    "items": [
+     "S2B_T29TNE_20240930T112114_L2A"
+    ],
+    "nubes_pct": 0.0,
+    "sin_dato_pct": 0.0
+   },
+   "vaso": {
+    "fuente": "GSW occurrence 1-100, trozo de ≥ 25 ha",
+    "ha": 111.4,
+    "caja": [
+     -8.0724,
+     40.366,
+     -7.9876,
+     40.402
+    ],
+    "visto_pct": 100.0,
+    "al_descubierto_pct": 29.3
+   },
+   "referencia": {
+    "fuente": "EMS rapid mapping (observedEventA)",
+    "activacion": "EMSR760",
+    "producto": "AOI03_DEL_M1",
+    "imagen": "2024-09-23",
+    "sensor": "WorldView-2",
+    "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR760/AOI03/DEL_MONIT01/EMSR760_AOI03_DEL_MONIT01_observedEventA_v1.json",
+    "zip": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR760/AOI03/DEL_MONIT01/EMSR760_AOI03_DEL_MONIT01_v1.zip"
+   },
+   "cercania": {
+    "d_min_m": 27.6,
+    "ha_a_60m": 4.4,
+    "ha_dentro_del_vaso": 0.0,
+    "ha_a_300m": 95.8,
+    "ha_quemado": 13276.2,
+    "contacto": [
+     -8.0012,
+     40.3943
+    ]
+   },
+   "misma_orilla": true,
+   "candidato": "EMSR760-AOI03_DEL_M1"
+  },
+  {
+   "id": "touvedo-2025",
+   "tipo": "incendio",
+   "nombre": "Ponte da Barca (Minho, Portugal), ago 2025",
+   "embalse": "Touvedo, Lima (Entre Ambos-os-Rios); probable",
+   "caja": [
+    -8.401,
+    41.726,
+    -8.16,
+    41.907
+   ],
+   "fecha": "2025-08-06",
+   "escena": {
+    "coleccion": "earth-search sentinel-2-c1-l2a",
+    "satelite": "sentinel-2a",
+    "items": [
+     "S2A_T29TNG_20250806T113906_L2A"
+    ],
+    "nubes_pct": 0.35,
+    "sin_dato_pct": 0.0
+   },
+   "vaso": {
+    "fuente": "GSW occurrence 1-100, trozo de ≥ 25 ha",
+    "ha": 101.9,
+    "caja": [
+     -8.3535,
+     41.8117,
+     -8.2885,
+     41.847
+    ],
+    "visto_pct": 100.0,
+    "al_descubierto_pct": 25.3
+   },
+   "referencia": {
+    "fuente": "EMS rapid mapping (observedEventA)",
+    "activacion": "EMSR824",
+    "producto": "AOI02_DEL_M6",
+    "imagen": "2025-08-05",
+    "sensor": "SPOT-6-7",
+    "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR824/AOI02/DEL_MONIT06/EMSR824_AOI02_DEL_MONIT06_observedEventA_v1.json",
+    "zip": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR824/AOI02/DEL_MONIT06/EMSR824_AOI02_DEL_MONIT06_v1.zip"
+   },
+   "cercania": {
+    "d_min_m": 27.6,
+    "ha_a_60m": 2.9,
+    "ha_dentro_del_vaso": 0.0,
+    "ha_a_300m": 85.4,
+    "ha_quemado": 6902.5,
+    "contacto": [
+     -8.2689,
+     41.7968
+    ]
+   },
+   "misma_orilla": true,
+   "candidato": "EMSR824-AOI02_DEL_M6"
+  },
+  {
+   "id": "la-pena-2026",
+   "tipo": "incendio",
+   "nombre": "Santa Cruz de la Serós (Huesca), ago 2026",
+   "embalse": "La Peña, Gállego (Las Peñas de Riglos)",
+   "caja": [
+    -0.838,
+    42.355,
+    -0.547,
+    42.569
+   ],
+   "fecha": "2026-08-19",
+   "escena": {
+    "coleccion": "earth-search sentinel-2-c1-l2a",
+    "satelite": "sentinel-2a",
+    "items": [
+     "S2A_T30TXM_20260819T105257_L2A",
+     "S2A_T31TBG_20260819T105257_L2A",
+     "S2A_T30TYM_20260819T105257_L2A",
+     "S2A_T30TXN_20260819T105257_L2A",
+     "S2A_T30TYN_20260819T105257_L2A"
+    ],
+    "nubes_pct": 0.0,
+    "sin_dato_pct": 0.0
+   },
+   "vaso": {
+    "fuente": "GSW occurrence 1-100, trozo de ≥ 25 ha",
+    "ha": 224.3,
+    "caja": [
+     -0.7582,
+     42.3734,
+     -0.6765,
+     42.3984
+    ],
+    "visto_pct": 99.9,
+    "al_descubierto_pct": 34.9
+   },
+   "referencia": {
+    "fuente": "EMS rapid mapping (observedEventA)",
+    "activacion": "EMSR921",
+    "producto": "AOI01_DEL_M1",
+    "imagen": "2026-08-17",
+    "sensor": "Sentinel-2",
+    "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR921/AOI01/DEL_MONIT01/EMSR921_AOI01_DEL_MONIT01_observedEventA_v1.json",
+    "zip": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR921/AOI01/DEL_MONIT01/EMSR921_AOI01_DEL_MONIT01_v1.zip"
+   },
+   "cercania": {
+    "d_min_m": 20.5,
+    "ha_a_60m": 0.8,
+    "ha_dentro_del_vaso": 0.0,
+    "ha_a_300m": 30.0,
+    "ha_quemado": 13776.6,
+    "contacto": [
+     -0.7466,
+     42.396
+    ]
+   },
+   "misma_orilla": false,
+   "candidato": "EMSR921-AOI01_DEL_M1"
+  },
+  {
+   "id": "bornos-2023",
+   "tipo": "sequia",
+   "nombre": "Bornos (Cádiz), sequía de 2023",
+   "embalse": "Bornos, Guadalete",
+   "caja": [
+    -5.84,
+    36.717,
+    -5.56,
+    36.943
+   ],
+   "fecha": "2023-09-28",
+   "escena": {
+    "coleccion": "earth-search sentinel-2-c1-l2a",
+    "satelite": "sentinel-2a",
+    "items": [
+     "S2A_T29SQA_20230928T111532_L2A",
+     "S2A_T30STF_20230928T111532_L2A",
+     "S2A_T29SQB_20230928T111532_L2A",
+     "S2A_T30STG_20230928T111532_L2A"
+    ],
+    "nubes_pct": 3.76,
+    "sin_dato_pct": 0.0
+   },
+   "vaso": {
+    "fuente": "GSW occurrence 1-100, el trozo del embalse",
+    "ha": 1893.0,
+    "visto_pct": 100.0,
+    "al_descubierto_pct": 75.8
+   },
+   "referencia": {
+    "fuente": "sin incendio: EFFIS (ms:modis.ba.poly) sin perímetros en la caja ese año",
+    "effis_anio": [],
+    "effis_anio_anterior": []
+   },
+   "candidato": "bornos-2023"
+  },
+  {
+   "id": "vinuela-2023",
+   "tipo": "sequia",
+   "nombre": "La Viñuela (Málaga), sequía de 2023",
+   "embalse": "La Viñuela, Guaro/Vélez",
+   "caja": [
+    -4.31,
+    36.767,
+    -4.03,
+    36.993
+   ],
+   "fecha": "2023-10-15",
+   "escena": {
+    "coleccion": "earth-search sentinel-2-c1-l2a",
+    "satelite": "sentinel-2a",
+    "items": [
+     "S2A_T30SUF_20231015T110621_L2A",
+     "S2A_T30SVF_20231015T110621_L2A",
+     "S2A_T30SUG_20231015T110621_L2A",
+     "S2A_T30SVG_20231015T110621_L2A"
+    ],
+    "nubes_pct": 4.89,
+    "sin_dato_pct": 0.0
+   },
+   "vaso": {
+    "fuente": "GSW occurrence 1-100, el trozo del embalse",
+    "ha": 543.0,
+    "visto_pct": 100.0,
+    "al_descubierto_pct": 74.5
+   },
+   "referencia": {
+    "fuente": "sin incendio: EFFIS (ms:modis.ba.poly) sin perímetros en la caja ese año",
+    "effis_anio": [],
+    "effis_anio_anterior": [
+     {
+      "fecha": "2022-01-31",
+      "ha": 3.0
+     }
+    ]
+   },
+   "candidato": "vinuela-2023"
+  },
+  {
+   "id": "cijara-2023",
+   "tipo": "sequia",
+   "nombre": "Cíjara (Badajoz y Ciudad Real), sequía de 2023",
+   "embalse": "Cíjara, Guadiana",
+   "caja": [
+    -4.995,
+    39.257,
+    -4.705,
+    39.483
+   ],
+   "fecha": "2023-10-03",
+   "escena": {
+    "coleccion": "earth-search sentinel-2-c1-l2a",
+    "satelite": "sentinel-2b",
+    "items": [
+     "S2B_T30SUJ_20231003T111708_L2A"
+    ],
+    "nubes_pct": 1.76,
+    "sin_dato_pct": 0.0
+   },
+   "vaso": {
+    "fuente": "GSW occurrence 1-100, el trozo del embalse",
+    "ha": 4364.0,
+    "visto_pct": 97.1,
+    "al_descubierto_pct": 64.7
+   },
+   "referencia": {
+    "fuente": "sin incendio: EFFIS (ms:modis.ba.poly) sin perímetros en la caja ese año",
+    "effis_anio": [],
+    "effis_anio_anterior": []
+   },
+   "candidato": "cijara-2023"
+  },
+  {
+   "id": "sau-2023",
+   "tipo": "sequia",
+   "nombre": "Sau (Barcelona), sequía de 2023",
+   "embalse": "Sau, Ter",
+   "caja": [
+    2.249,
+    41.862,
+    2.551,
+    42.088
+   ],
+   "fecha": "2023-10-09",
+   "escena": {
+    "coleccion": "earth-search sentinel-2-c1-l2a",
+    "satelite": "sentinel-2a",
+    "items": [
+     "S2A_T31TDG_20231009T104805_L2A"
+    ],
+    "nubes_pct": 0.0,
+    "sin_dato_pct": 0.0
+   },
+   "vaso": {
+    "fuente": "GSW occurrence 1-100, el trozo del embalse",
+    "ha": 459.0,
+    "visto_pct": 100.0,
+    "al_descubierto_pct": 53.8
+   },
+   "referencia": {
+    "fuente": "sin incendio: EFFIS (ms:modis.ba.poly) sin perímetros en la caja ese año",
+    "effis_anio": [],
+    "effis_anio_anterior": []
+   },
+   "candidato": "sau-2023"
+  }
+ ],
+ "reservas": [
+  {
+   "candidato": "EMSR760-AOI02_DEL_M2",
+   "tipo": "incendio",
+   "nombre": "Baião (Douro, Portugal), sep 2024; Carrapatelo, probable",
+   "motivo": "pasa I1-I8 y llega a la orilla (6,7 ha a ≤ 60 m), pero el vaso solo está al descubierto un 8,2 % (I4 prefiere ≥ 10 %)"
+  },
+  {
+   "candidato": "iznajar-2023",
+   "tipo": "sequia",
+   "nombre": "Iznájar (Córdoba y Granada), 2023",
+   "motivo": "pasa S1-S6 (60,2 %); Andalucía ya tiene Bornos y La Viñuela"
+  },
+  {
+   "candidato": "la-serena-2023",
+   "tipo": "sequia",
+   "nombre": "La Serena (Badajoz), 2023",
+   "motivo": "pasa S1-S6 (54,4 %); misma cuenca que Cíjara"
+  },
+  {
+   "candidato": "bravura-2024",
+   "tipo": "sequia",
+   "nombre": "Bravura (Algarve), 2024",
+   "motivo": "pasa S1-S6 (66,1 %), pero su caja corta la de Odelouca 2018"
+  }
+ ]
+}

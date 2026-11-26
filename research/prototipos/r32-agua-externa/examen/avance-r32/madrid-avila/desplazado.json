@@ -1,0 +1,335 @@
+{
+ "par": "madrid-avila",
+ "filas": {
+  "sin/gsw_quitar@sola": {
+   "N20": {
+    "perdida_pct": 0.0057,
+    "orilla_quitada_ha": 27.88
+   },
+   "S20": {
+    "perdida_pct": 0.0049,
+    "orilla_quitada_ha": 27.76
+   },
+   "E20": {
+    "perdida_pct": 0.0047,
+    "orilla_quitada_ha": 27.85
+   },
+   "O20": {
+    "perdida_pct": 0.0051,
+    "orilla_quitada_ha": 28.05
+   },
+   "N40": {
+    "perdida_pct": 0.0185,
+    "orilla_quitada_ha": 27.41
+   },
+   "S40": {
+    "perdida_pct": 0.0177,
+    "orilla_quitada_ha": 27.58
+   },
+   "E40": {
+    "perdida_pct": 0.0168,
+    "orilla_quitada_ha": 27.04
+   },
+   "O40": {
+    "perdida_pct": 0.0132,
+    "orilla_quitada_ha": 27.5
+   }
+  },
+  "sin/gsw_quitar@sumada": {
+   "N20": {
+    "perdida_pct": 0.0054,
+    "orilla_quitada_ha": 22.59
+   },
+   "S20": {
+    "perdida_pct": 0.0049,
+    "orilla_quitada_ha": 22.48
+   },
+   "E20": {
+    "perdida_pct": 0.0046,
+    "orilla_quitada_ha": 22.55
+   },
+   "O20": {
+    "perdida_pct": 0.0049,
+    "orilla_quitada_ha": 22.73
+   },
+   "N40": {
+    "perdida_pct": 0.0182,
+    "orilla_quitada_ha": 22.15
+   },
+   "S40": {
+    "perdida_pct": 0.0176,
+    "orilla_quitada_ha": 22.32
+   },
+   "E40": {
+    "perdida_pct": 0.0167,
+    "orilla_quitada_ha": 21.75
+   },
+   "O40": {
+    "perdida_pct": 0.013,
+    "orilla_quitada_ha": 22.24
+   }
+  },
+  "sin/osm_quitar@sola": {
+   "N20": {
+    "perdida_pct": 0.0305,
+    "orilla_quitada_ha": 28.43
+   },
+   "S20": {
+    "perdida_pct": 0.0243,
+    "orilla_quitada_ha": 28.43
+   },
+   "E20": {
+    "perdida_pct": 0.0291,
+    "orilla_quitada_ha": 28.41
+   },
+   "O20": {
+    "perdida_pct": 0.018,
+    "orilla_quitada_ha": 28.55
+   },
+   "N40": {
+    "perdida_pct": 0.0846,
+    "orilla_quitada_ha": 28.15
+   },
+   "S40": {
+    "perdida_pct": 0.0602,
+    "orilla_quitada_ha": 28.02
+   },
+   "E40": {
+    "perdida_pct": 0.068,
+    "orilla_quitada_ha": 28.0
+   },
+   "O40": {
+    "perdida_pct": 0.0424,
+    "orilla_quitada_ha": 28.34
+   }
+  },
+  "sin/osm_quitar@sumada": {
+   "N20": {
+    "perdida_pct": 0.0302,
+    "orilla_quitada_ha": 23.09
+   },
+   "S20": {
+    "perdida_pct": 0.0243,
+    "orilla_quitada_ha": 23.05
+   },
+   "E20": {
+    "perdida_pct": 0.0289,
+    "orilla_quitada_ha": 23.05
+   },
+   "O20": {
+    "perdida_pct": 0.0178,
+    "orilla_quitada_ha": 23.17
+   },
+   "N40": {
+    "perdida_pct": 0.0843,
+    "orilla_quitada_ha": 22.79
+   },
+   "S40": {
+    "perdida_pct": 0.0601,
+    "orilla_quitada_ha": 22.7
+   },
+   "E40": {
+    "perdida_pct": 0.0678,
+    "orilla_quitada_ha": 22.68
+   },
+   "O40": {
+    "perdida_pct": 0.0422,
+    "orilla_quitada_ha": 22.99
+   }
+  },
+  "reg/gsw_quitar@sola": {
+   "N20": {
+    "perdida_pct": 0.0262,
+    "orilla_quitada_ha": 29.83
+   },
+   "S20": {
+    "perdida_pct": 0.0183,
+    "orilla_quitada_ha": 30.53
+   },
+   "E20": {
+    "perdida_pct": 0.0202,
+    "orilla_quitada_ha": 29.42
+   },
+   "O20": {
+    "perdida_pct": 0.0236,
+    "orilla_quitada_ha": 30.78
+   },
+   "N40": {
+    "perdida_pct": 0.0381,
+    "orilla_quitada_ha": 27.73
+   },
+   "S40": {
+    "perdida_pct": 0.0267,
+    "orilla_quitada_ha": 28.47
+   },
+   "E40": {
+    "perdida_pct": 0.0306,
+    "orilla_quitada_ha": 25.37
+   },
+   "O40": {
+    "perdida_pct": 0.0291,
+    "orilla_quitada_ha": 28.86
+   }
+  },
+  "reg/gsw_quitar@sumada": {
+   "N20": {
+    "perdida_pct": 0.0228,
+    "orilla_quitada_ha": 18.64
+   },
+   "S20": {
+    "perdida_pct": 0.0152,
+    "orilla_quitada_ha": 19.33
+   },
+   "E20": {
+    "perdida_pct": 0.0173,
+    "orilla_quitada_ha": 18.08
+   },
+   "O20": {
+    "perdida_pct": 0.0201,
+    "orilla_quitada_ha": 19.3
+   },
+   "N40": {
+    "perdida_pct": 0.0347,
+    "orilla_quitada_ha": 17.51
+   },
+   "S40": {
+    "perdida_pct": 0.0234,
+    "orilla_quitada_ha": 18.29
+   },
+   "E40": {
+    "perdida_pct": 0.0273,
+    "orilla_quitada_ha": 15.27
+   },
+   "O40": {
+    "perdida_pct": 0.0267,
+    "orilla_quitada_ha": 18.17
+   }
+  },
+  "reg/osm_quitar@sola": {
+   "N20": {
+    "perdida_pct": 0.0561,
+    "orilla_quitada_ha": 32.09
+   },
+   "S20": {
+    "perdida_pct": 0.0484,
+    "orilla_quitada_ha": 32.56
+   },
+   "E20": {
+    "perdida_pct": 0.0555,
+    "orilla_quitada_ha": 32.47
+   },
+   "O20": {
+    "perdida_pct": 0.0431,
+    "orilla_quitada_ha": 32.47
+   },
+   "N40": {
+    "perdida_pct": 0.1093,
+    "orilla_quitada_ha": 29.68
+   },
+   "S40": {
+    "perdida_pct": 0.0781,
+    "orilla_quitada_ha": 29.95
+   },
+   "E40": {
+    "perdida_pct": 0.0938,
+    "orilla_quitada_ha": 29.54
+   },
+   "O40": {
+    "perdida_pct": 0.0646,
+    "orilla_quitada_ha": 30.62
+   }
+  },
+  "reg/osm_quitar@sumada": {
+   "N20": {
+    "perdida_pct": 0.0524,
+    "orilla_quitada_ha": 20.41
+   },
+   "S20": {
+    "perdida_pct": 0.0432,
+    "orilla_quitada_ha": 20.55
+   },
+   "E20": {
+    "perdida_pct": 0.05,
+    "orilla_quitada_ha": 20.59
+   },
+   "O20": {
+    "perdida_pct": 0.0386,
+    "orilla_quitada_ha": 20.59
+   },
+   "N40": {
+    "perdida_pct": 0.1056,
+    "orilla_quitada_ha": 19.57
+   },
+   "S40": {
+    "perdida_pct": 0.0734,
+    "orilla_quitada_ha": 19.5
+   },
+   "E40": {
+    "perdida_pct": 0.0885,
+    "orilla_quitada_ha": 18.73
+   },
+   "O40": {
+    "perdida_pct": 0.06,
+    "orilla_quitada_ha": 19.91
+   }
+  }
+ },
+ "peor": {
+  "sin/gsw_quitar@sola": [
+   "N40",
+   {
+    "perdida_pct": 0.0185,
+    "orilla_quitada_ha": 27.41
+   }
+  ],
+  "sin/gsw_quitar@sumada": [
+   "N40",
+   {
+    "perdida_pct": 0.0182,
+    "orilla_quitada_ha": 22.15
+   }
+  ],
+  "sin/osm_quitar@sola": [
+   "N40",
+   {
+    "perdida_pct": 0.0846,
+    "orilla_quitada_ha": 28.15
+   }
+  ],
+  "sin/osm_quitar@sumada": [
+   "N40",
+   {
+    "perdida_pct": 0.0843,
+    "orilla_quitada_ha": 22.79
+   }
+  ],
+  "reg/gsw_quitar@sola": [
+   "N40",
+   {
+    "perdida_pct": 0.0381,
+    "orilla_quitada_ha": 27.73
+   }
+  ],
+  "reg/gsw_quitar@sumada": [
+   "N40",
+   {
+    "perdida_pct": 0.0347,
+    "orilla_quitada_ha": 17.51
+   }
+  ],
+  "reg/osm_quitar@sola": [
+   "N40",
+   {
+    "perdida_pct": 0.1093,
+    "orilla_quitada_ha": 29.68
+   }
+  ],
+  "reg/osm_quitar@sumada": [
+   "N40",
+   {
+    "perdida_pct": 0.1056,
+    "orilla_quitada_ha": 19.57
+   }
+  ]
+ }
+}

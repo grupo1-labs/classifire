@@ -1,0 +1,24 @@
+{
+ "par": "la-mierla-guadalajara",
+ "ambas": {
+  "ha": 1147.9,
+  "manchas": 27,
+  "mayor_ha": 379.3,
+  "manchas_mayores_5ha": 6,
+  "real_ha": 0.18
+ },
+ "solo_gsw": {
+  "ha": 127.4,
+  "manchas": 335,
+  "mayor_ha": 11.5,
+  "manchas_mayores_5ha": 3,
+  "real_ha": 3.13
+ },
+ "solo_osm": {
+  "ha": 120.1,
+  "manchas": 423,
+  "mayor_ha": 7.8,
+  "manchas_mayores_5ha": 1,
+  "real_ha": 0.3
+ }
+}

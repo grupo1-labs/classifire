@@ -1,0 +1,620 @@
+{
+ "16jul": {
+  "png-lineal": {
+   "base": {
+    "quemado_ha": 478.08,
+    "real_ha": 308.36,
+    "fp_ha": 169.72,
+    "fp_agua_ha": 96.2,
+    "fuego_ha": 8.84,
+    "gris_ha": 0.0,
+    "gris_agua_ha": 0.0,
+    "s": 0.57
+   },
+   "U40": {
+    "fp_quitado_ha": 83.32,
+    "fp_agua_quitado_ha": 83.28,
+    "real_perdido_ha": 0.0,
+    "real_perdido_en_agua_wc_ha": 0.0,
+    "gris_quitado_ha": 0.0,
+    "gris_agua_quitado_ha": 0.0,
+    "real_perdido_pct": 0.0,
+    "quitado_ha": 83.32,
+    "anadido_ha": 0.0,
+    "s": 2.48,
+    "s_anadidos": 1.91
+   },
+   "U60": {
+    "fp_quitado_ha": 85.64,
+    "fp_agua_quitado_ha": 85.6,
+    "real_perdido_ha": 0.0,
+    "real_perdido_en_agua_wc_ha": 0.0,
+    "gris_quitado_ha": 0.0,
+    "gris_agua_quitado_ha": 0.0,
+    "real_perdido_pct": 0.0,
+    "quitado_ha": 85.64,
+    "anadido_ha": 0.0,
+    "s": 2.74,
+    "s_anadidos": 2.17
+   },
+   "E60+C40+B": {
+    "fp_quitado_ha": 84.92,
+    "fp_agua_quitado_ha": 84.88,
+    "real_perdido_ha": 0.0,
+    "real_perdido_en_agua_wc_ha": 0.0,
+    "gris_quitado_ha": 0.0,
+    "gris_agua_quitado_ha": 0.0,
+    "real_perdido_pct": 0.0,
+    "quitado_ha": 84.92,
+    "anadido_ha": 0.0,
+    "s": 2.59,
+    "s_anadidos": 2.02
+   }
+  },
+  "cb-por-defecto": {
+   "base": {
+    "quemado_ha": 476.08,
+    "real_ha": 308.6,
+    "fp_ha": 167.48,
+    "fp_agua_ha": 94.16,
+    "fuego_ha": 27.84,
+    "gris_ha": 0.0,
+    "gris_agua_ha": 0.0,
+    "s": 1.08
+   },
+   "U40": {
+    "fp_quitado_ha": 81.88,
+    "fp_agua_quitado_ha": 81.84,
+    "real_perdido_ha": 0.0,
+    "real_perdido_en_agua_wc_ha": 0.0,
+    "gris_quitado_ha": 0.0,
+    "gris_agua_quitado_ha": 0.0,
+    "real_perdido_pct": 0.0,
+    "quitado_ha": 81.88,
+    "anadido_ha": 0.0,
+    "s": 5.36,
+    "s_anadidos": 4.29
+   },
+   "U60": {
+    "fp_quitado_ha": 84.2,
+    "fp_agua_quitado_ha": 84.16,
+    "real_perdido_ha": 0.0,
+    "real_perdido_en_agua_wc_ha": 0.0,
+    "gris_quitado_ha": 0.0,
+    "gris_agua_quitado_ha": 0.0,
+    "real_perdido_pct": 0.0,
+    "quitado_ha": 84.2,
+    "anadido_ha": 0.0,
+    "s": 5.11,
+    "s_anadidos": 4.04
+   },
+   "E60+C40+B": {
+    "fp_quitado_ha": 83.48,
+    "fp_agua_quitado_ha": 83.44,
+    "real_perdido_ha": 0.0,
+    "real_perdido_en_agua_wc_ha": 0.0,
+    "gris_quitado_ha": 0.0,
+    "gris_agua_quitado_ha": 0.0,
+    "real_perdido_pct": 0.0,
+    "quitado_ha": 83.48,
+    "anadido_ha": 0.0,
+    "s": 2.68,
+    "s_anadidos": 1.6
+   }
+  },
+  "jpg": {
+   "base": {
+    "quemado_ha": 736.88,
+    "real_ha": 590.76,
+    "fp_ha": 146.12,
+    "fp_agua_ha": 62.36,
+    "fuego_ha": 24.72,
+    "gris_ha": 0.0,
+    "gris_agua_ha": 0.0,
+    "s": 0.52
+   },
+   "U40": {
+    "fp_quitado_ha": 44.16,
+    "fp_agua_quitado_ha": 44.16,
+    "real_perdido_ha": 0.0,
+    "real_perdido_en_agua_wc_ha": 0.0,
+    "gris_quitado_ha": 0.0,
+    "gris_agua_quitado_ha": 0.0,
+    "real_perdido_pct": 0.0,
+    "quitado_ha": 44.16,
+    "anadido_ha": 0.0,
+    "s": 2.65,
+    "s_anadidos": 2.13
+   },
+   "U60": {
+    "fp_quitado_ha": 46.52,
+    "fp_agua_quitado_ha": 46.52,
+    "real_perdido_ha": 0.0,
+    "real_perdido_en_agua_wc_ha": 0.0,
+    "gris_quitado_ha": 0.0,
+    "gris_agua_quitado_ha": 0.0,
+    "real_perdido_pct": 0.0,
+    "quitado_ha": 46.52,
+    "anadido_ha": 0.0,
+    "s": 3.64,
+    "s_anadidos": 3.12
+   },
+   "E60+C40+B": {
+    "fp_quitado_ha": 45.68,
+    "fp_agua_quitado_ha": 45.68,
+    "real_perdido_ha": 0.0,
+    "real_perdido_en_agua_wc_ha": 0.0,
+    "gris_quitado_ha": 0.0,
+    "gris_agua_quitado_ha": 0.0,
+    "real_perdido_pct": 0.0,
+    "quitado_ha": 45.68,
+    "anadido_ha": 0.0,
+    "s": 4.59,
+    "s_anadidos": 4.06
+   }
+  },
+  "60m": {
+   "base": {
+    "quemado_ha": 645.48,
+    "real_ha": 558.72,
+    "fp_ha": 86.76,
+    "fp_agua_ha": 51.84,
+    "fuego_ha": 31.32,
+    "gris_ha": 0.0,
+    "gris_agua_ha": 0.0,
+    "s": 0.05
+   },
+   "U40": {
+    "fp_quitado_ha": 28.08,
+    "fp_agua_quitado_ha": 28.08,
+    "real_perdido_ha": 0.0,
+    "real_perdido_en_agua_wc_ha": 0.0,
+    "gris_quitado_ha": 0.0,
+    "gris_agua_quitado_ha": 0.0,
+    "real_perdido_pct": 0.0,
+    "quitado_ha": 28.08,
+    "anadido_ha": 0.0,
+    "s": 0.26,
+    "s_anadidos": 0.2
+   },
+   "U60": {
+    "fp_quitado_ha": 28.08,
+    "fp_agua_quitado_ha": 28.08,
+    "real_perdido_ha": 0.0,
+    "real_perdido_en_agua_wc_ha": 0.0,
+    "gris_quitado_ha": 0.0,
+    "gris_agua_quitado_ha": 0.0,
+    "real_perdido_pct": 0.0,
+    "quitado_ha": 28.08,
+    "anadido_ha": 0.0,
+    "s": 0.27,
+    "s_anadidos": 0.22
+   },
+   "E60+C40+B": {
+    "fp_quitado_ha": 28.08,
+    "fp_agua_quitado_ha": 28.08,
+    "real_perdido_ha": 0.0,
+    "real_perdido_en_agua_wc_ha": 0.0,
+    "gris_quitado_ha": 0.0,
+    "gris_agua_quitado_ha": 0.0,
+    "real_perdido_pct": 0.0,
+    "quitado_ha": 28.08,
+    "anadido_ha": 0.0,
+    "s": 0.34,
+    "s_anadidos": 0.29
+   }
+  }
+ },
+ "24jul": {
+  "png-lineal": {
+   "base": {
+    "quemado_ha": 14439.04,
+    "real_ha": 13349.84,
+    "fp_ha": 136.28,
+    "fp_agua_ha": 2.68,
+    "fuego_ha": 155.44,
+    "gris_ha": 952.92,
+    "gris_agua_ha": 87.32,
+    "s": 0.8
+   },
+   "U40": {
+    "fp_quitado_ha": 1.12,
+    "fp_agua_quitado_ha": 1.12,
+    "real_perdido_ha": 13.04,
+    "real_perdido_en_agua_wc_ha": 2.28,
+    "gris_quitado_ha": 30.48,
+    "gris_agua_quitado_ha": 30.16,
+    "real_perdido_pct": 0.098,
+    "quitado_ha": 44.64,
+    "anadido_ha": 0.24,
+    "s": 2.95,
+    "s_anadidos": 2.15
+   },
+   "U60": {
+    "fp_quitado_ha": 1.12,
+    "fp_agua_quitado_ha": 1.12,
+    "real_perdido_ha": 23.4,
+    "real_perdido_en_agua_wc_ha": 2.64,
+    "gris_quitado_ha": 38.84,
+    "gris_agua_quitado_ha": 38.08,
+    "real_perdido_pct": 0.175,
+    "quitado_ha": 63.36,
+    "anadido_ha": 0.04,
+    "s": 3.03,
+    "s_anadidos": 2.24
+   },
+   "E60+C40+B": {
+    "fp_quitado_ha": 1.12,
+    "fp_agua_quitado_ha": 1.12,
+    "real_perdido_ha": 17.84,
+    "real_perdido_en_agua_wc_ha": 2.36,
+    "gris_quitado_ha": 35.4,
+    "gris_agua_quitado_ha": 34.64,
+    "real_perdido_pct": 0.134,
+    "quitado_ha": 54.36,
+    "anadido_ha": 0.04,
+    "s": 2.91,
+    "s_anadidos": 2.11
+   }
+  },
+  "cb-por-defecto": {
+   "base": {
+    "quemado_ha": 14537.36,
+    "real_ha": 13406.04,
+    "fp_ha": 141.36,
+    "fp_agua_ha": 2.68,
+    "fuego_ha": 839.64,
+    "gris_ha": 989.96,
+    "gris_agua_ha": 86.28,
+    "s": 0.81
+   },
+   "U40": {
+    "fp_quitado_ha": 1.12,
+    "fp_agua_quitado_ha": 1.12,
+    "real_perdido_ha": 12.56,
+    "real_perdido_en_agua_wc_ha": 2.16,
+    "gris_quitado_ha": 25.68,
+    "gris_agua_quitado_ha": 25.36,
+    "real_perdido_pct": 0.094,
+    "quitado_ha": 39.36,
+    "anadido_ha": 0.12,
+    "s": 2.89,
+    "s_anadidos": 2.08
+   },
+   "U60": {
+    "fp_quitado_ha": 1.12,
+    "fp_agua_quitado_ha": 1.12,
+    "real_perdido_ha": 21.8,
+    "real_perdido_en_agua_wc_ha": 2.52,
+    "gris_quitado_ha": 33.36,
+    "gris_agua_quitado_ha": 32.6,
+    "real_perdido_pct": 0.163,
+    "quitado_ha": 56.28,
+    "anadido_ha": 0.12,
+    "s": 3.21,
+    "s_anadidos": 2.4
+   },
+   "E60+C40+B": {
+    "fp_quitado_ha": 1.12,
+    "fp_agua_quitado_ha": 1.12,
+    "real_perdido_ha": 16.32,
+    "real_perdido_en_agua_wc_ha": 2.24,
+    "gris_quitado_ha": 30.16,
+    "gris_agua_quitado_ha": 29.4,
+    "real_perdido_pct": 0.122,
+    "quitado_ha": 47.6,
+    "anadido_ha": 0.12,
+    "s": 2.92,
+    "s_anadidos": 2.11
+   }
+  },
+  "jpg": {
+   "base": {
+    "quemado_ha": 13354.32,
+    "real_ha": 12477.36,
+    "fp_ha": 81.08,
+    "fp_agua_ha": 4.68,
+    "fuego_ha": 665.2,
+    "gris_ha": 795.88,
+    "gris_agua_ha": 71.92,
+    "s": 1.29
+   },
+   "U40": {
+    "fp_quitado_ha": 3.4,
+    "fp_agua_quitado_ha": 3.4,
+    "real_perdido_ha": 11.84,
+    "real_perdido_en_agua_wc_ha": 2.2,
+    "gris_quitado_ha": 25.84,
+    "gris_agua_quitado_ha": 24.88,
+    "real_perdido_pct": 0.095,
+    "quitado_ha": 41.08,
+    "anadido_ha": 0.28,
+    "s": 2.69,
+    "s_anadidos": 1.4
+   },
+   "U60": {
+    "fp_quitado_ha": 3.52,
+    "fp_agua_quitado_ha": 3.52,
+    "real_perdido_ha": 18.44,
+    "real_perdido_en_agua_wc_ha": 2.56,
+    "gris_quitado_ha": 30.36,
+    "gris_agua_quitado_ha": 28.92,
+    "real_perdido_pct": 0.148,
+    "quitado_ha": 52.32,
+    "anadido_ha": 0.28,
+    "s": 2.94,
+    "s_anadidos": 1.65
+   },
+   "E60+C40+B": {
+    "fp_quitado_ha": 3.52,
+    "fp_agua_quitado_ha": 3.52,
+    "real_perdido_ha": 13.76,
+    "real_perdido_en_agua_wc_ha": 2.36,
+    "gris_quitado_ha": 27.16,
+    "gris_agua_quitado_ha": 26.2,
+    "real_perdido_pct": 0.11,
+    "quitado_ha": 44.44,
+    "anadido_ha": 0.56,
+    "s": 2.62,
+    "s_anadidos": 1.33
+   }
+  },
+  "60m": {
+   "base": {
+    "quemado_ha": 14160.24,
+    "real_ha": 13083.84,
+    "fp_ha": 90.36,
+    "fp_agua_ha": 0.36,
+    "fuego_ha": 963.72,
+    "gris_ha": 986.04,
+    "gris_agua_ha": 74.52,
+    "s": 0.06
+   },
+   "U40": {
+    "fp_quitado_ha": 0.0,
+    "fp_agua_quitado_ha": 0.0,
+    "real_perdido_ha": 12.96,
+    "real_perdido_en_agua_wc_ha": 2.16,
+    "gris_quitado_ha": 23.76,
+    "gris_agua_quitado_ha": 23.4,
+    "real_perdido_pct": 0.099,
+    "quitado_ha": 36.72,
+    "anadido_ha": 0.0,
+    "s": 0.22,
+    "s_anadidos": 0.16
+   },
+   "U60": {
+    "fp_quitado_ha": 0.0,
+    "fp_agua_quitado_ha": 0.0,
+    "real_perdido_ha": 12.96,
+    "real_perdido_en_agua_wc_ha": 2.16,
+    "gris_quitado_ha": 23.76,
+    "gris_agua_quitado_ha": 23.4,
+    "real_perdido_pct": 0.099,
+    "quitado_ha": 36.72,
+    "anadido_ha": 0.0,
+    "s": 0.2,
+    "s_anadidos": 0.15
+   },
+   "E60+C40+B": {
+    "fp_quitado_ha": 0.0,
+    "fp_agua_quitado_ha": 0.0,
+    "real_perdido_ha": 12.96,
+    "real_perdido_en_agua_wc_ha": 2.16,
+    "gris_quitado_ha": 23.76,
+    "gris_agua_quitado_ha": 23.4,
+    "real_perdido_pct": 0.099,
+    "quitado_ha": 36.72,
+    "anadido_ha": 0.0,
+    "s": 0.21,
+    "s_anadidos": 0.16
+   }
+  }
+ },
+ "26jul": {
+  "png-lineal": {
+   "base": {
+    "quemado_ha": 35127.28,
+    "real_ha": 32989.44,
+    "fp_ha": 46.08,
+    "fp_agua_ha": 22.76,
+    "fuego_ha": 36.88,
+    "gris_ha": 2091.76,
+    "gris_agua_ha": 177.24,
+    "s": 1.34
+   },
+   "U40": {
+    "fp_quitado_ha": 18.28,
+    "fp_agua_quitado_ha": 18.28,
+    "real_perdido_ha": 25.0,
+    "real_perdido_en_agua_wc_ha": 6.0,
+    "gris_quitado_ha": 122.4,
+    "gris_agua_quitado_ha": 120.68,
+    "real_perdido_pct": 0.076,
+    "quitado_ha": 165.68,
+    "anadido_ha": 0.0,
+    "s": 2.72,
+    "s_anadidos": 1.38
+   },
+   "U60": {
+    "fp_quitado_ha": 17.6,
+    "fp_agua_quitado_ha": 17.6,
+    "real_perdido_ha": 33.08,
+    "real_perdido_en_agua_wc_ha": 6.36,
+    "gris_quitado_ha": 129.84,
+    "gris_agua_quitado_ha": 128.12,
+    "real_perdido_pct": 0.1,
+    "quitado_ha": 180.52,
+    "anadido_ha": 0.0,
+    "s": 3.23,
+    "s_anadidos": 1.89
+   },
+   "E60+C40+B": {
+    "fp_quitado_ha": 17.56,
+    "fp_agua_quitado_ha": 17.56,
+    "real_perdido_ha": 26.2,
+    "real_perdido_en_agua_wc_ha": 6.16,
+    "gris_quitado_ha": 125.56,
+    "gris_agua_quitado_ha": 123.84,
+    "real_perdido_pct": 0.079,
+    "quitado_ha": 169.32,
+    "anadido_ha": 0.0,
+    "s": 2.55,
+    "s_anadidos": 1.22
+   }
+  },
+  "cb-por-defecto": {
+   "base": {
+    "quemado_ha": 35610.52,
+    "real_ha": 33264.12,
+    "fp_ha": 60.56,
+    "fp_agua_ha": 22.8,
+    "fuego_ha": 355.48,
+    "gris_ha": 2285.84,
+    "gris_agua_ha": 180.04,
+    "s": 1.09
+   },
+   "U40": {
+    "fp_quitado_ha": 19.52,
+    "fp_agua_quitado_ha": 19.52,
+    "real_perdido_ha": 23.32,
+    "real_perdido_en_agua_wc_ha": 6.0,
+    "gris_quitado_ha": 116.44,
+    "gris_agua_quitado_ha": 115.72,
+    "real_perdido_pct": 0.07,
+    "quitado_ha": 159.28,
+    "anadido_ha": 0.0,
+    "s": 2.79,
+    "s_anadidos": 1.7
+   },
+   "U60": {
+    "fp_quitado_ha": 18.84,
+    "fp_agua_quitado_ha": 18.84,
+    "real_perdido_ha": 31.0,
+    "real_perdido_en_agua_wc_ha": 6.36,
+    "gris_quitado_ha": 122.52,
+    "gris_agua_quitado_ha": 121.76,
+    "real_perdido_pct": 0.093,
+    "quitado_ha": 172.36,
+    "anadido_ha": 0.0,
+    "s": 3.41,
+    "s_anadidos": 2.32
+   },
+   "E60+C40+B": {
+    "fp_quitado_ha": 18.8,
+    "fp_agua_quitado_ha": 18.8,
+    "real_perdido_ha": 24.32,
+    "real_perdido_en_agua_wc_ha": 6.16,
+    "gris_quitado_ha": 118.52,
+    "gris_agua_quitado_ha": 117.76,
+    "real_perdido_pct": 0.073,
+    "quitado_ha": 161.64,
+    "anadido_ha": 0.0,
+    "s": 3.27,
+    "s_anadidos": 2.18
+   }
+  },
+  "jpg": {
+   "base": {
+    "quemado_ha": 32072.44,
+    "real_ha": 30241.92,
+    "fp_ha": 385.0,
+    "fp_agua_ha": 6.68,
+    "fuego_ha": 190.32,
+    "gris_ha": 1445.52,
+    "gris_agua_ha": 113.72,
+    "s": 1.01
+   },
+   "U40": {
+    "fp_quitado_ha": 4.52,
+    "fp_agua_quitado_ha": 4.52,
+    "real_perdido_ha": 12.68,
+    "real_perdido_en_agua_wc_ha": 4.04,
+    "gris_quitado_ha": 68.0,
+    "gris_agua_quitado_ha": 67.64,
+    "real_perdido_pct": 0.042,
+    "quitado_ha": 85.2,
+    "anadido_ha": 15.2,
+    "s": 2.44,
+    "s_anadidos": 1.43
+   },
+   "U60": {
+    "fp_quitado_ha": 4.52,
+    "fp_agua_quitado_ha": 4.52,
+    "real_perdido_ha": 18.52,
+    "real_perdido_en_agua_wc_ha": 4.36,
+    "gris_quitado_ha": 76.4,
+    "gris_agua_quitado_ha": 75.88,
+    "real_perdido_pct": 0.061,
+    "quitado_ha": 99.44,
+    "anadido_ha": 15.2,
+    "s": 3.04,
+    "s_anadidos": 2.03
+   },
+   "E60+C40+B": {
+    "fp_quitado_ha": 4.52,
+    "fp_agua_quitado_ha": 4.52,
+    "real_perdido_ha": 14.04,
+    "real_perdido_en_agua_wc_ha": 4.28,
+    "gris_quitado_ha": 71.88,
+    "gris_agua_quitado_ha": 71.36,
+    "real_perdido_pct": 0.046,
+    "quitado_ha": 90.44,
+    "anadido_ha": 15.2,
+    "s": 2.84,
+    "s_anadidos": 1.84
+   }
+  },
+  "60m": {
+   "base": {
+    "quemado_ha": 33664.68,
+    "real_ha": 31549.68,
+    "fp_ha": 30.24,
+    "fp_agua_ha": 16.2,
+    "fuego_ha": 375.48,
+    "gris_ha": 2084.76,
+    "gris_agua_ha": 126.36,
+    "s": 0.08
+   },
+   "U40": {
+    "fp_quitado_ha": 11.88,
+    "fp_agua_quitado_ha": 11.88,
+    "real_perdido_ha": 16.2,
+    "real_perdido_en_agua_wc_ha": 3.6,
+    "gris_quitado_ha": 57.24,
+    "gris_agua_quitado_ha": 57.24,
+    "real_perdido_pct": 0.051,
+    "quitado_ha": 85.32,
+    "anadido_ha": 0.0,
+    "s": 0.23,
+    "s_anadidos": 0.15
+   },
+   "U60": {
+    "fp_quitado_ha": 11.88,
+    "fp_agua_quitado_ha": 11.88,
+    "real_perdido_ha": 16.2,
+    "real_perdido_en_agua_wc_ha": 3.6,
+    "gris_quitado_ha": 57.24,
+    "gris_agua_quitado_ha": 57.24,
+    "real_perdido_pct": 0.051,
+    "quitado_ha": 85.32,
+    "anadido_ha": 0.0,
+    "s": 0.23,
+    "s_anadidos": 0.15
+   },
+   "E60+C40+B": {
+    "fp_quitado_ha": 11.88,
+    "fp_agua_quitado_ha": 11.88,
+    "real_perdido_ha": 16.2,
+    "real_perdido_en_agua_wc_ha": 3.6,
+    "gris_quitado_ha": 57.24,
+    "gris_agua_quitado_ha": 57.24,
+    "real_perdido_pct": 0.051,
+    "quitado_ha": 85.32,
+    "anadido_ha": 0.0,
+    "s": 0.22,
+    "s_anadidos": 0.13
+   }
+  }
+ }
+}

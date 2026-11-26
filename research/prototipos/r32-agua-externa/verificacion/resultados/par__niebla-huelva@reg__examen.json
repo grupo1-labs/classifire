@@ -1,0 +1,488 @@
+{
+ "forma": [
+  1546,
+  2500
+ ],
+ "crs": "EPSG:4326",
+ "escala_filtros_m": 12.789,
+ "render_supuesto": false,
+ "carpetas": {
+  "gsw": "data/external/r32-agua/examen/avance-r32/fuentes/niebla-huelva",
+  "osm": "data/external/r32-agua/examen/avance-r32/fuentes/niebla-huelva"
+ },
+ "px_m": 12.755,
+ "cadena_s": 0.23,
+ "identidad": {
+  "cadena_vs_app_px": 0,
+  "identidad_vs_f1_px": 0
+ },
+ "referencia_ha": 3278.72,
+ "f1_acierta_ha": 2223.05,
+ "oe_vs_f1": {
+  "ha_base": 2884.3729,
+  "ha": 2884.1451,
+  "quitada_ha": 0.2278,
+  "anadida_ha": 0.0,
+  "sobra_quitada_ha": 0.2278,
+  "real_perdido_ha": 0.0,
+  "perdida_pct": 0.0,
+  "acierta_ha": 2223.0474
+ },
+ "reglas": {
+  "gsw": {
+   "zona_ha": 331.34,
+   "quitable_ha": 329.56,
+   "zona_s": 0.06,
+   "guarda_protege_ha": 1.773,
+   "referencia_en_zona_ha": 0.504,
+   "referencia_en_zona_pct": 0.0154,
+   "local_1km": {
+    "acierta_ha": 675.98
+   },
+   "sola": {
+    "ha_base": 2884.3729,
+    "ha": 2883.2665,
+    "quitada_ha": 1.1064,
+    "anadida_ha": 0.0,
+    "sobra_quitada_ha": 0.7647,
+    "real_perdido_ha": 0.0976,
+    "perdida_pct": 0.0044,
+    "acierta_ha": 2223.0474,
+    "perdida_local_1km_pct": 0.014
+   },
+   "sumada": {
+    "ha_base": 2884.1451,
+    "ha": 2883.1527,
+    "quitada_ha": 0.9925,
+    "anadida_ha": 0.0,
+    "sobra_quitada_ha": 0.6508,
+    "real_perdido_ha": 0.0976,
+    "perdida_pct": 0.0044,
+    "acierta_ha": 2223.0474,
+    "perdida_local_1km_pct": 0.014
+   },
+   "congelada": {
+    "zona_px_distintos": 0,
+    "zona_px": 20365,
+    "sola_px_distintos": 0,
+    "sumada_px_distintos": 0
+   },
+   "desplazado": {
+    "peor": {
+     "sola@20": {
+      "perdida_pct": 0.0102,
+      "ang": 0.0
+     },
+     "sola@20_cardinales": {
+      "perdida_pct": 0.0102,
+      "ang": 0.0
+     },
+     "sola@40": {
+      "perdida_pct": 0.0307,
+      "ang": 337.5
+     },
+     "sola@40_cardinales": {
+      "perdida_pct": 0.0271,
+      "ang": 0.0
+     },
+     "sumada@20": {
+      "perdida_pct": 0.0102,
+      "ang": 0.0
+     },
+     "sumada@20_cardinales": {
+      "perdida_pct": 0.0102,
+      "ang": 0.0
+     },
+     "sumada@40": {
+      "perdida_pct": 0.0307,
+      "ang": 337.5
+     },
+     "sumada@40_cardinales": {
+      "perdida_pct": 0.0271,
+      "ang": 0.0
+     }
+    },
+    "mascaras_distintas": 24,
+    "n": 24,
+    "filas": [
+     {
+      "r": 20.0,
+      "ang": 0.0,
+      "sola": 0.0102,
+      "sumada": 0.0102
+     },
+     {
+      "r": 20.0,
+      "ang": 45.0,
+      "sola": 0.0088,
+      "sumada": 0.0088
+     },
+     {
+      "r": 20.0,
+      "ang": 90.0,
+      "sola": 0.0051,
+      "sumada": 0.0051
+     },
+     {
+      "r": 20.0,
+      "ang": 135.0,
+      "sola": 0.0029,
+      "sumada": 0.0029
+     },
+     {
+      "r": 20.0,
+      "ang": 180.0,
+      "sola": 0.0037,
+      "sumada": 0.0037
+     },
+     {
+      "r": 20.0,
+      "ang": 225.0,
+      "sola": 0.0029,
+      "sumada": 0.0029
+     },
+     {
+      "r": 20.0,
+      "ang": 270.0,
+      "sola": 0.0073,
+      "sumada": 0.0073
+     },
+     {
+      "r": 20.0,
+      "ang": 315.0,
+      "sola": 0.0095,
+      "sumada": 0.0095
+     },
+     {
+      "r": 40.0,
+      "ang": 0.0,
+      "sola": 0.0271,
+      "sumada": 0.0271
+     },
+     {
+      "r": 40.0,
+      "ang": 22.5,
+      "sola": 0.0242,
+      "sumada": 0.0242
+     },
+     {
+      "r": 40.0,
+      "ang": 45.0,
+      "sola": 0.0139,
+      "sumada": 0.0139
+     },
+     {
+      "r": 40.0,
+      "ang": 67.5,
+      "sola": 0.0029,
+      "sumada": 0.0029
+     },
+     {
+      "r": 40.0,
+      "ang": 90.0,
+      "sola": 0.0029,
+      "sumada": 0.0029
+     },
+     {
+      "r": 40.0,
+      "ang": 112.5,
+      "sola": 0.0015,
+      "sumada": 0.0015
+     },
+     {
+      "r": 40.0,
+      "ang": 135.0,
+      "sola": 0.0029,
+      "sumada": 0.0029
+     },
+     {
+      "r": 40.0,
+      "ang": 157.5,
+      "sola": 0.0029,
+      "sumada": 0.0029
+     },
+     {
+      "r": 40.0,
+      "ang": 180.0,
+      "sola": 0.0029,
+      "sumada": 0.0029
+     },
+     {
+      "r": 40.0,
+      "ang": 202.5,
+      "sola": 0.0015,
+      "sumada": 0.0015
+     },
+     {
+      "r": 40.0,
+      "ang": 225.0,
+      "sola": 0.0029,
+      "sumada": 0.0029
+     },
+     {
+      "r": 40.0,
+      "ang": 247.5,
+      "sola": 0.0051,
+      "sumada": 0.0051
+     },
+     {
+      "r": 40.0,
+      "ang": 270.0,
+      "sola": 0.0124,
+      "sumada": 0.0124
+     },
+     {
+      "r": 40.0,
+      "ang": 292.5,
+      "sola": 0.0176,
+      "sumada": 0.0176
+     },
+     {
+      "r": 40.0,
+      "ang": 315.0,
+      "sola": 0.0227,
+      "sumada": 0.0227
+     },
+     {
+      "r": 40.0,
+      "ang": 337.5,
+      "sola": 0.0307,
+      "sumada": 0.0307
+     }
+    ]
+   }
+  },
+  "osm": {
+   "zona_ha": 269.02,
+   "quitable_ha": 266.55,
+   "zona_s": 0.06,
+   "guarda_protege_ha": 2.473,
+   "referencia_en_zona_ha": 1.594,
+   "referencia_en_zona_pct": 0.0486,
+   "local_1km": {
+    "acierta_ha": 702.29
+   },
+   "sola": {
+    "ha_base": 2884.3729,
+    "ha": 2883.478,
+    "quitada_ha": 0.8948,
+    "anadida_ha": 0.0,
+    "sobra_quitada_ha": 0.8135,
+    "real_perdido_ha": 0.0325,
+    "perdida_pct": 0.0015,
+    "acierta_ha": 2223.0474,
+    "perdida_local_1km_pct": 0.005
+   },
+   "sumada": {
+    "ha_base": 2884.1451,
+    "ha": 2883.2665,
+    "quitada_ha": 0.8786,
+    "anadida_ha": 0.0,
+    "sobra_quitada_ha": 0.7972,
+    "real_perdido_ha": 0.0325,
+    "perdida_pct": 0.0015,
+    "acierta_ha": 2223.0474,
+    "perdida_local_1km_pct": 0.005
+   },
+   "congelada": {
+    "zona_px_distintos": 0,
+    "zona_px": 16535,
+    "sola_px_distintos": 0,
+    "sumada_px_distintos": 0
+   },
+   "desplazado": {
+    "peor": {
+     "sola@20": {
+      "perdida_pct": 0.0088,
+      "ang": 315.0
+     },
+     "sola@20_cardinales": {
+      "perdida_pct": 0.0081,
+      "ang": 0.0
+     },
+     "sola@40": {
+      "perdida_pct": 0.0242,
+      "ang": 337.5
+     },
+     "sola@40_cardinales": {
+      "perdida_pct": 0.022,
+      "ang": 0.0
+     },
+     "sumada@20": {
+      "perdida_pct": 0.0088,
+      "ang": 315.0
+     },
+     "sumada@20_cardinales": {
+      "perdida_pct": 0.0081,
+      "ang": 0.0
+     },
+     "sumada@40": {
+      "perdida_pct": 0.0242,
+      "ang": 337.5
+     },
+     "sumada@40_cardinales": {
+      "perdida_pct": 0.022,
+      "ang": 0.0
+     }
+    },
+    "mascaras_distintas": 24,
+    "n": 24,
+    "filas": [
+     {
+      "r": 20.0,
+      "ang": 0.0,
+      "sola": 0.0081,
+      "sumada": 0.0081
+     },
+     {
+      "r": 20.0,
+      "ang": 45.0,
+      "sola": 0.0022,
+      "sumada": 0.0022
+     },
+     {
+      "r": 20.0,
+      "ang": 90.0,
+      "sola": 0.0007,
+      "sumada": 0.0007
+     },
+     {
+      "r": 20.0,
+      "ang": 135.0,
+      "sola": 0.0015,
+      "sumada": 0.0015
+     },
+     {
+      "r": 20.0,
+      "ang": 180.0,
+      "sola": 0.0015,
+      "sumada": 0.0015
+     },
+     {
+      "r": 20.0,
+      "ang": 225.0,
+      "sola": 0.0037,
+      "sumada": 0.0037
+     },
+     {
+      "r": 20.0,
+      "ang": 270.0,
+      "sola": 0.0051,
+      "sumada": 0.0051
+     },
+     {
+      "r": 20.0,
+      "ang": 315.0,
+      "sola": 0.0088,
+      "sumada": 0.0088
+     },
+     {
+      "r": 40.0,
+      "ang": 0.0,
+      "sola": 0.022,
+      "sumada": 0.022
+     },
+     {
+      "r": 40.0,
+      "ang": 22.5,
+      "sola": 0.0095,
+      "sumada": 0.0095
+     },
+     {
+      "r": 40.0,
+      "ang": 45.0,
+      "sola": 0.0051,
+      "sumada": 0.0051
+     },
+     {
+      "r": 40.0,
+      "ang": 67.5,
+      "sola": 0.0015,
+      "sumada": 0.0015
+     },
+     {
+      "r": 40.0,
+      "ang": 90.0,
+      "sola": 0.0007,
+      "sumada": 0.0007
+     },
+     {
+      "r": 40.0,
+      "ang": 112.5,
+      "sola": 0.0015,
+      "sumada": 0.0015
+     },
+     {
+      "r": 40.0,
+      "ang": 135.0,
+      "sola": 0.0015,
+      "sumada": 0.0015
+     },
+     {
+      "r": 40.0,
+      "ang": 157.5,
+      "sola": 0.0,
+      "sumada": 0.0
+     },
+     {
+      "r": 40.0,
+      "ang": 180.0,
+      "sola": 0.0007,
+      "sumada": 0.0007
+     },
+     {
+      "r": 40.0,
+      "ang": 202.5,
+      "sola": 0.0007,
+      "sumada": 0.0007
+     },
+     {
+      "r": 40.0,
+      "ang": 225.0,
+      "sola": 0.0037,
+      "sumada": 0.0037
+     },
+     {
+      "r": 40.0,
+      "ang": 247.5,
+      "sola": 0.0029,
+      "sumada": 0.0029
+     },
+     {
+      "r": 40.0,
+      "ang": 270.0,
+      "sola": 0.0081,
+      "sumada": 0.0081
+     },
+     {
+      "r": 40.0,
+      "ang": 292.5,
+      "sola": 0.0161,
+      "sumada": 0.0161
+     },
+     {
+      "r": 40.0,
+      "ang": 315.0,
+      "sola": 0.0212,
+      "sumada": 0.0212
+     },
+     {
+      "r": 40.0,
+      "ang": 337.5,
+      "sola": 0.0242,
+      "sumada": 0.0242
+     }
+    ]
+   }
+  }
+ },
+ "par": "niebla-huelva",
+ "escala": "reg",
+ "georref": "examen",
+ "registro_examen": {
+  "px_m": 12.789,
+  "residuo_m": 6.85
+ },
+ "carga_s": 0.95,
+ "cobertura_gsw": 1.0
+}

@@ -1,0 +1,5 @@
+node_modules
+dist
+# Capturas de npm run snap: se miran y se tiran
+.snaps
+*.log

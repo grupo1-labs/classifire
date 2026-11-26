@@ -1,0 +1,143 @@
+{
+ "par": "niebla-huelva",
+ "escala": "sin20",
+ "scale_m": null,
+ "filter_scale_m": 20.0,
+ "px_ha": 0.016354503,
+ "ems": {
+  "quemado_ha": 3305.8,
+  "perimetro_ha": 3480.4,
+  "islas_ha": 174.5,
+  "islas_n": 587,
+  "inciertas_ha": 198.4,
+  "k": 3
+ },
+ "app": {
+  "quemado_ha": 2681.6,
+  "dentro_linea_ha": 3527.8,
+  "huecos_linea_ha": 867.7,
+  "error_vs_ems_quemado_pct": -18.9,
+  "error_vs_ems_perimetro_pct": -23.0,
+  "linea_vs_ems_perimetro_pct": 1.4,
+  "linea_vs_ems_quemado_pct": 6.7,
+  "recall_quemado": 0.646,
+  "precision_quemado": 0.796
+ },
+ "islas": {
+  "recall": 0.793,
+  "precision": 0.106,
+  "sin_marcar_dentro_perimetro_ems_ha": 1308.5,
+  "precision_huecos_linea": 0.355,
+  "por_clase": {
+   "< 1 ha": {
+    "n": 553,
+    "ha": 57.3,
+    "sin_marcar_ha": 49.5,
+    "recall": 0.864,
+    "marcado_por": {
+     "probable": 0.0,
+     "posible": 6.0,
+     "suelto": 0.0,
+     "cierre": 1.7
+    },
+    "nbr_crudo_ha": 6.1,
+    "sin_marcar_dentro_linea_ha": 18.7,
+    "encontradas": 462
+   },
+   "1–10 ha": {
+    "n": 32,
+    "ha": 85.2,
+    "sin_marcar_ha": 74.8,
+    "recall": 0.878,
+    "marcado_por": {
+     "probable": 0.6,
+     "posible": 6.8,
+     "suelto": 0.0,
+     "cierre": 3.0
+    },
+    "nbr_crudo_ha": 7.4,
+    "sin_marcar_dentro_linea_ha": 27.4,
+    "encontradas": 28
+   },
+   "10–50 ha": {
+    "n": 2,
+    "ha": 32.1,
+    "sin_marcar_ha": 14.0,
+    "recall": 0.437,
+    "marcado_por": {
+     "probable": 4.3,
+     "posible": 12.5,
+     "suelto": 0.0,
+     "cierre": 1.2
+    },
+    "nbr_crudo_ha": 16.9,
+    "sin_marcar_dentro_linea_ha": 2.5,
+    "encontradas": 1
+   },
+   "≥ 50 ha": {
+    "n": 0,
+    "ha": 0.0,
+    "sin_marcar_ha": 0.0,
+    "recall": null,
+    "marcado_por": {
+     "probable": 0.0,
+     "posible": 0.0,
+     "suelto": 0.0,
+     "cierre": 0.0
+    },
+    "nbr_crudo_ha": 0.0,
+    "sin_marcar_dentro_linea_ha": 0.0,
+    "encontradas": 0
+   }
+  }
+ },
+ "propuestas": {
+  "P1": {
+   "islas_ha": 1436.7,
+   "precision": 0.362,
+   "precision_isla": 0.067,
+   "cobertura": 0.553,
+   "vs_ems_islas_pct": 723.3,
+   "islas_n_1ha": 153
+  },
+  "P2": {
+   "islas_ha": 259.3,
+   "precision": 0.632,
+   "precision_isla": 0.154,
+   "cobertura": 0.229,
+   "vs_ems_islas_pct": 48.6,
+   "islas_n_1ha": 33
+  },
+  "P4": {
+   "islas_ha": 90.8,
+   "precision": 0.722,
+   "precision_isla": 0.335,
+   "cobertura": 0.174,
+   "vs_ems_islas_pct": -48.0,
+   "recall_islas": 0.893,
+   "quemado_ha": 2649.6,
+   "error_vs_ems_quemado_pct": -19.8,
+   "pierde_acierto_pct": 0.32,
+   "quita_ha": 32.0,
+   "previa": "data/external/sentinel2/niebla-2026/2026-08-05_S2A",
+   "sin_previa_dentro_pct": 0.0
+  },
+  "P3": {
+   "islas_ha": 259.4,
+   "precision": 0.632,
+   "precision_isla": 0.154,
+   "cobertura": 0.229,
+   "vs_ems_islas_pct": 48.7,
+   "recall_islas": 0.793,
+   "quemado_ha": 2681.5,
+   "error_vs_ems_quemado_pct": -18.9,
+   "pierde_acierto_pct": 0.0,
+   "quita_ha": 0.1
+  }
+ },
+ "tiempos": {
+  "ems_s": 5.7,
+  "linea_s": 0.08,
+  "total_s": 6.9
+ }
+}

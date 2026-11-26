@@ -1,0 +1,13 @@
+{
+  "sierra-oeste-2026-07-16/bandas": {
+    "area_ha": 393.44
+  },
+  "sierra-oeste-2026-07-24/bandas": {
+    "area_err_pct": 5.772,
+    "iou": 0.7739
+  },
+  "sierra-oeste-2026-07-24/geotiff-8bit": {
+    "area_err_pct": 5.2953,
+    "iou": 0.7723
+  }
+}

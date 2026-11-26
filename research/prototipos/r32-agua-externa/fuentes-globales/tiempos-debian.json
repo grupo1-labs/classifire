@@ -1,0 +1,194 @@
+[
+ {
+  "rejilla": "sierra-20m-3864x2564",
+  "fuente": "gsw_max_extent",
+  "margen_m": 0,
+  "s_min": 0.108,
+  "s_max": 0.118,
+  "agua_px": 52295
+ },
+ {
+  "rejilla": "sierra-20m-3864x2564",
+  "fuente": "gsw_max_extent",
+  "margen_m": 60,
+  "s_min": 0.17,
+  "s_max": 0.342,
+  "agua_px": 84869
+ },
+ {
+  "rejilla": "sierra-20m-3864x2564",
+  "fuente": "gsw_occurrence",
+  "margen_m": 0,
+  "s_min": 0.097,
+  "s_max": 0.097,
+  "agua_px": 51376
+ },
+ {
+  "rejilla": "sierra-20m-3864x2564",
+  "fuente": "gsw_occurrence",
+  "margen_m": 60,
+  "s_min": 0.16,
+  "s_max": 0.166,
+  "agua_px": 80120
+ },
+ {
+  "rejilla": "sierra-20m-3864x2564",
+  "fuente": "worldcover",
+  "margen_m": 0,
+  "s_min": 0.241,
+  "s_max": 0.249,
+  "agua_px": 53440
+ },
+ {
+  "rejilla": "sierra-20m-3864x2564",
+  "fuente": "worldcover",
+  "margen_m": 60,
+  "s_min": 0.416,
+  "s_max": 0.482,
+  "agua_px": 86875
+ },
+ {
+  "rejilla": "sierra-20m-3864x2564",
+  "fuente": "hrl_waw2018",
+  "margen_m": 0,
+  "s_min": 0.303,
+  "s_max": 0.406,
+  "agua_px": 54300
+ },
+ {
+  "rejilla": "sierra-20m-3864x2564",
+  "fuente": "hrl_waw2018",
+  "margen_m": 60,
+  "s_min": 0.348,
+  "s_max": 0.355,
+  "agua_px": 82365
+ },
+ {
+  "rejilla": "sierra-20m-3864x2564",
+  "fuente": "osm",
+  "margen_m": 0,
+  "s_min": 0.059,
+  "s_max": 0.077,
+  "agua_px": 65606
+ },
+ {
+  "rejilla": "sierra-20m-3864x2564",
+  "fuente": "osm",
+  "margen_m": 60,
+  "s_min": 0.145,
+  "s_max": 0.161,
+  "agua_px": 124287
+ },
+ {
+  "rejilla": "sierra-20m-3864x2564",
+  "fuente": "gdw",
+  "margen_m": 0,
+  "s_min": 0.006,
+  "s_max": 0.006,
+  "agua_px": 40424
+ },
+ {
+  "rejilla": "sierra-20m-3864x2564",
+  "fuente": "gdw",
+  "margen_m": 60,
+  "s_min": 0.063,
+  "s_max": 0.063,
+  "agua_px": 53536
+ },
+ {
+  "rejilla": "avila-madrid-10m-9930x6141",
+  "fuente": "gsw_max_extent",
+  "margen_m": 0,
+  "s_min": 0.508,
+  "s_max": 0.51,
+  "agua_px": 401634
+ },
+ {
+  "rejilla": "avila-madrid-10m-9930x6141",
+  "fuente": "gsw_max_extent",
+  "margen_m": 60,
+  "s_min": 1.009,
+  "s_max": 1.075,
+  "agua_px": 695221
+ },
+ {
+  "rejilla": "avila-madrid-10m-9930x6141",
+  "fuente": "gsw_occurrence",
+  "margen_m": 0,
+  "s_min": 0.506,
+  "s_max": 0.508,
+  "agua_px": 396552
+ },
+ {
+  "rejilla": "avila-madrid-10m-9930x6141",
+  "fuente": "gsw_occurrence",
+  "margen_m": 60,
+  "s_min": 0.936,
+  "s_max": 0.951,
+  "agua_px": 658481
+ },
+ {
+  "rejilla": "avila-madrid-10m-9930x6141",
+  "fuente": "worldcover",
+  "margen_m": 0,
+  "s_min": 0.805,
+  "s_max": 0.816,
+  "agua_px": 407433
+ },
+ {
+  "rejilla": "avila-madrid-10m-9930x6141",
+  "fuente": "worldcover",
+  "margen_m": 60,
+  "s_min": 1.258,
+  "s_max": 1.348,
+  "agua_px": 764869
+ },
+ {
+  "rejilla": "avila-madrid-10m-9930x6141",
+  "fuente": "hrl_waw2018",
+  "margen_m": 0,
+  "s_min": 0.819,
+  "s_max": 0.845,
+  "agua_px": 408082
+ },
+ {
+  "rejilla": "avila-madrid-10m-9930x6141",
+  "fuente": "hrl_waw2018",
+  "margen_m": 60,
+  "s_min": 1.295,
+  "s_max": 1.298,
+  "agua_px": 625277
+ },
+ {
+  "rejilla": "avila-madrid-10m-9930x6141",
+  "fuente": "osm",
+  "margen_m": 0,
+  "s_min": 0.284,
+  "s_max": 0.306,
+  "agua_px": 513639
+ },
+ {
+  "rejilla": "avila-madrid-10m-9930x6141",
+  "fuente": "osm",
+  "margen_m": 60,
+  "s_min": 0.907,
+  "s_max": 0.913,
+  "agua_px": 1143735
+ },
+ {
+  "rejilla": "avila-madrid-10m-9930x6141",
+  "fuente": "gdw",
+  "margen_m": 0,
+  "s_min": 0.04,
+  "s_max": 0.04,
+  "agua_px": 285756
+ },
+ {
+  "rejilla": "avila-madrid-10m-9930x6141",
+  "fuente": "gdw",
+  "margen_m": 60,
+  "s_min": 0.428,
+  "s_max": 0.432,
+  "agua_px": 379089
+ }
+]

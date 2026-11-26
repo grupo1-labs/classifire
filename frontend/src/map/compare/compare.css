@@ -1,0 +1,98 @@
+/* Comparar con cortina, como `#cortina` y `.lado` de la maqueta del cliente final: la línea
+   blanca con su asa y, arriba de cada mitad, el selector de su fondo. Va dentro del contenedor del mapa principal, encima
+   de los dos lienzos y de los controles de MapLibre; la interfaz de la página (z-index 6 y 7, como en la maqueta), por
+   encima. Los selectores, dentro del área libre: `--cromo-*` son los márgenes de la interfaz. */
+.compare {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  pointer-events: none;
+  font-family: var(--font-label);
+}
+
+.compare-curtain {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 0;
+  border-left: 2px solid #fff;
+  box-shadow: 0 0 0 1px rgb(0 0 0 / 0.35);
+}
+
+.compare-handle {
+  position: absolute;
+  top: 50%;
+  left: -19px;
+  width: 36px;
+  height: 36px;
+  margin-top: -18px;
+  display: grid;
+  place-items: center;
+  background: var(--glass-2);
+  border: 2px solid #fff;
+  color: #fff;
+  font: 600 12px/1 var(--font-mono);
+  cursor: ew-resize;
+  touch-action: none;
+  user-select: none;
+  pointer-events: auto;
+}
+.compare-handle:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.compare-side {
+  position: absolute;
+  top: calc(var(--cromo-arriba, 0px) + 12px);
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  pointer-events: auto;
+}
+.compare-left {
+  left: calc(var(--cromo-izquierda, 0px) + 6px);
+}
+.compare-right {
+  right: calc(var(--cromo-derecha, 0px) + 6px);
+}
+.compare-side select,
+.compare-shortcut {
+  height: 30px;
+  padding: 0 8px;
+  background: var(--glass-2);
+  color: var(--ink);
+  border: 1px solid var(--rule-2);
+  font: 600 12.5px var(--font-label);
+}
+.compare-shortcut {
+  font-size: 12px;
+  cursor: pointer;
+}
+.compare-shortcut[aria-pressed='true'] {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* En el móvil, abajo, encima de la hoja; sin los atajos, que no caben (como la maqueta). */
+@media (max-width: 899px) {
+  .compare-side {
+    top: auto;
+    bottom: calc(var(--cromo-abajo, 0px) + 12px);
+  }
+  .compare-shortcut {
+    display: none;
+  }
+}
+
+/* Mientras se compara, como la captura 08 de la maqueta: las fichas de estado se esconden, sin mover nada (el
+   margen de la interfaz, que es el de la cámara, sigue igual), y en el ordenador los selectores suben a su fila, debajo
+   de la barra de arriba. MapView pone `data-comparing` en la raíz: así la pantalla no cambia. */
+:root[data-comparing] .chips {
+  visibility: hidden;
+}
+@media (min-width: 900px) {
+  :root[data-comparing] .compare-side {
+    top: calc(var(--barra-abajo, 0px) + 12px);
+  }
+}

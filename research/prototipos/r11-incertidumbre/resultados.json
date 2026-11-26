@@ -1,0 +1,662 @@
+{
+ "A_banda_de_borde": {
+  "24jul/bandas": {
+   "errores_px": 68628,
+   "fp_px": 26341,
+   "fn_px": 42287,
+   "<= 1 px": {
+    "errores_en_banda": 0.486,
+    "fp_en_banda": 0.508,
+    "fn_en_banda": 0.472,
+    "detectado_en_banda": 0.208
+   },
+   "<= 2 px": {
+    "errores_en_banda": 0.686,
+    "fp_en_banda": 0.709,
+    "fn_en_banda": 0.671,
+    "detectado_en_banda": 0.351
+   },
+   "<= 3 px": {
+    "errores_en_banda": 0.801,
+    "fp_en_banda": 0.82,
+    "fn_en_banda": 0.79,
+    "detectado_en_banda": 0.479
+   }
+  },
+  "24jul/png": {
+   "errores_px": 68667,
+   "fp_px": 26360,
+   "fn_px": 42307,
+   "<= 1 px": {
+    "errores_en_banda": 0.487,
+    "fp_en_banda": 0.509,
+    "fn_en_banda": 0.473,
+    "detectado_en_banda": 0.209
+   },
+   "<= 2 px": {
+    "errores_en_banda": 0.688,
+    "fp_en_banda": 0.711,
+    "fn_en_banda": 0.673,
+    "detectado_en_banda": 0.352
+   },
+   "<= 3 px": {
+    "errores_en_banda": 0.803,
+    "fp_en_banda": 0.822,
+    "fn_en_banda": 0.791,
+    "detectado_en_banda": 0.481
+   }
+  },
+  "24jul/jpg90": {
+   "errores_px": 67276,
+   "fp_px": 24818,
+   "fn_px": 42458,
+   "<= 1 px": {
+    "errores_en_banda": 0.321,
+    "fp_en_banda": 0.359,
+    "fn_en_banda": 0.299,
+    "detectado_en_banda": 0.128
+   },
+   "<= 2 px": {
+    "errores_en_banda": 0.513,
+    "fp_en_banda": 0.543,
+    "fn_en_banda": 0.495,
+    "detectado_en_banda": 0.233
+   },
+   "<= 3 px": {
+    "errores_en_banda": 0.649,
+    "fp_en_banda": 0.666,
+    "fn_en_banda": 0.639,
+    "detectado_en_banda": 0.335
+   }
+  },
+  "26jul/bandas": {
+   "errores_px": 115393,
+   "fp_px": 28891,
+   "fn_px": 86502,
+   "<= 1 px": {
+    "errores_en_banda": 0.632,
+    "fp_en_banda": 0.608,
+    "fn_en_banda": 0.64,
+    "detectado_en_banda": 0.284
+   },
+   "<= 2 px": {
+    "errores_en_banda": 0.819,
+    "fp_en_banda": 0.795,
+    "fn_en_banda": 0.827,
+    "detectado_en_banda": 0.467
+   },
+   "<= 3 px": {
+    "errores_en_banda": 0.914,
+    "fp_en_banda": 0.894,
+    "fn_en_banda": 0.92,
+    "detectado_en_banda": 0.617
+   }
+  },
+  "26jul/png": {
+   "errores_px": 115305,
+   "fp_px": 28835,
+   "fn_px": 86470,
+   "<= 1 px": {
+    "errores_en_banda": 0.635,
+    "fp_en_banda": 0.62,
+    "fn_en_banda": 0.64,
+    "detectado_en_banda": 0.284
+   },
+   "<= 2 px": {
+    "errores_en_banda": 0.822,
+    "fp_en_banda": 0.808,
+    "fn_en_banda": 0.827,
+    "detectado_en_banda": 0.468
+   },
+   "<= 3 px": {
+    "errores_en_banda": 0.915,
+    "fp_en_banda": 0.901,
+    "fn_en_banda": 0.92,
+    "detectado_en_banda": 0.616
+   }
+  },
+  "26jul/jpg90": {
+   "errores_px": 124437,
+   "fp_px": 30686,
+   "fn_px": 93751,
+   "<= 1 px": {
+    "errores_en_banda": 0.448,
+    "fp_en_banda": 0.539,
+    "fn_en_banda": 0.418,
+    "detectado_en_banda": 0.182
+   },
+   "<= 2 px": {
+    "errores_en_banda": 0.663,
+    "fp_en_banda": 0.743,
+    "fn_en_banda": 0.637,
+    "detectado_en_banda": 0.323
+   },
+   "<= 3 px": {
+    "errores_en_banda": 0.797,
+    "fp_en_banda": 0.849,
+    "fn_en_banda": 0.78,
+    "detectado_en_banda": 0.454
+   }
+  }
+ },
+ "B_pureza_nbr": {
+  "24jul/bandas": {
+   "[-1.0, -0.4)": {
+    "px": 31371,
+    "pureza": 0.952
+   },
+   "[-0.4, -0.25)": {
+    "px": 77799,
+    "pureza": 0.981
+   },
+   "[-0.25, -0.1)": {
+    "px": 84231,
+    "pureza": 0.723
+   }
+  },
+  "24jul/png": {
+   "[-1.0, -0.4)": {
+    "px": 31160,
+    "pureza": 0.953
+   },
+   "[-0.4, -0.25)": {
+    "px": 77967,
+    "pureza": 0.981
+   },
+   "[-0.25, -0.1)": {
+    "px": 84273,
+    "pureza": 0.722
+   }
+  },
+  "24jul/jpg90": {
+   "[-1.0, -0.4)": {
+    "px": 27706,
+    "pureza": 0.965
+   },
+   "[-0.4, -0.25)": {
+    "px": 74841,
+    "pureza": 0.981
+   },
+   "[-0.25, -0.1)": {
+    "px": 89160,
+    "pureza": 0.749
+   }
+  },
+  "26jul/bandas": {
+   "[-1.0, -0.4)": {
+    "px": 81458,
+    "pureza": 0.914
+   },
+   "[-0.4, -0.25)": {
+    "px": 126915,
+    "pureza": 0.992
+   },
+   "[-0.25, -0.1)": {
+    "px": 188624,
+    "pureza": 0.889
+   }
+  },
+  "26jul/png": {
+   "[-1.0, -0.4)": {
+    "px": 81115,
+    "pureza": 0.916
+   },
+   "[-0.4, -0.25)": {
+    "px": 127039,
+    "pureza": 0.992
+   },
+   "[-0.25, -0.1)": {
+    "px": 188819,
+    "pureza": 0.888
+   }
+  },
+  "26jul/jpg90": {
+   "[-1.0, -0.4)": {
+    "px": 65385,
+    "pureza": 0.936
+   },
+   "[-0.4, -0.25)": {
+    "px": 124021,
+    "pureza": 0.977
+   },
+   "[-0.25, -0.1)": {
+    "px": 202137,
+    "pureza": 0.883
+   }
+  }
+ },
+ "C_fuego_niveles": {
+  "incendio": {
+   "24jul/bandas": {
+    "semilla": {
+     "px": 14476,
+     "fuera_de_ems_px": 0,
+     "en_dominio_px": 3331
+    },
+    "b12_255": {
+     "px": 0,
+     "fuera_de_ems_px": 0,
+     "en_dominio_px": 0
+    },
+    "crecimiento": {
+     "px": 6459,
+     "fuera_de_ems_px": 0,
+     "en_dominio_px": 2087
+    }
+   },
+   "24jul/png": {
+    "semilla": {
+     "px": 11105,
+     "fuera_de_ems_px": 0,
+     "en_dominio_px": 2218
+    },
+    "b12_255": {
+     "px": 4169,
+     "fuera_de_ems_px": 104,
+     "en_dominio_px": 1507
+    },
+    "crecimiento": {
+     "px": 5971,
+     "fuera_de_ems_px": 48,
+     "en_dominio_px": 1741
+    }
+   },
+   "24jul/jpg90": {
+    "semilla": {
+     "px": 7729,
+     "fuera_de_ems_px": 0,
+     "en_dominio_px": 1032
+    },
+    "b12_255": {
+     "px": 2164,
+     "fuera_de_ems_px": 258,
+     "en_dominio_px": 655
+    },
+    "crecimiento": {
+     "px": 7212,
+     "fuera_de_ems_px": 105,
+     "en_dominio_px": 1976
+    }
+   },
+   "26jul/bandas": {
+    "semilla": {
+     "px": 3230,
+     "fuera_de_ems_px": 0,
+     "en_dominio_px": 3230
+    },
+    "b12_255": {
+     "px": 0,
+     "fuera_de_ems_px": 0,
+     "en_dominio_px": 0
+    },
+    "crecimiento": {
+     "px": 1959,
+     "fuera_de_ems_px": 1,
+     "en_dominio_px": 1959
+    }
+   },
+   "26jul/png": {
+    "semilla": {
+     "px": 2334,
+     "fuera_de_ems_px": 0,
+     "en_dominio_px": 2334
+    },
+    "b12_255": {
+     "px": 1095,
+     "fuera_de_ems_px": 16,
+     "en_dominio_px": 1079
+    },
+    "crecimiento": {
+     "px": 1840,
+     "fuera_de_ems_px": 3,
+     "en_dominio_px": 1838
+    }
+   },
+   "26jul/jpg90": {
+    "semilla": {
+     "px": 1378,
+     "fuera_de_ems_px": 0,
+     "en_dominio_px": 1378
+    },
+    "b12_255": {
+     "px": 920,
+     "fuera_de_ems_px": 265,
+     "en_dominio_px": 661
+    },
+    "crecimiento": {
+     "px": 2286,
+     "fuera_de_ems_px": 246,
+     "en_dominio_px": 2043
+    }
+   }
+  },
+  "control": {
+   "sierra-oeste-2026/2026-07-16_S2A/bandas": {
+    "semilla": {
+     "px": 482,
+     "fuera_de_ems_px": 0
+    },
+    "b12_255": {
+     "px": 0,
+     "fuera_de_ems_px": 0
+    },
+    "crecimiento": {
+     "px": 213,
+     "fuera_de_ems_px": 0
+    }
+   },
+   "sierra-oeste-2026/2026-07-16_S2A/png": {
+    "semilla": {
+     "px": 438,
+     "fuera_de_ems_px": 0
+    },
+    "b12_255": {
+     "px": 203,
+     "fuera_de_ems_px": 128
+    },
+    "crecimiento": {
+     "px": 242,
+     "fuera_de_ems_px": 28
+    }
+   },
+   "sierra-oeste-2026/2026-07-16_S2A/jpg90": {
+    "semilla": {
+     "px": 332,
+     "fuera_de_ems_px": 0
+    },
+    "b12_255": {
+     "px": 401,
+     "fuera_de_ems_px": 319
+    },
+    "crecimiento": {
+     "px": 372,
+     "fuera_de_ems_px": 111
+    }
+   },
+   "sierra-oeste-2026/2026-07-16_S2B/bandas": {
+    "semilla": {
+     "px": 0,
+     "fuera_de_ems_px": 0
+    },
+    "b12_255": {
+     "px": 0,
+     "fuera_de_ems_px": 0
+    },
+    "crecimiento": {
+     "px": 0,
+     "fuera_de_ems_px": 0
+    }
+   },
+   "sierra-oeste-2026/2026-07-16_S2B/png": {
+    "semilla": {
+     "px": 0,
+     "fuera_de_ems_px": 0
+    },
+    "b12_255": {
+     "px": 13,
+     "fuera_de_ems_px": 9
+    },
+    "crecimiento": {
+     "px": 3,
+     "fuera_de_ems_px": 3
+    }
+   },
+   "sierra-oeste-2026/2026-07-16_S2B/jpg90": {
+    "semilla": {
+     "px": 0,
+     "fuera_de_ems_px": 0
+    },
+    "b12_255": {
+     "px": 388,
+     "fuera_de_ems_px": 358
+    },
+    "crecimiento": {
+     "px": 296,
+     "fuera_de_ems_px": 286
+    }
+   },
+   "sierra-oeste-2026/2026-07-21_S2C/bandas": {
+    "semilla": {
+     "px": 3,
+     "fuera_de_ems_px": 3
+    },
+    "b12_255": {
+     "px": 0,
+     "fuera_de_ems_px": 0
+    },
+    "crecimiento": {
+     "px": 1,
+     "fuera_de_ems_px": 1
+    }
+   },
+   "sierra-oeste-2026/2026-07-21_S2C/png": {
+    "semilla": {
+     "px": 3,
+     "fuera_de_ems_px": 3
+    },
+    "b12_255": {
+     "px": 9,
+     "fuera_de_ems_px": 9
+    },
+    "crecimiento": {
+     "px": 5,
+     "fuera_de_ems_px": 5
+    }
+   },
+   "sierra-oeste-2026/2026-07-21_S2C/jpg90": {
+    "semilla": {
+     "px": 0,
+     "fuera_de_ems_px": 0
+    },
+    "b12_255": {
+     "px": 96,
+     "fuera_de_ems_px": 96
+    },
+    "crecimiento": {
+     "px": 90,
+     "fuera_de_ems_px": 90
+    }
+   },
+   "sierra-oeste-2026/2026-08-08_S2B/bandas": {
+    "semilla": {
+     "px": 1,
+     "fuera_de_ems_px": 0
+    },
+    "b12_255": {
+     "px": 0,
+     "fuera_de_ems_px": 0
+    },
+    "crecimiento": {
+     "px": 2,
+     "fuera_de_ems_px": 0
+    }
+   },
+   "sierra-oeste-2026/2026-08-08_S2B/png": {
+    "semilla": {
+     "px": 1,
+     "fuera_de_ems_px": 0
+    },
+    "b12_255": {
+     "px": 78,
+     "fuera_de_ems_px": 72
+    },
+    "crecimiento": {
+     "px": 19,
+     "fuera_de_ems_px": 13
+    }
+   },
+   "sierra-oeste-2026/2026-08-08_S2B/jpg90": {
+    "semilla": {
+     "px": 0,
+     "fuera_de_ems_px": 0
+    },
+    "b12_255": {
+     "px": 432,
+     "fuera_de_ems_px": 284
+    },
+    "crecimiento": {
+     "px": 216,
+     "fuera_de_ems_px": 117
+    }
+   },
+   "tres-cantos-2025/2025-08-10_S2A/bandas": {
+    "semilla": {
+     "px": 0,
+     "fuera_de_ems_px": 0
+    },
+    "b12_255": {
+     "px": 0,
+     "fuera_de_ems_px": 0
+    },
+    "crecimiento": {
+     "px": 0,
+     "fuera_de_ems_px": 0
+    }
+   },
+   "tres-cantos-2025/2025-08-10_S2A/png": {
+    "semilla": {
+     "px": 0,
+     "fuera_de_ems_px": 0
+    },
+    "b12_255": {
+     "px": 54,
+     "fuera_de_ems_px": 54
+    },
+    "crecimiento": {
+     "px": 15,
+     "fuera_de_ems_px": 15
+    }
+   },
+   "tres-cantos-2025/2025-08-10_S2A/jpg90": {
+    "semilla": {
+     "px": 0,
+     "fuera_de_ems_px": 0
+    },
+    "b12_255": {
+     "px": 152,
+     "fuera_de_ems_px": 152
+    },
+    "crecimiento": {
+     "px": 34,
+     "fuera_de_ems_px": 34
+    }
+   },
+   "tres-cantos-2025/2025-08-10_S2B/bandas": {
+    "semilla": {
+     "px": 6,
+     "fuera_de_ems_px": 6
+    },
+    "b12_255": {
+     "px": 0,
+     "fuera_de_ems_px": 0
+    },
+    "crecimiento": {
+     "px": 18,
+     "fuera_de_ems_px": 18
+    }
+   },
+   "tres-cantos-2025/2025-08-10_S2B/png": {
+    "semilla": {
+     "px": 4,
+     "fuera_de_ems_px": 4
+    },
+    "b12_255": {
+     "px": 45,
+     "fuera_de_ems_px": 45
+    },
+    "crecimiento": {
+     "px": 27,
+     "fuera_de_ems_px": 27
+    }
+   },
+   "tres-cantos-2025/2025-08-10_S2B/jpg90": {
+    "semilla": {
+     "px": 0,
+     "fuera_de_ems_px": 0
+    },
+    "b12_255": {
+     "px": 181,
+     "fuera_de_ems_px": 181
+    },
+    "crecimiento": {
+     "px": 63,
+     "fuera_de_ems_px": 63
+    }
+   }
+  },
+  "control_totales": {
+   "bandas": {
+    "semilla": {
+     "px": 492,
+     "fuera_de_ems_px": 9
+    },
+    "b12_255": {
+     "px": 0,
+     "fuera_de_ems_px": 0
+    },
+    "crecimiento": {
+     "px": 234,
+     "fuera_de_ems_px": 19
+    }
+   },
+   "png": {
+    "semilla": {
+     "px": 446,
+     "fuera_de_ems_px": 7
+    },
+    "b12_255": {
+     "px": 402,
+     "fuera_de_ems_px": 317
+    },
+    "crecimiento": {
+     "px": 311,
+     "fuera_de_ems_px": 91
+    }
+   },
+   "jpg90": {
+    "semilla": {
+     "px": 332,
+     "fuera_de_ems_px": 0
+    },
+    "b12_255": {
+     "px": 1650,
+     "fuera_de_ems_px": 1390
+    },
+    "crecimiento": {
+     "px": 1071,
+     "fuera_de_ems_px": 701
+    }
+   }
+  }
+ },
+ "D_coste": {
+  "forma": [
+   2564,
+   3864
+  ],
+  "distancia_s": 0.702,
+  "banda_morfologica_1px_s": 0.11,
+  "niveles_fuego_s": 0.07
+ },
+ "E_ejemplo_24jul_png": {
+  "fuego_ha": {
+   "semilla": 444.2,
+   "b12_255": 166.8,
+   "crecimiento": 238.8
+  },
+  "quemado_ingenuo": {
+   "ha": 15876,
+   "horquilla_ha": [
+    9744,
+    24835
+   ]
+  },
+  "quemado_limpio": {
+   "ha": 19147,
+   "horquilla_ha": [
+    15804,
+    23016
+   ]
+  }
+ }
+}

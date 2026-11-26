@@ -1,0 +1,1039 @@
+{
+ "24jul": {
+  "png-lineal": {
+   "fn_ha": 940.2,
+   "fp_ha": 1250.4,
+   "fp_franja_40m_ha": 871.3,
+   "por_causa_ha": {
+    "humo": 184.2,
+    "borde": 463.3,
+    "cadena": 4.6,
+    "oscuro": 0.0,
+    "sin_cambio": 1.5,
+    "poca_severidad": 46.4,
+    "sombra": 4.5,
+    "resto": 235.6
+   },
+   "sin_exclusion_ha": {
+    "humo": 184.2,
+    "borde": 506.8,
+    "cadena": 27.8,
+    "oscuro": 0.0,
+    "sin_cambio": 22.9,
+    "poca_severidad": 231.7,
+    "sombra": 21.5,
+    "hueco_interior": 260.4,
+    "a_40m_de_lo_marcado": 415.8
+   },
+   "trozos": {
+    "n": 998,
+    "menos_1ha_pct_area": 15.9,
+    "mayores_ha": [
+     243.8,
+     44.4,
+     28.8,
+     26.8,
+     20.0
+    ]
+   },
+   "nbr_imagen_percentiles_10_25_50_75_90": [
+    -0.063,
+    0.0,
+    0.095,
+    0.229,
+    0.369
+   ],
+   "nbr_fuera_humo_y_borde_ha": {
+    "-1..-0.1": 4.6,
+    "-0.1..-0.05": 21.3,
+    "-0.05..0": 25.1,
+    "0..0.05": 32.2,
+    "0.05..0.1": 30.2,
+    "0.1..0.2": 53.9,
+    "0.2..1": 125.3
+   },
+   "nbr_fuera_de_ems_sin_marcar_ha": {
+    "-1..-0.1": 2515.8,
+    "-0.1..-0.05": 6983.4,
+    "-0.05..0": 19510.2,
+    "0..0.05": 40975.1,
+    "0.05..0.1": 46909.8,
+    "0.1..0.2": 79020.6,
+    "0.2..1": 104257.3
+   },
+   "worldcover_ha": {
+    "sin_cambio": {
+     "arbolado": 1.5
+    },
+    "poca_severidad": {
+     "arbolado": 38.0,
+     "matorral": 2.2,
+     "pasto": 6.2
+    },
+    "resto": {
+     "arbolado": 227.9,
+     "matorral": 3.1,
+     "pasto": 4.6
+    },
+    "borde": {
+     "arbolado": 401.1,
+     "matorral": 12.0,
+     "pasto": 47.6,
+     "urbano": 2.4,
+     "agua": 0.2
+    }
+   }
+  },
+  "cb-por-defecto": {
+   "fn_ha": 912.9,
+   "fp_ha": 1265.9,
+   "fp_franja_40m_ha": 884.7,
+   "por_causa_ha": {
+    "humo": 184.8,
+    "borde": 442.4,
+    "cadena": 0.2,
+    "oscuro": 0.0,
+    "sin_cambio": 1.5,
+    "poca_severidad": 45.3,
+    "sombra": 4.5,
+    "resto": 234.2
+   },
+   "sin_exclusion_ha": {
+    "humo": 184.8,
+    "borde": 485.2,
+    "cadena": 6.2,
+    "oscuro": 0.0,
+    "sin_cambio": 22.8,
+    "poca_severidad": 207.4,
+    "sombra": 21.5,
+    "hueco_interior": 287.5,
+    "a_40m_de_lo_marcado": 419.2
+   },
+   "trozos": {
+    "n": 1004,
+    "menos_1ha_pct_area": 16.6,
+    "mayores_ha": [
+     243.8,
+     44.4,
+     26.8,
+     24.1,
+     20.0
+    ]
+   },
+   "nbr_imagen_percentiles_10_25_50_75_90": [
+    -0.054,
+    0.006,
+    0.101,
+    0.234,
+    0.372
+   ],
+   "nbr_fuera_humo_y_borde_ha": {
+    "-1..-0.1": 0.2,
+    "-0.1..-0.05": 20.8,
+    "-0.05..0": 24.6,
+    "0..0.05": 31.6,
+    "0.05..0.1": 29.6,
+    "0.1..0.2": 53.4,
+    "0.2..1": 125.5
+   },
+   "nbr_fuera_de_ems_sin_marcar_ha": {
+    "-1..-0.1": 2838.2,
+    "-0.1..-0.05": 7702.1,
+    "-0.05..0": 19071.0,
+    "0..0.05": 38590.5,
+    "0.05..0.1": 45793.9,
+    "0.1..0.2": 80033.2,
+    "0.2..1": 106138.2
+   },
+   "worldcover_ha": {
+    "sin_cambio": {
+     "arbolado": 1.5
+    },
+    "poca_severidad": {
+     "arbolado": 37.0,
+     "matorral": 2.2,
+     "pasto": 6.2
+    },
+    "resto": {
+     "arbolado": 226.5,
+     "matorral": 3.0,
+     "pasto": 4.6
+    },
+    "borde": {
+     "arbolado": 382.9,
+     "matorral": 11.6,
+     "pasto": 45.3,
+     "urbano": 2.4,
+     "agua": 0.2
+    }
+   }
+  },
+  "jpg": {
+   "fn_ha": 1333.5,
+   "fp_ha": 1038.6,
+   "fp_franja_40m_ha": 757.4,
+   "por_causa_ha": {
+    "humo": 285.2,
+    "borde": 634.0,
+    "cadena": 0.2,
+    "oscuro": 0.0,
+    "sin_cambio": 1.4,
+    "poca_severidad": 136.1,
+    "sombra": 6.0,
+    "resto": 270.6
+   },
+   "sin_exclusion_ha": {
+    "humo": 285.2,
+    "borde": 686.2,
+    "cadena": 5.4,
+    "oscuro": 0.0,
+    "sin_cambio": 23.4,
+    "poca_severidad": 464.6,
+    "sombra": 35.2,
+    "hueco_interior": 383.9,
+    "a_40m_de_lo_marcado": 532.9
+   },
+   "trozos": {
+    "n": 923,
+    "menos_1ha_pct_area": 11.1,
+    "mayores_ha": [
+     262.3,
+     115.8,
+     60.3,
+     60.0,
+     46.6
+    ]
+   },
+   "nbr_imagen_percentiles_10_25_50_75_90": [
+    -0.07,
+    -0.029,
+    0.045,
+    0.168,
+    0.323
+   ],
+   "nbr_fuera_humo_y_borde_ha": {
+    "-1..-0.1": 0.2,
+    "-0.1..-0.05": 66.4,
+    "-0.05..0": 69.7,
+    "0..0.05": 61.3,
+    "0.05..0.1": 41.6,
+    "0.1..0.2": 58.3,
+    "0.2..1": 116.8
+   },
+   "nbr_fuera_de_ems_sin_marcar_ha": {
+    "-1..-0.1": 2409.6,
+    "-0.1..-0.05": 5150.3,
+    "-0.05..0": 15262.7,
+    "0..0.05": 37444.0,
+    "0.05..0.1": 48276.6,
+    "0.1..0.2": 84634.7,
+    "0.2..1": 107050.5
+   },
+   "worldcover_ha": {
+    "sin_cambio": {
+     "arbolado": 1.4
+    },
+    "poca_severidad": {
+     "arbolado": 107.9,
+     "matorral": 9.2,
+     "pasto": 18.7,
+     "urbano": 0.2
+    },
+    "resto": {
+     "arbolado": 259.5,
+     "matorral": 4.0,
+     "pasto": 7.1
+    },
+    "borde": {
+     "arbolado": 521.5,
+     "matorral": 20.8,
+     "pasto": 88.2,
+     "cultivo": 0.1,
+     "urbano": 3.0,
+     "suelo": 0.1,
+     "agua": 0.3
+    }
+   }
+  },
+  "60m": {
+   "fn_ha": 999.7,
+   "fp_ha": 1153.4,
+   "fp_franja_40m_ha": 829.8,
+   "por_causa_ha": {
+    "humo": 204.8,
+    "borde": 427.3,
+    "cadena": 0.0,
+    "oscuro": 0.0,
+    "sin_cambio": 0.0,
+    "poca_severidad": 91.4,
+    "sombra": 5.4,
+    "resto": 270.7
+   },
+   "sin_exclusion_ha": {
+    "humo": 204.8,
+    "borde": 457.6,
+    "cadena": 3.2,
+    "oscuro": 0.0,
+    "sin_cambio": 5.0,
+    "poca_severidad": 315.4,
+    "sombra": 20.9,
+    "hueco_interior": 253.1,
+    "a_40m_de_lo_marcado": 437.0
+   },
+   "trozos": {
+    "n": 272,
+    "menos_1ha_pct_area": 6.9,
+    "mayores_ha": [
+     258.5,
+     96.8,
+     40.7,
+     32.8,
+     32.4
+    ]
+   },
+   "nbr_imagen_percentiles_10_25_50_75_90": [
+    -0.067,
+    -0.022,
+    0.059,
+    0.179,
+    0.333
+   ],
+   "nbr_fuera_humo_y_borde_ha": {
+    "-1..-0.1": 0.0,
+    "-0.1..-0.05": 44.3,
+    "-0.05..0": 47.2,
+    "0..0.05": 54.4,
+    "0.05..0.1": 38.9,
+    "0.1..0.2": 57.2,
+    "0.2..1": 125.6
+   },
+   "nbr_fuera_de_ems_sin_marcar_ha": {
+    "-1..-0.1": 1941.1,
+    "-0.1..-0.05": 5828.8,
+    "-0.05..0": 15963.5,
+    "0..0.05": 37690.6,
+    "0.05..0.1": 48483.7,
+    "0.1..0.2": 86047.6,
+    "0.2..1": 103977.0
+   },
+   "worldcover_ha": {
+    "sin_cambio": {},
+    "poca_severidad": {
+     "arbolado": 70.9,
+     "matorral": 5.0,
+     "pasto": 15.5
+    },
+    "resto": {
+     "arbolado": 264.6,
+     "matorral": 1.8,
+     "pasto": 4.3
+    },
+    "borde": {
+     "arbolado": 358.6,
+     "matorral": 8.6,
+     "pasto": 59.4,
+     "urbano": 0.7
+    }
+   }
+  }
+ },
+ "26jul": {
+  "png-lineal": {
+   "fn_ha": 1452.4,
+   "fp_ha": 2638.0,
+   "fp_franja_40m_ha": 2308.9,
+   "por_causa_ha": {
+    "humo": 937.2,
+    "borde": 493.3,
+    "cadena": 0.0,
+    "oscuro": 0.0,
+    "sin_cambio": 0.1,
+    "poca_severidad": 10.5,
+    "sombra": 0.0,
+    "resto": 11.4
+   },
+   "sin_exclusion_ha": {
+    "humo": 937.2,
+    "borde": 1036.7,
+    "cadena": 14.9,
+    "oscuro": 0.0,
+    "sin_cambio": 85.6,
+    "poca_severidad": 729.2,
+    "sombra": 6.0,
+    "hueco_interior": 407.2,
+    "a_40m_de_lo_marcado": 948.6
+   },
+   "trozos": {
+    "n": 4440,
+    "menos_1ha_pct_area": 37.0,
+    "mayores_ha": [
+     69.4,
+     48.9,
+     48.7,
+     34.2,
+     31.7
+    ]
+   },
+   "nbr_imagen_percentiles_10_25_50_75_90": [
+    -0.08,
+    -0.051,
+    -0.003,
+    0.061,
+    0.133
+   ],
+   "nbr_fuera_humo_y_borde_ha": {
+    "-1..-0.1": 0.0,
+    "-0.1..-0.05": 4.6,
+    "-0.05..0": 6.0,
+    "0..0.05": 6.3,
+    "0.05..0.1": 3.2,
+    "0.1..0.2": 1.9,
+    "0.2..1": 0.1
+   },
+   "nbr_fuera_de_ems_sin_marcar_ha": {
+    "-1..-0.1": 2084.1,
+    "-0.1..-0.05": 5312.8,
+    "-0.05..0": 14645.8,
+    "0..0.05": 25248.0,
+    "0.05..0.1": 24051.5,
+    "0.1..0.2": 31780.1,
+    "0.2..1": 30761.5
+   },
+   "worldcover_ha": {
+    "sin_cambio": {
+     "pasto": 0.0,
+     "urbano": 0.0
+    },
+    "poca_severidad": {
+     "arbolado": 8.6,
+     "matorral": 0.2,
+     "pasto": 1.4,
+     "urbano": 0.2
+    },
+    "resto": {
+     "arbolado": 10.1,
+     "pasto": 1.2,
+     "urbano": 0.1
+    },
+    "borde": {
+     "arbolado": 313.5,
+     "matorral": 14.0,
+     "pasto": 148.8,
+     "cultivo": 1.3,
+     "urbano": 15.7,
+     "agua": 0.0
+    }
+   }
+  },
+  "cb-por-defecto": {
+   "fn_ha": 1477.4,
+   "fp_ha": 2593.6,
+   "fp_franja_40m_ha": 2281.2,
+   "por_causa_ha": {
+    "humo": 950.9,
+    "borde": 504.4,
+    "cadena": 0.0,
+    "oscuro": 0.0,
+    "sin_cambio": 0.1,
+    "poca_severidad": 10.6,
+    "sombra": 0.0,
+    "resto": 11.4
+   },
+   "sin_exclusion_ha": {
+    "humo": 950.9,
+    "borde": 1053.8,
+    "cadena": 24.4,
+    "oscuro": 0.0,
+    "sin_cambio": 86.8,
+    "poca_severidad": 750.9,
+    "sombra": 6.0,
+    "hueco_interior": 413.6,
+    "a_40m_de_lo_marcado": 945.6
+   },
+   "trozos": {
+    "n": 4471,
+    "menos_1ha_pct_area": 36.8,
+    "mayores_ha": [
+     69.4,
+     52.6,
+     51.4,
+     34.6,
+     31.7
+    ]
+   },
+   "nbr_imagen_percentiles_10_25_50_75_90": [
+    -0.082,
+    -0.053,
+    -0.004,
+    0.06,
+    0.132
+   ],
+   "nbr_fuera_humo_y_borde_ha": {
+    "-1..-0.1": 0.0,
+    "-0.1..-0.05": 4.7,
+    "-0.05..0": 6.0,
+    "0..0.05": 6.4,
+    "0.05..0.1": 3.2,
+    "0.1..0.2": 1.8,
+    "0.2..1": 0.0
+   },
+   "nbr_fuera_de_ems_sin_marcar_ha": {
+    "-1..-0.1": 2721.8,
+    "-0.1..-0.05": 5995.6,
+    "-0.05..0": 13712.7,
+    "0..0.05": 23763.5,
+    "0.05..0.1": 23931.5,
+    "0.1..0.2": 32435.5,
+    "0.2..1": 31348.1
+   },
+   "worldcover_ha": {
+    "sin_cambio": {
+     "pasto": 0.0,
+     "urbano": 0.0
+    },
+    "poca_severidad": {
+     "arbolado": 8.6,
+     "matorral": 0.2,
+     "pasto": 1.5,
+     "urbano": 0.2
+    },
+    "resto": {
+     "arbolado": 10.1,
+     "pasto": 1.2,
+     "urbano": 0.1
+    },
+    "borde": {
+     "arbolado": 316.4,
+     "matorral": 14.0,
+     "pasto": 156.5,
+     "cultivo": 1.4,
+     "urbano": 16.0,
+     "agua": 0.0
+    }
+   }
+  },
+  "jpg": {
+   "fn_ha": 2738.8,
+   "fp_ha": 1698.8,
+   "fp_franja_40m_ha": 1539.2,
+   "por_causa_ha": {
+    "humo": 1391.7,
+    "borde": 1261.9,
+    "cadena": 0.0,
+    "oscuro": 0.0,
+    "sin_cambio": 0.1,
+    "poca_severidad": 65.6,
+    "sombra": 0.0,
+    "resto": 19.5
+   },
+   "sin_exclusion_ha": {
+    "humo": 1391.7,
+    "borde": 2044.4,
+    "cadena": 12.3,
+    "oscuro": 1.6,
+    "sin_cambio": 100.0,
+    "poca_severidad": 1632.0,
+    "sombra": 8.8,
+    "hueco_interior": 565.8,
+    "a_40m_de_lo_marcado": 1496.1
+   },
+   "trozos": {
+    "n": 4786,
+    "menos_1ha_pct_area": 30.7,
+    "mayores_ha": [
+     134.0,
+     123.8,
+     115.4,
+     71.9,
+     49.2
+    ]
+   },
+   "nbr_imagen_percentiles_10_25_50_75_90": [
+    -0.082,
+    -0.06,
+    -0.019,
+    0.034,
+    0.095
+   ],
+   "nbr_fuera_humo_y_borde_ha": {
+    "-1..-0.1": 0.0,
+    "-0.1..-0.05": 39.5,
+    "-0.05..0": 26.1,
+    "0..0.05": 14.0,
+    "0.05..0.1": 4.2,
+    "0.1..0.2": 1.4,
+    "0.2..1": 0.0
+   },
+   "nbr_fuera_de_ems_sin_marcar_ha": {
+    "-1..-0.1": 2559.0,
+    "-0.1..-0.05": 3250.9,
+    "-0.05..0": 11697.8,
+    "0..0.05": 25196.2,
+    "0.05..0.1": 25233.3,
+    "0.1..0.2": 34352.8,
+    "0.2..1": 31702.0
+   },
+   "worldcover_ha": {
+    "sin_cambio": {
+     "pasto": 0.1,
+     "urbano": 0.0
+    },
+    "poca_severidad": {
+     "arbolado": 50.3,
+     "matorral": 3.3,
+     "pasto": 11.6,
+     "urbano": 0.4
+    },
+    "resto": {
+     "arbolado": 17.8,
+     "matorral": 0.0,
+     "pasto": 1.6,
+     "urbano": 0.1
+    },
+    "borde": {
+     "arbolado": 631.7,
+     "matorral": 33.4,
+     "pasto": 571.8,
+     "cultivo": 2.2,
+     "urbano": 22.8,
+     "agua": 0.0
+    }
+   }
+  },
+  "60m": {
+   "fn_ha": 1868.4,
+   "fp_ha": 2232.7,
+   "fp_franja_40m_ha": 1906.9,
+   "por_causa_ha": {
+    "humo": 1094.8,
+    "borde": 694.8,
+    "cadena": 0.0,
+    "oscuro": 0.0,
+    "sin_cambio": 0.4,
+    "poca_severidad": 55.4,
+    "sombra": 0.0,
+    "resto": 23.0
+   },
+   "sin_exclusion_ha": {
+    "humo": 1094.8,
+    "borde": 1264.0,
+    "cadena": 4.3,
+    "oscuro": 0.0,
+    "sin_cambio": 51.8,
+    "poca_severidad": 1180.4,
+    "sombra": 3.2,
+    "hueco_interior": 402.1,
+    "a_40m_de_lo_marcado": 1110.2
+   },
+   "trozos": {
+    "n": 1189,
+    "menos_1ha_pct_area": 20.2,
+    "mayores_ha": [
+     86.0,
+     68.8,
+     59.4,
+     51.8,
+     46.8
+    ]
+   },
+   "nbr_imagen_percentiles_10_25_50_75_90": [
+    -0.085,
+    -0.065,
+    -0.026,
+    0.026,
+    0.089
+   ],
+   "nbr_fuera_humo_y_borde_ha": {
+    "-1..-0.1": 0.0,
+    "-0.1..-0.05": 28.4,
+    "-0.05..0": 27.0,
+    "0..0.05": 16.9,
+    "0.05..0.1": 5.4,
+    "0.1..0.2": 1.1,
+    "0.2..1": 0.0
+   },
+   "nbr_fuera_de_ems_sin_marcar_ha": {
+    "-1..-0.1": 2037.6,
+    "-0.1..-0.05": 4552.6,
+    "-0.05..0": 12439.8,
+    "0..0.05": 24780.6,
+    "0.05..0.1": 25944.8,
+    "0.1..0.2": 34492.0,
+    "0.2..1": 29503.1
+   },
+   "worldcover_ha": {
+    "sin_cambio": {
+     "arbolado": 0.4
+    },
+    "poca_severidad": {
+     "arbolado": 43.2,
+     "matorral": 1.1,
+     "pasto": 11.2
+    },
+    "resto": {
+     "arbolado": 20.9,
+     "matorral": 0.4,
+     "pasto": 1.8
+    },
+    "borde": {
+     "arbolado": 378.0,
+     "matorral": 16.9,
+     "pasto": 292.0,
+     "cultivo": 0.7,
+     "urbano": 7.2
+    }
+   }
+  }
+ },
+ "23jul": {
+  "png-lineal": {
+   "fn_ha": 156.6,
+   "fp_ha": 47.6,
+   "fp_franja_40m_ha": 29.7,
+   "por_causa_ha": {
+    "humo": 0.0,
+    "borde": 128.3,
+    "cadena": 0.0,
+    "oscuro": 0.0,
+    "sin_cambio": 0.1,
+    "poca_severidad": 23.1,
+    "sombra": 0.0,
+    "resto": 5.1
+   },
+   "sin_exclusion_ha": {
+    "humo": 0.0,
+    "borde": 128.3,
+    "cadena": 0.0,
+    "oscuro": 0.0,
+    "sin_cambio": 5.4,
+    "poca_severidad": 90.6,
+    "sombra": 0.0,
+    "hueco_interior": 7.6,
+    "a_40m_de_lo_marcado": 93.8
+   },
+   "trozos": {
+    "n": 169,
+    "menos_1ha_pct_area": 20.6,
+    "mayores_ha": [
+     24.0,
+     19.5,
+     8.8,
+     7.1,
+     4.8
+    ]
+   },
+   "nbr_imagen_percentiles_10_25_50_75_90": [
+    -0.077,
+    -0.053,
+    -0.015,
+    0.028,
+    0.064
+   ],
+   "nbr_fuera_humo_y_borde_ha": {
+    "-1..-0.1": 0.0,
+    "-0.1..-0.05": 12.4,
+    "-0.05..0": 10.7,
+    "0..0.05": 4.2,
+    "0.05..0.1": 1.0,
+    "0.1..0.2": 0.0,
+    "0.2..1": 0.0
+   },
+   "nbr_fuera_de_ems_sin_marcar_ha": {
+    "-1..-0.1": 186.1,
+    "-0.1..-0.05": 644.8,
+    "-0.05..0": 3291.1,
+    "0..0.05": 30891.8,
+    "0.05..0.1": 27744.8,
+    "0.1..0.2": 40412.6,
+    "0.2..1": 31130.1
+   },
+   "worldcover_ha": {
+    "sin_cambio": {
+     "arbolado": 0.0,
+     "pasto": 0.0,
+     "urbano": 0.0
+    },
+    "poca_severidad": {
+     "arbolado": 15.9,
+     "matorral": 3.2,
+     "pasto": 3.6,
+     "urbano": 0.4
+    },
+    "resto": {
+     "arbolado": 4.3,
+     "matorral": 0.3,
+     "pasto": 0.2,
+     "urbano": 0.3
+    },
+    "borde": {
+     "arbolado": 89.2,
+     "matorral": 5.9,
+     "pasto": 22.3,
+     "cultivo": 0.2,
+     "urbano": 10.8
+    }
+   }
+  },
+  "cb-por-defecto": {
+   "fn_ha": 156.6,
+   "fp_ha": 53.6,
+   "fp_franja_40m_ha": 29.7,
+   "por_causa_ha": {
+    "humo": 0.0,
+    "borde": 128.3,
+    "cadena": 0.0,
+    "oscuro": 0.0,
+    "sin_cambio": 0.1,
+    "poca_severidad": 23.1,
+    "sombra": 0.0,
+    "resto": 5.1
+   },
+   "sin_exclusion_ha": {
+    "humo": 0.0,
+    "borde": 128.3,
+    "cadena": 0.0,
+    "oscuro": 0.0,
+    "sin_cambio": 5.4,
+    "poca_severidad": 90.6,
+    "sombra": 0.0,
+    "hueco_interior": 7.6,
+    "a_40m_de_lo_marcado": 93.8
+   },
+   "trozos": {
+    "n": 169,
+    "menos_1ha_pct_area": 20.6,
+    "mayores_ha": [
+     24.0,
+     19.5,
+     8.8,
+     7.1,
+     4.8
+    ]
+   },
+   "nbr_imagen_percentiles_10_25_50_75_90": [
+    -0.077,
+    -0.053,
+    -0.015,
+    0.028,
+    0.064
+   ],
+   "nbr_fuera_humo_y_borde_ha": {
+    "-1..-0.1": 0.0,
+    "-0.1..-0.05": 12.4,
+    "-0.05..0": 10.7,
+    "0..0.05": 4.2,
+    "0.05..0.1": 1.0,
+    "0.1..0.2": 0.0,
+    "0.2..1": 0.0
+   },
+   "nbr_fuera_de_ems_sin_marcar_ha": {
+    "-1..-0.1": 228.3,
+    "-0.1..-0.05": 845.6,
+    "-0.05..0": 3430.4,
+    "0..0.05": 21853.5,
+    "0.05..0.1": 30077.1,
+    "0.1..0.2": 43590.4,
+    "0.2..1": 34271.2
+   },
+   "worldcover_ha": {
+    "sin_cambio": {
+     "arbolado": 0.0,
+     "pasto": 0.0,
+     "urbano": 0.0
+    },
+    "poca_severidad": {
+     "arbolado": 15.9,
+     "matorral": 3.2,
+     "pasto": 3.6,
+     "urbano": 0.4
+    },
+    "resto": {
+     "arbolado": 4.3,
+     "matorral": 0.3,
+     "pasto": 0.2,
+     "urbano": 0.3
+    },
+    "borde": {
+     "arbolado": 89.2,
+     "matorral": 5.9,
+     "pasto": 22.3,
+     "cultivo": 0.2,
+     "urbano": 10.8
+    }
+   }
+  },
+  "jpg": {
+   "fn_ha": 247.7,
+   "fp_ha": 33.4,
+   "fp_franja_40m_ha": 12.6,
+   "por_causa_ha": {
+    "humo": 0.0,
+    "borde": 188.9,
+    "cadena": 0.0,
+    "oscuro": 0.0,
+    "sin_cambio": 0.1,
+    "poca_severidad": 54.6,
+    "sombra": 0.0,
+    "resto": 4.2
+   },
+   "sin_exclusion_ha": {
+    "humo": 0.0,
+    "borde": 188.9,
+    "cadena": 0.0,
+    "oscuro": 0.0,
+    "sin_cambio": 5.6,
+    "poca_severidad": 155.3,
+    "sombra": 0.0,
+    "hueco_interior": 14.4,
+    "a_40m_de_lo_marcado": 112.9
+   },
+   "trozos": {
+    "n": 73,
+    "menos_1ha_pct_area": 4.7,
+    "mayores_ha": [
+     134.4,
+     30.6,
+     18.8,
+     16.8,
+     3.8
+    ]
+   },
+   "nbr_imagen_percentiles_10_25_50_75_90": [
+    -0.082,
+    -0.059,
+    -0.022,
+    0.02,
+    0.06
+   ],
+   "nbr_fuera_humo_y_borde_ha": {
+    "-1..-0.1": 0.0,
+    "-0.1..-0.05": 35.4,
+    "-0.05..0": 19.2,
+    "0..0.05": 4.2,
+    "0.05..0.1": 0.0,
+    "0.1..0.2": 0.0,
+    "0.2..1": 0.0
+   },
+   "nbr_fuera_de_ems_sin_marcar_ha": {
+    "-1..-0.1": 662.8,
+    "-0.1..-0.05": 1014.6,
+    "-0.05..0": 3209.6,
+    "0..0.05": 19643.0,
+    "0.05..0.1": 28106.8,
+    "0.1..0.2": 45913.0,
+    "0.2..1": 36161.3
+   },
+   "worldcover_ha": {
+    "sin_cambio": {
+     "arbolado": 0.0,
+     "pasto": 0.0,
+     "urbano": 0.0
+    },
+    "poca_severidad": {
+     "arbolado": 35.6,
+     "matorral": 8.0,
+     "pasto": 10.4,
+     "urbano": 0.6
+    },
+    "resto": {
+     "arbolado": 3.2,
+     "matorral": 0.2,
+     "pasto": 0.4,
+     "urbano": 0.4
+    },
+    "borde": {
+     "arbolado": 124.8,
+     "matorral": 9.0,
+     "pasto": 43.2,
+     "cultivo": 0.4,
+     "urbano": 11.4
+    }
+   }
+  },
+  "60m": {
+   "fn_ha": 202.7,
+   "fp_ha": 22.3,
+   "fp_franja_40m_ha": 19.1,
+   "por_causa_ha": {
+    "humo": 0.0,
+    "borde": 151.9,
+    "cadena": 0.0,
+    "oscuro": 0.0,
+    "sin_cambio": 0.4,
+    "poca_severidad": 43.2,
+    "sombra": 0.0,
+    "resto": 7.2
+   },
+   "sin_exclusion_ha": {
+    "humo": 0.0,
+    "borde": 151.9,
+    "cadena": 0.0,
+    "oscuro": 0.0,
+    "sin_cambio": 0.7,
+    "poca_severidad": 137.5,
+    "sombra": 0.0,
+    "hueco_interior": 0.0,
+    "a_40m_de_lo_marcado": 97.9
+   },
+   "trozos": {
+    "n": 40,
+    "menos_1ha_pct_area": 5.2,
+    "mayores_ha": [
+     88.2,
+     25.2,
+     15.1,
+     11.9,
+     11.2
+    ]
+   },
+   "nbr_imagen_percentiles_10_25_50_75_90": [
+    -0.085,
+    -0.063,
+    -0.025,
+    0.01,
+    0.037
+   ],
+   "nbr_fuera_humo_y_borde_ha": {
+    "-1..-0.1": 0.0,
+    "-0.1..-0.05": 25.9,
+    "-0.05..0": 17.3,
+    "0..0.05": 6.8,
+    "0.05..0.1": 0.7,
+    "0.1..0.2": 0.0,
+    "0.2..1": 0.0
+   },
+   "nbr_fuera_de_ems_sin_marcar_ha": {
+    "-1..-0.1": 156.6,
+    "-0.1..-0.05": 577.1,
+    "-0.05..0": 2682.4,
+    "0..0.05": 21201.1,
+    "0.05..0.1": 30944.9,
+    "0.1..0.2": 45313.2,
+    "0.2..1": 33257.9
+   },
+   "worldcover_ha": {
+    "sin_cambio": {
+     "urbano": 0.4
+    },
+    "poca_severidad": {
+     "arbolado": 27.4,
+     "matorral": 5.0,
+     "pasto": 10.1,
+     "urbano": 0.7
+    },
+    "resto": {
+     "arbolado": 6.5,
+     "pasto": 0.4,
+     "urbano": 0.4
+    },
+    "borde": {
+     "arbolado": 108.4,
+     "matorral": 6.8,
+     "pasto": 32.0,
+     "cultivo": 0.4,
+     "urbano": 4.3
+    }
+   }
+  }
+ }
+}

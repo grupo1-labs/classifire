@@ -1,0 +1,325 @@
+{
+ "par": "la-mierla-guadalajara",
+ "px_m": 24.29,
+ "px_ha": 0.0590002075,
+ "registro": {
+  "residuo_m": 9.28,
+  "inliers": 4827,
+  "referencia": "data/external/r32-agua/examen/la-mierla-guadalajara/sentinel2/2026-07-21_S2C"
+ },
+ "agua_ha": {
+  "scl6": 876.8,
+  "wc80": 1293.5,
+  "gsw": 1272.5,
+  "union": 1443.9,
+  "conocida": 1370.6,
+  "agua_del_dia": 803.5,
+  "vaso": 567.1,
+  "scl6_fuera_de_conocida": 73.3,
+  "scl6_fuera_de_conocida_en_ems": 66.8
+ },
+ "cobertura": {
+  "scl": 1.0,
+  "wc": 1.0,
+  "gsw": 1.0
+ },
+ "real_ha": 26734.8,
+ "escalas": {
+  "sin": {
+   "f1": {
+    "union": {
+     "marcado_ha": 18735.46,
+     "acierta_ha": 17968.75,
+     "recall_pct": 67.21,
+     "cerca_agua_ha": 106.79,
+     "cerca_agua_pct": 0.57,
+     "en_agua_ha": 33.45,
+     "orilla_sobra_ha": 8.79,
+     "sobra_ha": 113.04
+    },
+    "conocida": {
+     "marcado_ha": 18735.46,
+     "acierta_ha": 17968.75,
+     "recall_pct": 67.21,
+     "cerca_agua_ha": 86.2,
+     "cerca_agua_pct": 0.46,
+     "en_agua_ha": 28.38,
+     "orilla_sobra_ha": 8.79,
+     "sobra_ha": 113.04,
+     "en_agua_del_dia_ha": 8.14,
+     "en_vaso_ha": 20.24
+    }
+   },
+   "f1_oe": {
+    "union": {
+     "marcado_ha": 18714.04,
+     "acierta_ha": 17965.39,
+     "recall_pct": 67.2,
+     "cerca_agua_ha": 85.49,
+     "cerca_agua_pct": 0.46,
+     "en_agua_ha": 19.41,
+     "orilla_sobra_ha": 5.19,
+     "sobra_ha": 109.45
+    },
+    "conocida": {
+     "marcado_ha": 18714.04,
+     "acierta_ha": 17965.39,
+     "recall_pct": 67.2,
+     "cerca_agua_ha": 64.9,
+     "cerca_agua_pct": 0.35,
+     "en_agua_ha": 15.46,
+     "orilla_sobra_ha": 5.19,
+     "sobra_ha": 109.45,
+     "en_agua_del_dia_ha": 4.31,
+     "en_vaso_ha": 11.15
+    }
+   },
+   "oe_frente_a_f1": {
+    "perdida_pct": 0.019,
+    "perdida_ha": 3.363,
+    "sobra_quitada_ha": 3.599,
+    "orilla_quitada_ha_union": 3.599,
+    "orilla_quitada_ha_conocida": 3.599,
+    "quitada_ha": 21.417,
+    "anadida_ha": 0.0
+   }
+  },
+  "reg": {
+   "f1": {
+    "union": {
+     "marcado_ha": 20019.3,
+     "acierta_ha": 18847.26,
+     "recall_pct": 70.5,
+     "cerca_agua_ha": 133.4,
+     "cerca_agua_pct": 0.67,
+     "en_agua_ha": 46.2,
+     "orilla_sobra_ha": 11.68,
+     "sobra_ha": 119.83
+    },
+    "conocida": {
+     "marcado_ha": 20019.3,
+     "acierta_ha": 18847.26,
+     "recall_pct": 70.5,
+     "cerca_agua_ha": 109.33,
+     "cerca_agua_pct": 0.55,
+     "en_agua_ha": 40.95,
+     "orilla_sobra_ha": 11.68,
+     "sobra_ha": 119.83,
+     "en_agua_del_dia_ha": 10.97,
+     "en_vaso_ha": 29.97
+    }
+   },
+   "f1_oe": {
+    "union": {
+     "marcado_ha": 19972.69,
+     "acierta_ha": 18840.3,
+     "recall_pct": 70.47,
+     "cerca_agua_ha": 87.32,
+     "cerca_agua_pct": 0.44,
+     "en_agua_ha": 16.93,
+     "orilla_sobra_ha": 3.36,
+     "sobra_ha": 111.51
+    },
+    "conocida": {
+     "marcado_ha": 19972.69,
+     "acierta_ha": 18840.3,
+     "recall_pct": 70.47,
+     "cerca_agua_ha": 63.25,
+     "cerca_agua_pct": 0.32,
+     "en_agua_ha": 13.57,
+     "orilla_sobra_ha": 3.36,
+     "sobra_ha": 111.51,
+     "en_agua_del_dia_ha": 3.3,
+     "en_vaso_ha": 10.27
+    }
+   },
+   "oe_frente_a_f1": {
+    "perdida_pct": 0.037,
+    "perdida_ha": 6.962,
+    "sobra_quitada_ha": 8.319,
+    "orilla_quitada_ha_union": 8.319,
+    "orilla_quitada_ha_conocida": 8.319,
+    "quitada_ha": 46.61,
+    "anadida_ha": 0.0
+   }
+  }
+ },
+ "masas": [
+  {
+   "id": 33,
+   "nombre": "sin nombre en OSM; municipio: La Toba",
+   "lon": -3.0277,
+   "lat": 41.0306,
+   "punto_px": [
+    1355,
+    1063
+   ],
+   "agua_ha": 448.9,
+   "agua_del_dia_ha": 323.2,
+   "caja_px": [
+    1244,
+    931,
+    1428,
+    1167
+   ],
+   "f1@sin_ha": 75.2,
+   "f1_oe@sin_ha": 55.2,
+   "f1@reg_ha": 94.2,
+   "f1_oe@reg_ha": 49.6
+  },
+  {
+   "id": 60,
+   "nombre": "sin nombre en OSM; municipio: Tamajón",
+   "lon": -3.2042,
+   "lat": 40.9638,
+   "punto_px": [
+    746,
+    1369
+   ],
+   "agua_ha": 197.5,
+   "agua_del_dia_ha": 143.3,
+   "caja_px": [
+    721,
+    1344,
+    786,
+    1508
+   ],
+   "f1@sin_ha": 5.2,
+   "f1_oe@sin_ha": 4.8,
+   "f1@reg_ha": 5.9,
+   "f1_oe@reg_ha": 5.1
+  },
+  {
+   "id": 57,
+   "nombre": "sin nombre en OSM; municipio: Tamajón",
+   "lon": -3.2006,
+   "lat": 40.9749,
+   "punto_px": [
+    759,
+    1318
+   ],
+   "agua_ha": 16.0,
+   "agua_del_dia_ha": 0.0,
+   "caja_px": [
+    755,
+    1289,
+    792,
+    1343
+   ],
+   "f1@sin_ha": 3.1,
+   "f1_oe@sin_ha": 2.8,
+   "f1@reg_ha": 4.0,
+   "f1_oe@reg_ha": 3.3
+  },
+  {
+   "id": 30,
+   "nombre": "sin nombre en OSM; municipio: Hiendelaencina",
+   "lon": -3.0205,
+   "lat": 41.0614,
+   "punto_px": [
+    1380,
+    922
+   ],
+   "agua_ha": 1.8,
+   "agua_del_dia_ha": 0.0,
+   "caja_px": [
+    1379,
+    911,
+    1385,
+    926
+   ],
+   "f1@sin_ha": 1.4,
+   "f1_oe@sin_ha": 0.9,
+   "f1@reg_ha": 3.3,
+   "f1_oe@reg_ha": 3.3
+  },
+  {
+   "id": 49,
+   "nombre": "sin nombre en OSM; municipio: Zarzuela de Jadraque",
+   "lon": -3.0558,
+   "lat": 41.0266,
+   "punto_px": [
+    1258,
+    1081
+   ],
+   "agua_ha": 0.1,
+   "agua_del_dia_ha": 0.0,
+   "caja_px": [
+    1258,
+    1082,
+    1259,
+    1083
+   ],
+   "f1@sin_ha": 0.3,
+   "f1_oe@sin_ha": 0.3,
+   "f1@reg_ha": 0.8,
+   "f1_oe@reg_ha": 0.8
+  },
+  {
+   "id": 32,
+   "nombre": "sin nombre en OSM; municipio: Hiendelaencina",
+   "lon": -3.0196,
+   "lat": 41.0601,
+   "punto_px": [
+    1383,
+    928
+   ],
+   "agua_ha": 0.2,
+   "agua_del_dia_ha": 0.0,
+   "caja_px": [
+    1384,
+    927,
+    1386,
+    930
+   ],
+   "f1@sin_ha": 0.3,
+   "f1_oe@sin_ha": 0.1,
+   "f1@reg_ha": 0.5,
+   "f1_oe@reg_ha": 0.5
+  },
+  {
+   "id": 35,
+   "nombre": "sin nombre en OSM; municipio: Semillas",
+   "lon": -3.0983,
+   "lat": 41.0585,
+   "punto_px": [
+    1112,
+    935
+   ],
+   "agua_ha": 0.4,
+   "agua_del_dia_ha": 0.0,
+   "caja_px": [
+    1110,
+    937,
+    1113,
+    939
+   ],
+   "f1@sin_ha": 0.5,
+   "f1_oe@sin_ha": 0.5,
+   "f1@reg_ha": 0.5,
+   "f1_oe@reg_ha": 0.5
+  },
+  {
+   "id": 50,
+   "nombre": "sin nombre en OSM; municipio: Zarzuela de Jadraque",
+   "lon": -3.0564,
+   "lat": 41.0262,
+   "punto_px": [
+    1256,
+    1083
+   ],
+   "agua_ha": 0.6,
+   "agua_del_dia_ha": 0.0,
+   "caja_px": [
+    1256,
+    1084,
+    1260,
+    1092
+   ],
+   "f1@sin_ha": 0.2,
+   "f1_oe@sin_ha": 0.2,
+   "f1@reg_ha": 0.2,
+   "f1_oe@reg_ha": 0.2
+  }
+ ]
+}

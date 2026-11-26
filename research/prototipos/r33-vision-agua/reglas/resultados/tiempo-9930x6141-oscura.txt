@@ -1,0 +1,5 @@
+24jul/cb-por-defecto-jpg@9930x6141: cargar y detectar 15.5 s; la cadena de F1 sin ganchos 3.3 s
+[transformers] You are using a model of type `sam2_video` to instantiate a model of type `sam2`. This may be expected if you are loading a checkpoint that shares a subset of the architecture (e.g., loading a `sam2_video` checkpoint into `Sam2Model`), but is otherwise not supported and can yield errors. Please verify that the checkpoint is compatible with the model you are instantiating.
+Loading weights:   0%|          | 0/309 [00:00<?, ?it/s]Loading weights: 100%|██████████| 309/309 [00:00<00:00, 10501.65it/s]
+| sam2-agua-oscura | fábrica 22.57 s | ganchos 9.47 s | total 32.04 s |
+memoria máxima del proceso: 6.6 GB

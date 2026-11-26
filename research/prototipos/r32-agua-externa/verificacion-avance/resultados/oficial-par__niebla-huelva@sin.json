@@ -1,0 +1,114 @@
+{
+ "caso": "oficial-par:niebla-huelva@sin",
+ "forma": [
+  1546,
+  2500
+ ],
+ "escala_app": 60.0,
+ "px_ha": 0.0163558521,
+ "f1_igual_app": true,
+ "identidad_cambios": 0,
+ "f1_ha": 2618.69,
+ "t_f1": 0.17,
+ "real_ha": 3296.03,
+ "reglas": {
+  "gsw_quitar": {
+   "zona_ha": 333.1,
+   "t_zona": 0.09,
+   "t_cadena": 0.35,
+   "quitada_ha": 0.95,
+   "anadida_ha": 0.0,
+   "orilla_lejos_ems_ha": [
+    1.4,
+    0.9
+   ],
+   "sobre_agua_conocida_ha": [
+    1.7,
+    0.8
+   ],
+   "anadida_lejos_ems_ha": 0.0,
+   "perdida_sola": 0.0048,
+   "real_en_zona_ha": 0.51,
+   "real_f1_en_zona_ha": 0.08,
+   "real_f1_en_zona_protegido_por_guarda_ha": 0.0,
+   "ribera200_real_f1_ha": 47.97,
+   "ribera200_perdida_pct": 0.2,
+   "perdida_sin_guarda": 0.0048,
+   "perdida_sumada": 0.0048,
+   "desplazado": {
+    "0@20": 0.0112,
+    "0@40": 0.0255,
+    "90@20": 0.0072,
+    "90@40": 0.0128,
+    "180@20": 0.0048,
+    "180@40": 0.0104,
+    "270@20": 0.0088,
+    "270@40": 0.016
+   },
+   "peor": [
+    "0@40",
+    0.0255
+   ],
+   "n_cardinal_40": {
+    "0": 0.0255,
+    "90": 0.0128,
+    "180": 0.0104,
+    "270": 0.016
+   },
+   "peor_a_56m": 0.0471,
+   "peor_sumada": 0.0255
+  },
+  "osm_quitar": {
+   "zona_ha": 270.4,
+   "t_zona": 0.02,
+   "t_cadena": 0.33,
+   "quitada_ha": 1.39,
+   "anadida_ha": 0.0,
+   "orilla_lejos_ems_ha": [
+    1.4,
+    0.6
+   ],
+   "sobre_agua_conocida_ha": [
+    1.7,
+    0.8
+   ],
+   "anadida_lejos_ems_ha": 0.0,
+   "perdida_sola": 0.0136,
+   "real_en_zona_ha": 1.6,
+   "real_f1_en_zona_ha": 0.28,
+   "real_f1_en_zona_protegido_por_guarda_ha": 0.0,
+   "ribera200_real_f1_ha": 43.93,
+   "ribera200_perdida_pct": 0.63,
+   "perdida_sin_guarda": 0.0136,
+   "perdida_sumada": 0.0136,
+   "desplazado": {
+    "0@20": 0.016,
+    "0@40": 0.0247,
+    "90@20": 0.0168,
+    "90@40": 0.0215,
+    "180@20": 0.0263,
+    "180@40": 0.0471,
+    "270@20": 0.0247,
+    "270@40": 0.0423
+   },
+   "peor": [
+    "180@40",
+    0.0471
+   ],
+   "n_cardinal_40": {
+    "0": 0.0247,
+    "90": 0.0215,
+    "180": 0.0471,
+    "270": 0.0423
+   },
+   "peor_a_56m": 0.0631,
+   "peor_sumada": 0.0471
+  }
+ },
+ "cobertura_fuentes_comunes": {
+  "oficial-la-mierla": 0.0,
+  "oficial-avila-madrid": 0.0,
+  "oficial-niebla": 0.6742081447963801
+ },
+ "cobertura_fuente_avance": 1.0
+}

@@ -1,0 +1,161 @@
+{
+ "forma": [
+  1546,
+  2500
+ ],
+ "crs": "EPSG:32629",
+ "escala_filtros_m": 60.0,
+ "render_supuesto": false,
+ "carpetas": {
+  "gsw": "data/external/r32-agua/fuentes/almendra-2025",
+  "osm": "data/external/r32-agua/fuentes/almendra-2025"
+ },
+ "px_m": 10.0,
+ "cadena_s": 0.41,
+ "identidad": {
+  "cadena_vs_app_px": 0,
+  "identidad_vs_f1_px": 0
+ },
+ "referencia_ha": 3455.75,
+ "f1_acierta_ha": 3367.44,
+ "oe_vs_f1": {
+  "ha_base": 3735.56,
+  "ha": 3735.54,
+  "quitada_ha": 0.02,
+  "anadida_ha": 0.0,
+  "sobra_quitada_ha": 0.01,
+  "orilla_base_ha": 3.06,
+  "orilla_quitada_ha": 0.01,
+  "orilla_por_fuente": {
+   "scl": 0.0,
+   "worldcover": 0.01,
+   "gsw": 0.01
+  },
+  "real_perdido_ha": 0.0,
+  "perdida_pct": 0.0,
+  "acierta_ha": 3367.44
+ },
+ "reglas": {
+  "gsw": {
+   "zona_ha": 3364.12,
+   "quitable_ha": 3364.12,
+   "zona_s": 0.09,
+   "guarda_protege_ha": 0.0,
+   "referencia_en_zona_ha": 0.12,
+   "referencia_en_zona_pct": 0.0035,
+   "local_1km": {
+    "acierta_ha": 169.57
+   },
+   "sola": {
+    "ha_base": 3735.56,
+    "ha": 3731.54,
+    "quitada_ha": 4.02,
+    "anadida_ha": 0.0,
+    "sobra_quitada_ha": 2.88,
+    "orilla_base_ha": 3.06,
+    "orilla_quitada_ha": 2.88,
+    "orilla_por_fuente": {
+     "scl": 0.27,
+     "worldcover": 1.38,
+     "gsw": 2.88
+    },
+    "real_perdido_ha": 0.11,
+    "perdida_pct": 0.0033,
+    "acierta_ha": 3367.44,
+    "perdida_local_1km_pct": 0.065
+   },
+   "sumada": {
+    "ha_base": 3735.54,
+    "ha": 3731.54,
+    "quitada_ha": 4.0,
+    "anadida_ha": 0.0,
+    "sobra_quitada_ha": 2.87,
+    "orilla_base_ha": 3.05,
+    "orilla_quitada_ha": 2.87,
+    "orilla_por_fuente": {
+     "scl": 0.27,
+     "worldcover": 1.37,
+     "gsw": 2.87
+    },
+    "real_perdido_ha": 0.11,
+    "perdida_pct": 0.0033,
+    "acierta_ha": 3367.44,
+    "perdida_local_1km_pct": 0.065
+   },
+   "congelada": {
+    "zona_px_distintos": 0,
+    "zona_px": 336412,
+    "sola_px_distintos": 0,
+    "sumada_px_distintos": 0
+   }
+  },
+  "osm": {
+   "zona_ha": 3706.85,
+   "quitable_ha": 3706.85,
+   "zona_s": 0.28,
+   "guarda_protege_ha": 0.0,
+   "referencia_en_zona_ha": 0.29,
+   "referencia_en_zona_pct": 0.0084,
+   "local_1km": {
+    "acierta_ha": 411.13
+   },
+   "sola": {
+    "ha_base": 3735.56,
+    "ha": 3729.53,
+    "quitada_ha": 6.03,
+    "anadida_ha": 0.0,
+    "sobra_quitada_ha": 3.06,
+    "orilla_base_ha": 3.06,
+    "orilla_quitada_ha": 3.06,
+    "orilla_por_fuente": {
+     "scl": 0.27,
+     "worldcover": 1.51,
+     "gsw": 3.06
+    },
+    "real_perdido_ha": 0.28,
+    "perdida_pct": 0.0083,
+    "acierta_ha": 3367.44,
+    "perdida_local_1km_pct": 0.068
+   },
+   "sumada": {
+    "ha_base": 3735.54,
+    "ha": 3729.53,
+    "quitada_ha": 6.01,
+    "anadida_ha": 0.0,
+    "sobra_quitada_ha": 3.05,
+    "orilla_base_ha": 3.05,
+    "orilla_quitada_ha": 3.05,
+    "orilla_por_fuente": {
+     "scl": 0.27,
+     "worldcover": 1.5,
+     "gsw": 3.05
+    },
+    "real_perdido_ha": 0.28,
+    "perdida_pct": 0.0083,
+    "acierta_ha": 3367.44,
+    "perdida_local_1km_pct": 0.068
+   },
+   "congelada": {
+    "zona_px_distintos": 0,
+    "zona_px": 370685,
+    "sola_px_distintos": 0,
+    "sumada_px_distintos": 0
+   }
+  }
+ },
+ "bateria": "lagos",
+ "caso": "almendra-2025/2025-08-26/oficial-10m",
+ "escala": "sin",
+ "carga_s": 1.53,
+ "cobertura": [
+  [
+   1.0,
+   "data/external/r32-agua/fuentes/almendra-2025"
+  ]
+ ],
+ "fuentes_cerca": [
+  "scl",
+  "worldcover",
+  "gsw"
+ ]
+}

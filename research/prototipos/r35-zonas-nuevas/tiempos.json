@@ -1,0 +1,99 @@
+{
+ "zonas": 54,
+ "carga_sistema_inicio": [
+  5.90380859375,
+  18.0849609375,
+  21.65185546875
+ ],
+ "carga_npz_s": {
+  "media": 0.106,
+  "max": 0.16,
+  "total": 5.7
+ },
+ "preparar_criba_s": 4.908,
+ "sin-incendio-12m": {
+  "carga_sistema": 6.53466796875,
+  "preparar_consulta_swir_s": 0.185,
+  "preparar_consulta_tc_s": 0.178,
+  "intento_grueso_s": {
+   "media": 0.263,
+   "max": 0.334
+  },
+  "criba_s": 1.72,
+  "registro_fecha_3_s": 1.88,
+  "registro_fecha_3_resultado": "Rejection",
+  "registro_fecha_5_s": 3.068,
+  "registro_fecha_5_resultado": "Rejection",
+  "registro_fecha_8_s": 4.817,
+  "registro_fecha_8_resultado": "Rejection",
+  "perezosa_fecha_5_s": 3.765,
+  "perezosa_fecha_8_s": 5.845,
+  "registro_criba_3_s": 1.969,
+  "registro_criba_3_resultado": "Rejection"
+ },
+ "sin-incendio-24m": {
+  "carga_sistema": 4.93212890625,
+  "preparar_consulta_swir_s": 0.158,
+  "preparar_consulta_tc_s": 0.164,
+  "intento_grueso_s": {
+   "media": 0.262,
+   "max": 0.316
+  },
+  "criba_s": 1.663,
+  "registro_fecha_3_s": 1.93,
+  "registro_fecha_3_resultado": "Rejection",
+  "registro_fecha_5_s": 2.993,
+  "registro_fecha_5_resultado": "Rejection",
+  "registro_fecha_8_s": 4.988,
+  "registro_fecha_8_resultado": "Rejection",
+  "perezosa_fecha_5_s": 3.548,
+  "perezosa_fecha_8_s": 5.677,
+  "registro_criba_3_s": 2.063,
+  "registro_criba_3_resultado": "Rejection"
+ },
+ "oficial-avila-madrid-9930px": {
+  "carga_sistema": 4.6650390625,
+  "preparar_consulta_swir_s": 1.138,
+  "preparar_consulta_tc_s": 1.151,
+  "intento_grueso_s": {
+   "media": 0.269,
+   "max": 0.363
+  },
+  "criba_s": 2.709,
+  "registro_fecha_3_s": 1.899,
+  "registro_fecha_3_resultado": "Registration",
+  "registro_fecha_5_s": 1.959,
+  "registro_fecha_5_resultado": "Registration",
+  "registro_fecha_8_s": 1.9,
+  "registro_fecha_8_resultado": "Registration",
+  "perezosa_fecha_5_s": 2.242,
+  "perezosa_fecha_8_s": 2.277,
+  "registro_criba_3_s": 1.656,
+  "registro_criba_3_resultado": "Registration"
+ },
+ "oficial-niebla": {
+  "carga_sistema": 5.5927734375,
+  "preparar_consulta_swir_s": 0.202,
+  "preparar_consulta_tc_s": 0.173,
+  "intento_grueso_s": {
+   "media": 0.279,
+   "max": 0.371
+  },
+  "criba_s": 1.663,
+  "registro_fecha_3_s": 1.41,
+  "registro_fecha_3_resultado": "Registration",
+  "registro_fecha_5_s": 1.377,
+  "registro_fecha_5_resultado": "Registration",
+  "registro_fecha_8_s": 1.41,
+  "registro_fecha_8_resultado": "Registration",
+  "perezosa_fecha_5_s": 1.677,
+  "perezosa_fecha_8_s": 1.558,
+  "registro_criba_3_s": 0.673,
+  "registro_criba_3_resultado": "Registration"
+ },
+ "carga_sistema_fin": [
+  6.95654296875,
+  10.92919921875,
+  17.662109375
+ ]
+}

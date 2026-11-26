@@ -1,0 +1,3449 @@
+{
+ "hecha": "2026-10-15 13:15",
+ "escenas": {
+  "data/external/r32-agua/lagos/escenas/odelouca-2018/2018-08-18_S2A/bandas.tif": {
+   "crs": "EPSG:32629",
+   "nubes_pct": 0.0,
+   "sin_dato_pct": 0.0,
+   "agua_scl_ha": 629.3
+  },
+  "data/external/r32-agua/lagos/oficial/escenas/odelouca-2018/2018-08-18_S2A/bandas.tif": {
+   "crs": "EPSG:32629",
+   "nubes_pct": 0.0,
+   "sin_dato_pct": 0.0,
+   "agua_scl_ha": 569.4
+  },
+  "data/external/r32-agua/lagos/escenas/sil-a-rua-2025/2025-09-05_S2B/bandas.tif": {
+   "crs": "EPSG:32629",
+   "nubes_pct": 0.12,
+   "sin_dato_pct": 0.0,
+   "agua_scl_ha": 654.5
+  },
+  "data/external/r32-agua/lagos/oficial/escenas/sil-a-rua-2025/2025-09-05_S2B/bandas.tif": {
+   "crs": "EPSG:32629",
+   "nubes_pct": 0.01,
+   "sin_dato_pct": 0.0,
+   "agua_scl_ha": 275.2
+  },
+  "data/external/r32-agua/lagos/escenas/almendra-2025/2025-08-26_S2B/bandas.tif": {
+   "crs": "EPSG:32629",
+   "nubes_pct": 0.2,
+   "sin_dato_pct": 0.0,
+   "agua_scl_ha": 5269.4
+  },
+  "data/external/r32-agua/lagos/oficial/escenas/almendra-2025/2025-08-26_S2B/bandas.tif": {
+   "crs": "EPSG:32629",
+   "nubes_pct": 0.19,
+   "sin_dato_pct": 0.0,
+   "agua_scl_ha": 2122.1
+  },
+  "data/external/r32-agua/lagos/escenas/tabua-2024/2024-09-30_S2B/bandas.tif": {
+   "crs": "EPSG:32629",
+   "nubes_pct": 0.0,
+   "sin_dato_pct": 0.0,
+   "agua_scl_ha": 1187.3
+  },
+  "data/external/r32-agua/lagos/oficial/escenas/tabua-2024/2024-09-30_S2B/bandas.tif": {
+   "crs": "EPSG:32629",
+   "nubes_pct": 0.0,
+   "sin_dato_pct": 0.0,
+   "agua_scl_ha": 521.8
+  },
+  "data/external/r32-agua/lagos/escenas/touvedo-2025/2025-08-06_S2A/bandas.tif": {
+   "crs": "EPSG:32629",
+   "nubes_pct": 0.37,
+   "sin_dato_pct": 0.0,
+   "agua_scl_ha": 663.0
+  },
+  "data/external/r32-agua/lagos/oficial/escenas/touvedo-2025/2025-08-06_S2A/bandas.tif": {
+   "crs": "EPSG:32629",
+   "nubes_pct": 0.08,
+   "sin_dato_pct": 0.0,
+   "agua_scl_ha": 596.0
+  },
+  "data/external/r32-agua/lagos/escenas/la-pena-2026/2026-08-19_S2A/bandas.tif": {
+   "crs": "EPSG:32630",
+   "nubes_pct": 0.0,
+   "sin_dato_pct": 0.0,
+   "agua_scl_ha": 154.9
+  },
+  "data/external/r32-agua/lagos/oficial/escenas/la-pena-2026/2026-08-19_S2A/bandas.tif": {
+   "crs": "EPSG:32630",
+   "nubes_pct": 0.0,
+   "sin_dato_pct": 0.0,
+   "agua_scl_ha": 152.7
+  },
+  "data/external/r32-agua/lagos/escenas/bornos-2023/2023-09-28_S2A/bandas.tif": {
+   "crs": "EPSG:32630",
+   "nubes_pct": 4.42,
+   "sin_dato_pct": 0.0,
+   "agua_scl_ha": 729.5
+  },
+  "data/external/r32-agua/lagos/oficial/escenas/bornos-2023/2023-09-28_S2A/bandas.tif": {
+   "crs": "EPSG:32629",
+   "nubes_pct": 2.71,
+   "sin_dato_pct": 0.0,
+   "agua_scl_ha": 621.1
+  },
+  "data/external/r32-agua/lagos/escenas/vinuela-2023/2023-10-15_S2A/bandas.tif": {
+   "crs": "EPSG:32630",
+   "nubes_pct": 2.55,
+   "sin_dato_pct": 0.0,
+   "agua_scl_ha": 140.3
+  },
+  "data/external/r32-agua/lagos/oficial/escenas/vinuela-2023/2023-10-15_S2A/bandas.tif": {
+   "crs": "EPSG:32630",
+   "nubes_pct": 3.24,
+   "sin_dato_pct": 0.0,
+   "agua_scl_ha": 139.6
+  },
+  "data/external/r32-agua/lagos/escenas/cijara-2023/2023-10-03_S2B/bandas.tif": {
+   "crs": "EPSG:32630",
+   "nubes_pct": 1.93,
+   "sin_dato_pct": 0.0,
+   "agua_scl_ha": 1563.5
+  },
+  "data/external/r32-agua/lagos/oficial/escenas/cijara-2023/2023-10-03_S2B/bandas.tif": {
+   "crs": "EPSG:32630",
+   "nubes_pct": 1.0,
+   "sin_dato_pct": 0.0,
+   "agua_scl_ha": 1431.6
+  },
+  "data/external/r32-agua/lagos/escenas/sau-2023/2023-10-09_S2A/bandas.tif": {
+   "crs": "EPSG:32631",
+   "nubes_pct": 0.0,
+   "sin_dato_pct": 0.0,
+   "agua_scl_ha": 418.0
+  },
+  "data/external/r32-agua/lagos/oficial/escenas/sau-2023/2023-10-09_S2A/bandas.tif": {
+   "crs": "EPSG:32631",
+   "nubes_pct": 0.0,
+   "sin_dato_pct": 0.0,
+   "agua_scl_ha": 416.2
+  }
+ },
+ "cortes": {
+  "odelouca-2018": [],
+  "sil-a-rua-2025": [],
+  "almendra-2025": [],
+  "tabua-2024": [],
+  "touvedo-2025": [],
+  "la-pena-2026": [],
+  "bornos-2023": [],
+  "vinuela-2023": [],
+  "cijara-2023": [],
+  "sau-2023": []
+ },
+ "casos": [
+  {
+   "id": "odelouca-2018/2018-08-18/png-lineal",
+   "sitio": "odelouca-2018",
+   "tipo": "incendio",
+   "formato": "png-lineal",
+   "carpeta": "data/external/r32-agua/lagos/casos/odelouca-2018/2018-08-18_S2A/png-lineal",
+   "bandas": "data/external/r32-agua/lagos/escenas/odelouca-2018/2018-08-18_S2A/bandas.tif",
+   "forma": [
+    1440,
+    1396
+   ],
+   "px_m": 20.0,
+   "crs": "EPSG:32629",
+   "extension_lonlat": [
+    -8.64135,
+    37.16853,
+    -8.32456,
+    37.42949
+   ],
+   "carga@20": {
+    "forma": [
+     1440,
+     1396
+    ],
+    "escala_filtros_m": 20.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "linear",
+     "assumed"
+    ],
+    "swir": [
+     "linear",
+     "detected"
+    ]
+   },
+   "carga@sin": {
+    "forma": [
+     1440,
+     1396
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "linear",
+     "assumed"
+    ],
+    "swir": [
+     "linear",
+     "detected"
+    ]
+   },
+   "triaje": {
+    "renders": [
+     "linear",
+     "linear"
+    ],
+    "b04_cuadra": true,
+    "avisos": []
+   },
+   "vaso_entero_dentro": true,
+   "contacto_dentro": true,
+   "quemado_dentro_ha": 27615.2,
+   "ok_dentro": true,
+   "ok_carga": true,
+   "como_cb_por_defecto": false,
+   "ok": true
+  },
+  {
+   "id": "odelouca-2018/2018-08-18/cb-por-defecto",
+   "sitio": "odelouca-2018",
+   "tipo": "incendio",
+   "formato": "cb-por-defecto",
+   "carpeta": "data/external/r32-agua/lagos/casos/odelouca-2018/2018-08-18_S2A/cb-por-defecto",
+   "bandas": "data/external/r32-agua/lagos/escenas/odelouca-2018/2018-08-18_S2A/bandas.tif",
+   "forma": [
+    1440,
+    1396
+   ],
+   "px_m": 20.0,
+   "crs": "EPSG:32629",
+   "extension_lonlat": [
+    -8.64135,
+    37.16853,
+    -8.32456,
+    37.42949
+   ],
+   "carga@20": {
+    "forma": [
+     1440,
+     1396
+    ],
+    "escala_filtros_m": 20.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "carga@sin": {
+    "forma": [
+     1440,
+     1396
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "triaje": {
+    "renders": [
+     "cb_optimized",
+     "hcv"
+    ],
+    "b04_cuadra": true,
+    "avisos": []
+   },
+   "vaso_entero_dentro": true,
+   "contacto_dentro": true,
+   "quemado_dentro_ha": 27615.2,
+   "ok_dentro": true,
+   "ok_carga": true,
+   "como_cb_por_defecto": true,
+   "ok": true
+  },
+  {
+   "id": "odelouca-2018/2018-08-18/cb-por-defecto-jpg",
+   "sitio": "odelouca-2018",
+   "tipo": "incendio",
+   "formato": "cb-por-defecto-jpg",
+   "carpeta": "data/external/r32-agua/lagos/casos/odelouca-2018/2018-08-18_S2A/cb-por-defecto-jpg",
+   "bandas": "data/external/r32-agua/lagos/escenas/odelouca-2018/2018-08-18_S2A/bandas.tif",
+   "forma": [
+    1440,
+    1396
+   ],
+   "px_m": 20.0,
+   "crs": "EPSG:32629",
+   "extension_lonlat": [
+    -8.64135,
+    37.16853,
+    -8.32456,
+    37.42949
+   ],
+   "carga@20": {
+    "forma": [
+     1440,
+     1396
+    ],
+    "escala_filtros_m": 20.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "carga@sin": {
+    "forma": [
+     1440,
+     1396
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "triaje": {
+    "renders": [
+     "cb_optimized",
+     "hcv"
+    ],
+    "b04_cuadra": true,
+    "avisos": []
+   },
+   "vaso_entero_dentro": true,
+   "contacto_dentro": true,
+   "quemado_dentro_ha": 27615.2,
+   "ok_dentro": true,
+   "ok_carga": true,
+   "como_cb_por_defecto": true,
+   "ok": true
+  },
+  {
+   "id": "odelouca-2018/2018-08-18/cb-por-defecto-60m",
+   "sitio": "odelouca-2018",
+   "tipo": "incendio",
+   "formato": "cb-por-defecto-60m",
+   "carpeta": "data/external/r32-agua/lagos/casos/odelouca-2018/2018-08-18_S2A/cb-por-defecto-60m",
+   "bandas": "data/external/r32-agua/lagos/escenas/odelouca-2018/2018-08-18_S2A/bandas.tif",
+   "forma": [
+    480,
+    465
+   ],
+   "px_m": 60.0,
+   "crs": "EPSG:32629",
+   "extension_lonlat": [
+    -8.64135,
+    37.16853,
+    -8.32478,
+    37.42949
+   ],
+   "carga@60": {
+    "forma": [
+     480,
+     465
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "assumed"
+    ]
+   },
+   "carga@sin": {
+    "forma": [
+     480,
+     465
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "assumed"
+    ]
+   },
+   "triaje": {
+    "renders": [
+     "cb_optimized",
+     "hcv"
+    ],
+    "b04_cuadra": true,
+    "avisos": []
+   },
+   "vaso_entero_dentro": true,
+   "contacto_dentro": true,
+   "quemado_dentro_ha": 27610.9,
+   "ok_dentro": true,
+   "ok_carga": true,
+   "como_cb_por_defecto": false,
+   "ok": true
+  },
+  {
+   "id": "odelouca-2018/2018-08-18/oficial-10m",
+   "sitio": "odelouca-2018",
+   "tipo": "incendio",
+   "formato": "oficial-10m",
+   "carpeta": "data/external/r32-agua/lagos/oficial/casos/odelouca-2018/2018-08-18_S2A/oficial-10m",
+   "bandas": "data/external/r32-agua/lagos/oficial/escenas/odelouca-2018/2018-08-18_S2A/bandas.tif",
+   "forma": [
+    1546,
+    2500
+   ],
+   "px_m": 10.0,
+   "crs": "EPSG:32629",
+   "extension_lonlat": [
+    -8.62551,
+    37.22883,
+    -8.34249,
+    37.36941
+   ],
+   "carga@10": {
+    "forma": [
+     1546,
+     2500
+    ],
+    "escala_filtros_m": 10.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "carga@sin": {
+    "forma": [
+     1546,
+     2500
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "triaje": {
+    "renders": [
+     "cb_optimized",
+     "hcv"
+    ],
+    "b04_cuadra": true,
+    "avisos": []
+   },
+   "vaso_entero_dentro": true,
+   "contacto_dentro": true,
+   "quemado_dentro_ha": 22292.5,
+   "ok_dentro": true,
+   "ok_carga": true,
+   "como_cb_por_defecto": true,
+   "ok": true
+  },
+  {
+   "id": "sil-a-rua-2025/2025-09-05/png-lineal",
+   "sitio": "sil-a-rua-2025",
+   "tipo": "incendio",
+   "formato": "png-lineal",
+   "carpeta": "data/external/r32-agua/lagos/casos/sil-a-rua-2025/2025-09-05_S2B/png-lineal",
+   "bandas": "data/external/r32-agua/lagos/escenas/sil-a-rua-2025/2025-09-05_S2B/bandas.tif",
+   "forma": [
+    1539,
+    1536
+   ],
+   "px_m": 20.0,
+   "crs": "EPSG:32629",
+   "extension_lonlat": [
+    -7.33025,
+    42.24592,
+    -6.94905,
+    42.52904
+   ],
+   "carga@20": {
+    "forma": [
+     1539,
+     1536
+    ],
+    "escala_filtros_m": 20.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "linear",
+     "assumed"
+    ],
+    "swir": [
+     "linear",
+     "detected"
+    ]
+   },
+   "carga@sin": {
+    "forma": [
+     1539,
+     1536
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "linear",
+     "assumed"
+    ],
+    "swir": [
+     "linear",
+     "detected"
+    ]
+   },
+   "triaje": {
+    "renders": [
+     "linear",
+     "linear"
+    ],
+    "b04_cuadra": true,
+    "avisos": []
+   },
+   "vaso_entero_dentro": true,
+   "contacto_dentro": true,
+   "quemado_dentro_ha": 28385.6,
+   "ok_dentro": true,
+   "ok_carga": true,
+   "como_cb_por_defecto": false,
+   "ok": true
+  },
+  {
+   "id": "sil-a-rua-2025/2025-09-05/cb-por-defecto",
+   "sitio": "sil-a-rua-2025",
+   "tipo": "incendio",
+   "formato": "cb-por-defecto",
+   "carpeta": "data/external/r32-agua/lagos/casos/sil-a-rua-2025/2025-09-05_S2B/cb-por-defecto",
+   "bandas": "data/external/r32-agua/lagos/escenas/sil-a-rua-2025/2025-09-05_S2B/bandas.tif",
+   "forma": [
+    1539,
+    1536
+   ],
+   "px_m": 20.0,
+   "crs": "EPSG:32629",
+   "extension_lonlat": [
+    -7.33025,
+    42.24592,
+    -6.94905,
+    42.52904
+   ],
+   "carga@20": {
+    "forma": [
+     1539,
+     1536
+    ],
+    "escala_filtros_m": 20.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "carga@sin": {
+    "forma": [
+     1539,
+     1536
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "triaje": {
+    "renders": [
+     "cb_optimized",
+     "hcv"
+    ],
+    "b04_cuadra": true,
+    "avisos": []
+   },
+   "vaso_entero_dentro": true,
+   "contacto_dentro": true,
+   "quemado_dentro_ha": 28385.6,
+   "ok_dentro": true,
+   "ok_carga": true,
+   "como_cb_por_defecto": true,
+   "ok": true
+  },
+  {
+   "id": "sil-a-rua-2025/2025-09-05/cb-por-defecto-jpg",
+   "sitio": "sil-a-rua-2025",
+   "tipo": "incendio",
+   "formato": "cb-por-defecto-jpg",
+   "carpeta": "data/external/r32-agua/lagos/casos/sil-a-rua-2025/2025-09-05_S2B/cb-por-defecto-jpg",
+   "bandas": "data/external/r32-agua/lagos/escenas/sil-a-rua-2025/2025-09-05_S2B/bandas.tif",
+   "forma": [
+    1539,
+    1536
+   ],
+   "px_m": 20.0,
+   "crs": "EPSG:32629",
+   "extension_lonlat": [
+    -7.33025,
+    42.24592,
+    -6.94905,
+    42.52904
+   ],
+   "carga@20": {
+    "forma": [
+     1539,
+     1536
+    ],
+    "escala_filtros_m": 20.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "carga@sin": {
+    "forma": [
+     1539,
+     1536
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "triaje": {
+    "renders": [
+     "cb_optimized",
+     "hcv"
+    ],
+    "b04_cuadra": true,
+    "avisos": []
+   },
+   "vaso_entero_dentro": true,
+   "contacto_dentro": true,
+   "quemado_dentro_ha": 28385.6,
+   "ok_dentro": true,
+   "ok_carga": true,
+   "como_cb_por_defecto": true,
+   "ok": true
+  },
+  {
+   "id": "sil-a-rua-2025/2025-09-05/cb-por-defecto-60m",
+   "sitio": "sil-a-rua-2025",
+   "tipo": "incendio",
+   "formato": "cb-por-defecto-60m",
+   "carpeta": "data/external/r32-agua/lagos/casos/sil-a-rua-2025/2025-09-05_S2B/cb-por-defecto-60m",
+   "bandas": "data/external/r32-agua/lagos/escenas/sil-a-rua-2025/2025-09-05_S2B/bandas.tif",
+   "forma": [
+    513,
+    512
+   ],
+   "px_m": 60.0,
+   "crs": "EPSG:32629",
+   "extension_lonlat": [
+    -7.33025,
+    42.24592,
+    -6.94905,
+    42.52904
+   ],
+   "carga@60": {
+    "forma": [
+     513,
+     512
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "carga@sin": {
+    "forma": [
+     513,
+     512
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "triaje": {
+    "renders": [
+     "cb_optimized",
+     "hcv"
+    ],
+    "b04_cuadra": true,
+    "avisos": []
+   },
+   "vaso_entero_dentro": true,
+   "contacto_dentro": true,
+   "quemado_dentro_ha": 28433.5,
+   "ok_dentro": true,
+   "ok_carga": true,
+   "como_cb_por_defecto": true,
+   "ok": true
+  },
+  {
+   "id": "sil-a-rua-2025/2025-09-05/oficial-10m",
+   "sitio": "sil-a-rua-2025",
+   "tipo": "incendio",
+   "formato": "oficial-10m",
+   "carpeta": "data/external/r32-agua/lagos/oficial/casos/sil-a-rua-2025/2025-09-05_S2B/oficial-10m",
+   "bandas": "data/external/r32-agua/lagos/oficial/escenas/sil-a-rua-2025/2025-09-05_S2B/bandas.tif",
+   "forma": [
+    1546,
+    2500
+   ],
+   "px_m": 10.0,
+   "crs": "EPSG:32629",
+   "extension_lonlat": [
+    -7.29421,
+    42.31585,
+    -6.98654,
+    42.45993
+   ],
+   "carga@10": {
+    "forma": [
+     1546,
+     2500
+    ],
+    "escala_filtros_m": 10.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "carga@sin": {
+    "forma": [
+     1546,
+     2500
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "triaje": {
+    "renders": [
+     "cb_optimized",
+     "hcv"
+    ],
+    "b04_cuadra": true,
+    "avisos": []
+   },
+   "vaso_entero_dentro": true,
+   "contacto_dentro": true,
+   "quemado_dentro_ha": 14411.9,
+   "ok_dentro": true,
+   "ok_carga": true,
+   "como_cb_por_defecto": true,
+   "ok": true
+  },
+  {
+   "id": "almendra-2025/2025-08-26/png-lineal",
+   "sitio": "almendra-2025",
+   "tipo": "incendio",
+   "formato": "png-lineal",
+   "carpeta": "data/external/r32-agua/lagos/casos/almendra-2025/2025-08-26_S2B/png-lineal",
+   "bandas": "data/external/r32-agua/lagos/escenas/almendra-2025/2025-08-26_S2B/bandas.tif",
+   "forma": [
+    1555,
+    1552
+   ],
+   "px_m": 20.0,
+   "crs": "EPSG:32629",
+   "extension_lonlat": [
+    -6.3271,
+    41.02797,
+    -5.94533,
+    41.31696
+   ],
+   "carga@20": {
+    "forma": [
+     1555,
+     1552
+    ],
+    "escala_filtros_m": 20.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "linear",
+     "detected"
+    ],
+    "swir": [
+     "linear",
+     "detected"
+    ]
+   },
+   "carga@sin": {
+    "forma": [
+     1555,
+     1552
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "linear",
+     "detected"
+    ],
+    "swir": [
+     "linear",
+     "detected"
+    ]
+   },
+   "triaje": {
+    "renders": [
+     "linear",
+     "linear"
+    ],
+    "b04_cuadra": true,
+    "avisos": []
+   },
+   "vaso_entero_dentro": true,
+   "contacto_dentro": true,
+   "quemado_dentro_ha": 6857.2,
+   "ok_dentro": true,
+   "ok_carga": true,
+   "como_cb_por_defecto": false,
+   "ok": true
+  },
+  {
+   "id": "almendra-2025/2025-08-26/cb-por-defecto",
+   "sitio": "almendra-2025",
+   "tipo": "incendio",
+   "formato": "cb-por-defecto",
+   "carpeta": "data/external/r32-agua/lagos/casos/almendra-2025/2025-08-26_S2B/cb-por-defecto",
+   "bandas": "data/external/r32-agua/lagos/escenas/almendra-2025/2025-08-26_S2B/bandas.tif",
+   "forma": [
+    1555,
+    1552
+   ],
+   "px_m": 20.0,
+   "crs": "EPSG:32629",
+   "extension_lonlat": [
+    -6.3271,
+    41.02797,
+    -5.94533,
+    41.31696
+   ],
+   "carga@20": {
+    "forma": [
+     1555,
+     1552
+    ],
+    "escala_filtros_m": 20.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "carga@sin": {
+    "forma": [
+     1555,
+     1552
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "triaje": {
+    "renders": [
+     "cb_optimized",
+     "hcv"
+    ],
+    "b04_cuadra": true,
+    "avisos": []
+   },
+   "vaso_entero_dentro": true,
+   "contacto_dentro": true,
+   "quemado_dentro_ha": 6857.2,
+   "ok_dentro": true,
+   "ok_carga": true,
+   "como_cb_por_defecto": true,
+   "ok": true
+  },
+  {
+   "id": "almendra-2025/2025-08-26/cb-por-defecto-jpg",
+   "sitio": "almendra-2025",
+   "tipo": "incendio",
+   "formato": "cb-por-defecto-jpg",
+   "carpeta": "data/external/r32-agua/lagos/casos/almendra-2025/2025-08-26_S2B/cb-por-defecto-jpg",
+   "bandas": "data/external/r32-agua/lagos/escenas/almendra-2025/2025-08-26_S2B/bandas.tif",
+   "forma": [
+    1555,
+    1552
+   ],
+   "px_m": 20.0,
+   "crs": "EPSG:32629",
+   "extension_lonlat": [
+    -6.3271,
+    41.02797,
+    -5.94533,
+    41.31696
+   ],
+   "carga@20": {
+    "forma": [
+     1555,
+     1552
+    ],
+    "escala_filtros_m": 20.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "carga@sin": {
+    "forma": [
+     1555,
+     1552
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "triaje": {
+    "renders": [
+     "cb_optimized",
+     "hcv"
+    ],
+    "b04_cuadra": true,
+    "avisos": []
+   },
+   "vaso_entero_dentro": true,
+   "contacto_dentro": true,
+   "quemado_dentro_ha": 6857.2,
+   "ok_dentro": true,
+   "ok_carga": true,
+   "como_cb_por_defecto": true,
+   "ok": true
+  },
+  {
+   "id": "almendra-2025/2025-08-26/cb-por-defecto-60m",
+   "sitio": "almendra-2025",
+   "tipo": "incendio",
+   "formato": "cb-por-defecto-60m",
+   "carpeta": "data/external/r32-agua/lagos/casos/almendra-2025/2025-08-26_S2B/cb-por-defecto-60m",
+   "bandas": "data/external/r32-agua/lagos/escenas/almendra-2025/2025-08-26_S2B/bandas.tif",
+   "forma": [
+    518,
+    517
+   ],
+   "px_m": 60.0,
+   "crs": "EPSG:32629",
+   "extension_lonlat": [
+    -6.3271,
+    41.02798,
+    -5.94557,
+    41.31678
+   ],
+   "carga@60": {
+    "forma": [
+     518,
+     517
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "carga@sin": {
+    "forma": [
+     518,
+     517
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "triaje": {
+    "renders": [
+     "cb_optimized",
+     "hcv"
+    ],
+    "b04_cuadra": true,
+    "avisos": []
+   },
+   "vaso_entero_dentro": true,
+   "contacto_dentro": true,
+   "quemado_dentro_ha": 6858.4,
+   "ok_dentro": true,
+   "ok_carga": true,
+   "como_cb_por_defecto": true,
+   "ok": true
+  },
+  {
+   "id": "almendra-2025/2025-08-26/oficial-10m",
+   "sitio": "almendra-2025",
+   "tipo": "incendio",
+   "formato": "oficial-10m",
+   "carpeta": "data/external/r32-agua/lagos/oficial/casos/almendra-2025/2025-08-26_S2B/oficial-10m",
+   "bandas": "data/external/r32-agua/lagos/oficial/escenas/almendra-2025/2025-08-26_S2B/bandas.tif",
+   "forma": [
+    1546,
+    2500
+   ],
+   "px_m": 10.0,
+   "crs": "EPSG:32629",
+   "extension_lonlat": [
+    -6.28927,
+    41.09928,
+    -5.98555,
+    41.24578
+   ],
+   "carga@10": {
+    "forma": [
+     1546,
+     2500
+    ],
+    "escala_filtros_m": 10.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "carga@sin": {
+    "forma": [
+     1546,
+     2500
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "triaje": {
+    "renders": [
+     "cb_optimized",
+     "hcv"
+    ],
+    "b04_cuadra": true,
+    "avisos": []
+   },
+   "vaso_entero_dentro": true,
+   "contacto_dentro": true,
+   "quemado_dentro_ha": 3455.8,
+   "ok_dentro": true,
+   "ok_carga": true,
+   "como_cb_por_defecto": true,
+   "ok": true
+  },
+  {
+   "id": "tabua-2024/2024-09-30/png-lineal",
+   "sitio": "tabua-2024",
+   "tipo": "incendio",
+   "formato": "png-lineal",
+   "carpeta": "data/external/r32-agua/lagos/casos/tabua-2024/2024-09-30_S2B/png-lineal",
+   "bandas": "data/external/r32-agua/lagos/escenas/tabua-2024/2024-09-30_S2B/bandas.tif",
+   "forma": [
+    1522,
+    1520
+   ],
+   "px_m": 20.0,
+   "crs": "EPSG:32629",
+   "extension_lonlat": [
+    -8.1813,
+    40.25587,
+    -7.81908,
+    40.53316
+   ],
+   "carga@20": {
+    "forma": [
+     1522,
+     1520
+    ],
+    "escala_filtros_m": 20.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "linear",
+     "detected"
+    ],
+    "swir": [
+     "linear",
+     "detected"
+    ]
+   },
+   "carga@sin": {
+    "forma": [
+     1522,
+     1520
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "linear",
+     "detected"
+    ],
+    "swir": [
+     "linear",
+     "detected"
+    ]
+   },
+   "triaje": {
+    "renders": [
+     "linear",
+     "linear"
+    ],
+    "b04_cuadra": true,
+    "avisos": []
+   },
+   "vaso_entero_dentro": true,
+   "contacto_dentro": true,
+   "quemado_dentro_ha": 4789.2,
+   "ok_dentro": true,
+   "ok_carga": true,
+   "como_cb_por_defecto": false,
+   "ok": true
+  },
+  {
+   "id": "tabua-2024/2024-09-30/cb-por-defecto",
+   "sitio": "tabua-2024",
+   "tipo": "incendio",
+   "formato": "cb-por-defecto",
+   "carpeta": "data/external/r32-agua/lagos/casos/tabua-2024/2024-09-30_S2B/cb-por-defecto",
+   "bandas": "data/external/r32-agua/lagos/escenas/tabua-2024/2024-09-30_S2B/bandas.tif",
+   "forma": [
+    1522,
+    1520
+   ],
+   "px_m": 20.0,
+   "crs": "EPSG:32629",
+   "extension_lonlat": [
+    -8.1813,
+    40.25587,
+    -7.81908,
+    40.53316
+   ],
+   "carga@20": {
+    "forma": [
+     1522,
+     1520
+    ],
+    "escala_filtros_m": 20.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "carga@sin": {
+    "forma": [
+     1522,
+     1520
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "triaje": {
+    "renders": [
+     "cb_optimized",
+     "hcv"
+    ],
+    "b04_cuadra": true,
+    "avisos": []
+   },
+   "vaso_entero_dentro": true,
+   "contacto_dentro": true,
+   "quemado_dentro_ha": 4789.2,
+   "ok_dentro": true,
+   "ok_carga": true,
+   "como_cb_por_defecto": true,
+   "ok": true
+  },
+  {
+   "id": "tabua-2024/2024-09-30/cb-por-defecto-jpg",
+   "sitio": "tabua-2024",
+   "tipo": "incendio",
+   "formato": "cb-por-defecto-jpg",
+   "carpeta": "data/external/r32-agua/lagos/casos/tabua-2024/2024-09-30_S2B/cb-por-defecto-jpg",
+   "bandas": "data/external/r32-agua/lagos/escenas/tabua-2024/2024-09-30_S2B/bandas.tif",
+   "forma": [
+    1522,
+    1520
+   ],
+   "px_m": 20.0,
+   "crs": "EPSG:32629",
+   "extension_lonlat": [
+    -8.1813,
+    40.25587,
+    -7.81908,
+    40.53316
+   ],
+   "carga@20": {
+    "forma": [
+     1522,
+     1520
+    ],
+    "escala_filtros_m": 20.0,
+    "valido_pct": 99.94,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "carga@sin": {
+    "forma": [
+     1522,
+     1520
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 99.94,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "triaje": {
+    "renders": [
+     "cb_optimized",
+     "hcv"
+    ],
+    "b04_cuadra": true,
+    "avisos": []
+   },
+   "vaso_entero_dentro": true,
+   "contacto_dentro": true,
+   "quemado_dentro_ha": 4789.2,
+   "ok_dentro": true,
+   "ok_carga": true,
+   "como_cb_por_defecto": true,
+   "ok": true
+  },
+  {
+   "id": "tabua-2024/2024-09-30/cb-por-defecto-60m",
+   "sitio": "tabua-2024",
+   "tipo": "incendio",
+   "formato": "cb-por-defecto-60m",
+   "carpeta": "data/external/r32-agua/lagos/casos/tabua-2024/2024-09-30_S2B/cb-por-defecto-60m",
+   "bandas": "data/external/r32-agua/lagos/escenas/tabua-2024/2024-09-30_S2B/bandas.tif",
+   "forma": [
+    506,
+    506
+   ],
+   "px_m": 60.0,
+   "crs": "EPSG:32629",
+   "extension_lonlat": [
+    -8.18106,
+    40.25623,
+    -7.81933,
+    40.5328
+   ],
+   "carga@60": {
+    "forma": [
+     506,
+     506
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "assumed"
+    ]
+   },
+   "carga@sin": {
+    "forma": [
+     506,
+     506
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "assumed"
+    ]
+   },
+   "triaje": {
+    "renders": [
+     "cb_optimized",
+     "hcv"
+    ],
+    "b04_cuadra": true,
+    "avisos": []
+   },
+   "vaso_entero_dentro": true,
+   "contacto_dentro": true,
+   "quemado_dentro_ha": 4779.7,
+   "ok_dentro": true,
+   "ok_carga": true,
+   "como_cb_por_defecto": false,
+   "ok": true
+  },
+  {
+   "id": "tabua-2024/2024-09-30/oficial-10m",
+   "sitio": "tabua-2024",
+   "tipo": "incendio",
+   "formato": "oficial-10m",
+   "carpeta": "data/external/r32-agua/lagos/oficial/casos/tabua-2024/2024-09-30_S2B/oficial-10m",
+   "bandas": "data/external/r32-agua/lagos/oficial/escenas/tabua-2024/2024-09-30_S2B/bandas.tif",
+   "forma": [
+    1546,
+    2500
+   ],
+   "px_m": 10.0,
+   "crs": "EPSG:32629",
+   "extension_lonlat": [
+    -8.14917,
+    40.32375,
+    -7.85258,
+    40.46555
+   ],
+   "carga@10": {
+    "forma": [
+     1546,
+     2500
+    ],
+    "escala_filtros_m": 10.0,
+    "valido_pct": 99.95,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "carga@sin": {
+    "forma": [
+     1546,
+     2500
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 99.95,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "triaje": {
+    "renders": [
+     "cb_optimized",
+     "hcv"
+    ],
+    "b04_cuadra": true,
+    "avisos": []
+   },
+   "vaso_entero_dentro": true,
+   "contacto_dentro": true,
+   "quemado_dentro_ha": 2667.5,
+   "ok_dentro": true,
+   "ok_carga": true,
+   "como_cb_por_defecto": true,
+   "ok": true
+  },
+  {
+   "id": "touvedo-2025/2025-08-06/png-lineal",
+   "sitio": "touvedo-2025",
+   "tipo": "incendio",
+   "formato": "png-lineal",
+   "carpeta": "data/external/r32-agua/lagos/casos/touvedo-2025/2025-08-06_S2A/png-lineal",
+   "bandas": "data/external/r32-agua/lagos/escenas/touvedo-2025/2025-08-06_S2A/bandas.tif",
+   "forma": [
+    1014,
+    1010
+   ],
+   "px_m": 20.0,
+   "crs": "EPSG:32629",
+   "extension_lonlat": [
+    -8.40269,
+    41.72441,
+    -8.15745,
+    41.90858
+   ],
+   "carga@20": {
+    "forma": [
+     1014,
+     1010
+    ],
+    "escala_filtros_m": 20.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "linear",
+     "assumed"
+    ],
+    "swir": [
+     "linear",
+     "detected"
+    ]
+   },
+   "carga@sin": {
+    "forma": [
+     1014,
+     1010
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "linear",
+     "assumed"
+    ],
+    "swir": [
+     "linear",
+     "detected"
+    ]
+   },
+   "triaje": {
+    "renders": [
+     "linear",
+     "linear"
+    ],
+    "b04_cuadra": true,
+    "avisos": []
+   },
+   "vaso_entero_dentro": true,
+   "contacto_dentro": true,
+   "quemado_dentro_ha": 6943.6,
+   "ok_dentro": true,
+   "ok_carga": true,
+   "como_cb_por_defecto": false,
+   "ok": true
+  },
+  {
+   "id": "touvedo-2025/2025-08-06/cb-por-defecto",
+   "sitio": "touvedo-2025",
+   "tipo": "incendio",
+   "formato": "cb-por-defecto",
+   "carpeta": "data/external/r32-agua/lagos/casos/touvedo-2025/2025-08-06_S2A/cb-por-defecto",
+   "bandas": "data/external/r32-agua/lagos/escenas/touvedo-2025/2025-08-06_S2A/bandas.tif",
+   "forma": [
+    1014,
+    1010
+   ],
+   "px_m": 20.0,
+   "crs": "EPSG:32629",
+   "extension_lonlat": [
+    -8.40269,
+    41.72441,
+    -8.15745,
+    41.90858
+   ],
+   "carga@20": {
+    "forma": [
+     1014,
+     1010
+    ],
+    "escala_filtros_m": 20.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "carga@sin": {
+    "forma": [
+     1014,
+     1010
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "triaje": {
+    "renders": [
+     "cb_optimized",
+     "hcv"
+    ],
+    "b04_cuadra": true,
+    "avisos": []
+   },
+   "vaso_entero_dentro": true,
+   "contacto_dentro": true,
+   "quemado_dentro_ha": 6943.6,
+   "ok_dentro": true,
+   "ok_carga": true,
+   "como_cb_por_defecto": true,
+   "ok": true
+  },
+  {
+   "id": "touvedo-2025/2025-08-06/cb-por-defecto-jpg",
+   "sitio": "touvedo-2025",
+   "tipo": "incendio",
+   "formato": "cb-por-defecto-jpg",
+   "carpeta": "data/external/r32-agua/lagos/casos/touvedo-2025/2025-08-06_S2A/cb-por-defecto-jpg",
+   "bandas": "data/external/r32-agua/lagos/escenas/touvedo-2025/2025-08-06_S2A/bandas.tif",
+   "forma": [
+    1014,
+    1010
+   ],
+   "px_m": 20.0,
+   "crs": "EPSG:32629",
+   "extension_lonlat": [
+    -8.40269,
+    41.72441,
+    -8.15745,
+    41.90858
+   ],
+   "carga@20": {
+    "forma": [
+     1014,
+     1010
+    ],
+    "escala_filtros_m": 20.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "carga@sin": {
+    "forma": [
+     1014,
+     1010
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "triaje": {
+    "renders": [
+     "cb_optimized",
+     "hcv"
+    ],
+    "b04_cuadra": true,
+    "avisos": []
+   },
+   "vaso_entero_dentro": true,
+   "contacto_dentro": true,
+   "quemado_dentro_ha": 6943.6,
+   "ok_dentro": true,
+   "ok_carga": true,
+   "como_cb_por_defecto": true,
+   "ok": true
+  },
+  {
+   "id": "touvedo-2025/2025-08-06/cb-por-defecto-60m",
+   "sitio": "touvedo-2025",
+   "tipo": "incendio",
+   "formato": "cb-por-defecto-60m",
+   "carpeta": "data/external/r32-agua/lagos/casos/touvedo-2025/2025-08-06_S2A/cb-por-defecto-60m",
+   "bandas": "data/external/r32-agua/lagos/escenas/touvedo-2025/2025-08-06_S2A/bandas.tif",
+   "forma": [
+    338,
+    336
+   ],
+   "px_m": 60.0,
+   "crs": "EPSG:32629",
+   "extension_lonlat": [
+    -8.4022,
+    41.72441,
+    -8.15745,
+    41.90858
+   ],
+   "carga@60": {
+    "forma": [
+     338,
+     336
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "carga@sin": {
+    "forma": [
+     338,
+     336
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "triaje": {
+    "renders": [
+     "cb_optimized",
+     "hcv"
+    ],
+    "b04_cuadra": true,
+    "avisos": []
+   },
+   "vaso_entero_dentro": true,
+   "contacto_dentro": true,
+   "quemado_dentro_ha": 6939.0,
+   "ok_dentro": true,
+   "ok_carga": true,
+   "como_cb_por_defecto": true,
+   "ok": true
+  },
+  {
+   "id": "touvedo-2025/2025-08-06/oficial-10m",
+   "sitio": "touvedo-2025",
+   "tipo": "incendio",
+   "formato": "oficial-10m",
+   "carpeta": "data/external/r32-agua/lagos/oficial/casos/touvedo-2025/2025-08-06_S2A/oficial-10m",
+   "bandas": "data/external/r32-agua/lagos/oficial/escenas/touvedo-2025/2025-08-06_S2A/bandas.tif",
+   "forma": [
+    1546,
+    2500
+   ],
+   "px_m": 10.0,
+   "crs": "EPSG:32629",
+   "extension_lonlat": [
+    -8.43231,
+    41.746,
+    -8.12977,
+    41.88712
+   ],
+   "carga@10": {
+    "forma": [
+     1546,
+     2500
+    ],
+    "escala_filtros_m": 10.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "carga@sin": {
+    "forma": [
+     1546,
+     2500
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "triaje": {
+    "renders": [
+     "cb_optimized",
+     "hcv"
+    ],
+    "b04_cuadra": true,
+    "avisos": []
+   },
+   "vaso_entero_dentro": true,
+   "contacto_dentro": true,
+   "quemado_dentro_ha": 6940.9,
+   "ok_dentro": true,
+   "ok_carga": true,
+   "como_cb_por_defecto": true,
+   "ok": true
+  },
+  {
+   "id": "la-pena-2026/2026-08-19/png-lineal",
+   "sitio": "la-pena-2026",
+   "tipo": "incendio",
+   "formato": "png-lineal",
+   "carpeta": "data/external/r32-agua/lagos/casos/la-pena-2026/2026-08-19_S2A/png-lineal",
+   "bandas": "data/external/r32-agua/lagos/escenas/la-pena-2026/2026-08-19_S2A/bandas.tif",
+   "forma": [
+    1222,
+    1230
+   ],
+   "px_m": 20.0,
+   "crs": "EPSG:32630",
+   "extension_lonlat": [
+    -0.84549,
+    42.34899,
+    -0.53844,
+    42.57494
+   ],
+   "carga@20": {
+    "forma": [
+     1222,
+     1230
+    ],
+    "escala_filtros_m": 20.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "linear",
+     "assumed"
+    ],
+    "swir": [
+     "linear",
+     "detected"
+    ]
+   },
+   "carga@sin": {
+    "forma": [
+     1222,
+     1230
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "linear",
+     "assumed"
+    ],
+    "swir": [
+     "linear",
+     "detected"
+    ]
+   },
+   "triaje": {
+    "renders": [
+     "linear",
+     "linear"
+    ],
+    "b04_cuadra": true,
+    "avisos": []
+   },
+   "vaso_entero_dentro": true,
+   "contacto_dentro": true,
+   "quemado_dentro_ha": 13858.0,
+   "ok_dentro": true,
+   "ok_carga": true,
+   "como_cb_por_defecto": false,
+   "ok": true
+  },
+  {
+   "id": "la-pena-2026/2026-08-19/cb-por-defecto",
+   "sitio": "la-pena-2026",
+   "tipo": "incendio",
+   "formato": "cb-por-defecto",
+   "carpeta": "data/external/r32-agua/lagos/casos/la-pena-2026/2026-08-19_S2A/cb-por-defecto",
+   "bandas": "data/external/r32-agua/lagos/escenas/la-pena-2026/2026-08-19_S2A/bandas.tif",
+   "forma": [
+    1222,
+    1230
+   ],
+   "px_m": 20.0,
+   "crs": "EPSG:32630",
+   "extension_lonlat": [
+    -0.84549,
+    42.34899,
+    -0.53844,
+    42.57494
+   ],
+   "carga@20": {
+    "forma": [
+     1222,
+     1230
+    ],
+    "escala_filtros_m": 20.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "carga@sin": {
+    "forma": [
+     1222,
+     1230
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "triaje": {
+    "renders": [
+     "cb_optimized",
+     "hcv"
+    ],
+    "b04_cuadra": true,
+    "avisos": []
+   },
+   "vaso_entero_dentro": true,
+   "contacto_dentro": true,
+   "quemado_dentro_ha": 13858.0,
+   "ok_dentro": true,
+   "ok_carga": true,
+   "como_cb_por_defecto": true,
+   "ok": true
+  },
+  {
+   "id": "la-pena-2026/2026-08-19/cb-por-defecto-jpg",
+   "sitio": "la-pena-2026",
+   "tipo": "incendio",
+   "formato": "cb-por-defecto-jpg",
+   "carpeta": "data/external/r32-agua/lagos/casos/la-pena-2026/2026-08-19_S2A/cb-por-defecto-jpg",
+   "bandas": "data/external/r32-agua/lagos/escenas/la-pena-2026/2026-08-19_S2A/bandas.tif",
+   "forma": [
+    1222,
+    1230
+   ],
+   "px_m": 20.0,
+   "crs": "EPSG:32630",
+   "extension_lonlat": [
+    -0.84549,
+    42.34899,
+    -0.53844,
+    42.57494
+   ],
+   "carga@20": {
+    "forma": [
+     1222,
+     1230
+    ],
+    "escala_filtros_m": 20.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "carga@sin": {
+    "forma": [
+     1222,
+     1230
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "triaje": {
+    "renders": [
+     "cb_optimized",
+     "hcv"
+    ],
+    "b04_cuadra": true,
+    "avisos": []
+   },
+   "vaso_entero_dentro": true,
+   "contacto_dentro": true,
+   "quemado_dentro_ha": 13858.0,
+   "ok_dentro": true,
+   "ok_carga": true,
+   "como_cb_por_defecto": true,
+   "ok": true
+  },
+  {
+   "id": "la-pena-2026/2026-08-19/cb-por-defecto-60m",
+   "sitio": "la-pena-2026",
+   "tipo": "incendio",
+   "formato": "cb-por-defecto-60m",
+   "carpeta": "data/external/r32-agua/lagos/casos/la-pena-2026/2026-08-19_S2A/cb-por-defecto-60m",
+   "bandas": "data/external/r32-agua/lagos/escenas/la-pena-2026/2026-08-19_S2A/bandas.tif",
+   "forma": [
+    407,
+    409
+   ],
+   "px_m": 60.0,
+   "crs": "EPSG:32630",
+   "extension_lonlat": [
+    -0.84524,
+    42.34918,
+    -0.53893,
+    42.57494
+   ],
+   "carga@60": {
+    "forma": [
+     407,
+     409
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "carga@sin": {
+    "forma": [
+     407,
+     409
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "triaje": {
+    "renders": [
+     "cb_optimized",
+     "hcv"
+    ],
+    "b04_cuadra": true,
+    "avisos": []
+   },
+   "vaso_entero_dentro": true,
+   "contacto_dentro": true,
+   "quemado_dentro_ha": 13863.6,
+   "ok_dentro": true,
+   "ok_carga": true,
+   "como_cb_por_defecto": true,
+   "ok": true
+  },
+  {
+   "id": "la-pena-2026/2026-08-19/oficial-10m",
+   "sitio": "la-pena-2026",
+   "tipo": "incendio",
+   "formato": "oficial-10m",
+   "carpeta": "data/external/r32-agua/lagos/oficial/casos/la-pena-2026/2026-08-19_S2A/oficial-10m",
+   "bandas": "data/external/r32-agua/lagos/oficial/escenas/la-pena-2026/2026-08-19_S2A/bandas.tif",
+   "forma": [
+    1546,
+    2500
+   ],
+   "px_m": 10.0,
+   "crs": "EPSG:32630",
+   "extension_lonlat": [
+    -0.84683,
+    42.36657,
+    -0.538,
+    42.5118
+   ],
+   "carga@10": {
+    "forma": [
+     1546,
+     2500
+    ],
+    "escala_filtros_m": 10.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "carga@sin": {
+    "forma": [
+     1546,
+     2500
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "triaje": {
+    "renders": [
+     "cb_optimized",
+     "hcv"
+    ],
+    "b04_cuadra": true,
+    "avisos": []
+   },
+   "vaso_entero_dentro": true,
+   "contacto_dentro": true,
+   "quemado_dentro_ha": 10486.9,
+   "ok_dentro": true,
+   "ok_carga": true,
+   "como_cb_por_defecto": true,
+   "ok": true
+  },
+  {
+   "id": "bornos-2023/2023-09-28/png-lineal",
+   "sitio": "bornos-2023",
+   "tipo": "sequia",
+   "formato": "png-lineal",
+   "carpeta": "data/external/r32-agua/lagos/casos/bornos-2023/2023-09-28_S2A/png-lineal",
+   "bandas": "data/external/r32-agua/lagos/escenas/bornos-2023/2023-09-28_S2A/bandas.tif",
+   "forma": [
+    1290,
+    1285
+   ],
+   "px_m": 20.0,
+   "crs": "EPSG:32630",
+   "extension_lonlat": [
+    -5.84842,
+    36.71052,
+    -5.55237,
+    36.94938
+   ],
+   "carga@20": {
+    "forma": [
+     1290,
+     1285
+    ],
+    "escala_filtros_m": 20.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "linear",
+     "detected"
+    ],
+    "swir": [
+     "linear",
+     "detected"
+    ]
+   },
+   "carga@sin": {
+    "forma": [
+     1290,
+     1285
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "linear",
+     "detected"
+    ],
+    "swir": [
+     "linear",
+     "detected"
+    ]
+   },
+   "triaje": {
+    "renders": [
+     "linear",
+     "linear"
+    ],
+    "b04_cuadra": true,
+    "avisos": []
+   },
+   "centro_dentro": true,
+   "ok_dentro": true,
+   "ok_carga": true,
+   "como_cb_por_defecto": false,
+   "ok": true
+  },
+  {
+   "id": "bornos-2023/2023-09-28/cb-por-defecto",
+   "sitio": "bornos-2023",
+   "tipo": "sequia",
+   "formato": "cb-por-defecto",
+   "carpeta": "data/external/r32-agua/lagos/casos/bornos-2023/2023-09-28_S2A/cb-por-defecto",
+   "bandas": "data/external/r32-agua/lagos/escenas/bornos-2023/2023-09-28_S2A/bandas.tif",
+   "forma": [
+    1290,
+    1285
+   ],
+   "px_m": 20.0,
+   "crs": "EPSG:32630",
+   "extension_lonlat": [
+    -5.84842,
+    36.71052,
+    -5.55237,
+    36.94938
+   ],
+   "carga@20": {
+    "forma": [
+     1290,
+     1285
+    ],
+    "escala_filtros_m": 20.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "carga@sin": {
+    "forma": [
+     1290,
+     1285
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "triaje": {
+    "renders": [
+     "cb_optimized",
+     "hcv"
+    ],
+    "b04_cuadra": true,
+    "avisos": []
+   },
+   "centro_dentro": true,
+   "ok_dentro": true,
+   "ok_carga": true,
+   "como_cb_por_defecto": true,
+   "ok": true
+  },
+  {
+   "id": "bornos-2023/2023-09-28/cb-por-defecto-jpg",
+   "sitio": "bornos-2023",
+   "tipo": "sequia",
+   "formato": "cb-por-defecto-jpg",
+   "carpeta": "data/external/r32-agua/lagos/casos/bornos-2023/2023-09-28_S2A/cb-por-defecto-jpg",
+   "bandas": "data/external/r32-agua/lagos/escenas/bornos-2023/2023-09-28_S2A/bandas.tif",
+   "forma": [
+    1290,
+    1285
+   ],
+   "px_m": 20.0,
+   "crs": "EPSG:32630",
+   "extension_lonlat": [
+    -5.84842,
+    36.71052,
+    -5.55237,
+    36.94938
+   ],
+   "carga@20": {
+    "forma": [
+     1290,
+     1285
+    ],
+    "escala_filtros_m": 20.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "carga@sin": {
+    "forma": [
+     1290,
+     1285
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "triaje": {
+    "renders": [
+     "cb_optimized",
+     "hcv"
+    ],
+    "b04_cuadra": true,
+    "avisos": []
+   },
+   "centro_dentro": true,
+   "ok_dentro": true,
+   "ok_carga": true,
+   "como_cb_por_defecto": true,
+   "ok": true
+  },
+  {
+   "id": "bornos-2023/2023-09-28/cb-por-defecto-60m",
+   "sitio": "bornos-2023",
+   "tipo": "sequia",
+   "formato": "cb-por-defecto-60m",
+   "carpeta": "data/external/r32-agua/lagos/casos/bornos-2023/2023-09-28_S2A/cb-por-defecto-60m",
+   "bandas": "data/external/r32-agua/lagos/escenas/bornos-2023/2023-09-28_S2A/bandas.tif",
+   "forma": [
+    429,
+    428
+   ],
+   "px_m": 60.0,
+   "crs": "EPSG:32630",
+   "extension_lonlat": [
+    -5.84819,
+    36.71089,
+    -5.55238,
+    36.9492
+   ],
+   "carga@60": {
+    "forma": [
+     429,
+     428
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "carga@sin": {
+    "forma": [
+     429,
+     428
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "triaje": {
+    "renders": [
+     "cb_optimized",
+     "hcv"
+    ],
+    "b04_cuadra": true,
+    "avisos": []
+   },
+   "centro_dentro": true,
+   "ok_dentro": true,
+   "ok_carga": true,
+   "como_cb_por_defecto": true,
+   "ok": true
+  },
+  {
+   "id": "bornos-2023/2023-09-28/oficial-10m",
+   "sitio": "bornos-2023",
+   "tipo": "sequia",
+   "formato": "oficial-10m",
+   "carpeta": "data/external/r32-agua/lagos/oficial/casos/bornos-2023/2023-09-28_S2A/oficial-10m",
+   "bandas": "data/external/r32-agua/lagos/oficial/escenas/bornos-2023/2023-09-28_S2A/bandas.tif",
+   "forma": [
+    1546,
+    2500
+   ],
+   "px_m": 10.0,
+   "crs": "EPSG:32629",
+   "extension_lonlat": [
+    -5.84302,
+    36.75695,
+    -5.55715,
+    36.90386
+   ],
+   "carga@10": {
+    "forma": [
+     1546,
+     2500
+    ],
+    "escala_filtros_m": 10.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "carga@sin": {
+    "forma": [
+     1546,
+     2500
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "triaje": {
+    "renders": [
+     "cb_optimized",
+     "hcv"
+    ],
+    "b04_cuadra": true,
+    "avisos": []
+   },
+   "centro_dentro": true,
+   "ok_dentro": true,
+   "ok_carga": true,
+   "como_cb_por_defecto": true,
+   "ok": true
+  },
+  {
+   "id": "vinuela-2023/2023-10-15/png-lineal",
+   "sitio": "vinuela-2023",
+   "tipo": "sequia",
+   "formato": "png-lineal",
+   "carpeta": "data/external/r32-agua/lagos/casos/vinuela-2023/2023-10-15_S2A/png-lineal",
+   "bandas": "data/external/r32-agua/lagos/escenas/vinuela-2023/2023-10-15_S2A/bandas.tif",
+   "forma": [
+    1269,
+    1264
+   ],
+   "px_m": 20.0,
+   "crs": "EPSG:32630",
+   "extension_lonlat": [
+    -4.31391,
+    36.76425,
+    -4.0268,
+    36.99578
+   ],
+   "carga@20": {
+    "forma": [
+     1269,
+     1264
+    ],
+    "escala_filtros_m": 20.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "linear",
+     "detected"
+    ],
+    "swir": [
+     "linear",
+     "detected"
+    ]
+   },
+   "carga@sin": {
+    "forma": [
+     1269,
+     1264
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "linear",
+     "detected"
+    ],
+    "swir": [
+     "linear",
+     "detected"
+    ]
+   },
+   "triaje": {
+    "renders": [
+     "linear",
+     "linear"
+    ],
+    "b04_cuadra": true,
+    "avisos": []
+   },
+   "centro_dentro": true,
+   "ok_dentro": true,
+   "ok_carga": true,
+   "como_cb_por_defecto": false,
+   "ok": true
+  },
+  {
+   "id": "vinuela-2023/2023-10-15/cb-por-defecto",
+   "sitio": "vinuela-2023",
+   "tipo": "sequia",
+   "formato": "cb-por-defecto",
+   "carpeta": "data/external/r32-agua/lagos/casos/vinuela-2023/2023-10-15_S2A/cb-por-defecto",
+   "bandas": "data/external/r32-agua/lagos/escenas/vinuela-2023/2023-10-15_S2A/bandas.tif",
+   "forma": [
+    1269,
+    1264
+   ],
+   "px_m": 20.0,
+   "crs": "EPSG:32630",
+   "extension_lonlat": [
+    -4.31391,
+    36.76425,
+    -4.0268,
+    36.99578
+   ],
+   "carga@20": {
+    "forma": [
+     1269,
+     1264
+    ],
+    "escala_filtros_m": 20.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "carga@sin": {
+    "forma": [
+     1269,
+     1264
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "triaje": {
+    "renders": [
+     "cb_optimized",
+     "hcv"
+    ],
+    "b04_cuadra": true,
+    "avisos": []
+   },
+   "centro_dentro": true,
+   "ok_dentro": true,
+   "ok_carga": true,
+   "como_cb_por_defecto": true,
+   "ok": true
+  },
+  {
+   "id": "vinuela-2023/2023-10-15/cb-por-defecto-jpg",
+   "sitio": "vinuela-2023",
+   "tipo": "sequia",
+   "formato": "cb-por-defecto-jpg",
+   "carpeta": "data/external/r32-agua/lagos/casos/vinuela-2023/2023-10-15_S2A/cb-por-defecto-jpg",
+   "bandas": "data/external/r32-agua/lagos/escenas/vinuela-2023/2023-10-15_S2A/bandas.tif",
+   "forma": [
+    1269,
+    1264
+   ],
+   "px_m": 20.0,
+   "crs": "EPSG:32630",
+   "extension_lonlat": [
+    -4.31391,
+    36.76425,
+    -4.0268,
+    36.99578
+   ],
+   "carga@20": {
+    "forma": [
+     1269,
+     1264
+    ],
+    "escala_filtros_m": 20.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "carga@sin": {
+    "forma": [
+     1269,
+     1264
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "triaje": {
+    "renders": [
+     "cb_optimized",
+     "hcv"
+    ],
+    "b04_cuadra": true,
+    "avisos": []
+   },
+   "centro_dentro": true,
+   "ok_dentro": true,
+   "ok_carga": true,
+   "como_cb_por_defecto": true,
+   "ok": true
+  },
+  {
+   "id": "vinuela-2023/2023-10-15/cb-por-defecto-60m",
+   "sitio": "vinuela-2023",
+   "tipo": "sequia",
+   "formato": "cb-por-defecto-60m",
+   "carpeta": "data/external/r32-agua/lagos/casos/vinuela-2023/2023-10-15_S2A/cb-por-defecto-60m",
+   "bandas": "data/external/r32-agua/lagos/escenas/vinuela-2023/2023-10-15_S2A/bandas.tif",
+   "forma": [
+    422,
+    421
+   ],
+   "px_m": 60.0,
+   "crs": "EPSG:32630",
+   "extension_lonlat": [
+    -4.31368,
+    36.76461,
+    -4.0268,
+    36.9956
+   ],
+   "carga@60": {
+    "forma": [
+     422,
+     421
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "linear",
+     "detected"
+    ]
+   },
+   "carga@sin": {
+    "forma": [
+     422,
+     421
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "linear",
+     "detected"
+    ]
+   },
+   "triaje": {
+    "renders": [
+     "cb_optimized",
+     "linear"
+    ],
+    "b04_cuadra": true,
+    "avisos": []
+   },
+   "centro_dentro": true,
+   "ok_dentro": true,
+   "ok_carga": true,
+   "como_cb_por_defecto": false,
+   "ok": true
+  },
+  {
+   "id": "vinuela-2023/2023-10-15/oficial-10m",
+   "sitio": "vinuela-2023",
+   "tipo": "sequia",
+   "formato": "oficial-10m",
+   "carpeta": "data/external/r32-agua/lagos/oficial/casos/vinuela-2023/2023-10-15_S2A/oficial-10m",
+   "bandas": "data/external/r32-agua/lagos/oficial/escenas/vinuela-2023/2023-10-15_S2A/bandas.tif",
+   "forma": [
+    1546,
+    2500
+   ],
+   "px_m": 10.0,
+   "crs": "EPSG:32630",
+   "extension_lonlat": [
+    -4.31157,
+    36.80914,
+    -4.02897,
+    36.95124
+   ],
+   "carga@10": {
+    "forma": [
+     1546,
+     2500
+    ],
+    "escala_filtros_m": 10.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "carga@sin": {
+    "forma": [
+     1546,
+     2500
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "triaje": {
+    "renders": [
+     "cb_optimized",
+     "hcv"
+    ],
+    "b04_cuadra": true,
+    "avisos": []
+   },
+   "centro_dentro": true,
+   "ok_dentro": true,
+   "ok_carga": true,
+   "como_cb_por_defecto": true,
+   "ok": true
+  },
+  {
+   "id": "cijara-2023/2023-10-03/png-lineal",
+   "sitio": "cijara-2023",
+   "tipo": "sequia",
+   "formato": "png-lineal",
+   "carpeta": "data/external/r32-agua/lagos/casos/cijara-2023/2023-10-03_S2B/png-lineal",
+   "bandas": "data/external/r32-agua/lagos/escenas/cijara-2023/2023-10-03_S2B/bandas.tif",
+   "forma": [
+    1280,
+    1276
+   ],
+   "px_m": 20.0,
+   "crs": "EPSG:32630",
+   "extension_lonlat": [
+    -5.00155,
+    39.25237,
+    -4.69935,
+    39.48764
+   ],
+   "carga@20": {
+    "forma": [
+     1280,
+     1276
+    ],
+    "escala_filtros_m": 20.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "linear",
+     "assumed"
+    ],
+    "swir": [
+     "linear",
+     "detected"
+    ]
+   },
+   "carga@sin": {
+    "forma": [
+     1280,
+     1276
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "linear",
+     "assumed"
+    ],
+    "swir": [
+     "linear",
+     "detected"
+    ]
+   },
+   "triaje": {
+    "renders": [
+     "linear",
+     "linear"
+    ],
+    "b04_cuadra": true,
+    "avisos": []
+   },
+   "centro_dentro": true,
+   "ok_dentro": true,
+   "ok_carga": true,
+   "como_cb_por_defecto": false,
+   "ok": true
+  },
+  {
+   "id": "cijara-2023/2023-10-03/cb-por-defecto",
+   "sitio": "cijara-2023",
+   "tipo": "sequia",
+   "formato": "cb-por-defecto",
+   "carpeta": "data/external/r32-agua/lagos/casos/cijara-2023/2023-10-03_S2B/cb-por-defecto",
+   "bandas": "data/external/r32-agua/lagos/escenas/cijara-2023/2023-10-03_S2B/bandas.tif",
+   "forma": [
+    1280,
+    1276
+   ],
+   "px_m": 20.0,
+   "crs": "EPSG:32630",
+   "extension_lonlat": [
+    -5.00155,
+    39.25237,
+    -4.69935,
+    39.48764
+   ],
+   "carga@20": {
+    "forma": [
+     1280,
+     1276
+    ],
+    "escala_filtros_m": 20.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "carga@sin": {
+    "forma": [
+     1280,
+     1276
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "triaje": {
+    "renders": [
+     "cb_optimized",
+     "hcv"
+    ],
+    "b04_cuadra": true,
+    "avisos": []
+   },
+   "centro_dentro": true,
+   "ok_dentro": true,
+   "ok_carga": true,
+   "como_cb_por_defecto": true,
+   "ok": true
+  },
+  {
+   "id": "cijara-2023/2023-10-03/cb-por-defecto-jpg",
+   "sitio": "cijara-2023",
+   "tipo": "sequia",
+   "formato": "cb-por-defecto-jpg",
+   "carpeta": "data/external/r32-agua/lagos/casos/cijara-2023/2023-10-03_S2B/cb-por-defecto-jpg",
+   "bandas": "data/external/r32-agua/lagos/escenas/cijara-2023/2023-10-03_S2B/bandas.tif",
+   "forma": [
+    1280,
+    1276
+   ],
+   "px_m": 20.0,
+   "crs": "EPSG:32630",
+   "extension_lonlat": [
+    -5.00155,
+    39.25237,
+    -4.69935,
+    39.48764
+   ],
+   "carga@20": {
+    "forma": [
+     1280,
+     1276
+    ],
+    "escala_filtros_m": 20.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "carga@sin": {
+    "forma": [
+     1280,
+     1276
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "triaje": {
+    "renders": [
+     "cb_optimized",
+     "hcv"
+    ],
+    "b04_cuadra": true,
+    "avisos": []
+   },
+   "centro_dentro": true,
+   "ok_dentro": true,
+   "ok_carga": true,
+   "como_cb_por_defecto": true,
+   "ok": true
+  },
+  {
+   "id": "cijara-2023/2023-10-03/cb-por-defecto-60m",
+   "sitio": "cijara-2023",
+   "tipo": "sequia",
+   "formato": "cb-por-defecto-60m",
+   "carpeta": "data/external/r32-agua/lagos/casos/cijara-2023/2023-10-03_S2B/cb-por-defecto-60m",
+   "bandas": "data/external/r32-agua/lagos/escenas/cijara-2023/2023-10-03_S2B/bandas.tif",
+   "forma": [
+    426,
+    424
+   ],
+   "px_m": 60.0,
+   "crs": "EPSG:32630",
+   "extension_lonlat": [
+    -5.00108,
+    39.25256,
+    -4.69982,
+    39.48745
+   ],
+   "carga@60": {
+    "forma": [
+     426,
+     424
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "carga@sin": {
+    "forma": [
+     426,
+     424
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "triaje": {
+    "renders": [
+     "cb_optimized",
+     "hcv"
+    ],
+    "b04_cuadra": true,
+    "avisos": []
+   },
+   "centro_dentro": true,
+   "ok_dentro": true,
+   "ok_carga": true,
+   "como_cb_por_defecto": true,
+   "ok": true
+  },
+  {
+   "id": "cijara-2023/2023-10-03/oficial-10m",
+   "sitio": "cijara-2023",
+   "tipo": "sequia",
+   "formato": "oficial-10m",
+   "carpeta": "data/external/r32-agua/lagos/oficial/casos/cijara-2023/2023-10-03_S2B/oficial-10m",
+   "bandas": "data/external/r32-agua/lagos/oficial/escenas/cijara-2023/2023-10-03_S2B/bandas.tif",
+   "forma": [
+    1546,
+    2500
+   ],
+   "px_m": 10.0,
+   "crs": "EPSG:32630",
+   "extension_lonlat": [
+    -4.99769,
+    39.29816,
+    -4.70393,
+    39.44201
+   ],
+   "carga@10": {
+    "forma": [
+     1546,
+     2500
+    ],
+    "escala_filtros_m": 10.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "carga@sin": {
+    "forma": [
+     1546,
+     2500
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "triaje": {
+    "renders": [
+     "cb_optimized",
+     "hcv"
+    ],
+    "b04_cuadra": true,
+    "avisos": []
+   },
+   "centro_dentro": true,
+   "ok_dentro": true,
+   "ok_carga": true,
+   "como_cb_por_defecto": true,
+   "ok": true
+  },
+  {
+   "id": "sau-2023/2023-10-09/png-lineal",
+   "sitio": "sau-2023",
+   "tipo": "sequia",
+   "formato": "png-lineal",
+   "carpeta": "data/external/r32-agua/lagos/casos/sau-2023/2023-10-09_S2A/png-lineal",
+   "bandas": "data/external/r32-agua/lagos/escenas/sau-2023/2023-10-09_S2A/bandas.tif",
+   "forma": [
+    1264,
+    1261
+   ],
+   "px_m": 20.0,
+   "crs": "EPSG:32631",
+   "extension_lonlat": [
+    2.24622,
+    41.86031,
+    2.55275,
+    42.08958
+   ],
+   "carga@20": {
+    "forma": [
+     1264,
+     1261
+    ],
+    "escala_filtros_m": 20.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "linear",
+     "assumed"
+    ],
+    "swir": [
+     "linear",
+     "detected"
+    ]
+   },
+   "carga@sin": {
+    "forma": [
+     1264,
+     1261
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "linear",
+     "assumed"
+    ],
+    "swir": [
+     "linear",
+     "detected"
+    ]
+   },
+   "triaje": {
+    "renders": [
+     "linear",
+     "linear"
+    ],
+    "b04_cuadra": true,
+    "avisos": []
+   },
+   "centro_dentro": true,
+   "ok_dentro": true,
+   "ok_carga": true,
+   "como_cb_por_defecto": false,
+   "ok": true
+  },
+  {
+   "id": "sau-2023/2023-10-09/cb-por-defecto",
+   "sitio": "sau-2023",
+   "tipo": "sequia",
+   "formato": "cb-por-defecto",
+   "carpeta": "data/external/r32-agua/lagos/casos/sau-2023/2023-10-09_S2A/cb-por-defecto",
+   "bandas": "data/external/r32-agua/lagos/escenas/sau-2023/2023-10-09_S2A/bandas.tif",
+   "forma": [
+    1264,
+    1261
+   ],
+   "px_m": 20.0,
+   "crs": "EPSG:32631",
+   "extension_lonlat": [
+    2.24622,
+    41.86031,
+    2.55275,
+    42.08958
+   ],
+   "carga@20": {
+    "forma": [
+     1264,
+     1261
+    ],
+    "escala_filtros_m": 20.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "carga@sin": {
+    "forma": [
+     1264,
+     1261
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "triaje": {
+    "renders": [
+     "cb_optimized",
+     "hcv"
+    ],
+    "b04_cuadra": true,
+    "avisos": []
+   },
+   "centro_dentro": true,
+   "ok_dentro": true,
+   "ok_carga": true,
+   "como_cb_por_defecto": true,
+   "ok": true
+  },
+  {
+   "id": "sau-2023/2023-10-09/cb-por-defecto-jpg",
+   "sitio": "sau-2023",
+   "tipo": "sequia",
+   "formato": "cb-por-defecto-jpg",
+   "carpeta": "data/external/r32-agua/lagos/casos/sau-2023/2023-10-09_S2A/cb-por-defecto-jpg",
+   "bandas": "data/external/r32-agua/lagos/escenas/sau-2023/2023-10-09_S2A/bandas.tif",
+   "forma": [
+    1264,
+    1261
+   ],
+   "px_m": 20.0,
+   "crs": "EPSG:32631",
+   "extension_lonlat": [
+    2.24622,
+    41.86031,
+    2.55275,
+    42.08958
+   ],
+   "carga@20": {
+    "forma": [
+     1264,
+     1261
+    ],
+    "escala_filtros_m": 20.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "carga@sin": {
+    "forma": [
+     1264,
+     1261
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "triaje": {
+    "renders": [
+     "cb_optimized",
+     "hcv"
+    ],
+    "b04_cuadra": true,
+    "avisos": []
+   },
+   "centro_dentro": true,
+   "ok_dentro": true,
+   "ok_carga": true,
+   "como_cb_por_defecto": true,
+   "ok": true
+  },
+  {
+   "id": "sau-2023/2023-10-09/cb-por-defecto-60m",
+   "sitio": "sau-2023",
+   "tipo": "sequia",
+   "formato": "cb-por-defecto-60m",
+   "carpeta": "data/external/r32-agua/lagos/casos/sau-2023/2023-10-09_S2A/cb-por-defecto-60m",
+   "bandas": "data/external/r32-agua/lagos/escenas/sau-2023/2023-10-09_S2A/bandas.tif",
+   "forma": [
+    420,
+    419
+   ],
+   "px_m": 60.0,
+   "crs": "EPSG:32631",
+   "extension_lonlat": [
+    2.24671,
+    41.86068,
+    2.55227,
+    42.08922
+   ],
+   "carga@60": {
+    "forma": [
+     420,
+     419
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "carga@sin": {
+    "forma": [
+     420,
+     419
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "triaje": {
+    "renders": [
+     "cb_optimized",
+     "hcv"
+    ],
+    "b04_cuadra": true,
+    "avisos": []
+   },
+   "centro_dentro": true,
+   "ok_dentro": true,
+   "ok_carga": true,
+   "como_cb_por_defecto": true,
+   "ok": true
+  },
+  {
+   "id": "sau-2023/2023-10-09/oficial-10m",
+   "sitio": "sau-2023",
+   "tipo": "sequia",
+   "formato": "oficial-10m",
+   "carpeta": "data/external/r32-agua/lagos/oficial/casos/sau-2023/2023-10-09_S2A/oficial-10m",
+   "bandas": "data/external/r32-agua/lagos/oficial/escenas/sau-2023/2023-10-09_S2A/bandas.tif",
+   "forma": [
+    1546,
+    2500
+   ],
+   "px_m": 10.0,
+   "crs": "EPSG:32631",
+   "extension_lonlat": [
+    2.24795,
+    41.90463,
+    2.551,
+    42.04545
+   ],
+   "carga@10": {
+    "forma": [
+     1546,
+     2500
+    ],
+    "escala_filtros_m": 10.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "carga@sin": {
+    "forma": [
+     1546,
+     2500
+    ],
+    "escala_filtros_m": 60.0,
+    "valido_pct": 100.0,
+    "true_color": [
+     "cb_optimized",
+     "detected"
+    ],
+    "swir": [
+     "hcv",
+     "detected"
+    ]
+   },
+   "triaje": {
+    "renders": [
+     "cb_optimized",
+     "hcv"
+    ],
+    "b04_cuadra": true,
+    "avisos": []
+   },
+   "centro_dentro": true,
+   "ok_dentro": true,
+   "ok_carga": true,
+   "como_cb_por_defecto": true,
+   "ok": true
+  }
+ ]
+}

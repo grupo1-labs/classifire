@@ -1,0 +1,33 @@
+{
+ "par": "niebla-huelva",
+ "escala": "reg",
+ "scale_m": 12.789,
+ "filter_scale_m": 12.789,
+ "forma": [
+  1546,
+  2500
+ ],
+ "render_tc_supuesto": false,
+ "render_swir_supuesto": false,
+ "igual_app": true,
+ "px_f1": 177282,
+ "px_oe": 177268,
+ "px_fuego": 7967,
+ "tiempos": {
+  "carga": 2.082,
+  "detectores": {
+   "active_fire": 0.197,
+   "burned_area": 0.401,
+   "smoke": 0.101
+  },
+  "f1": [
+   0.362
+  ],
+  "f1_oe": [
+   1.313
+  ],
+  "orilla_sola": [
+   1.214
+  ]
+ }
+}

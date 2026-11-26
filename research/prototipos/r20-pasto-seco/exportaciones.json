@@ -1,0 +1,119 @@
+{
+ "analitica-png": {
+  "fp_ha": 213.61,
+  "q_detectado_ha": 7398.5,
+  "overlay_px": 0,
+  "scene_bands": {
+   "fp_quitado_ha": 39.44,
+   "q_perdido_ha": 7.04,
+   "perdida_pct": 0.095,
+   "ajeno_quitado_ha": 110.33,
+   "quitado_ha": 193.89,
+   "antes": {
+    "iou": 0.7682,
+    "ce": 0.1467,
+    "oe": 0.1149
+   },
+   "despues": {
+    "iou": 0.777,
+    "ce": 0.135,
+    "oe": 0.1157
+   }
+  },
+  "rellenadas": {
+   "fp_quitado_ha": 39.44,
+   "q_perdido_ha": 7.04,
+   "perdida_pct": 0.095,
+   "ajeno_quitado_ha": 110.33,
+   "quitado_ha": 193.89,
+   "antes": {
+    "iou": 0.7682,
+    "ce": 0.1467,
+    "oe": 0.1149
+   },
+   "despues": {
+    "iou": 0.777,
+    "ce": 0.135,
+    "oe": 0.1157
+   }
+  }
+ },
+ "basica-png": {
+  "fp_ha": 258.67,
+  "q_detectado_ha": 7266.17,
+  "overlay_px": 39424,
+  "scene_bands": {
+   "fp_quitado_ha": 28.85,
+   "q_perdido_ha": 4.07,
+   "perdida_pct": 0.056,
+   "ajeno_quitado_ha": 78.08,
+   "quitado_ha": 170.41,
+   "antes": {
+    "iou": 0.7777,
+    "ce": 0.1539,
+    "oe": 0.0941
+   },
+   "despues": {
+    "iou": 0.7827,
+    "ce": 0.1476,
+    "oe": 0.0946
+   }
+  },
+  "rellenadas": {
+   "fp_quitado_ha": 28.85,
+   "q_perdido_ha": 4.07,
+   "perdida_pct": 0.056,
+   "ajeno_quitado_ha": 104.21,
+   "quitado_ha": 242.71,
+   "antes": {
+    "iou": 0.7777,
+    "ce": 0.1539,
+    "oe": 0.0941
+   },
+   "despues": {
+    "iou": 0.7847,
+    "ce": 0.1452,
+    "oe": 0.0946
+   }
+  }
+ },
+ "basica-jpg": {
+  "fp_ha": 136.46,
+  "q_detectado_ha": 6529.34,
+  "overlay_px": 35762,
+  "scene_bands": {
+   "fp_quitado_ha": 13.58,
+   "q_perdido_ha": 6.11,
+   "perdida_pct": 0.094,
+   "ajeno_quitado_ha": 10.18,
+   "quitado_ha": 102.85,
+   "antes": {
+    "iou": 0.7296,
+    "ce": 0.1194,
+    "oe": 0.1902
+   },
+   "despues": {
+    "iou": 0.7297,
+    "ce": 0.1184,
+    "oe": 0.191
+   }
+  },
+  "rellenadas": {
+   "fp_quitado_ha": 13.58,
+   "q_perdido_ha": 6.11,
+   "perdida_pct": 0.094,
+   "ajeno_quitado_ha": 10.52,
+   "quitado_ha": 104.55,
+   "antes": {
+    "iou": 0.7296,
+    "ce": 0.1194,
+    "oe": 0.1902
+   },
+   "despues": {
+    "iou": 0.7297,
+    "ce": 0.1184,
+    "oe": 0.191
+   }
+  }
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "par": "effis-561098-12m",
+ "escala": "reg",
+ "scale_m": 12.893378611581255,
+ "filter_scale_m": 12.893378611581255,
+ "px_ha": 0.0166239212021581,
+ "ems": {
+  "quemado_ha": 3198.5,
+  "perimetro_ha": 3263.8,
+  "islas_ha": 65.3,
+  "islas_n": 152,
+  "inciertas_ha": 75.8,
+  "k": 3
+ },
+ "app": {
+  "quemado_ha": 3608.7,
+  "dentro_linea_ha": 4025.4,
+  "huecos_linea_ha": 419.3,
+  "error_vs_ems_quemado_pct": 12.8,
+  "error_vs_ems_perimetro_pct": 10.6,
+  "linea_vs_ems_perimetro_pct": 23.3,
+  "linea_vs_ems_quemado_pct": 25.9,
+  "recall_quemado": 0.965,
+  "precision_quemado": 0.856
+ },
+ "islas": {
+  "recall": 0.466,
+  "precision": 0.215,
+  "sin_marcar_dentro_perimetro_ems_ha": 141.3,
+  "precision_huecos_linea": 0.833,
+  "por_clase": {
+   "< 1 ha": {
+    "n": 142,
+    "ha": 27.3,
+    "sin_marcar_ha": 7.4,
+    "recall": 0.273,
+    "marcado_por": {
+     "probable": 1.3,
+     "posible": 9.6,
+     "suelto": 0.0,
+     "cierre": 8.8
+    },
+    "nbr_crudo_ha": 11.2,
+    "sin_marcar_dentro_linea_ha": 7.2,
+    "encontradas": 29
+   },
+   "1–10 ha": {
+    "n": 10,
+    "ha": 38.0,
+    "sin_marcar_ha": 23.0,
+    "recall": 0.604,
+    "marcado_por": {
+     "probable": 0.5,
+     "posible": 7.6,
+     "suelto": 0.0,
+     "cierre": 6.9
+    },
+    "nbr_crudo_ha": 8.1,
+    "sin_marcar_dentro_linea_ha": 23.0,
+    "encontradas": 6
+   },
+   "10–50 ha": {
+    "n": 0,
+    "ha": 0.0,
+    "sin_marcar_ha": 0.0,
+    "recall": null,
+    "marcado_por": {
+     "probable": 0.0,
+     "posible": 0.0,
+     "suelto": 0.0,
+     "cierre": 0.0
+    },
+    "nbr_crudo_ha": 0.0,
+    "sin_marcar_dentro_linea_ha": 0.0,
+    "encontradas": 0
+   },
+   "≥ 50 ha": {
+    "n": 0,
+    "ha": 0.0,
+    "sin_marcar_ha": 0.0,
+    "recall": null,
+    "marcado_por": {
+     "probable": 0.0,
+     "posible": 0.0,
+     "suelto": 0.0,
+     "cierre": 0.0
+    },
+    "nbr_crudo_ha": 0.0,
+    "sin_marcar_dentro_linea_ha": 0.0,
+    "encontradas": 0
+   }
+  }
+ },
+ "propuestas": {
+  "P1": {
+   "islas_ha": 508.4,
+   "precision": 0.858,
+   "precision_isla": 0.059,
+   "cobertura": 0.462,
+   "vs_ems_islas_pct": 678.6,
+   "islas_n_1ha": 63
+  },
+  "P2": {
+   "islas_ha": 5.7,
+   "precision": 0.957,
+   "precision_isla": 0.072,
+   "cobertura": 0.006,
+   "vs_ems_islas_pct": -91.3,
+   "islas_n_1ha": 1
+  },
+  "P3": {
+   "islas_ha": 5.8,
+   "precision": 0.957,
+   "precision_isla": 0.078,
+   "cobertura": 0.007,
+   "vs_ems_islas_pct": -91.1,
+   "recall_islas": 0.467,
+   "quemado_ha": 3608.7,
+   "error_vs_ems_quemado_pct": 12.8,
+   "pierde_acierto_pct": 0.0,
+   "quita_ha": 0.0
+  }
+ },
+ "tiempos": {
+  "ems_s": 2.9,
+  "linea_s": 0.1,
+  "total_s": 3.8
+ }
+}

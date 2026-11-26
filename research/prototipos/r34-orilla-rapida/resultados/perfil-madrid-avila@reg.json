@@ -1,0 +1,45 @@
+{
+ "par": "madrid-avila",
+ "escala": "reg",
+ "carga_inicio": 3.291015625,
+ "forma": [
+  6141,
+  9930
+ ],
+ "filter_scale_m": 12.346,
+ "cargar_s": 4.268,
+ "detectores_s": {
+  "active_fire": 1.281,
+  "burned_area": 2.684,
+  "smoke": 0.672
+ },
+ "px_fuego": 12511,
+ "cadena_f1_s": 2.842,
+ "pasos_s": {
+  "agua: NBR y umbrales": 0.454,
+  "agua: etiquetado": 0.187,
+  "agua: criba ≥ 1 ha": 0.363,
+  "nubes: firmas": 0.519,
+  "nubes: etiquetado": 0.189,
+  "nubes: criba ≥ 10 ha": 0.364,
+  "px_agua_antes": 181248,
+  "px_nube_estricta": 20134,
+  "distancia a la nube (EDT)": 2.359,
+  "px_agua": 181248,
+  "distancia al agua (EDT)": 2.769,
+  "distancia al fuego (EDT)": 2.739,
+  "franjas y máscaras": 0.312
+ },
+ "pasos_total_s": 10.26,
+ "orilla_sola_s": 9.11,
+ "pasos_igual_orilla": true,
+ "ganchos_s": {
+  "quitar_pixel": 8.663,
+  "quitar_trozo": 0.005,
+  "no_cerrar": 0.0
+ },
+ "cadena_oe_s": 10.983,
+ "px_f1": 2156942,
+ "px_oe": 2154258,
+ "carga_fin": 2.99951171875
+}

@@ -1,0 +1,43 @@
+         639 function calls in 11.028 seconds
+
+   Ordered by: cumulative time
+   List reduced from 151 to 35 due to restriction <35>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.320    0.320   11.028   11.028 research/prototipos/r17-orillas/comun.py:100(cadena)
+        1    0.000    0.000    8.687    8.687 research/prototipos/r31-nubes-estrictas/reglas_estrictas.py:74(<lambda>)
+        3    0.002    0.001    8.687    2.896 research/prototipos/r31-nubes-estrictas/reglas_estrictas.py:67(orilla)
+        1    0.291    0.291    8.686    8.686 research/prototipos/r31-nubes-estrictas/reglas_estrictas.py:43(orilla_estricta)
+        3    1.117    0.372    6.313    2.104 backend/.venv/lib/python3.12/site-packages/scipy/ndimage/_morphology.py:2435(distance_transform_edt)
+        3    3.904    1.301    3.904    1.301 {built-in method scipy.ndimage._nd_image.euclidean_feature_transform}
+        1    0.105    0.105    3.745    3.745 research/prototipos/r31-nubes-estrictas/reglas_estrictas.py:35(agua_lejos_de_nubes_estrictas)
+        1    0.028    0.028    1.361    1.361 backend/src/wildfire/core/detectors/burned_area.py:170(_far_from_main_fire)
+        1    0.412    0.412    0.912    0.912 research/prototipos/r31-nubes-estrictas/reglas_estrictas.py:25(nubes_estrictas)
+        1    0.671    0.671    0.908    0.908 research/prototipos/r29-revision-reglas/reglas_v2.py:26(agua_v2)
+        1    0.901    0.901    0.901    0.901 backend/.venv/lib/python3.12/site-packages/scipy/spatial/_kdtree.py:445(query)
+       11    0.598    0.054    0.598    0.054 {method 'astype' of 'numpy.ndarray' objects}
+       28    0.586    0.021    0.586    0.021 {method 'reduce' of 'numpy.ufunc' objects}
+        3    0.523    0.174    0.523    0.174 backend/.venv/lib/python3.12/site-packages/scipy/ndimage/_measurements.py:43(label)
+        1    0.323    0.323    0.402    0.402 backend/.venv/lib/python3.12/site-packages/scipy/spatial/_kdtree.py:435(__init__)
+        1    0.075    0.075    0.363    0.363 backend/src/wildfire/core/detectors/burned_area.py:150(_components)
+        1    0.334    0.334    0.334    0.334 research/prototipos/r29-revision-reglas/reglas_v2.py:87(nubes)
+        1    0.016    0.016    0.195    0.195 backend/src/wildfire/core/detectors/burned_area.py:211(_close)
+        3    0.192    0.064    0.192    0.064 backend/.venv/lib/python3.12/site-packages/numpy/_core/numeric.py:1726(indices)
+        2    0.128    0.064    0.166    0.083 backend/src/wildfire/core/detectors/active_fire.py:219(_square_filter)
+        3    0.155    0.052    0.155    0.052 research/prototipos/r31-nubes-estrictas/reglas_estrictas.py:52(franja)
+        4    0.119    0.030    0.119    0.030 backend/.venv/lib/python3.12/site-packages/numpy/_core/numeric.py:97(zeros_like)
+       11    0.000    0.000    0.110    0.010 backend/.venv/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:48(_wrapfunc)
+        4    0.000    0.000    0.110    0.027 backend/.venv/lib/python3.12/site-packages/numpy/_core/numeric.py:675(flatnonzero)
+        4    0.000    0.000    0.110    0.027 backend/.venv/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:2031(nonzero)
+        4    0.110    0.027    0.110    0.027 {method 'nonzero' of 'numpy.ndarray' objects}
+        1    0.000    0.000    0.084    0.084 backend/src/wildfire/core/detectors/active_fire.py:207(dilate)
+        1    0.000    0.000    0.082    0.082 backend/src/wildfire/core/detectors/active_fire.py:213(erode)
+        3    0.000    0.000    0.078    0.026 backend/.venv/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:66(_wrapreduction)
+        1    0.000    0.000    0.039    0.039 backend/.venv/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:3303(amin)
+        1    0.000    0.000    0.038    0.038 backend/.venv/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:3165(amax)
+        4    0.000    0.000    0.038    0.009 backend/.venv/lib/python3.12/site-packages/numpy/lib/_arraypad_impl.py:546(pad)
+        4    0.037    0.009    0.037    0.009 backend/.venv/lib/python3.12/site-packages/numpy/lib/_arraypad_impl.py:87(_pad_simple)
+        2    0.019    0.010    0.030    0.015 backend/src/wildfire/core/detectors/burned_area.py:163(_with_char)
+        3    0.030    0.010    0.030    0.010 {method 'copy' of 'numpy.ndarray' objects}
+
+

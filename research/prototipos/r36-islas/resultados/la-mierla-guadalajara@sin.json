@@ -1,0 +1,143 @@
+{
+ "par": "la-mierla-guadalajara",
+ "escala": "sin",
+ "scale_m": null,
+ "filter_scale_m": 60.0,
+ "px_ha": 0.0590002075,
+ "ems": {
+  "quemado_ha": 26838.7,
+  "perimetro_ha": 31492.1,
+  "islas_ha": 4653.4,
+  "islas_n": 3348,
+  "inciertas_ha": 0.0,
+  "k": 5
+ },
+ "app": {
+  "quemado_ha": 18697.6,
+  "dentro_linea_ha": 20307.3,
+  "huecos_linea_ha": 1826.2,
+  "error_vs_ems_quemado_pct": -30.3,
+  "error_vs_ems_perimetro_pct": -40.6,
+  "linea_vs_ems_perimetro_pct": -35.5,
+  "linea_vs_ems_quemado_pct": -24.3,
+  "recall_quemado": 0.672,
+  "precision_quemado": 0.965
+ },
+ "islas": {
+  "recall": 0.883,
+  "precision": 0.318,
+  "sin_marcar_dentro_perimetro_ems_ha": 12904.2,
+  "precision_huecos_linea": 0.356,
+  "por_clase": {
+   "< 1 ha": {
+    "n": 3044,
+    "ha": 540.2,
+    "sin_marcar_ha": 320.5,
+    "recall": 0.593,
+    "marcado_por": {
+     "probable": 3.7,
+     "posible": 160.9,
+     "suelto": 0.2,
+     "cierre": 54.9
+    },
+    "nbr_crudo_ha": 164.8,
+    "sin_marcar_dentro_linea_ha": 123.8,
+    "encontradas": 1593
+   },
+   "1–10 ha": {
+    "n": 261,
+    "ha": 719.3,
+    "sin_marcar_ha": 643.8,
+    "recall": 0.895,
+    "marcado_por": {
+     "probable": 0.5,
+     "posible": 52.0,
+     "suelto": 0.0,
+     "cierre": 23.0
+    },
+    "nbr_crudo_ha": 52.5,
+    "sin_marcar_dentro_linea_ha": 258.7,
+    "encontradas": 240
+   },
+   "10–50 ha": {
+    "n": 30,
+    "ha": 579.1,
+    "sin_marcar_ha": 545.7,
+    "recall": 0.942,
+    "marcado_por": {
+     "probable": 0.4,
+     "posible": 21.5,
+     "suelto": 0.1,
+     "cierre": 11.4
+    },
+    "nbr_crudo_ha": 22.0,
+    "sin_marcar_dentro_linea_ha": 95.8,
+    "encontradas": 30
+   },
+   "≥ 50 ha": {
+    "n": 13,
+    "ha": 2814.8,
+    "sin_marcar_ha": 2598.1,
+    "recall": 0.923,
+    "marcado_por": {
+     "probable": 11.3,
+     "posible": 185.9,
+     "suelto": 0.0,
+     "cierre": 19.6
+    },
+    "nbr_crudo_ha": 200.4,
+    "sin_marcar_dentro_linea_ha": 99.8,
+    "encontradas": 12
+   }
+  }
+ },
+ "propuestas": {
+  "P1": {
+   "islas_ha": 4080.6,
+   "precision": 0.497,
+   "precision_isla": 0.462,
+   "cobertura": 0.405,
+   "vs_ems_islas_pct": -12.3,
+   "islas_n_1ha": 1069
+  },
+  "P2": {
+   "islas_ha": 1034.5,
+   "precision": 0.84,
+   "precision_isla": 0.805,
+   "cobertura": 0.179,
+   "vs_ems_islas_pct": -77.8,
+   "islas_n_1ha": 318
+  },
+  "P4": {
+   "islas_ha": 1313.2,
+   "precision": 0.785,
+   "precision_isla": 0.702,
+   "cobertura": 0.198,
+   "vs_ems_islas_pct": -71.8,
+   "recall_islas": 0.909,
+   "quemado_ha": 18395.8,
+   "error_vs_ems_quemado_pct": -31.5,
+   "pierde_acierto_pct": 0.75,
+   "quita_ha": 301.8,
+   "previa": "data/external/sentinel2/la-mierla-2026/2026-07-06_S2B",
+   "sin_previa_dentro_pct": 5.1
+  },
+  "P3": {
+   "islas_ha": 1034.6,
+   "precision": 0.84,
+   "precision_isla": 0.805,
+   "cobertura": 0.179,
+   "vs_ems_islas_pct": -77.8,
+   "recall_islas": 0.883,
+   "quemado_ha": 18697.5,
+   "error_vs_ems_quemado_pct": -30.3,
+   "pierde_acierto_pct": 0.0,
+   "quita_ha": 0.2
+  }
+ },
+ "tiempos": {
+  "ems_s": 3.0,
+  "linea_s": 0.14,
+  "total_s": 4.6
+ }
+}

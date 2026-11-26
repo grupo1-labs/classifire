@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>¿En qué escenario estamos?</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Geist', system-ui, sans-serif; background: #f1f1ed; color: #002532; min-height: 100vh; padding: 3rem 2rem; }
+    .frame { max-width: 1200px; margin: 0 auto; }
+    .eyebrow { font-family: 'Geist Mono', ui-monospace, monospace; font-size: 0.66rem; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: #646459; margin-bottom: 0.5rem; }
+    h1 { font-family: 'Instrument Serif', serif; font-size: clamp(1.5rem, 2.4vw + 0.75rem, 2rem); font-weight: 400; letter-spacing: -0.02em; line-height: 1.15; margin-bottom: 1.5rem; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    svg { width: 100%; min-width: 960px; display: block; }
+    @media print {
+      .diagram-container { overflow-x: visible; }
+      svg { min-width: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">3 · El triaje (primeros 15 minutos)</p>
+    <h1>¿En qué escenario estamos?</h1>
+    <div class="diagram-container">
+      <svg viewBox="0 0 960 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="triaje-title triaje-desc">
+        <title id="triaje-title">¿En qué escenario estamos?</title>
+        <desc id="triaje-desc">Diagrama de flujo al llegar las imágenes del reto: según si las imágenes traen bandas o coordenadas, si se permiten datos externos y si reconocemos la escena, llegamos a uno de los cuatro escenarios.</desc>
+        <defs>
+          <marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#646459"/></marker>
+          <marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#006b74"/></marker>
+          <marker id="arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#004254"/></marker>
+        </defs>
+
+        <rect width="100%" height="100%" fill="#f1f1ed"/>
+
+        <!-- Flechas -->
+        <line x1="480" y1="80" x2="480" y2="104" stroke="#646459" stroke-width="1.2" marker-end="url(#arrow)"/>
+        <line x1="480" y1="152" x2="480" y2="176" stroke="#646459" stroke-width="1.2" marker-end="url(#arrow)"/>
+        <path d="M368,224 H248 Q240,224 240,232 V288" fill="none" stroke="#646459" stroke-width="1.2" marker-end="url(#arrow)"/>
+        <path d="M592,224 H712 Q720,224 720,232 V288" fill="none" stroke="#646459" stroke-width="1.2" marker-end="url(#arrow)"/>
+        <path d="M136,336 H128 Q120,336 120,344 V432" fill="none" stroke="#006b74" stroke-width="1.4" marker-end="url(#arrow-accent)"/>
+        <path d="M344,336 H352 Q360,336 360,344 V432" fill="none" stroke="#646459" stroke-width="1.2" marker-end="url(#arrow)"/>
+        <path d="M616,336 H608 Q600,336 600,344 V432" fill="none" stroke="#646459" stroke-width="1.2" marker-end="url(#arrow)"/>
+        <path d="M824,336 H832 Q840,336 840,344 V432" fill="none" stroke="#646459" stroke-width="1.2" marker-end="url(#arrow)"/>
+
+        <!-- Etiquetas de flecha -->
+        <rect x="292" y="204" width="24" height="12" rx="2" fill="#f1f1ed"/>
+        <text x="304" y="213" fill="#646459" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.12em">NO</text>
+        <rect x="644" y="204" width="24" height="12" rx="2" fill="#f1f1ed"/>
+        <text x="656" y="213" fill="#646459" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.12em">SÍ</text>
+        <rect x="128" y="384" width="24" height="12" rx="2" fill="#f1f1ed"/>
+        <text x="140" y="393" fill="#006b74" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.12em">NO</text>
+        <rect x="368" y="384" width="24" height="12" rx="2" fill="#f1f1ed"/>
+        <text x="380" y="393" fill="#646459" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.12em">SÍ</text>
+        <rect x="608" y="384" width="24" height="12" rx="2" fill="#f1f1ed"/>
+        <text x="620" y="393" fill="#646459" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.12em">NO</text>
+        <rect x="848" y="384" width="24" height="12" rx="2" fill="#f1f1ed"/>
+        <text x="860" y="393" fill="#646459" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.12em">SÍ</text>
+
+        <!-- Inicio -->
+        <rect x="400" y="32" width="160" height="48" rx="20" fill="rgba(0,37,50,0.03)" stroke="rgba(0,37,50,0.30)" stroke-width="1"/>
+        <text x="480" y="53" fill="#002532" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Imágenes del reto</text>
+        <text x="480" y="68" fill="#646459" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">15 oct · 09:45</text>
+
+        <!-- Paso -->
+        <rect x="360" y="104" width="240" height="48" rx="6" fill="#ffffff" stroke="#002532" stroke-width="1"/>
+        <text x="480" y="124" fill="#002532" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Inspeccionar y preguntar</text>
+        <text x="480" y="140" fill="#646459" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">archivos · mentores · reglas</text>
+
+        <!-- Decisión 1 -->
+        <polygon points="480,176 592,224 480,272 368,224" fill="#ffffff" stroke="#002532" stroke-width="1"/>
+        <text x="480" y="222" fill="#002532" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">¿Traen bandas o</text>
+        <text x="480" y="236" fill="#002532" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">coordenadas?</text>
+
+        <!-- Decisión 2 (solo imágenes) -->
+        <polygon points="240,288 344,336 240,384 136,336" fill="#ffffff" stroke="#002532" stroke-width="1"/>
+        <text x="240" y="334" fill="#002532" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">¿Datos externos y</text>
+        <text x="240" y="348" fill="#002532" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">escena conocida?</text>
+
+        <!-- Decisión 3 (datos completos) -->
+        <polygon points="720,288 824,336 720,384 616,336" fill="#ffffff" stroke="#002532" stroke-width="1"/>
+        <text x="720" y="334" fill="#002532" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">¿Datos externos</text>
+        <text x="720" y="348" fill="#002532" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">permitidos?</text>
+
+        <!-- Escenarios -->
+        <rect x="32" y="432" width="176" height="56" rx="20" fill="rgba(0,176,189,0.10)" stroke="#006b74" stroke-width="1"/>
+        <text x="120" y="456" fill="#002532" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Escenario 1</text>
+        <text x="120" y="474" fill="#646459" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">solo dos imágenes</text>
+
+        <rect x="272" y="432" width="176" height="56" rx="20" fill="rgba(0,37,50,0.03)" stroke="rgba(0,37,50,0.30)" stroke-width="1"/>
+        <text x="360" y="456" fill="#002532" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Escenario 2</text>
+        <text x="360" y="474" fill="#646459" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">imágenes + públicos</text>
+
+        <rect x="512" y="432" width="176" height="56" rx="20" fill="rgba(0,37,50,0.03)" stroke="rgba(0,37,50,0.30)" stroke-width="1"/>
+        <text x="600" y="456" fill="#002532" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Escenario 3</text>
+        <text x="600" y="474" fill="#646459" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">datos completos</text>
+
+        <rect x="752" y="432" width="176" height="56" rx="20" fill="rgba(0,37,50,0.03)" stroke="rgba(0,37,50,0.30)" stroke-width="1"/>
+        <text x="840" y="456" fill="#002532" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Escenario 4</text>
+        <text x="840" y="474" fill="#646459" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">completos + públicos</text>
+
+        <!-- Leyenda -->
+        <line x1="32" y1="528" x2="928" y2="528" stroke="rgba(0,37,50,0.10)" stroke-width="0.8"/>
+        <text x="32" y="544" fill="#646459" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.18em">LEYENDA · LA FORMA INDICA EL TIPO</text>
+        <rect x="32" y="560" width="24" height="12" rx="6" fill="rgba(0,37,50,0.03)" stroke="rgba(0,37,50,0.30)" stroke-width="1"/>
+        <text x="64" y="570" fill="#646459" font-size="8.5" font-family="'Geist', sans-serif">Inicio o escenario</text>
+        <rect x="176" y="560" width="24" height="12" rx="2" fill="#ffffff" stroke="#002532" stroke-width="1"/>
+        <text x="208" y="570" fill="#646459" font-size="8.5" font-family="'Geist', sans-serif">Paso</text>
+        <polygon points="264,566 276,560 288,566 276,572" fill="#ffffff" stroke="#002532" stroke-width="1"/>
+        <text x="296" y="570" fill="#646459" font-size="8.5" font-family="'Geist', sans-serif">Pregunta</text>
+        <line x1="368" y1="568" x2="396" y2="568" stroke="#006b74" stroke-width="1.4" marker-end="url(#arrow-accent)"/>
+        <text x="404" y="570" fill="#646459" font-size="8.5" font-family="'Geist', sans-serif">Camino al escenario base</text>
+        <text x="560" y="570" fill="#646459" font-size="8.5" font-family="'Geist', sans-serif" font-style="italic">Si hay dudas, se trabaja como en el escenario 1: la base sirve siempre.</text>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,848 @@
+{
+ "forma": [
+  1546,
+  2500
+ ],
+ "crs": "EPSG:4326",
+ "escala_filtros_m": 24.29,
+ "render_supuesto": false,
+ "carpetas": {
+  "gsw": "data/external/r32-agua/examen/avance-r32/fuentes/la-mierla-guadalajara",
+  "osm": "data/external/r32-agua/examen/avance-r32/fuentes/la-mierla-guadalajara"
+ },
+ "px_m": 24.229,
+ "cadena_s": 0.2,
+ "identidad": {
+  "cadena_vs_app_px": 0,
+  "identidad_vs_f1_px": 0
+ },
+ "referencia_ha": 26601.6,
+ "f1_acierta_ha": 18753.34,
+ "oe_vs_f1": {
+  "ha_base": 19919.5418,
+  "ha": 19873.1639,
+  "quitada_ha": 46.3779,
+  "anadida_ha": 0.0,
+  "sobra_quitada_ha": 7.6318,
+  "real_perdido_ha": 6.9273,
+  "perdida_pct": 0.0369,
+  "acierta_ha": 18753.3431
+ },
+ "reglas": {
+  "gsw": {
+   "zona_ha": 1268.93,
+   "quitable_ha": 1268.93,
+   "zona_s": 0.06,
+   "guarda_protege_ha": 0.0,
+   "referencia_en_zona_ha": 3.288,
+   "referencia_en_zona_pct": 0.0124,
+   "local_1km": {
+    "acierta_ha": 1417.93
+   },
+   "sola": {
+    "ha_base": 19919.5418,
+    "ha": 19882.6743,
+    "quitada_ha": 36.8675,
+    "anadida_ha": 0.0,
+    "sobra_quitada_ha": 7.5144,
+    "real_perdido_ha": 3.1701,
+    "perdida_pct": 0.0169,
+    "acierta_ha": 18753.3431,
+    "perdida_local_1km_pct": 0.224
+   },
+   "sumada": {
+    "ha_base": 19873.1639,
+    "ha": 19863.4773,
+    "quitada_ha": 9.6865,
+    "anadida_ha": 0.0,
+    "sobra_quitada_ha": 2.1134,
+    "real_perdido_ha": 1.0567,
+    "perdida_pct": 0.0056,
+    "acierta_ha": 18746.4158,
+    "perdida_local_1km_pct": 0.075
+   },
+   "congelada": {
+    "zona_px_distintos": 0,
+    "zona_px": 21615,
+    "sola_px_distintos": 0,
+    "sumada_px_distintos": 0
+   },
+   "desplazado": {
+    "peor": {
+     "sola@20": {
+      "perdida_pct": 0.0304,
+      "ang": 140.0
+     },
+     "sola@20_cardinales": {
+      "perdida_pct": 0.0238,
+      "ang": 0.0
+     },
+     "sola@40": {
+      "perdida_pct": 0.0479,
+      "ang": 110.0
+     },
+     "sola@40_cardinales": {
+      "perdida_pct": 0.0432,
+      "ang": 90.0
+     },
+     "sumada@20": {
+      "perdida_pct": 0.0128,
+      "ang": 140.0
+     },
+     "sumada@20_cardinales": {
+      "perdida_pct": 0.0094,
+      "ang": 0.0
+     },
+     "sumada@40": {
+      "perdida_pct": 0.0269,
+      "ang": 160.0
+     },
+     "sumada@40_cardinales": {
+      "perdida_pct": 0.0219,
+      "ang": 180.0
+     }
+    },
+    "mascaras_distintas": 54,
+    "n": 54,
+    "filas": [
+     {
+      "r": 20.0,
+      "ang": 0.0,
+      "sola": 0.0238,
+      "sumada": 0.0094
+     },
+     {
+      "r": 20.0,
+      "ang": 20.0,
+      "sola": 0.0291,
+      "sumada": 0.0116
+     },
+     {
+      "r": 20.0,
+      "ang": 40.0,
+      "sola": 0.0288,
+      "sumada": 0.0119
+     },
+     {
+      "r": 20.0,
+      "ang": 60.0,
+      "sola": 0.0266,
+      "sumada": 0.01
+     },
+     {
+      "r": 20.0,
+      "ang": 80.0,
+      "sola": 0.0269,
+      "sumada": 0.0091
+     },
+     {
+      "r": 20.0,
+      "ang": 100.0,
+      "sola": 0.0238,
+      "sumada": 0.0078
+     },
+     {
+      "r": 20.0,
+      "ang": 120.0,
+      "sola": 0.0269,
+      "sumada": 0.01
+     },
+     {
+      "r": 20.0,
+      "ang": 140.0,
+      "sola": 0.0304,
+      "sumada": 0.0128
+     },
+     {
+      "r": 20.0,
+      "ang": 160.0,
+      "sola": 0.025,
+      "sumada": 0.0088
+     },
+     {
+      "r": 20.0,
+      "ang": 180.0,
+      "sola": 0.0222,
+      "sumada": 0.0072
+     },
+     {
+      "r": 20.0,
+      "ang": 200.0,
+      "sola": 0.0207,
+      "sumada": 0.0069
+     },
+     {
+      "r": 20.0,
+      "ang": 220.0,
+      "sola": 0.0232,
+      "sumada": 0.0094
+     },
+     {
+      "r": 20.0,
+      "ang": 240.0,
+      "sola": 0.0203,
+      "sumada": 0.0081
+     },
+     {
+      "r": 20.0,
+      "ang": 260.0,
+      "sola": 0.0203,
+      "sumada": 0.0081
+     },
+     {
+      "r": 20.0,
+      "ang": 280.0,
+      "sola": 0.0188,
+      "sumada": 0.0088
+     },
+     {
+      "r": 20.0,
+      "ang": 300.0,
+      "sola": 0.0207,
+      "sumada": 0.011
+     },
+     {
+      "r": 20.0,
+      "ang": 320.0,
+      "sola": 0.0244,
+      "sumada": 0.0116
+     },
+     {
+      "r": 20.0,
+      "ang": 340.0,
+      "sola": 0.026,
+      "sumada": 0.0113
+     },
+     {
+      "r": 40.0,
+      "ang": 0.0,
+      "sola": 0.0313,
+      "sumada": 0.0191
+     },
+     {
+      "r": 40.0,
+      "ang": 10.0,
+      "sola": 0.0369,
+      "sumada": 0.0225
+     },
+     {
+      "r": 40.0,
+      "ang": 20.0,
+      "sola": 0.0363,
+      "sumada": 0.0175
+     },
+     {
+      "r": 40.0,
+      "ang": 30.0,
+      "sola": 0.0376,
+      "sumada": 0.0188
+     },
+     {
+      "r": 40.0,
+      "ang": 40.0,
+      "sola": 0.0388,
+      "sumada": 0.0182
+     },
+     {
+      "r": 40.0,
+      "ang": 50.0,
+      "sola": 0.0394,
+      "sumada": 0.0182
+     },
+     {
+      "r": 40.0,
+      "ang": 60.0,
+      "sola": 0.0432,
+      "sumada": 0.0207
+     },
+     {
+      "r": 40.0,
+      "ang": 70.0,
+      "sola": 0.0379,
+      "sumada": 0.0166
+     },
+     {
+      "r": 40.0,
+      "ang": 80.0,
+      "sola": 0.0426,
+      "sumada": 0.0194
+     },
+     {
+      "r": 40.0,
+      "ang": 90.0,
+      "sola": 0.0432,
+      "sumada": 0.02
+     },
+     {
+      "r": 40.0,
+      "ang": 100.0,
+      "sola": 0.0448,
+      "sumada": 0.0219
+     },
+     {
+      "r": 40.0,
+      "ang": 110.0,
+      "sola": 0.0479,
+      "sumada": 0.0263
+     },
+     {
+      "r": 40.0,
+      "ang": 120.0,
+      "sola": 0.0413,
+      "sumada": 0.0247
+     },
+     {
+      "r": 40.0,
+      "ang": 130.0,
+      "sola": 0.0398,
+      "sumada": 0.0244
+     },
+     {
+      "r": 40.0,
+      "ang": 140.0,
+      "sola": 0.0423,
+      "sumada": 0.0251
+     },
+     {
+      "r": 40.0,
+      "ang": 150.0,
+      "sola": 0.0404,
+      "sumada": 0.0238
+     },
+     {
+      "r": 40.0,
+      "ang": 160.0,
+      "sola": 0.0435,
+      "sumada": 0.0269
+     },
+     {
+      "r": 40.0,
+      "ang": 170.0,
+      "sola": 0.041,
+      "sumada": 0.0247
+     },
+     {
+      "r": 40.0,
+      "ang": 180.0,
+      "sola": 0.0369,
+      "sumada": 0.0219
+     },
+     {
+      "r": 40.0,
+      "ang": 190.0,
+      "sola": 0.0363,
+      "sumada": 0.0225
+     },
+     {
+      "r": 40.0,
+      "ang": 200.0,
+      "sola": 0.0332,
+      "sumada": 0.02
+     },
+     {
+      "r": 40.0,
+      "ang": 210.0,
+      "sola": 0.0266,
+      "sumada": 0.0138
+     },
+     {
+      "r": 40.0,
+      "ang": 220.0,
+      "sola": 0.0254,
+      "sumada": 0.0125
+     },
+     {
+      "r": 40.0,
+      "ang": 230.0,
+      "sola": 0.0288,
+      "sumada": 0.016
+     },
+     {
+      "r": 40.0,
+      "ang": 240.0,
+      "sola": 0.0275,
+      "sumada": 0.0163
+     },
+     {
+      "r": 40.0,
+      "ang": 250.0,
+      "sola": 0.0279,
+      "sumada": 0.0179
+     },
+     {
+      "r": 40.0,
+      "ang": 260.0,
+      "sola": 0.0238,
+      "sumada": 0.0144
+     },
+     {
+      "r": 40.0,
+      "ang": 270.0,
+      "sola": 0.0238,
+      "sumada": 0.0153
+     },
+     {
+      "r": 40.0,
+      "ang": 280.0,
+      "sola": 0.0241,
+      "sumada": 0.0169
+     },
+     {
+      "r": 40.0,
+      "ang": 290.0,
+      "sola": 0.026,
+      "sumada": 0.0157
+     },
+     {
+      "r": 40.0,
+      "ang": 300.0,
+      "sola": 0.031,
+      "sumada": 0.0182
+     },
+     {
+      "r": 40.0,
+      "ang": 310.0,
+      "sola": 0.0291,
+      "sumada": 0.0169
+     },
+     {
+      "r": 40.0,
+      "ang": 320.0,
+      "sola": 0.0266,
+      "sumada": 0.015
+     },
+     {
+      "r": 40.0,
+      "ang": 330.0,
+      "sola": 0.0291,
+      "sumada": 0.0153
+     },
+     {
+      "r": 40.0,
+      "ang": 340.0,
+      "sola": 0.0294,
+      "sumada": 0.016
+     },
+     {
+      "r": 40.0,
+      "ang": 350.0,
+      "sola": 0.0344,
+      "sumada": 0.0207
+     }
+    ]
+   }
+  },
+  "osm": {
+   "zona_ha": 1261.65,
+   "quitable_ha": 1261.65,
+   "zona_s": 0.06,
+   "guarda_protege_ha": 0.0,
+   "referencia_en_zona_ha": 0.47,
+   "referencia_en_zona_pct": 0.0018,
+   "local_1km": {
+    "acierta_ha": 1281.2
+   },
+   "sola": {
+    "ha_base": 19919.5418,
+    "ha": 19875.5121,
+    "quitada_ha": 44.0296,
+    "anadida_ha": 0.0,
+    "sobra_quitada_ha": 6.0467,
+    "real_perdido_ha": 3.6398,
+    "perdida_pct": 0.0194,
+    "acierta_ha": 18753.3431,
+    "perdida_local_1km_pct": 0.284
+   },
+   "sumada": {
+    "ha_base": 19873.1639,
+    "ha": 19859.3092,
+    "quitada_ha": 13.8547,
+    "anadida_ha": 0.0,
+    "sobra_quitada_ha": 1.7025,
+    "real_perdido_ha": 1.5851,
+    "perdida_pct": 0.0085,
+    "acierta_ha": 18746.4158,
+    "perdida_local_1km_pct": 0.124
+   },
+   "congelada": {
+    "zona_px_distintos": 0,
+    "zona_px": 21491,
+    "sola_px_distintos": 0,
+    "sumada_px_distintos": 0
+   },
+   "desplazado": {
+    "peor": {
+     "sola@20": {
+      "perdida_pct": 0.0319,
+      "ang": 80.0
+     },
+     "sola@20_cardinales": {
+      "perdida_pct": 0.0288,
+      "ang": 180.0
+     },
+     "sola@40": {
+      "perdida_pct": 0.067,
+      "ang": 100.0
+     },
+     "sola@40_cardinales": {
+      "perdida_pct": 0.0657,
+      "ang": 90.0
+     },
+     "sumada@20": {
+      "perdida_pct": 0.0141,
+      "ang": 80.0
+     },
+     "sumada@20_cardinales": {
+      "perdida_pct": 0.0128,
+      "ang": 180.0
+     },
+     "sumada@40": {
+      "perdida_pct": 0.0457,
+      "ang": 100.0
+     },
+     "sumada@40_cardinales": {
+      "perdida_pct": 0.0438,
+      "ang": 90.0
+     }
+    },
+    "mascaras_distintas": 54,
+    "n": 54,
+    "filas": [
+     {
+      "r": 20.0,
+      "ang": 0.0,
+      "sola": 0.0266,
+      "sumada": 0.0103
+     },
+     {
+      "r": 20.0,
+      "ang": 20.0,
+      "sola": 0.026,
+      "sumada": 0.0097
+     },
+     {
+      "r": 20.0,
+      "ang": 40.0,
+      "sola": 0.0272,
+      "sumada": 0.01
+     },
+     {
+      "r": 20.0,
+      "ang": 60.0,
+      "sola": 0.0291,
+      "sumada": 0.01
+     },
+     {
+      "r": 20.0,
+      "ang": 80.0,
+      "sola": 0.0319,
+      "sumada": 0.0141
+     },
+     {
+      "r": 20.0,
+      "ang": 100.0,
+      "sola": 0.0294,
+      "sumada": 0.0125
+     },
+     {
+      "r": 20.0,
+      "ang": 120.0,
+      "sola": 0.0291,
+      "sumada": 0.0122
+     },
+     {
+      "r": 20.0,
+      "ang": 140.0,
+      "sola": 0.0275,
+      "sumada": 0.0128
+     },
+     {
+      "r": 20.0,
+      "ang": 160.0,
+      "sola": 0.0285,
+      "sumada": 0.0138
+     },
+     {
+      "r": 20.0,
+      "ang": 180.0,
+      "sola": 0.0288,
+      "sumada": 0.0128
+     },
+     {
+      "r": 20.0,
+      "ang": 200.0,
+      "sola": 0.0263,
+      "sumada": 0.0106
+     },
+     {
+      "r": 20.0,
+      "ang": 220.0,
+      "sola": 0.0219,
+      "sumada": 0.0103
+     },
+     {
+      "r": 20.0,
+      "ang": 240.0,
+      "sola": 0.0219,
+      "sumada": 0.0103
+     },
+     {
+      "r": 20.0,
+      "ang": 260.0,
+      "sola": 0.0166,
+      "sumada": 0.0085
+     },
+     {
+      "r": 20.0,
+      "ang": 280.0,
+      "sola": 0.0194,
+      "sumada": 0.0097
+     },
+     {
+      "r": 20.0,
+      "ang": 300.0,
+      "sola": 0.0172,
+      "sumada": 0.0072
+     },
+     {
+      "r": 20.0,
+      "ang": 320.0,
+      "sola": 0.02,
+      "sumada": 0.0075
+     },
+     {
+      "r": 20.0,
+      "ang": 340.0,
+      "sola": 0.0235,
+      "sumada": 0.0097
+     },
+     {
+      "r": 40.0,
+      "ang": 0.0,
+      "sola": 0.0366,
+      "sumada": 0.0188
+     },
+     {
+      "r": 40.0,
+      "ang": 10.0,
+      "sola": 0.0391,
+      "sumada": 0.0207
+     },
+     {
+      "r": 40.0,
+      "ang": 20.0,
+      "sola": 0.0407,
+      "sumada": 0.0219
+     },
+     {
+      "r": 40.0,
+      "ang": 30.0,
+      "sola": 0.0423,
+      "sumada": 0.0225
+     },
+     {
+      "r": 40.0,
+      "ang": 40.0,
+      "sola": 0.0454,
+      "sumada": 0.0257
+     },
+     {
+      "r": 40.0,
+      "ang": 50.0,
+      "sola": 0.0495,
+      "sumada": 0.0279
+     },
+     {
+      "r": 40.0,
+      "ang": 60.0,
+      "sola": 0.0529,
+      "sumada": 0.0316
+     },
+     {
+      "r": 40.0,
+      "ang": 70.0,
+      "sola": 0.0551,
+      "sumada": 0.0332
+     },
+     {
+      "r": 40.0,
+      "ang": 80.0,
+      "sola": 0.0614,
+      "sumada": 0.0385
+     },
+     {
+      "r": 40.0,
+      "ang": 90.0,
+      "sola": 0.0657,
+      "sumada": 0.0438
+     },
+     {
+      "r": 40.0,
+      "ang": 100.0,
+      "sola": 0.067,
+      "sumada": 0.0457
+     },
+     {
+      "r": 40.0,
+      "ang": 110.0,
+      "sola": 0.0664,
+      "sumada": 0.0445
+     },
+     {
+      "r": 40.0,
+      "ang": 120.0,
+      "sola": 0.062,
+      "sumada": 0.0407
+     },
+     {
+      "r": 40.0,
+      "ang": 130.0,
+      "sola": 0.0601,
+      "sumada": 0.0391
+     },
+     {
+      "r": 40.0,
+      "ang": 140.0,
+      "sola": 0.0554,
+      "sumada": 0.0382
+     },
+     {
+      "r": 40.0,
+      "ang": 150.0,
+      "sola": 0.0507,
+      "sumada": 0.0341
+     },
+     {
+      "r": 40.0,
+      "ang": 160.0,
+      "sola": 0.0466,
+      "sumada": 0.031
+     },
+     {
+      "r": 40.0,
+      "ang": 170.0,
+      "sola": 0.0454,
+      "sumada": 0.0285
+     },
+     {
+      "r": 40.0,
+      "ang": 180.0,
+      "sola": 0.0423,
+      "sumada": 0.0238
+     },
+     {
+      "r": 40.0,
+      "ang": 190.0,
+      "sola": 0.0369,
+      "sumada": 0.0216
+     },
+     {
+      "r": 40.0,
+      "ang": 200.0,
+      "sola": 0.0347,
+      "sumada": 0.0194
+     },
+     {
+      "r": 40.0,
+      "ang": 210.0,
+      "sola": 0.0326,
+      "sumada": 0.0172
+     },
+     {
+      "r": 40.0,
+      "ang": 220.0,
+      "sola": 0.0297,
+      "sumada": 0.0157
+     },
+     {
+      "r": 40.0,
+      "ang": 230.0,
+      "sola": 0.025,
+      "sumada": 0.0135
+     },
+     {
+      "r": 40.0,
+      "ang": 240.0,
+      "sola": 0.0241,
+      "sumada": 0.011
+     },
+     {
+      "r": 40.0,
+      "ang": 250.0,
+      "sola": 0.021,
+      "sumada": 0.0094
+     },
+     {
+      "r": 40.0,
+      "ang": 260.0,
+      "sola": 0.0194,
+      "sumada": 0.0094
+     },
+     {
+      "r": 40.0,
+      "ang": 270.0,
+      "sola": 0.0194,
+      "sumada": 0.0106
+     },
+     {
+      "r": 40.0,
+      "ang": 280.0,
+      "sola": 0.021,
+      "sumada": 0.01
+     },
+     {
+      "r": 40.0,
+      "ang": 290.0,
+      "sola": 0.0225,
+      "sumada": 0.0097
+     },
+     {
+      "r": 40.0,
+      "ang": 300.0,
+      "sola": 0.0219,
+      "sumada": 0.011
+     },
+     {
+      "r": 40.0,
+      "ang": 310.0,
+      "sola": 0.0219,
+      "sumada": 0.0119
+     },
+     {
+      "r": 40.0,
+      "ang": 320.0,
+      "sola": 0.0238,
+      "sumada": 0.0125
+     },
+     {
+      "r": 40.0,
+      "ang": 330.0,
+      "sola": 0.0282,
+      "sumada": 0.0141
+     },
+     {
+      "r": 40.0,
+      "ang": 340.0,
+      "sola": 0.0329,
+      "sumada": 0.0166
+     },
+     {
+      "r": 40.0,
+      "ang": 350.0,
+      "sola": 0.0357,
+      "sumada": 0.0175
+     }
+    ]
+   }
+  }
+ },
+ "par": "la-mierla-guadalajara",
+ "escala": "reg",
+ "georref": "examen",
+ "registro_examen": {
+  "px_m": 24.29,
+  "residuo_m": 9.28
+ },
+ "carga_s": 1.02,
+ "cobertura_gsw": 1.0
+}

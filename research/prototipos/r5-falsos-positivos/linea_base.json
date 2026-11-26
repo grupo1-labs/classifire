@@ -1,0 +1,276 @@
+{
+ "24jul": {
+  "bandas": {
+   "quemado": {
+    "iou": 0.7088,
+    "dice": 0.8296,
+    "ce": 0.1362,
+    "oe": 0.202,
+    "area_err_pct": -6.2049,
+    "a_pred_ha": 7736.04,
+    "a_ref_ha": 8247.8125,
+    "iou_sin_borde": 0.7672,
+    "fp_fuera_ha": 2907.6,
+    "fp_fuera_componentes": 7349,
+    "fp_fuera_ha_grandes": 2168.1,
+    "gris_ha": 5287.7,
+    "gris_en_quemado_ems_ha": 4554.8
+   },
+   "fuego": {
+    "px": 20935,
+    "px_dominio": 5418,
+    "llamas_40m": "9/9",
+    "frente_40m": 1.0,
+    "media_ems_a_nosotros_m": 1.1,
+    "fp_fuera_px": 0,
+    "fp_fuera_componentes": 0,
+    "px_gris": 15517
+   }
+  },
+  "png": {
+   "quemado": {
+    "iou": 0.7087,
+    "dice": 0.8295,
+    "ce": 0.1363,
+    "oe": 0.2021,
+    "area_err_pct": -6.2054,
+    "a_pred_ha": 7736.0,
+    "a_ref_ha": 8247.8125,
+    "iou_sin_borde": 0.767,
+    "fp_fuera_ha": 2931.2,
+    "fp_fuera_componentes": 7687,
+    "fp_fuera_ha_grandes": 2169.8,
+    "gris_ha": 5290.0,
+    "gris_en_quemado_ems_ha": 4557.0
+   },
+   "fuego": {
+    "px": 21245,
+    "px_dominio": 5466,
+    "llamas_40m": "9/9",
+    "frente_40m": 1.0,
+    "media_ems_a_nosotros_m": 0.0,
+    "fp_fuera_px": 152,
+    "fp_fuera_componentes": 21,
+    "px_gris": 15627
+   }
+  },
+  "jpg90": {
+   "quemado": {
+    "iou": 0.7127,
+    "dice": 0.8323,
+    "ce": 0.1295,
+    "oe": 0.2028,
+    "area_err_pct": -7.0265,
+    "a_pred_ha": 7668.28,
+    "a_ref_ha": 8247.8125,
+    "iou_sin_borde": 0.7787,
+    "fp_fuera_ha": 2479.3,
+    "fp_fuera_componentes": 5311,
+    "fp_fuera_ha_grandes": 1823.8,
+    "gris_ha": 5097.2,
+    "gris_en_quemado_ems_ha": 4487.5
+   },
+   "fuego": {
+    "px": 17105,
+    "px_dominio": 3663,
+    "llamas_40m": "9/9",
+    "frente_40m": 1.0,
+    "media_ems_a_nosotros_m": 0.1,
+    "fp_fuera_px": 363,
+    "fp_fuera_componentes": 92,
+    "px_gris": 13079
+   }
+  },
+  "png60": {
+   "quemado": {
+    "iou": 0.7128,
+    "dice": 0.8323,
+    "ce": 0.1346,
+    "oe": 0.1983,
+    "area_err_pct": -5.9102,
+    "a_pred_ha": 7746.12,
+    "a_ref_ha": 8232.6874,
+    "iou_sin_borde": 0.7715,
+    "fp_fuera_ha": 2921.4,
+    "fp_fuera_componentes": 2324,
+    "fp_fuera_ha_grandes": 2405.9,
+    "gris_ha": 5287.0,
+    "gris_en_quemado_ems_ha": 4551.5
+   },
+   "fuego": {
+    "px": 2534,
+    "px_dominio": 626,
+    "llamas_40m": "10/10",
+    "frente_40m": 1.0,
+    "media_ems_a_nosotros_m": 0.0,
+    "fp_fuera_px": 15,
+    "fp_fuera_componentes": 5,
+    "px_gris": 1893
+   }
+  },
+  "jpg60": {
+   "quemado": {
+    "iou": 0.718,
+    "dice": 0.8359,
+    "ce": 0.1164,
+    "oe": 0.207,
+    "area_err_pct": -8.8487,
+    "a_pred_ha": 7504.2,
+    "a_ref_ha": 8232.6874,
+    "iou_sin_borde": 0.8092,
+    "fp_fuera_ha": 1292.4,
+    "fp_fuera_componentes": 584,
+    "fp_fuera_ha_grandes": 1196.6,
+    "gris_ha": 4844.2,
+    "gris_en_quemado_ems_ha": 4380.5
+   },
+   "fuego": {
+    "px": 1482,
+    "px_dominio": 216,
+    "llamas_40m": "5/10",
+    "frente_40m": 0.875,
+    "media_ems_a_nosotros_m": 11.7,
+    "fp_fuera_px": 20,
+    "fp_fuera_componentes": 8,
+    "px_gris": 1246
+   }
+  }
+ },
+ "26jul": {
+  "bandas": {
+   "quemado": {
+    "iou": 0.7613,
+    "dice": 0.8645,
+    "ce": 0.0728,
+    "oe": 0.1903,
+    "area_err_pct": -9.552,
+    "a_pred_ha": 15879.88,
+    "a_ref_ha": 17556.9075,
+    "iou_sin_borde": 0.8348,
+    "fp_fuera_ha": 2728.3,
+    "fp_fuera_componentes": 5440,
+    "fp_fuera_ha_grandes": 2184.3,
+    "gris_ha": 5.0,
+    "gris_en_quemado_ems_ha": 2.2
+   },
+   "fuego": {
+    "px": 5189,
+    "px_dominio": 5189,
+    "llamas_40m": "18/22",
+    "frente_40m": 0.931,
+    "media_ems_a_nosotros_m": 8.9,
+    "fp_fuera_px": 1,
+    "fp_fuera_componentes": 1,
+    "px_gris": 0
+   }
+  },
+  "png": {
+   "quemado": {
+    "iou": 0.7615,
+    "dice": 0.8646,
+    "ce": 0.0726,
+    "oe": 0.1902,
+    "area_err_pct": -9.5574,
+    "a_pred_ha": 15878.92,
+    "a_ref_ha": 17556.9075,
+    "iou_sin_borde": 0.835,
+    "fp_fuera_ha": 2773.1,
+    "fp_fuera_componentes": 5978,
+    "fp_fuera_ha_grandes": 2177.1,
+    "gris_ha": 4.9,
+    "gris_en_quemado_ems_ha": 2.2
+   },
+   "fuego": {
+    "px": 5269,
+    "px_dominio": 5251,
+    "llamas_40m": "18/22",
+    "frente_40m": 0.931,
+    "media_ems_a_nosotros_m": 8.6,
+    "fp_fuera_px": 19,
+    "fp_fuera_componentes": 6,
+    "px_gris": 0
+   }
+  },
+  "jpg90": {
+   "quemado": {
+    "iou": 0.7436,
+    "dice": 0.8529,
+    "ce": 0.0784,
+    "oe": 0.2062,
+    "area_err_pct": -10.7945,
+    "a_pred_ha": 15661.72,
+    "a_ref_ha": 17556.9075,
+    "iou_sin_borde": 0.8467,
+    "fp_fuera_ha": 2874.5,
+    "fp_fuera_componentes": 7021,
+    "fp_fuera_ha_grandes": 1997.3,
+    "gris_ha": 3.1,
+    "gris_en_quemado_ems_ha": 1.9
+   },
+   "fuego": {
+    "px": 4584,
+    "px_dominio": 4082,
+    "llamas_40m": "8/22",
+    "frente_40m": 0.723,
+    "media_ems_a_nosotros_m": 47.6,
+    "fp_fuera_px": 511,
+    "fp_fuera_componentes": 140,
+    "px_gris": 0
+   }
+  },
+  "png60": {
+   "quemado": {
+    "iou": 0.7577,
+    "dice": 0.8621,
+    "ce": 0.0817,
+    "oe": 0.1876,
+    "area_err_pct": -9.373,
+    "a_pred_ha": 15910.56,
+    "a_ref_ha": 17556.0863,
+    "iou_sin_borde": 0.8235,
+    "fp_fuera_ha": 2786.0,
+    "fp_fuera_componentes": 1853,
+    "fp_fuera_ha_grandes": 2372.0,
+    "gris_ha": 5.0,
+    "gris_en_quemado_ems_ha": 3.2
+   },
+   "fuego": {
+    "px": 598,
+    "px_dominio": 598,
+    "llamas_40m": "10/22",
+    "frente_40m": 0.867,
+    "media_ems_a_nosotros_m": 15.8,
+    "fp_fuera_px": 0,
+    "fp_fuera_componentes": 0,
+    "px_gris": 0
+   }
+  },
+  "jpg60": {
+   "quemado": {
+    "iou": 0.7317,
+    "dice": 0.8451,
+    "ce": 0.0778,
+    "oe": 0.2201,
+    "area_err_pct": -13.3675,
+    "a_pred_ha": 15209.28,
+    "a_ref_ha": 17556.0863,
+    "iou_sin_borde": 0.8757,
+    "fp_fuera_ha": 1611.4,
+    "fp_fuera_componentes": 971,
+    "fp_fuera_ha_grandes": 1431.0,
+    "gris_ha": 3.2,
+    "gris_en_quemado_ems_ha": 2.5
+   },
+   "fuego": {
+    "px": 339,
+    "px_dominio": 279,
+    "llamas_40m": "1/22",
+    "frente_40m": 0.205,
+    "media_ems_a_nosotros_m": 1695.7,
+    "fp_fuera_px": 60,
+    "fp_fuera_componentes": 21,
+    "px_gris": 0
+   }
+  }
+ }
+}

@@ -1,0 +1,143 @@
+{
+ "par": "madrid-avila",
+ "escala": "reg",
+ "scale_m": 12.346,
+ "filter_scale_m": 12.346,
+ "px_ha": 0.015243551,
+ "ems": {
+  "quemado_ha": 17540.5,
+  "perimetro_ha": 19079.6,
+  "islas_ha": 1539.1,
+  "islas_n": 4372,
+  "inciertas_ha": 0.0,
+  "k": 3
+ },
+ "app": {
+  "quemado_ha": 15016.1,
+  "dentro_linea_ha": 22664.3,
+  "huecos_linea_ha": 7654.3,
+  "error_vs_ems_quemado_pct": -14.4,
+  "error_vs_ems_perimetro_pct": -21.3,
+  "linea_vs_ems_perimetro_pct": 18.8,
+  "linea_vs_ems_quemado_pct": 29.2,
+  "recall_quemado": 0.772,
+  "precision_quemado": 0.902
+ },
+ "islas": {
+  "recall": 0.584,
+  "precision": 0.183,
+  "sin_marcar_dentro_perimetro_ems_ha": 4899.2,
+  "precision_huecos_linea": 0.606,
+  "por_clase": {
+   "< 1 ha": {
+    "n": 4125,
+    "ha": 522.1,
+    "sin_marcar_ha": 169.3,
+    "recall": 0.324,
+    "marcado_por": {
+     "probable": 10.8,
+     "posible": 171.4,
+     "suelto": 0.5,
+     "cierre": 170.1
+    },
+    "nbr_crudo_ha": 183.9,
+    "sin_marcar_dentro_linea_ha": 147.0,
+    "encontradas": 1264
+   },
+   "1–10 ha": {
+    "n": 227,
+    "ha": 572.5,
+    "sin_marcar_ha": 365.6,
+    "recall": 0.639,
+    "marcado_por": {
+     "probable": 5.7,
+     "posible": 89.7,
+     "suelto": 0.0,
+     "cierre": 111.5
+    },
+    "nbr_crudo_ha": 97.6,
+    "sin_marcar_dentro_linea_ha": 349.2,
+    "encontradas": 139
+   },
+   "10–50 ha": {
+    "n": 19,
+    "ha": 388.6,
+    "sin_marcar_ha": 322.8,
+    "recall": 0.831,
+    "marcado_por": {
+     "probable": 0.8,
+     "posible": 31.5,
+     "suelto": 0.0,
+     "cierre": 33.6
+    },
+    "nbr_crudo_ha": 35.9,
+    "sin_marcar_dentro_linea_ha": 288.2,
+    "encontradas": 17
+   },
+   "≥ 50 ha": {
+    "n": 1,
+    "ha": 55.9,
+    "sin_marcar_ha": 40.8,
+    "recall": 0.73,
+    "marcado_por": {
+     "probable": 0.0,
+     "posible": 10.1,
+     "suelto": 0.0,
+     "cierre": 5.0
+    },
+    "nbr_crudo_ha": 12.0,
+    "sin_marcar_dentro_linea_ha": 40.8,
+    "encontradas": 1
+   }
+  }
+ },
+ "propuestas": {
+  "P1": {
+   "islas_ha": 8852.5,
+   "precision": 0.633,
+   "precision_isla": 0.099,
+   "cobertura": 0.567,
+   "vs_ems_islas_pct": 475.2,
+   "islas_n_1ha": 395
+  },
+  "P2": {
+   "islas_ha": 2560.2,
+   "precision": 0.882,
+   "precision_isla": 0.125,
+   "cobertura": 0.208,
+   "vs_ems_islas_pct": 66.3,
+   "islas_n_1ha": 646
+  },
+  "P4": {
+   "islas_ha": 3170.8,
+   "precision": 0.9,
+   "precision_isla": 0.076,
+   "cobertura": 0.157,
+   "vs_ems_islas_pct": 106.0,
+   "recall_islas": 0.618,
+   "quemado_ha": 14786.6,
+   "error_vs_ems_quemado_pct": -15.7,
+   "pierde_acierto_pct": 0.47,
+   "quita_ha": 229.5,
+   "previa": "data/external/sentinel2/sierra-oeste-2026/2026-07-16_S2A",
+   "sin_previa_dentro_pct": 0.4
+  },
+  "P3": {
+   "islas_ha": 2577.5,
+   "precision": 0.882,
+   "precision_isla": 0.128,
+   "cobertura": 0.214,
+   "vs_ems_islas_pct": 67.5,
+   "recall_islas": 0.589,
+   "quemado_ha": 14998.8,
+   "error_vs_ems_quemado_pct": -14.5,
+   "pierde_acierto_pct": 0.02,
+   "quita_ha": 17.3
+  }
+ },
+ "tiempos": {
+  "ems_s": 14.8,
+  "linea_s": 0.25,
+  "total_s": 39.8
+ }
+}

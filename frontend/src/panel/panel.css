@@ -1,0 +1,682 @@
+/* La columna de la derecha y la ficha de lo elegido, desde la maqueta del cliente final (`#b-col`,
+   `situacionHTML()`, `listaB()`, `mensajes()` y `#b-insp`). En el móvil, la columna es la hoja de abajo. */
+
+.column {
+  position: absolute;
+  top: 58px;
+  right: 10px;
+  bottom: 36px;
+  z-index: 6;
+  display: flex;
+  width: 368px;
+  flex-direction: column;
+  overflow: hidden;
+}
+.column-scroll {
+  flex: 1;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.sheet-handle {
+  display: none;
+}
+.section {
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--rule);
+}
+.section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 9px;
+}
+.section-head .caps {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--ink);
+}
+.section-head .caps::before {
+  content: '';
+  width: 3px;
+  height: 11px;
+  background: var(--accent);
+}
+.section-head .num {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+/* La Situación: cuatro cifras con su horquilla en una barra. */
+.tiles {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1px;
+  border: 1px solid var(--rule);
+  background: var(--rule);
+}
+.tile {
+  min-width: 0;
+  padding: 9px 10px 8px;
+  background: rgb(13 15 17 / 0.55);
+}
+.tile-label {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 6px;
+  color: var(--muted);
+  font: 600 10.5px/1.2 var(--font-label);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.tile-label span {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.tile-value {
+  margin: 6px 0 4px;
+  font: 500 22px/1 var(--font-mono);
+  letter-spacing: -0.03em;
+  white-space: nowrap;
+}
+.tile-value small {
+  margin-left: 4px;
+  color: var(--muted);
+  font: 500 12px/1 var(--font-sans);
+  letter-spacing: 0;
+}
+/* Hasta dos líneas: con una, la del humo («cubre 30 núcleos · ≈ 26.855 hab») se cortaba. */
+.tile-sub {
+  display: -webkit-box;
+  overflow: hidden;
+  color: var(--muted);
+  font: 400 10.5px/1.3 var(--font-mono);
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+.range {
+  position: relative;
+  height: 4px;
+  margin: 7px 0 5px;
+  background: rgb(232 234 236 / 0.08);
+}
+.range span {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  background: rgb(47 196 207 / 0.45);
+}
+.range b {
+  position: absolute;
+  top: -3px;
+  width: 2px;
+  height: 10px;
+  background: var(--ink);
+}
+.toward {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin: 3px 0 2px;
+  font: 500 11px var(--font-mono);
+}
+.toward svg {
+  width: 14px;
+  height: 14px;
+}
+.mini-legend {
+  display: none;
+}
+
+/* Las muestras de color de los datos, como las de la leyenda. */
+.sw {
+  display: inline-block;
+  width: 14px;
+  height: 10px;
+  flex: none;
+  vertical-align: -1px;
+}
+.sw-perimeter {
+  height: 3px;
+  background: var(--data-burned);
+  vertical-align: 2px;
+}
+.sw-burned {
+  outline: 1px solid rgb(200 30 110 / 0.5);
+  background: rgb(110 16 60 / 0.85);
+}
+.sw-fire {
+  background: var(--data-fire);
+}
+.sw-smoke {
+  background: repeating-linear-gradient(135deg, rgb(220 220 220 / 0.9) 0 1.5px, transparent 1.5px 4px);
+}
+.sw-settlement {
+  width: 9px;
+  height: 9px;
+  margin: 0 3px;
+  background: #fff;
+  transform: rotate(45deg);
+}
+.sw-settlement.inside {
+  background: var(--data-burned);
+}
+
+/* Parte y comunicado, plegado (tecla P). */
+.fold {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--ink);
+  cursor: pointer;
+}
+.fold .arrow {
+  display: inline-block;
+  color: var(--accent);
+  font-size: 10px;
+  transition: transform 0.15s;
+}
+.fold[aria-expanded='true'] .arrow {
+  transform: rotate(90deg);
+}
+.exports {
+  display: flex;
+  gap: 6px;
+}
+.exports .btn {
+  height: 26px;
+  padding: 0 9px;
+  font-size: 11.5px;
+}
+.subtabs {
+  display: flex;
+  gap: 16px;
+  margin: 10px 0 8px;
+  border-bottom: 1px solid var(--rule);
+}
+.subtabs button {
+  margin-bottom: -1px;
+  padding: 5px 0 6px;
+  border-bottom: 2px solid transparent;
+  color: var(--muted);
+  font: 600 11px/1 var(--font-label);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+.subtabs button[aria-selected='true'] {
+  border-bottom-color: var(--accent);
+  color: var(--ink);
+}
+.sitrep {
+  max-height: 320px;
+  margin: 0;
+  padding: 10px 11px;
+  overflow: auto;
+  border: 1px solid var(--rule);
+  background: rgb(0 0 0 / 0.38);
+  color: #d4d8dc;
+  font: 400 10.5px/1.55 var(--font-mono);
+  white-space: pre;
+}
+.phrase {
+  padding: 9px 11px;
+  border-left: 2px solid var(--accent-fill);
+  background: rgb(232 234 236 / 0.04);
+  color: #d4d8dc;
+  font-size: 12.5px;
+  line-height: 1.45;
+}
+.messages-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 9px;
+}
+
+/* Zonas · Núcleos. */
+.tabs {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  margin: -2px -14px 0;
+  padding: 0 14px;
+  border-bottom: 1px solid var(--rule);
+  background: rgb(13 15 17 / 0.96);
+}
+.tabs button {
+  flex: 1;
+  padding: 10px 0 9px;
+  border-bottom: 2px solid transparent;
+  color: var(--muted);
+  font: 600 11.5px/1 var(--font-label);
+  letter-spacing: 0.1em;
+  text-align: center;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+.tabs button span {
+  margin-left: 4px;
+  color: var(--dim);
+  font-family: var(--font-mono);
+  letter-spacing: 0;
+}
+.tabs button[aria-selected='true'] {
+  border-bottom-color: var(--accent);
+  color: var(--ink);
+}
+.tabs button[aria-selected='true'] span {
+  color: var(--accent);
+}
+.list {
+  margin: 0 -14px;
+}
+.row {
+  display: grid;
+  width: 100%;
+  grid-template-columns: 22px minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 14px;
+  border-bottom: 1px solid var(--rule);
+  text-align: left;
+  cursor: pointer;
+}
+.row:hover {
+  background: rgb(232 234 236 / 0.05);
+}
+.row[aria-pressed='true'] {
+  background: var(--accent-tint);
+  box-shadow: inset 2px 0 0 var(--accent);
+}
+.row .icon {
+  display: flex;
+  justify-content: center;
+}
+.row .name {
+  overflow: hidden;
+  font-size: 13.5px;
+  font-weight: 500;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.row .name small {
+  display: block;
+  color: var(--muted);
+  font: 400 11px/1.3 var(--font-mono);
+}
+.row .distance {
+  font: 500 12.5px/1 var(--font-mono);
+  text-align: right;
+  white-space: nowrap;
+}
+.row .bearing {
+  display: flex;
+  width: 44px;
+  align-items: center;
+  gap: 3px;
+  color: var(--muted);
+  font: 500 11px/1 var(--font-mono);
+}
+.row .bearing svg {
+  width: 13px;
+  height: 13px;
+}
+.row.zone {
+  grid-template-columns: minmax(0, 1fr) auto;
+  padding: 11px 14px;
+}
+.row.zone .name {
+  font: 600 15px/1.2 var(--font-sans);
+}
+.row.zone .name small {
+  margin-top: 3px;
+  font-size: 11.5px;
+  white-space: normal;
+}
+.row .go {
+  color: var(--accent);
+  font: 600 11.5px/1 var(--font-label);
+  letter-spacing: 0.1em;
+}
+.inside-tag {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 1px 4px;
+  background: var(--data-burned);
+  color: #fff;
+  font: 600 9.5px/1.2 var(--font-label);
+  letter-spacing: 0.08em;
+  vertical-align: 1px;
+}
+.smoke-mark {
+  display: inline-flex;
+  margin-left: 7px;
+  vertical-align: -1px;
+}
+.smoke-icon {
+  width: 18px;
+  height: 14px;
+  flex: none;
+  vertical-align: -2px;
+}
+.list-note {
+  padding: 9px 14px 12px;
+  color: var(--dim);
+  font-size: 11.5px;
+  line-height: 1.4;
+}
+/* En un día anterior de la línea de tiempo: las listas son las de la imagen. */
+.list-note.past {
+  padding-bottom: 4px;
+  color: var(--warning);
+}
+
+/* ── Lo de la línea de tiempo y las carreteras ─────────────────────────────────────────── */
+.row.road {
+  grid-template-columns: 52px minmax(0, 1fr) auto;
+}
+/* El escudo de una carretera: su código, en el amarillo de las carreteras del mapa; sin código, «s/c». */
+.shield {
+  display: inline-flex;
+  height: 18px;
+  flex: none;
+  align-items: center;
+  justify-self: start;
+  padding: 0 5px;
+  background: #ffd400;
+  color: #111;
+  font: 600 10.5px/1 var(--font-mono);
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+.shield.none {
+  border: 1px solid var(--rule-2);
+  background: transparent;
+  color: var(--muted);
+  font-family: var(--font-label);
+}
+.row .states {
+  display: flex;
+  gap: 7px;
+  color: var(--muted);
+  font: 500 11px/1 var(--font-mono);
+  white-space: nowrap;
+}
+.row .states span {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+.row .states .hot,
+.inspector-body dd.hot {
+  color: var(--data-fire);
+}
+.sw-road {
+  height: 4px;
+  background: #ffd400;
+  vertical-align: 1px;
+}
+.sw-cut {
+  width: 9px;
+  height: 9px;
+  border: 2px solid #ffd400;
+  border-radius: 50%;
+}
+.sw-near {
+  height: 3px;
+  background: repeating-linear-gradient(90deg, #ffd400 0 3px, transparent 3px 5px);
+  vertical-align: 2px;
+}
+/* Lo modelado: las bandas de llegada, el núcleo alcanzado (el rombo naranja) y el viento de esa hora. */
+.sw-bands {
+  width: 30px;
+  height: 8px;
+  background: linear-gradient(
+    to right,
+    rgb(189 0 38 / 0.9),
+    rgb(240 59 32 / 0.85),
+    rgb(253 141 60 / 0.8),
+    rgb(254 204 92 / 0.75)
+  );
+}
+.sw-threatened {
+  width: 9px;
+  height: 9px;
+  margin: 0 3px;
+  background: #ff7a1a;
+  box-shadow: 0 0 0 1.5px #fff;
+  transform: rotate(45deg);
+}
+.sw-wind {
+  width: 30px;
+  height: 6px;
+  background: linear-gradient(to right, rgb(110 200 255), #fff);
+}
+.tile.modeled .tile-value {
+  color: var(--warning);
+}
+.row .arrival {
+  display: block;
+  color: #ffb35c;
+}
+.column-note {
+  padding: 8px 14px;
+  border-top: 1px solid var(--rule);
+  color: var(--dim);
+  font-size: 11px;
+}
+.more {
+  padding: 8px 14px;
+}
+.more summary {
+  color: var(--muted);
+  font: 600 11px/1.8 var(--font-label);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+.more summary:hover {
+  color: var(--ink);
+}
+
+/* ── La ficha de lo elegido, arriba a la derecha del mapa, junto a la columna ─────────────────── */
+/* Dónde va: el rótulo de la línea de tiempo (shell.css) se aparta de ella con las mismas medidas. */
+.scene {
+  --ficha-derecha: 388px;
+  --ficha-ancho: 348px;
+}
+.inspector {
+  position: absolute;
+  top: var(--bajo-fichas, 96px);
+  right: var(--ficha-derecha);
+  z-index: 7;
+  width: var(--ficha-ancho);
+}
+.inspector-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 11px 12px 9px 14px;
+  border-bottom: 1px solid var(--rule);
+}
+.inspector-head > div {
+  min-width: 0;
+  flex: 1;
+}
+.inspector-head h2 {
+  margin-top: 4px;
+  font: 600 19px/1.15 var(--font-sans);
+}
+.inspector-head h2 small {
+  margin-left: 6px;
+  color: var(--muted);
+  font: 400 13px var(--font-sans);
+}
+.inspector-body {
+  display: grid;
+  grid-template-columns: 1fr 84px;
+  gap: 12px;
+  padding: 11px 14px 4px;
+}
+.inspector-body.single {
+  grid-template-columns: 1fr;
+}
+.inspector-body dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-content: start;
+  gap: 5px 10px;
+  margin: 0;
+  font-size: 12.5px;
+}
+.inspector-body dt {
+  color: var(--muted);
+  font: 600 11px/1.5 var(--font-label);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.inspector-body dd {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 1.5;
+}
+.inspector-body dd.text {
+  font-family: var(--font-sans);
+}
+.rose {
+  width: 84px;
+  height: 84px;
+}
+.inspector-head h2 .shield {
+  height: 21px;
+  margin-right: 8px;
+  font-size: 12px;
+  vertical-align: 3px;
+}
+.inspector-note {
+  padding: 4px 14px 0;
+  color: var(--dim);
+  font-size: 11.5px;
+  line-height: 1.4;
+}
+.inspector-actions {
+  display: flex;
+  gap: 6px;
+  padding: 10px 14px 13px;
+}
+.inspector-actions .btn {
+  height: 28px;
+  font-size: 12px;
+}
+
+/* ── El móvil: la columna es una hoja abajo, con tres alturas ──────────────────────────────────── */
+@media (max-width: 899px) {
+  .column {
+    top: auto;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: auto;
+    height: var(--hoja-h, 168px);
+    border-width: 1px 0 0;
+    clip-path: none;
+    background: rgb(13 15 17 / 0.94);
+    transition: height 0.25s ease;
+  }
+  /* Arrastrada, sigue al dedo sin retraso. */
+  .column.dragging {
+    transition: none;
+  }
+  .column.hud::before,
+  .column.hud::after {
+    display: none;
+  }
+  .sheet-handle {
+    display: flex;
+    height: 22px;
+    flex: none;
+    align-items: center;
+    justify-content: center;
+    cursor: grab;
+    touch-action: none;
+  }
+  .sheet-handle::before {
+    content: '';
+    width: 40px;
+    height: 4px;
+    background: var(--rule-2);
+  }
+  .section {
+    padding: 4px 14px 12px;
+  }
+  .section.situation .section-head {
+    display: none;
+  }
+  .tiles {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .tile {
+    padding: 7px 8px;
+  }
+  .tile.smoke,
+  .range {
+    display: none;
+  }
+  .tile-label {
+    font-size: 9.5px;
+    letter-spacing: 0.06em;
+  }
+  .tile-value {
+    margin: 5px 0 2px;
+    font-size: 17px;
+  }
+  .tile-value small {
+    margin-left: 2px;
+    font-size: 10.5px;
+  }
+  .tile-sub {
+    font-size: 9.5px;
+  }
+  .mini-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 3px 12px;
+    margin-top: 9px;
+    color: var(--muted);
+    font-size: 11.5px;
+  }
+  .mini-legend span {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .row {
+    padding: 11px 14px;
+  }
+  .tabs button {
+    padding: 12px 0 11px;
+  }
+  /* Sobre la hoja y, con la línea de tiempo, encima de ella. */
+  .inspector {
+    top: auto;
+    left: 8px;
+    right: 62px;
+    bottom: calc(var(--hoja-h, 168px) + 8px + var(--tiempo-alto, 0px));
+    width: auto;
+  }
+  .inspector-body {
+    grid-template-columns: 1fr 70px;
+  }
+  .rose {
+    width: 70px;
+    height: 70px;
+  }
+}

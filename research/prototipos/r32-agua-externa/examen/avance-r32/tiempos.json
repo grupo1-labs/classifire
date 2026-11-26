@@ -1,0 +1,124 @@
+{
+ "par": "madrid-avila",
+ "forma": [
+  6141,
+  9930
+ ],
+ "maquina": "debian",
+ "uptime_antes": "14:01:58 up 9 days, 15:43,  1 user,  load average: 3,20, 3,40, 3,34",
+ "zonas": {
+  "gsw_quitar": {
+   "leer_fuente": {
+    "s": [
+     0.594,
+     0.55,
+     0.57
+    ],
+    "mediana": 0.57
+   },
+   "leer_npz_en_rejilla": {
+    "s": [
+     0.042,
+     0.04,
+     0.041
+    ],
+    "mediana": 0.041
+   },
+   "bytes_fuente": 37799,
+   "bytes_npz_en_rejilla": 61357
+  },
+  "osm_quitar": {
+   "leer_fuente": {
+    "s": [
+     0.324,
+     0.33,
+     0.385
+    ],
+    "mediana": 0.33
+   },
+   "leer_npz_en_rejilla": {
+    "s": [
+     0.049,
+     0.039,
+     0.038
+    ],
+    "mediana": 0.039
+   },
+   "bytes_fuente": 2957189,
+   "bytes_npz_en_rejilla": 110733
+  }
+ },
+ "cadena": {
+  "sin": {
+   "carga_y_detectores_s": 8.06,
+   "carga_s": 3.63,
+   "detectores_s": {
+    "active_fire": 1.261,
+    "burned_area": 2.617,
+    "smoke": 0.551
+   },
+   "f1": {
+    "s": [
+     2.255,
+     2.023,
+     2.137
+    ],
+    "mediana": 2.137
+   },
+   "gsw_quitar": {
+    "s": [
+     2.55,
+     2.851,
+     2.605
+    ],
+    "mediana": 2.605,
+    "aplicar_mediana": 0.468
+   },
+   "osm_quitar": {
+    "s": [
+     3.023,
+     2.727,
+     2.621
+    ],
+    "mediana": 2.727,
+    "aplicar_mediana": 0.59
+   }
+  },
+  "reg": {
+   "carga_y_detectores_s": 8.12,
+   "carga_s": 3.34,
+   "detectores_s": {
+    "active_fire": 1.186,
+    "burned_area": 2.896,
+    "smoke": 0.694
+   },
+   "f1": {
+    "s": [
+     3.877,
+     3.553,
+     3.235
+    ],
+    "mediana": 3.553
+   },
+   "gsw_quitar": {
+    "s": [
+     3.586,
+     3.481,
+     3.315
+    ],
+    "mediana": 3.481,
+    "aplicar_mediana": -0.072
+   },
+   "osm_quitar": {
+    "s": [
+     3.3,
+     3.358,
+     3.354
+    ],
+    "mediana": 3.354,
+    "aplicar_mediana": -0.199
+   }
+  }
+ },
+ "uptime_despues": "14:03:12 up 9 days, 15:44,  1 user,  load average: 3,70, 3,51, 3,38"
+}

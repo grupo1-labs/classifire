@@ -1,0 +1,125 @@
+{
+ "par": "la-mierla-guadalajara",
+ "sam2": {
+  "segundos": 28.55,
+  "factor": 2,
+  "masas": 3,
+  "carpeta": "data/external/r32-agua/examen/final/enlaces/la-mierla-guadalajara",
+  "forma": [
+   1546,
+   2500
+  ],
+  "lado": 1288,
+  "hilos": 3,
+  "hecho": "2026-10-15 14:52:38"
+ },
+ "escalas": {
+  "sin": {
+   "zona_oscura_ha": 408.58,
+   "franja_px": 1,
+   "f1_orilla_lejos_ems_ha": 8.79,
+   "dentro_de_la_zona_ha": 0.0,
+   "en_la_franja_ha": 0.0,
+   "fuera_ha": 8.79,
+   "f1_dentro_de_agua_sam2_ha": 0.0,
+   "f1_real_dentro_de_agua_sam2_ha": 0.0
+  },
+  "reg": {
+   "zona_oscura_ha": 408.58,
+   "franja_px": 2,
+   "f1_orilla_lejos_ems_ha": 11.68,
+   "dentro_de_la_zona_ha": 0.0,
+   "en_la_franja_ha": 0.0,
+   "fuera_ha": 11.68,
+   "f1_dentro_de_agua_sam2_ha": 0.0,
+   "f1_real_dentro_de_agua_sam2_ha": 0.0
+  }
+ },
+ "agua_sam2_por_masa_ha": {
+  "33": [
+   "Embalse de Alcorlo",
+   448.87,
+   0.0,
+   {
+    "b12_mediana": 0.038,
+    "ndwi_mediana": -0.006,
+    "semilla_ha": 3.54
+   }
+  ],
+  "60": [
+   "Embalse de Beleña",
+   197.47,
+   0.0,
+   {
+    "b12_mediana": 0.03,
+    "ndwi_mediana": 0.118,
+    "semilla_ha": 26.43
+   }
+  ],
+  "57": [
+   "Embalse de Beleña",
+   15.99,
+   0.0,
+   {
+    "b12_mediana": 0.045,
+    "ndwi_mediana": -0.196,
+    "semilla_ha": 0.83
+   }
+  ],
+  "30": [
+   "Embalse de Alcorlo",
+   1.83,
+   0.0,
+   {
+    "b12_mediana": 0.071,
+    "ndwi_mediana": -0.177,
+    "semilla_ha": 0.0
+   }
+  ],
+  "35": [
+   "sin nombre en OSM; municipio: Semillas",
+   0.35,
+   0.0,
+   {
+    "b12_mediana": 0.149,
+    "ndwi_mediana": -0.4,
+    "semilla_ha": 0.0
+   }
+  ],
+  "32": [
+   "Embalse de Alcorlo",
+   0.18,
+   0.0,
+   {
+    "b12_mediana": 0.066,
+    "ndwi_mediana": -0.233,
+    "semilla_ha": 0.0
+   }
+  ],
+  "49": [
+   "sin nombre en OSM; municipio: Zarzuela de Jadraque",
+   0.06,
+   0.0,
+   {
+    "b12_mediana": 0.121,
+    "ndwi_mediana": -0.211,
+    "semilla_ha": 0.0
+   }
+  ],
+  "50": [
+   "sin nombre en OSM; municipio: Zarzuela de Jadraque",
+   0.65,
+   0.0,
+   {
+    "b12_mediana": 0.085,
+    "ndwi_mediana": -0.304,
+    "semilla_ha": 0.0
+   }
+  ]
+ },
+ "agua_sam2_ha": 477.67,
+ "agua_conocida_ha": 1370.63,
+ "agua_sam2_en_conocida_ha": 460.79,
+ "agua_sam2_fuera_de_conocida_ha": 16.87,
+ "agua_sam2_sobre_ems_ha": 0.0
+}

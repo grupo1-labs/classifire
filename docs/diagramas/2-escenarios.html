@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Los cuatro escenarios del reto</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Geist', system-ui, sans-serif; background: #f1f1ed; color: #002532; min-height: 100vh; padding: 3rem 2rem; }
+    .frame { max-width: 1200px; margin: 0 auto; }
+    .eyebrow { font-family: 'Geist Mono', ui-monospace, monospace; font-size: 0.66rem; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: #646459; margin-bottom: 0.5rem; }
+    h1 { font-family: 'Instrument Serif', serif; font-size: clamp(1.5rem, 2.4vw + 0.75rem, 2rem); font-weight: 400; letter-spacing: -0.02em; line-height: 1.15; margin-bottom: 1.5rem; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    svg { width: 100%; min-width: 1120px; display: block; }
+    @media print {
+      .diagram-container { overflow-x: visible; }
+      svg { min-width: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">2 · Los cuatro escenarios</p>
+    <h1>Dos preguntas, cuatro escenarios, una base común</h1>
+    <div class="diagram-container">
+      <svg viewBox="0 0 1120 640" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="escenarios-title escenarios-desc">
+        <title id="escenarios-title">Dos preguntas, cuatro escenarios, una base común</title>
+        <desc id="escenarios-desc">Matriz que cruza qué nos dan (solo imágenes o datos completos) con si podemos usar datos externos, dando cuatro escenarios; el escenario 1, solo dos imágenes, es la base que construimos primero.</desc>
+        <defs>
+          <marker id="axis-end" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0 0, 9 3.5, 0 7" fill="#002532"/></marker>
+          <marker id="axis-start" markerWidth="9" markerHeight="7" refX="1" refY="3.5" orient="auto"><polygon points="9 0, 0 3.5, 9 7" fill="#002532"/></marker>
+        </defs>
+
+        <rect width="100%" height="100%" fill="#f1f1ed"/>
+
+        <!-- Tinte del cuadrante base (abajo a la izquierda) -->
+        <rect x="160" y="300" width="400" height="240" fill="rgba(0,107,116,0.04)"/>
+
+        <!-- Escenario 3 · arriba izquierda -->
+        <rect x="200" y="100" width="320" height="160" rx="6" fill="rgba(0,37,50,0.04)" stroke="rgba(100,100,89,0.28)" stroke-width="1"/>
+        <text x="216" y="124" fill="#646459" font-size="8" font-weight="500" font-family="'Geist Mono', monospace" letter-spacing="0.18em">ESCENARIO 3</text>
+        <text x="216" y="158" fill="#002532" font-size="16" font-weight="600" font-family="'Geist', sans-serif">Datos completos</text>
+        <text x="216" y="194" fill="#646459" font-size="11" font-family="'Geist', sans-serif">Nos dan GeoTIFF o bandas. Base + índices</text>
+        <text x="216" y="210" fill="#646459" font-size="11" font-family="'Geist', sans-serif">reales, hectáreas exactas y mapa,</text>
+        <text x="216" y="226" fill="#646459" font-size="11" font-family="'Geist', sans-serif">sin nada de fuera.</text>
+
+        <!-- Escenario 4 · arriba derecha -->
+        <rect x="600" y="100" width="320" height="160" rx="6" fill="rgba(0,37,50,0.04)" stroke="rgba(100,100,89,0.28)" stroke-width="1"/>
+        <text x="616" y="124" fill="#646459" font-size="8" font-weight="500" font-family="'Geist Mono', monospace" letter-spacing="0.18em">ESCENARIO 4 · EL MEJOR CASO</text>
+        <text x="616" y="158" fill="#002532" font-size="16" font-weight="600" font-family="'Geist', sans-serif">Datos completos + públicos</text>
+        <text x="616" y="194" fill="#646459" font-size="11" font-family="'Geist', sans-serif">Todo: índices reales, mapa 3D, evolución</text>
+        <text x="616" y="210" fill="#646459" font-size="11" font-family="'Geist', sans-serif">en el tiempo, severidad, contexto</text>
+        <text x="616" y="226" fill="#646459" font-size="11" font-family="'Geist', sans-serif">e informe.</text>
+
+        <!-- Escenario 1 · abajo izquierda (BASE) -->
+        <rect x="200" y="340" width="320" height="160" rx="6" fill="rgba(0,176,189,0.10)" stroke="#006b74" stroke-width="1.2"/>
+        <text x="216" y="364" fill="#006b74" font-size="8" font-weight="600" font-family="'Geist Mono', monospace" letter-spacing="0.18em">ESCENARIO 1 · LA BASE · MÁS PROBABLE</text>
+        <text x="216" y="398" fill="#002532" font-size="16" font-weight="600" font-family="'Geist', sans-serif">Solo dos imágenes <tspan fill="#006b74" font-size="13">●</tspan></text>
+        <text x="216" y="434" fill="#646459" font-size="11" font-family="'Geist', sans-serif">Dos PNG/JPG y nada más. Detección en</text>
+        <text x="216" y="450" fill="#646459" font-size="11" font-family="'Geist', sans-serif">color, medidas en píxeles y visor de</text>
+        <text x="216" y="466" fill="#646459" font-size="11" font-family="'Geist', sans-serif">imagen. Todo lo demás se apoya aquí.</text>
+
+        <!-- Escenario 2 · abajo derecha -->
+        <rect x="600" y="340" width="320" height="160" rx="6" fill="rgba(0,37,50,0.04)" stroke="rgba(100,100,89,0.28)" stroke-width="1"/>
+        <text x="616" y="364" fill="#646459" font-size="8" font-weight="500" font-family="'Geist Mono', monospace" letter-spacing="0.18em">ESCENARIO 2</text>
+        <text x="616" y="398" fill="#002532" font-size="16" font-weight="600" font-family="'Geist', sans-serif">Imágenes + datos públicos</text>
+        <text x="616" y="434" fill="#646459" font-size="11" font-family="'Geist', sans-serif">Base + situamos las imágenes en el mapa</text>
+        <text x="616" y="450" fill="#646459" font-size="11" font-family="'Geist', sans-serif">casándolas con nuestras escenas:</text>
+        <text x="616" y="466" fill="#646459" font-size="11" font-family="'Geist', sans-serif">hectáreas, mapa 3D, evolución y contexto.</text>
+
+        <!-- Ejes -->
+        <line x1="160" y1="300" x2="960" y2="300" stroke="#002532" stroke-width="1.2" marker-start="url(#axis-start)" marker-end="url(#axis-end)"/>
+        <line x1="560" y1="60" x2="560" y2="540" stroke="#002532" stroke-width="1.2" marker-start="url(#axis-start)" marker-end="url(#axis-end)"/>
+
+        <!-- Etiquetas de eje -->
+        <text x="560" y="46" fill="#002532" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.18em">NOS DAN DATOS COMPLETOS</text>
+        <text x="560" y="560" fill="#002532" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.18em">NOS DAN SOLO IMÁGENES</text>
+        <text x="148" y="294" fill="#002532" font-size="9" font-family="'Geist Mono', monospace" text-anchor="end" letter-spacing="0.18em">SIN DATOS</text>
+        <text x="148" y="310" fill="#002532" font-size="9" font-family="'Geist Mono', monospace" text-anchor="end" letter-spacing="0.18em">EXTERNOS</text>
+        <text x="972" y="294" fill="#002532" font-size="9" font-family="'Geist Mono', monospace" text-anchor="start" letter-spacing="0.18em">CON DATOS</text>
+        <text x="972" y="310" fill="#002532" font-size="9" font-family="'Geist Mono', monospace" text-anchor="start" letter-spacing="0.18em">EXTERNOS</text>
+
+        <!-- Leyenda -->
+        <line x1="40" y1="588" x2="1080" y2="588" stroke="rgba(0,37,50,0.10)" stroke-width="0.8"/>
+        <rect x="40" y="604" width="16" height="16" rx="3" fill="rgba(0,176,189,0.10)" stroke="#006b74" stroke-width="1"/>
+        <text x="64" y="616" fill="#646459" font-size="8.5" font-family="'Geist', sans-serif">La base: se construye primero y sirve en los cuatro</text>
+        <rect x="320" y="604" width="16" height="16" rx="3" fill="rgba(0,37,50,0.04)" stroke="rgba(100,100,89,0.28)" stroke-width="1"/>
+        <text x="344" y="616" fill="#646459" font-size="8.5" font-family="'Geist', sans-serif">Mejoras que se activan según lo que recibamos</text>
+        <text x="600" y="616" fill="#646459" font-size="8.5" font-family="'Geist', sans-serif" font-style="italic">Al llegar las imágenes, el triaje (diagrama 3) decide en qué escenario estamos.</text>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

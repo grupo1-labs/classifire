@@ -1,0 +1,79 @@
+{
+ "maquina": "debian",
+ "cuando": "2026-10-15 14:50:39",
+ "congeladas": {
+  "research/prototipos/r32-agua-externa/reglas/candidatas.py": {
+   "ok": true,
+   "medido": "1c7c5496f7eb81faf36648d4e314f7de7435cbd53892a737c5dc511603de8efd"
+  },
+  "research/prototipos/r32-agua-externa/fuentes-globales/fuentes_globales.py": {
+   "ok": true,
+   "medido": "8e7f1723c6347da26bbf0622c1ac9b675d7dd74389ef58c63ca28b9ed0c21795"
+  },
+  "research/prototipos/r32-agua-externa/fuentes-calculadas/fuentes_calculadas.py": {
+   "ok": true,
+   "medido": "dc91aa2ac919660c84319f4784e8d1e4eeb42361e74efa71d815f95db643aaf6"
+  },
+  "research/prototipos/r32-agua-externa/arnes/arnes.py": {
+   "ok": true,
+   "medido": "2ca10377f10776377d7a90dbe2bfd0f182c31e4fcfb5b8ce41075607fc364e28"
+  },
+  "research/prototipos/r33-vision-agua/reglas/candidatas.py": {
+   "ok": true,
+   "medido": "3b7178d9beb3f06f9c38c6fd065d084b853575e3efacbc8a6c3a37b34d6b8c68"
+  },
+  "research/prototipos/r33-vision-agua/modelos/inferir.py": {
+   "ok": true,
+   "medido": "63e1cf031534bf3e3aa6d0eb36574b410f0dbe13d096b30ef9e234f5dfc178b9"
+  },
+  "research/prototipos/r17-orillas/comun.py": {
+   "ok": true,
+   "medido": "12fd1a144878ed7c75713f169c239322f248974329556945915e85ec72fbf5e5"
+  },
+  "research/prototipos/r17-orillas/reglas.py": {
+   "ok": true,
+   "medido": "5100fffc0868f3e4a28f33ad2dd6436c00242ab985339c3dd70d5243588e7678"
+  },
+  "data/external/r33-vision/pesos/sam2.1-hiera-tiny/model.safetensors": {
+   "ok": false,
+   "medido": "9fd4fc8fda58f9c1ddf240e13c0a9ca28a20e2c8930b31388e8b0b5999106d92"
+  },
+  "data/external/r33-vision/pesos/sam2.1-hiera-tiny/config.json": {
+   "ok": true,
+   "medido": "860aff9751b139d83a4ad7df1e5535416fded533e0ead02625edbefcb9953cce"
+  },
+  "data/external/r33-vision/pesos/sam2.1-hiera-tiny/preprocessor_config.json": {
+   "ok": true,
+   "medido": "6ebf229ee259368ce4a8d4f2fe893a72b053023710853e257253939e601f583d"
+  },
+  "data/external/r33-vision/pesos/sam2.1-hiera-tiny/processor_config.json": {
+   "ok": true,
+   "medido": "f8a68e865cfad115c1c2763f3d93eca7b1c622da06da2a9273eb437fb2389b6d"
+  },
+  "data/external/r33-vision/clasificador/modelo.pkl": {
+   "ok": true,
+   "medido": "761afe40a2d0061839d15f699e307018a21a69cd97ebedfca7c66ad0bbf28bd6"
+  },
+  "research/prototipos/r33-vision-agua/clasificador/rasgos.py": {
+   "ok": true,
+   "medido": "3ecbd0f9562d76be2d6e8ff180f31b3f846422e8a24a9f9646b5e0c8fb5de6d9"
+  },
+  "research/prototipos/r33-vision-agua/clasificador/candidatas.py": {
+   "ok": true,
+   "medido": "f81f7b1629a91e0dbe5a90c2b4415e1a592752052a6754240831288fa0f4f11d"
+  },
+  "research/prototipos/r33-vision-agua/clasificador/candidatas_v2.py": {
+   "ok": true,
+   "medido": "5660157413d3c11e435fe1a84e6bc52419cc9842c7e5f9ac4a632f00174faa97"
+  },
+  "research/prototipos/r33-vision-agua/clasificador/resultados/parametros.json": {
+   "ok": true,
+   "medido": "eb6c5a17561a847233171d13809ddbe6e4a119bedc8648895d84512f595ce632"
+  }
+ },
+ "sin_huella": {
+  "research/prototipos/r31-nubes-estrictas/reglas_estrictas.py": "fc4000773067a876f22e41e8aa14f790a5eccf6a1f7a7876158b615ec895b63f",
+  "research/prototipos/r32-agua-externa/examen/avance-r32/avance.py": "f852cc899f96677fcafa5b29ec0a63d3acfe243ac553274e36889700c88722dc",
+  "research/prototipos/r32-agua-externa/examen/examen.py": "204a6c58f0dbc23a5a0212a2211bf7c7ee0210d0bf5dbcabf2cf2aa53d2be0dd"
+ }
+}

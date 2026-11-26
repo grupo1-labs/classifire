@@ -1,0 +1,26 @@
+{
+  "cb-exportaciones/2026-07-24/analitica-png": {
+    "area_err_pct": 4.5779,
+    "iou": 0.7668
+  },
+  "cb-exportaciones/2026-07-24/basica-jpg": {
+    "area_err_pct": -6.8473,
+    "iou": 0.7323
+  },
+  "cb-exportaciones/2026-07-24/basica-png": {
+    "area_err_pct": 7.5189,
+    "iou": 0.778
+  },
+  "sierra-oeste-2026-07-24/jpg": {
+    "area_err_pct": -3.5236,
+    "iou": 0.7423
+  },
+  "sierra-oeste-2026-07-24/png-lineal": {
+    "area_err_pct": 5.3653,
+    "iou": 0.7691
+  },
+  "sierra-oeste-2026-07-24/recorte-reescalado": {
+    "area_err_pct": 6.6323,
+    "iou": 0.7735
+  }
+}

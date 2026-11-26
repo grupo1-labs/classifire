@@ -1,0 +1,690 @@
+{
+ "maquina": "debian",
+ "reps": 3,
+ "casos": {
+  "sierra-24jul-png-lineal@20.0": {
+   "forma": [
+    2564,
+    3864
+   ],
+   "filter_scale_m": 20.0,
+   "mediana_s": {
+    "cadena_f1": 0.301,
+    "cadena_estricta": 1.513,
+    "cadena_rapida": 0.389,
+    "orilla_estricta": 1.211,
+    "orilla_rapida": 0.073,
+    "tres_ganchos_estricta": 1.2026,
+    "anade_a_la_cadena_estricta": 1.212,
+    "tres_ganchos_rapida": 0.0879,
+    "anade_a_la_cadena_rapida": 0.088
+   },
+   "ganchos_s": {
+    "estricta": [
+     {
+      "quitar_pixel": 1.1597,
+      "quitar_trozo": 0.0007,
+      "no_cerrar": 0.0
+     },
+     {
+      "quitar_pixel": 1.2019,
+      "quitar_trozo": 0.0007,
+      "no_cerrar": 0.0
+     },
+     {
+      "quitar_pixel": 1.2117,
+      "quitar_trozo": 0.0007,
+      "no_cerrar": 0.0
+     }
+    ],
+    "rapida": [
+     {
+      "quitar_pixel": 0.0832,
+      "quitar_trozo": 0.0007,
+      "no_cerrar": 0.0
+     },
+     {
+      "quitar_pixel": 0.0899,
+      "quitar_trozo": 0.0007,
+      "no_cerrar": 0.0
+     },
+     {
+      "quitar_pixel": 0.0872,
+      "quitar_trozo": 0.0007,
+      "no_cerrar": 0.0
+     }
+    ]
+   },
+   "repeticiones": {
+    "cadena_f1": [
+     {
+      "s": 0.293,
+      "carga": [
+       1.56,
+       1.56
+      ]
+     },
+     {
+      "s": 0.301,
+      "carga": [
+       1.51,
+       1.51
+      ]
+     },
+     {
+      "s": 0.307,
+      "carga": [
+       1.51,
+       1.47
+      ]
+     }
+    ],
+    "cadena_estricta": [
+     {
+      "s": 1.457,
+      "carga": [
+       1.56,
+       1.56
+      ]
+     },
+     {
+      "s": 1.517,
+      "carga": [
+       1.51,
+       1.51
+      ]
+     },
+     {
+      "s": 1.513,
+      "carga": [
+       1.47,
+       1.47
+      ]
+     }
+    ],
+    "cadena_rapida": [
+     {
+      "s": 0.374,
+      "carga": [
+       1.56,
+       1.51
+      ]
+     },
+     {
+      "s": 0.396,
+      "carga": [
+       1.51,
+       1.51
+      ]
+     },
+     {
+      "s": 0.389,
+      "carga": [
+       1.47,
+       1.47
+      ]
+     }
+    ],
+    "orilla_estricta": [
+     {
+      "s": 1.19,
+      "carga": [
+       1.51,
+       1.51
+      ]
+     },
+     {
+      "s": 1.263,
+      "carga": [
+       1.51,
+       1.51
+      ]
+     },
+     {
+      "s": 1.211,
+      "carga": [
+       1.47,
+       1.47
+      ]
+     }
+    ],
+    "orilla_rapida": [
+     {
+      "s": 0.075,
+      "carga": [
+       1.51,
+       1.51
+      ]
+     },
+     {
+      "s": 0.073,
+      "carga": [
+       1.51,
+       1.51
+      ]
+     },
+     {
+      "s": 0.073,
+      "carga": [
+       1.47,
+       1.47
+      ]
+     }
+    ]
+   }
+  },
+  "sierra-24jul-png-lineal@sin": {
+   "forma": [
+    2564,
+    3864
+   ],
+   "filter_scale_m": 60.0,
+   "mediana_s": {
+    "cadena_f1": 0.227,
+    "cadena_estricta": 1.471,
+    "cadena_rapida": 0.307,
+    "orilla_estricta": 1.052,
+    "orilla_rapida": 0.069,
+    "tres_ganchos_estricta": 1.2301,
+    "anade_a_la_cadena_estricta": 1.244,
+    "tres_ganchos_rapida": 0.06970000000000001,
+    "anade_a_la_cadena_rapida": 0.08
+   },
+   "ganchos_s": {
+    "estricta": [
+     {
+      "quitar_pixel": 1.2418,
+      "quitar_trozo": 0.0007,
+      "no_cerrar": 0.0
+     },
+     {
+      "quitar_pixel": 1.2294,
+      "quitar_trozo": 0.0007,
+      "no_cerrar": 0.0
+     },
+     {
+      "quitar_pixel": 1.1999,
+      "quitar_trozo": 0.0007,
+      "no_cerrar": 0.0
+     }
+    ],
+    "rapida": [
+     {
+      "quitar_pixel": 0.069,
+      "quitar_trozo": 0.0007,
+      "no_cerrar": 0.0
+     },
+     {
+      "quitar_pixel": 0.0699,
+      "quitar_trozo": 0.0007,
+      "no_cerrar": 0.0
+     },
+     {
+      "quitar_pixel": 0.0683,
+      "quitar_trozo": 0.0006,
+      "no_cerrar": 0.0
+     }
+    ]
+   },
+   "repeticiones": {
+    "cadena_f1": [
+     {
+      "s": 0.23,
+      "carga": [
+       1.47,
+       1.47
+      ]
+     },
+     {
+      "s": 0.227,
+      "carga": [
+       1.44,
+       1.44
+      ]
+     },
+     {
+      "s": 0.215,
+      "carga": [
+       1.4,
+       1.4
+      ]
+     }
+    ],
+    "cadena_estricta": [
+     {
+      "s": 1.484,
+      "carga": [
+       1.47,
+       1.44
+      ]
+     },
+     {
+      "s": 1.471,
+      "carga": [
+       1.44,
+       1.44
+      ]
+     },
+     {
+      "s": 1.429,
+      "carga": [
+       1.4,
+       1.4
+      ]
+     }
+    ],
+    "cadena_rapida": [
+     {
+      "s": 0.311,
+      "carga": [
+       1.44,
+       1.44
+      ]
+     },
+     {
+      "s": 0.307,
+      "carga": [
+       1.44,
+       1.44
+      ]
+     },
+     {
+      "s": 0.292,
+      "carga": [
+       1.4,
+       1.4
+      ]
+     }
+    ],
+    "orilla_estricta": [
+     {
+      "s": 1.08,
+      "carga": [
+       1.44,
+       1.44
+      ]
+     },
+     {
+      "s": 1.052,
+      "carga": [
+       1.44,
+       1.4
+      ]
+     },
+     {
+      "s": 1.051,
+      "carga": [
+       1.4,
+       1.4
+      ]
+     }
+    ],
+    "orilla_rapida": [
+     {
+      "s": 0.071,
+      "carga": [
+       1.44,
+       1.44
+      ]
+     },
+     {
+      "s": 0.069,
+      "carga": [
+       1.4,
+       1.4
+      ]
+     },
+     {
+      "s": 0.068,
+      "carga": [
+       1.4,
+       1.4
+      ]
+     }
+    ]
+   }
+  },
+  "madrid-avila@sin": {
+   "forma": [
+    6141,
+    9930
+   ],
+   "filter_scale_m": 60.0,
+   "mediana_s": {
+    "cadena_f1": 1.737,
+    "cadena_estricta": 10.538,
+    "cadena_rapida": 2.334,
+    "orilla_estricta": 8.88,
+    "orilla_rapida": 0.595,
+    "tres_ganchos_estricta": 8.808700000000002,
+    "anade_a_la_cadena_estricta": 8.801,
+    "tres_ganchos_rapida": 0.5886,
+    "anade_a_la_cadena_rapida": 0.597
+   },
+   "ganchos_s": {
+    "estricta": [
+     {
+      "quitar_pixel": 8.8045,
+      "quitar_trozo": 0.0042,
+      "no_cerrar": 0.0
+     },
+     {
+      "quitar_pixel": 8.7742,
+      "quitar_trozo": 0.0043,
+      "no_cerrar": 0.0
+     },
+     {
+      "quitar_pixel": 9.1249,
+      "quitar_trozo": 0.0042,
+      "no_cerrar": 0.0
+     }
+    ],
+    "rapida": [
+     {
+      "quitar_pixel": 0.5782,
+      "quitar_trozo": 0.0047,
+      "no_cerrar": 0.0
+     },
+     {
+      "quitar_pixel": 0.5842,
+      "quitar_trozo": 0.0044,
+      "no_cerrar": 0.0
+     },
+     {
+      "quitar_pixel": 0.6031,
+      "quitar_trozo": 0.0042,
+      "no_cerrar": 0.0
+     }
+    ]
+   },
+   "repeticiones": {
+    "cadena_f1": [
+     {
+      "s": 1.738,
+      "carga": [
+       0.85,
+       0.94
+      ]
+     },
+     {
+      "s": 1.721,
+      "carga": [
+       1.11,
+       1.11
+      ]
+     },
+     {
+      "s": 1.737,
+      "carga": [
+       1.15,
+       1.15
+      ]
+     }
+    ],
+    "cadena_estricta": [
+     {
+      "s": 10.538,
+      "carga": [
+       0.94,
+       0.95
+      ]
+     },
+     {
+      "s": 10.526,
+      "carga": [
+       1.11,
+       1.09
+      ]
+     },
+     {
+      "s": 10.935,
+      "carga": [
+       1.15,
+       1.2
+      ]
+     }
+    ],
+    "cadena_rapida": [
+     {
+      "s": 2.301,
+      "carga": [
+       0.95,
+       0.95
+      ]
+     },
+     {
+      "s": 2.334,
+      "carga": [
+       1.09,
+       1.08
+      ]
+     },
+     {
+      "s": 2.448,
+      "carga": [
+       1.2,
+       1.34
+      ]
+     }
+    ],
+    "orilla_estricta": [
+     {
+      "s": 8.681,
+      "carga": [
+       0.95,
+       1.11
+      ]
+     },
+     {
+      "s": 8.88,
+      "carga": [
+       1.08,
+       1.15
+      ]
+     },
+     {
+      "s": 9.289,
+      "carga": [
+       1.34,
+       1.69
+      ]
+     }
+    ],
+    "orilla_rapida": [
+     {
+      "s": 0.588,
+      "carga": [
+       1.11,
+       1.11
+      ]
+     },
+     {
+      "s": 0.595,
+      "carga": [
+       1.15,
+       1.15
+      ]
+     },
+     {
+      "s": 0.626,
+      "carga": [
+       1.69,
+       1.69
+      ]
+     }
+    ]
+   }
+  },
+  "madrid-avila@reg": {
+   "forma": [
+    6141,
+    9930
+   ],
+   "filter_scale_m": 12.346,
+   "mediana_s": {
+    "cadena_f1": 2.398,
+    "cadena_estricta": 11.354,
+    "cadena_rapida": 3.014,
+    "orilla_estricta": 8.679,
+    "orilla_rapida": 0.6,
+    "tres_ganchos_estricta": 8.9464,
+    "anade_a_la_cadena_estricta": 8.956,
+    "tres_ganchos_rapida": 0.6286999999999999,
+    "anade_a_la_cadena_rapida": 0.616
+   },
+   "ganchos_s": {
+    "estricta": [
+     {
+      "quitar_pixel": 8.942,
+      "quitar_trozo": 0.0044,
+      "no_cerrar": 0.0
+     },
+     {
+      "quitar_pixel": 8.8576,
+      "quitar_trozo": 0.0044,
+      "no_cerrar": 0.0
+     },
+     {
+      "quitar_pixel": 9.0567,
+      "quitar_trozo": 0.0044,
+      "no_cerrar": 0.0
+     }
+    ],
+    "rapida": [
+     {
+      "quitar_pixel": 0.6243,
+      "quitar_trozo": 0.0044,
+      "no_cerrar": 0.0
+     },
+     {
+      "quitar_pixel": 0.6245,
+      "quitar_trozo": 0.0046,
+      "no_cerrar": 0.0
+     },
+     {
+      "quitar_pixel": 0.6153,
+      "quitar_trozo": 0.0043,
+      "no_cerrar": 0.0
+     }
+    ]
+   },
+   "repeticiones": {
+    "cadena_f1": [
+     {
+      "s": 2.398,
+      "carga": [
+       9.0,
+       8.35
+      ]
+     },
+     {
+      "s": 2.339,
+      "carga": [
+       5.84,
+       5.84
+      ]
+     },
+     {
+      "s": 2.44,
+      "carga": [
+       4.26,
+       4.26
+      ]
+     }
+    ],
+    "cadena_estricta": [
+     {
+      "s": 11.354,
+      "carga": [
+       8.35,
+       7.22
+      ]
+     },
+     {
+      "s": 11.237,
+      "carga": [
+       5.84,
+       5.1
+      ]
+     },
+     {
+      "s": 11.512,
+      "carga": [
+       4.26,
+       3.67
+      ]
+     }
+    ],
+    "cadena_rapida": [
+     {
+      "s": 3.014,
+      "carga": [
+       7.22,
+       6.72
+      ]
+     },
+     {
+      "s": 3.014,
+      "carga": [
+       5.1,
+       4.85
+      ]
+     },
+     {
+      "s": 2.977,
+      "carga": [
+       3.67,
+       3.67
+      ]
+     }
+    ],
+    "orilla_estricta": [
+     {
+      "s": 8.77,
+      "carga": [
+       6.72,
+       5.84
+      ]
+     },
+     {
+      "s": 8.64,
+      "carga": [
+       4.85,
+       4.26
+      ]
+     },
+     {
+      "s": 8.679,
+      "carga": [
+       3.67,
+       3.26
+      ]
+     }
+    ],
+    "orilla_rapida": [
+     {
+      "s": 0.602,
+      "carga": [
+       5.84,
+       5.84
+      ]
+     },
+     {
+      "s": 0.6,
+      "carga": [
+       4.26,
+       4.26
+      ]
+     },
+     {
+      "s": 0.596,
+      "carga": [
+       3.26,
+       3.26
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

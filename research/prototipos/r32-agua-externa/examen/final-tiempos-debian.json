@@ -1,0 +1,53 @@
+{
+ "escalas": {
+  "sin": {
+   "carga_y_detectores_s": 6.22,
+   "carga_s": 2.93,
+   "detectores_s": {
+    "active_fire": 0.991,
+    "burned_area": 1.912,
+    "smoke": 0.383
+   },
+   "f1": [
+    1.89
+   ],
+   "oe": [
+    11.09
+   ],
+   "sam2-agua-oscura": {
+    "s": [
+     6.5
+    ],
+    "anade_s": 4.61
+   },
+   "sam2-agua-oscura-quitar60": {
+    "s": [
+     6.01
+    ],
+    "anade_s": 4.12
+   },
+   "sam2-agua": {
+    "s": [
+     6.32
+    ],
+    "anade_s": 4.43
+   },
+   "clasif_vaso_estricto": {
+    "s": [
+     22.07
+    ],
+    "anade_s": 20.18
+   },
+   "clasif_trozo_estricto": {
+    "s": [
+     21.91
+    ],
+    "anade_s": 20.02
+   }
+  }
+ },
+ "par": "madrid-avila",
+ "maquina": "debian",
+ "uptime_antes": "15:05:04 up 9 days, 16:46,  1 user,  load average: 3,06, 2,69, 2,93",
+ "uptime_despues": "15:06:26 up 9 days, 16:47,  1 user,  load average: 2,26, 2,50, 2,84"
+}

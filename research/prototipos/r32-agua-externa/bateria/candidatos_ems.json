@@ -1,0 +1,35 @@
+[
+ {
+  "ems": "EMSR921",
+  "producto": "AOI01_DEL_M1",
+  "aoi": "Santa Cruz del la Seros",
+  "evento": "2026-08-10",
+  "nombre": "Wildfire in Aragon, Spain",
+  "imagen": "2026-08-17",
+  "sensor": "Sentinel-2",
+  "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR921/AOI01/DEL_MONIT01/EMSR921_AOI01_DEL_MONIT01_observedEventA_v1.json",
+  "zip": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR921/AOI01/DEL_MONIT01/EMSR921_AOI01_DEL_MONIT01_v1.zip",
+  "d_min": 20.5,
+  "ha_60": 0.9,
+  "ha_300": 31.3,
+  "ha_quemado": 13768.4,
+  "vaso_ha": 224.3,
+  "vaso_caja": [
+   -0.7582,
+   42.3735,
+   -0.6765,
+   42.3985
+  ],
+  "contacto": [
+   -0.7466,
+   42.3961
+  ],
+  "caja": [
+   -0.838,
+   42.355,
+   -0.547,
+   42.569
+  ],
+  "cortes": []
+ }
+]

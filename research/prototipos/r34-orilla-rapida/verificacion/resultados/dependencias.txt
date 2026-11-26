@@ -1,0 +1,9 @@
+paquetes cargados al importar reglas_rapidas: ['cython_runtime', 'numpy', 'scipy']
+regla (r18-trozos-sueltos/regla.py): importa ['dataclasses', 'numpy', 'scipy']
+reglas (r17-orillas/reglas.py): importa ['numpy', 'scipy', 'typing']
+reglas_estrictas (r31-nubes-estrictas/reglas_estrictas.py): importa ['numpy', 'pathlib', 'reglas', 'reglas_local', 'reglas_v2', 'scipy', 'sys']
+reglas_local (r30-guarda-nubes/reglas_local.py): importa ['numpy', 'pathlib', 'reglas', 'reglas_v2', 'scipy', 'sys']
+reglas_rapidas (r34-orilla-rapida/reglas_rapidas.py): importa ['math', 'numpy', 'pathlib', 'reglas', 'reglas_estrictas', 'reglas_local', 'reglas_v2', 'scipy', 'sys']
+reglas_v2 (r29-revision-reglas/reglas_v2.py): importa ['numpy', 'pathlib', 'regla', 'reglas', 'scipy', 'sys']
+paquetes nuevos al ejecutar orilla_estricta_rapida: []
+cv2 cargado: False | skimage cargado: False

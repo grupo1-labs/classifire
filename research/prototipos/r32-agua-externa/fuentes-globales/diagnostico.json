@@ -1,0 +1,1408 @@
+[
+ {
+  "caso": "16jul/png-lineal",
+  "carpeta": "data/external/casos/sierra-oeste-2026-07-16/png-lineal",
+  "forma": [
+   2564,
+   3864
+  ],
+  "segundos_cadena": 2.8,
+  "burguillo_vaso_ha": 741.48,
+  "zona_ha": 4545.44,
+  "f1_zona_ha": 101.8,
+  "sobra_zona_ha": 22.12,
+  "real_zona_ha": 7.08,
+  "real_caso_ha": 165.52,
+  "f1e_sobra_zona_ha": 12.8,
+  "estricta_quita_sobra_zona_ha": 9.32,
+  "variantes": [
+   {
+    "variante": "GSW occurrence ≥ 1 %",
+    "fuente": "gsw_occurrence",
+    "umbral": {
+     "minimo": 1
+    },
+    "segundos_mascara": 0.09,
+    "agua_ha": 1995.28,
+    "agua_zona_ha": 742.32,
+    "por_margen": {
+     "0": {
+      "sobra_dentro_ha": 20.4,
+      "sobra_dentro_pct": 92.2,
+      "sobra_tras_estricta_dentro_ha": 11.72,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     },
+     "20": {
+      "sobra_dentro_ha": 22.04,
+      "sobra_dentro_pct": 99.6,
+      "sobra_tras_estricta_dentro_ha": 12.76,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     },
+     "40": {
+      "sobra_dentro_ha": 22.12,
+      "sobra_dentro_pct": 100.0,
+      "sobra_tras_estricta_dentro_ha": 12.8,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     },
+     "60": {
+      "sobra_dentro_ha": 22.12,
+      "sobra_dentro_pct": 100.0,
+      "sobra_tras_estricta_dentro_ha": 12.8,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     }
+    }
+   },
+   {
+    "variante": "GSW occurrence ≥ 10 %",
+    "fuente": "gsw_occurrence",
+    "umbral": {
+     "minimo": 10
+    },
+    "segundos_mascara": 0.09,
+    "agua_ha": 1917.08,
+    "agua_zona_ha": 724.36,
+    "por_margen": {
+     "0": {
+      "sobra_dentro_ha": 19.88,
+      "sobra_dentro_pct": 89.9,
+      "sobra_tras_estricta_dentro_ha": 11.28,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     },
+     "20": {
+      "sobra_dentro_ha": 21.88,
+      "sobra_dentro_pct": 98.9,
+      "sobra_tras_estricta_dentro_ha": 12.6,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     },
+     "40": {
+      "sobra_dentro_ha": 22.08,
+      "sobra_dentro_pct": 99.8,
+      "sobra_tras_estricta_dentro_ha": 12.76,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     },
+     "60": {
+      "sobra_dentro_ha": 22.12,
+      "sobra_dentro_pct": 100.0,
+      "sobra_tras_estricta_dentro_ha": 12.8,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     }
+    }
+   },
+   {
+    "variante": "GSW occurrence ≥ 50 %",
+    "fuente": "gsw_occurrence",
+    "umbral": {
+     "minimo": 50
+    },
+    "segundos_mascara": 0.09,
+    "agua_ha": 1632.76,
+    "agua_zona_ha": 608.0,
+    "por_margen": {
+     "0": {
+      "sobra_dentro_ha": 9.48,
+      "sobra_dentro_pct": 42.9,
+      "sobra_tras_estricta_dentro_ha": 5.2,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     },
+     "20": {
+      "sobra_dentro_ha": 15.0,
+      "sobra_dentro_pct": 67.8,
+      "sobra_tras_estricta_dentro_ha": 8.04,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     },
+     "40": {
+      "sobra_dentro_ha": 18.16,
+      "sobra_dentro_pct": 82.1,
+      "sobra_tras_estricta_dentro_ha": 9.6,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     },
+     "60": {
+      "sobra_dentro_ha": 19.92,
+      "sobra_dentro_pct": 90.1,
+      "sobra_tras_estricta_dentro_ha": 10.6,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     }
+    }
+   },
+   {
+    "variante": "GSW max_extent",
+    "fuente": "gsw_max_extent",
+    "umbral": {},
+    "segundos_mascara": 0.08,
+    "agua_ha": 2032.08,
+    "agua_zona_ha": 742.84,
+    "por_margen": {
+     "0": {
+      "sobra_dentro_ha": 20.4,
+      "sobra_dentro_pct": 92.2,
+      "sobra_tras_estricta_dentro_ha": 11.72,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     },
+     "20": {
+      "sobra_dentro_ha": 22.04,
+      "sobra_dentro_pct": 99.6,
+      "sobra_tras_estricta_dentro_ha": 12.76,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     },
+     "40": {
+      "sobra_dentro_ha": 22.12,
+      "sobra_dentro_pct": 100.0,
+      "sobra_tras_estricta_dentro_ha": 12.8,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     },
+     "60": {
+      "sobra_dentro_ha": 22.12,
+      "sobra_dentro_pct": 100.0,
+      "sobra_tras_estricta_dentro_ha": 12.8,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     }
+    }
+   },
+   {
+    "variante": "GSW recurrence ≥ 1 %",
+    "fuente": "gsw_recurrence",
+    "umbral": {},
+    "segundos_mascara": 0.09,
+    "agua_ha": 2032.08,
+    "agua_zona_ha": 742.84,
+    "por_margen": {
+     "0": {
+      "sobra_dentro_ha": 20.4,
+      "sobra_dentro_pct": 92.2,
+      "sobra_tras_estricta_dentro_ha": 11.72,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     },
+     "20": {
+      "sobra_dentro_ha": 22.04,
+      "sobra_dentro_pct": 99.6,
+      "sobra_tras_estricta_dentro_ha": 12.76,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     },
+     "40": {
+      "sobra_dentro_ha": 22.12,
+      "sobra_dentro_pct": 100.0,
+      "sobra_tras_estricta_dentro_ha": 12.8,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     },
+     "60": {
+      "sobra_dentro_ha": 22.12,
+      "sobra_dentro_pct": 100.0,
+      "sobra_tras_estricta_dentro_ha": 12.8,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     }
+    }
+   },
+   {
+    "variante": "GSW seasonality ≥ 1 mes",
+    "fuente": "gsw_seasonality",
+    "umbral": {},
+    "segundos_mascara": 0.09,
+    "agua_ha": 1968.84,
+    "agua_zona_ha": 731.72,
+    "por_margen": {
+     "0": {
+      "sobra_dentro_ha": 20.12,
+      "sobra_dentro_pct": 91.0,
+      "sobra_tras_estricta_dentro_ha": 11.6,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     },
+     "20": {
+      "sobra_dentro_ha": 22.0,
+      "sobra_dentro_pct": 99.5,
+      "sobra_tras_estricta_dentro_ha": 12.76,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     },
+     "40": {
+      "sobra_dentro_ha": 22.12,
+      "sobra_dentro_pct": 100.0,
+      "sobra_tras_estricta_dentro_ha": 12.8,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     },
+     "60": {
+      "sobra_dentro_ha": 22.12,
+      "sobra_dentro_pct": 100.0,
+      "sobra_tras_estricta_dentro_ha": 12.8,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     }
+    }
+   },
+   {
+    "variante": "WorldCover 2021 agua (80)",
+    "fuente": "worldcover",
+    "umbral": {},
+    "segundos_mascara": 0.27,
+    "agua_ha": 2080.88,
+    "agua_zona_ha": 746.16,
+    "por_margen": {
+     "0": {
+      "sobra_dentro_ha": 20.16,
+      "sobra_dentro_pct": 91.1,
+      "sobra_tras_estricta_dentro_ha": 11.44,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     },
+     "20": {
+      "sobra_dentro_ha": 21.88,
+      "sobra_dentro_pct": 98.9,
+      "sobra_tras_estricta_dentro_ha": 12.56,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     },
+     "40": {
+      "sobra_dentro_ha": 22.0,
+      "sobra_dentro_pct": 99.5,
+      "sobra_tras_estricta_dentro_ha": 12.68,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     },
+     "60": {
+      "sobra_dentro_ha": 22.12,
+      "sobra_dentro_pct": 100.0,
+      "sobra_tras_estricta_dentro_ha": 12.8,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     }
+    }
+   },
+   {
+    "variante": "WorldCover 2020 agua (80)",
+    "fuente": "worldcover2020",
+    "umbral": {},
+    "segundos_mascara": 0.27,
+    "agua_ha": 2175.8,
+    "agua_zona_ha": 822.0,
+    "por_margen": {
+     "0": {
+      "sobra_dentro_ha": 17.32,
+      "sobra_dentro_pct": 78.3,
+      "sobra_tras_estricta_dentro_ha": 9.16,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     },
+     "20": {
+      "sobra_dentro_ha": 21.28,
+      "sobra_dentro_pct": 96.2,
+      "sobra_tras_estricta_dentro_ha": 12.12,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     },
+     "40": {
+      "sobra_dentro_ha": 22.12,
+      "sobra_dentro_pct": 100.0,
+      "sobra_tras_estricta_dentro_ha": 12.8,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     },
+     "60": {
+      "sobra_dentro_ha": 22.12,
+      "sobra_dentro_pct": 100.0,
+      "sobra_tras_estricta_dentro_ha": 12.8,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     }
+    }
+   },
+   {
+    "variante": "HRL WAW 2018 agua (1, 2)",
+    "fuente": "hrl_waw2018",
+    "umbral": {},
+    "segundos_mascara": 0.28,
+    "agua_ha": 2113.84,
+    "agua_zona_ha": 790.28,
+    "por_margen": {
+     "0": {
+      "sobra_dentro_ha": 22.08,
+      "sobra_dentro_pct": 99.8,
+      "sobra_tras_estricta_dentro_ha": 12.8,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     },
+     "20": {
+      "sobra_dentro_ha": 22.12,
+      "sobra_dentro_pct": 100.0,
+      "sobra_tras_estricta_dentro_ha": 12.8,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     },
+     "40": {
+      "sobra_dentro_ha": 22.12,
+      "sobra_dentro_pct": 100.0,
+      "sobra_tras_estricta_dentro_ha": 12.8,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     },
+     "60": {
+      "sobra_dentro_ha": 22.12,
+      "sobra_dentro_pct": 100.0,
+      "sobra_tras_estricta_dentro_ha": 12.8,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     }
+    }
+   },
+   {
+    "variante": "HRL WAW 2018 agua permanente (1)",
+    "fuente": "hrl_waw2018",
+    "umbral": {
+     "clases": [
+      1
+     ]
+    },
+    "segundos_mascara": 0.23,
+    "agua_ha": 1548.04,
+    "agua_zona_ha": 487.08,
+    "por_margen": {
+     "0": {
+      "sobra_dentro_ha": 4.16,
+      "sobra_dentro_pct": 18.8,
+      "sobra_tras_estricta_dentro_ha": 1.44,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     },
+     "20": {
+      "sobra_dentro_ha": 6.88,
+      "sobra_dentro_pct": 31.1,
+      "sobra_tras_estricta_dentro_ha": 3.16,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     },
+     "40": {
+      "sobra_dentro_ha": 9.96,
+      "sobra_dentro_pct": 45.0,
+      "sobra_tras_estricta_dentro_ha": 5.0,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     },
+     "60": {
+      "sobra_dentro_ha": 13.04,
+      "sobra_dentro_pct": 59.0,
+      "sobra_tras_estricta_dentro_ha": 6.92,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     }
+    }
+   },
+   {
+    "variante": "OSM agua (todo)",
+    "fuente": "osm",
+    "umbral": {},
+    "segundos_mascara": 0.07,
+    "agua_ha": 2559.44,
+    "agua_zona_ha": 858.4,
+    "por_margen": {
+     "0": {
+      "sobra_dentro_ha": 22.12,
+      "sobra_dentro_pct": 100.0,
+      "sobra_tras_estricta_dentro_ha": 12.8,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     },
+     "20": {
+      "sobra_dentro_ha": 22.12,
+      "sobra_dentro_pct": 100.0,
+      "sobra_tras_estricta_dentro_ha": 12.8,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     },
+     "40": {
+      "sobra_dentro_ha": 22.12,
+      "sobra_dentro_pct": 100.0,
+      "sobra_tras_estricta_dentro_ha": 12.8,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     },
+     "60": {
+      "sobra_dentro_ha": 22.12,
+      "sobra_dentro_pct": 100.0,
+      "sobra_tras_estricta_dentro_ha": 12.8,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     }
+    }
+   },
+   {
+    "variante": "OSM solo embalses",
+    "fuente": "osm",
+    "umbral": {
+     "solo_embalses": true
+    },
+    "segundos_mascara": 0.05,
+    "agua_ha": 2266.24,
+    "agua_zona_ha": 858.4,
+    "por_margen": {
+     "0": {
+      "sobra_dentro_ha": 22.12,
+      "sobra_dentro_pct": 100.0,
+      "sobra_tras_estricta_dentro_ha": 12.8,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     },
+     "20": {
+      "sobra_dentro_ha": 22.12,
+      "sobra_dentro_pct": 100.0,
+      "sobra_tras_estricta_dentro_ha": 12.8,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     },
+     "40": {
+      "sobra_dentro_ha": 22.12,
+      "sobra_dentro_pct": 100.0,
+      "sobra_tras_estricta_dentro_ha": 12.8,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     },
+     "60": {
+      "sobra_dentro_ha": 22.12,
+      "sobra_dentro_pct": 100.0,
+      "sobra_tras_estricta_dentro_ha": 12.8,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     }
+    }
+   },
+   {
+    "variante": "HydroLAKES",
+    "fuente": "hydrolakes",
+    "umbral": {},
+    "segundos_mascara": 0.01,
+    "agua_ha": 1544.96,
+    "agua_zona_ha": 586.28,
+    "por_margen": {
+     "0": {
+      "sobra_dentro_ha": 9.44,
+      "sobra_dentro_pct": 42.7,
+      "sobra_tras_estricta_dentro_ha": 4.8,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     },
+     "20": {
+      "sobra_dentro_ha": 13.68,
+      "sobra_dentro_pct": 61.8,
+      "sobra_tras_estricta_dentro_ha": 6.96,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     },
+     "40": {
+      "sobra_dentro_ha": 16.4,
+      "sobra_dentro_pct": 74.1,
+      "sobra_tras_estricta_dentro_ha": 8.24,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     },
+     "60": {
+      "sobra_dentro_ha": 17.72,
+      "sobra_dentro_pct": 80.1,
+      "sobra_tras_estricta_dentro_ha": 9.0,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     }
+    }
+   },
+   {
+    "variante": "Global Dam Watch",
+    "fuente": "gdw",
+    "umbral": {},
+    "segundos_mascara": 0.01,
+    "agua_ha": 1561.0,
+    "agua_zona_ha": 586.28,
+    "por_margen": {
+     "0": {
+      "sobra_dentro_ha": 9.44,
+      "sobra_dentro_pct": 42.7,
+      "sobra_tras_estricta_dentro_ha": 4.8,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     },
+     "20": {
+      "sobra_dentro_ha": 13.68,
+      "sobra_dentro_pct": 61.8,
+      "sobra_tras_estricta_dentro_ha": 6.96,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     },
+     "40": {
+      "sobra_dentro_ha": 16.4,
+      "sobra_dentro_pct": 74.1,
+      "sobra_tras_estricta_dentro_ha": 8.24,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     },
+     "60": {
+      "sobra_dentro_ha": 17.72,
+      "sobra_dentro_pct": 80.1,
+      "sobra_tras_estricta_dentro_ha": 9.0,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     }
+    }
+   },
+   {
+    "variante": "GeoDAR v1.1",
+    "fuente": "geodar",
+    "umbral": {},
+    "segundos_mascara": 0.01,
+    "agua_ha": 1586.68,
+    "agua_zona_ha": 586.28,
+    "por_margen": {
+     "0": {
+      "sobra_dentro_ha": 9.44,
+      "sobra_dentro_pct": 42.7,
+      "sobra_tras_estricta_dentro_ha": 4.8,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     },
+     "20": {
+      "sobra_dentro_ha": 13.68,
+      "sobra_dentro_pct": 61.8,
+      "sobra_tras_estricta_dentro_ha": 6.96,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     },
+     "40": {
+      "sobra_dentro_ha": 16.4,
+      "sobra_dentro_pct": 74.1,
+      "sobra_tras_estricta_dentro_ha": 8.24,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     },
+     "60": {
+      "sobra_dentro_ha": 17.72,
+      "sobra_dentro_pct": 80.1,
+      "sobra_tras_estricta_dentro_ha": 9.0,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     }
+    }
+   },
+   {
+    "variante": "Cualquiera de las anteriores",
+    "fuente": null,
+    "umbral": {},
+    "segundos_mascara": 0.0,
+    "agua_ha": 2708.2,
+    "agua_zona_ha": 872.96,
+    "por_margen": {
+     "0": {
+      "sobra_dentro_ha": 22.12,
+      "sobra_dentro_pct": 100.0,
+      "sobra_tras_estricta_dentro_ha": 12.8,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     },
+     "20": {
+      "sobra_dentro_ha": 22.12,
+      "sobra_dentro_pct": 100.0,
+      "sobra_tras_estricta_dentro_ha": 12.8,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     },
+     "40": {
+      "sobra_dentro_ha": 22.12,
+      "sobra_dentro_pct": 100.0,
+      "sobra_tras_estricta_dentro_ha": 12.8,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     },
+     "60": {
+      "sobra_dentro_ha": 22.12,
+      "sobra_dentro_pct": 100.0,
+      "sobra_tras_estricta_dentro_ha": 12.8,
+      "real_zona_dentro_ha": 0.0,
+      "real_caso_dentro_ha": 0.0,
+      "perdida_caso_pct": 0.0
+     }
+    }
+   }
+  ]
+ },
+ {
+  "caso": "8ago/png-lineal",
+  "carpeta": "data/external/r17-casos/2026-08-08_S2B/png-lineal",
+  "forma": [
+   2564,
+   3864
+  ],
+  "segundos_cadena": 3.1,
+  "burguillo_vaso_ha": 741.48,
+  "zona_ha": 4545.44,
+  "f1_zona_ha": 2494.28,
+  "sobra_zona_ha": 25.08,
+  "real_zona_ha": 2231.76,
+  "real_caso_ha": 41852.6,
+  "f1e_sobra_zona_ha": 7.08,
+  "estricta_quita_sobra_zona_ha": 18.0,
+  "variantes": [
+   {
+    "variante": "GSW occurrence ≥ 1 %",
+    "fuente": "gsw_occurrence",
+    "umbral": {
+     "minimo": 1
+    },
+    "segundos_mascara": 0.1,
+    "agua_ha": 1995.28,
+    "agua_zona_ha": 742.32,
+    "por_margen": {
+     "0": {
+      "sobra_dentro_ha": 20.6,
+      "sobra_dentro_pct": 82.1,
+      "sobra_tras_estricta_dentro_ha": 4.64,
+      "real_zona_dentro_ha": 9.6,
+      "real_caso_dentro_ha": 11.56,
+      "perdida_caso_pct": 0.028
+     },
+     "20": {
+      "sobra_dentro_ha": 23.6,
+      "sobra_dentro_pct": 94.1,
+      "sobra_tras_estricta_dentro_ha": 6.12,
+      "real_zona_dentro_ha": 21.36,
+      "real_caso_dentro_ha": 30.68,
+      "perdida_caso_pct": 0.073
+     },
+     "40": {
+      "sobra_dentro_ha": 24.52,
+      "sobra_dentro_pct": 97.8,
+      "sobra_tras_estricta_dentro_ha": 6.68,
+      "real_zona_dentro_ha": 49.6,
+      "real_caso_dentro_ha": 77.36,
+      "perdida_caso_pct": 0.185
+     },
+     "60": {
+      "sobra_dentro_ha": 24.76,
+      "sobra_dentro_pct": 98.7,
+      "sobra_tras_estricta_dentro_ha": 6.8,
+      "real_zona_dentro_ha": 94.2,
+      "real_caso_dentro_ha": 155.2,
+      "perdida_caso_pct": 0.371
+     }
+    }
+   },
+   {
+    "variante": "GSW occurrence ≥ 10 %",
+    "fuente": "gsw_occurrence",
+    "umbral": {
+     "minimo": 10
+    },
+    "segundos_mascara": 0.1,
+    "agua_ha": 1917.08,
+    "agua_zona_ha": 724.36,
+    "por_margen": {
+     "0": {
+      "sobra_dentro_ha": 19.56,
+      "sobra_dentro_pct": 78.0,
+      "sobra_tras_estricta_dentro_ha": 4.0,
+      "real_zona_dentro_ha": 8.92,
+      "real_caso_dentro_ha": 10.64,
+      "perdida_caso_pct": 0.025
+     },
+     "20": {
+      "sobra_dentro_ha": 22.36,
+      "sobra_dentro_pct": 89.2,
+      "sobra_tras_estricta_dentro_ha": 5.04,
+      "real_zona_dentro_ha": 18.88,
+      "real_caso_dentro_ha": 27.32,
+      "perdida_caso_pct": 0.065
+     },
+     "40": {
+      "sobra_dentro_ha": 23.32,
+      "sobra_dentro_pct": 93.0,
+      "sobra_tras_estricta_dentro_ha": 5.52,
+      "real_zona_dentro_ha": 43.76,
+      "real_caso_dentro_ha": 68.44,
+      "perdida_caso_pct": 0.164
+     },
+     "60": {
+      "sobra_dentro_ha": 23.68,
+      "sobra_dentro_pct": 94.4,
+      "sobra_tras_estricta_dentro_ha": 5.72,
+      "real_zona_dentro_ha": 85.8,
+      "real_caso_dentro_ha": 141.72,
+      "perdida_caso_pct": 0.339
+     }
+    }
+   },
+   {
+    "variante": "GSW occurrence ≥ 50 %",
+    "fuente": "gsw_occurrence",
+    "umbral": {
+     "minimo": 50
+    },
+    "segundos_mascara": 0.1,
+    "agua_ha": 1632.76,
+    "agua_zona_ha": 608.0,
+    "por_margen": {
+     "0": {
+      "sobra_dentro_ha": 11.04,
+      "sobra_dentro_pct": 44.0,
+      "sobra_tras_estricta_dentro_ha": 0.92,
+      "real_zona_dentro_ha": 2.4,
+      "real_caso_dentro_ha": 3.28,
+      "perdida_caso_pct": 0.008
+     },
+     "20": {
+      "sobra_dentro_ha": 16.04,
+      "sobra_dentro_pct": 64.0,
+      "sobra_tras_estricta_dentro_ha": 1.68,
+      "real_zona_dentro_ha": 8.12,
+      "real_caso_dentro_ha": 12.24,
+      "perdida_caso_pct": 0.029
+     },
+     "40": {
+      "sobra_dentro_ha": 19.2,
+      "sobra_dentro_pct": 76.6,
+      "sobra_tras_estricta_dentro_ha": 2.32,
+      "real_zona_dentro_ha": 16.88,
+      "real_caso_dentro_ha": 30.04,
+      "perdida_caso_pct": 0.072
+     },
+     "60": {
+      "sobra_dentro_ha": 20.8,
+      "sobra_dentro_pct": 82.9,
+      "sobra_tras_estricta_dentro_ha": 3.12,
+      "real_zona_dentro_ha": 38.48,
+      "real_caso_dentro_ha": 72.12,
+      "perdida_caso_pct": 0.172
+     }
+    }
+   },
+   {
+    "variante": "GSW max_extent",
+    "fuente": "gsw_max_extent",
+    "umbral": {},
+    "segundos_mascara": 0.1,
+    "agua_ha": 2032.08,
+    "agua_zona_ha": 742.84,
+    "por_margen": {
+     "0": {
+      "sobra_dentro_ha": 20.6,
+      "sobra_dentro_pct": 82.1,
+      "sobra_tras_estricta_dentro_ha": 4.64,
+      "real_zona_dentro_ha": 9.72,
+      "real_caso_dentro_ha": 11.76,
+      "perdida_caso_pct": 0.028
+     },
+     "20": {
+      "sobra_dentro_ha": 23.6,
+      "sobra_dentro_pct": 94.1,
+      "sobra_tras_estricta_dentro_ha": 6.12,
+      "real_zona_dentro_ha": 21.4,
+      "real_caso_dentro_ha": 31.04,
+      "perdida_caso_pct": 0.074
+     },
+     "40": {
+      "sobra_dentro_ha": 24.52,
+      "sobra_dentro_pct": 97.8,
+      "sobra_tras_estricta_dentro_ha": 6.68,
+      "real_zona_dentro_ha": 49.6,
+      "real_caso_dentro_ha": 77.96,
+      "perdida_caso_pct": 0.186
+     },
+     "60": {
+      "sobra_dentro_ha": 24.76,
+      "sobra_dentro_pct": 98.7,
+      "sobra_tras_estricta_dentro_ha": 6.8,
+      "real_zona_dentro_ha": 94.2,
+      "real_caso_dentro_ha": 156.12,
+      "perdida_caso_pct": 0.373
+     }
+    }
+   },
+   {
+    "variante": "GSW recurrence ≥ 1 %",
+    "fuente": "gsw_recurrence",
+    "umbral": {},
+    "segundos_mascara": 0.1,
+    "agua_ha": 2032.08,
+    "agua_zona_ha": 742.84,
+    "por_margen": {
+     "0": {
+      "sobra_dentro_ha": 20.6,
+      "sobra_dentro_pct": 82.1,
+      "sobra_tras_estricta_dentro_ha": 4.64,
+      "real_zona_dentro_ha": 9.72,
+      "real_caso_dentro_ha": 11.76,
+      "perdida_caso_pct": 0.028
+     },
+     "20": {
+      "sobra_dentro_ha": 23.6,
+      "sobra_dentro_pct": 94.1,
+      "sobra_tras_estricta_dentro_ha": 6.12,
+      "real_zona_dentro_ha": 21.4,
+      "real_caso_dentro_ha": 31.04,
+      "perdida_caso_pct": 0.074
+     },
+     "40": {
+      "sobra_dentro_ha": 24.52,
+      "sobra_dentro_pct": 97.8,
+      "sobra_tras_estricta_dentro_ha": 6.68,
+      "real_zona_dentro_ha": 49.6,
+      "real_caso_dentro_ha": 77.96,
+      "perdida_caso_pct": 0.186
+     },
+     "60": {
+      "sobra_dentro_ha": 24.76,
+      "sobra_dentro_pct": 98.7,
+      "sobra_tras_estricta_dentro_ha": 6.8,
+      "real_zona_dentro_ha": 94.2,
+      "real_caso_dentro_ha": 156.12,
+      "perdida_caso_pct": 0.373
+     }
+    }
+   },
+   {
+    "variante": "GSW seasonality ≥ 1 mes",
+    "fuente": "gsw_seasonality",
+    "umbral": {},
+    "segundos_mascara": 0.1,
+    "agua_ha": 1968.84,
+    "agua_zona_ha": 731.72,
+    "por_margen": {
+     "0": {
+      "sobra_dentro_ha": 20.04,
+      "sobra_dentro_pct": 79.9,
+      "sobra_tras_estricta_dentro_ha": 4.28,
+      "real_zona_dentro_ha": 9.48,
+      "real_caso_dentro_ha": 11.32,
+      "perdida_caso_pct": 0.027
+     },
+     "20": {
+      "sobra_dentro_ha": 22.84,
+      "sobra_dentro_pct": 91.1,
+      "sobra_tras_estricta_dentro_ha": 5.4,
+      "real_zona_dentro_ha": 20.44,
+      "real_caso_dentro_ha": 29.44,
+      "perdida_caso_pct": 0.07
+     },
+     "40": {
+      "sobra_dentro_ha": 23.8,
+      "sobra_dentro_pct": 94.9,
+      "sobra_tras_estricta_dentro_ha": 5.96,
+      "real_zona_dentro_ha": 46.6,
+      "real_caso_dentro_ha": 73.84,
+      "perdida_caso_pct": 0.176
+     },
+     "60": {
+      "sobra_dentro_ha": 24.24,
+      "sobra_dentro_pct": 96.7,
+      "sobra_tras_estricta_dentro_ha": 6.28,
+      "real_zona_dentro_ha": 89.88,
+      "real_caso_dentro_ha": 149.84,
+      "perdida_caso_pct": 0.358
+     }
+    }
+   },
+   {
+    "variante": "WorldCover 2021 agua (80)",
+    "fuente": "worldcover",
+    "umbral": {},
+    "segundos_mascara": 0.35,
+    "agua_ha": 2080.88,
+    "agua_zona_ha": 746.16,
+    "por_margen": {
+     "0": {
+      "sobra_dentro_ha": 20.48,
+      "sobra_dentro_pct": 81.7,
+      "sobra_tras_estricta_dentro_ha": 3.76,
+      "real_zona_dentro_ha": 9.8,
+      "real_caso_dentro_ha": 12.84,
+      "perdida_caso_pct": 0.031
+     },
+     "20": {
+      "sobra_dentro_ha": 22.56,
+      "sobra_dentro_pct": 90.0,
+      "sobra_tras_estricta_dentro_ha": 4.84,
+      "real_zona_dentro_ha": 22.8,
+      "real_caso_dentro_ha": 39.44,
+      "perdida_caso_pct": 0.094
+     },
+     "40": {
+      "sobra_dentro_ha": 22.96,
+      "sobra_dentro_pct": 91.5,
+      "sobra_tras_estricta_dentro_ha": 5.04,
+      "real_zona_dentro_ha": 52.8,
+      "real_caso_dentro_ha": 97.08,
+      "perdida_caso_pct": 0.232
+     },
+     "60": {
+      "sobra_dentro_ha": 23.12,
+      "sobra_dentro_pct": 92.2,
+      "sobra_tras_estricta_dentro_ha": 5.12,
+      "real_zona_dentro_ha": 98.16,
+      "real_caso_dentro_ha": 189.12,
+      "perdida_caso_pct": 0.452
+     }
+    }
+   },
+   {
+    "variante": "WorldCover 2020 agua (80)",
+    "fuente": "worldcover2020",
+    "umbral": {},
+    "segundos_mascara": 0.34,
+    "agua_ha": 2175.8,
+    "agua_zona_ha": 822.0,
+    "por_margen": {
+     "0": {
+      "sobra_dentro_ha": 18.64,
+      "sobra_dentro_pct": 74.3,
+      "sobra_tras_estricta_dentro_ha": 4.44,
+      "real_zona_dentro_ha": 14.72,
+      "real_caso_dentro_ha": 18.48,
+      "perdida_caso_pct": 0.044
+     },
+     "20": {
+      "sobra_dentro_ha": 23.48,
+      "sobra_dentro_pct": 93.6,
+      "sobra_tras_estricta_dentro_ha": 6.12,
+      "real_zona_dentro_ha": 47.44,
+      "real_caso_dentro_ha": 70.4,
+      "perdida_caso_pct": 0.168
+     },
+     "40": {
+      "sobra_dentro_ha": 24.88,
+      "sobra_dentro_pct": 99.2,
+      "sobra_tras_estricta_dentro_ha": 6.92,
+      "real_zona_dentro_ha": 90.64,
+      "real_caso_dentro_ha": 150.08,
+      "perdida_caso_pct": 0.359
+     },
+     "60": {
+      "sobra_dentro_ha": 25.08,
+      "sobra_dentro_pct": 100.0,
+      "sobra_tras_estricta_dentro_ha": 7.08,
+      "real_zona_dentro_ha": 142.32,
+      "real_caso_dentro_ha": 261.4,
+      "perdida_caso_pct": 0.625
+     }
+    }
+   },
+   {
+    "variante": "HRL WAW 2018 agua (1, 2)",
+    "fuente": "hrl_waw2018",
+    "umbral": {},
+    "segundos_mascara": 0.3,
+    "agua_ha": 2113.84,
+    "agua_zona_ha": 790.28,
+    "por_margen": {
+     "0": {
+      "sobra_dentro_ha": 23.6,
+      "sobra_dentro_pct": 94.1,
+      "sobra_tras_estricta_dentro_ha": 6.0,
+      "real_zona_dentro_ha": 10.56,
+      "real_caso_dentro_ha": 15.24,
+      "perdida_caso_pct": 0.036
+     },
+     "20": {
+      "sobra_dentro_ha": 24.52,
+      "sobra_dentro_pct": 97.8,
+      "sobra_tras_estricta_dentro_ha": 6.56,
+      "real_zona_dentro_ha": 26.4,
+      "real_caso_dentro_ha": 45.96,
+      "perdida_caso_pct": 0.11
+     },
+     "40": {
+      "sobra_dentro_ha": 24.88,
+      "sobra_dentro_pct": 99.2,
+      "sobra_tras_estricta_dentro_ha": 6.88,
+      "real_zona_dentro_ha": 65.56,
+      "real_caso_dentro_ha": 112.52,
+      "perdida_caso_pct": 0.269
+     },
+     "60": {
+      "sobra_dentro_ha": 25.04,
+      "sobra_dentro_pct": 99.8,
+      "sobra_tras_estricta_dentro_ha": 7.04,
+      "real_zona_dentro_ha": 115.92,
+      "real_caso_dentro_ha": 208.0,
+      "perdida_caso_pct": 0.497
+     }
+    }
+   },
+   {
+    "variante": "HRL WAW 2018 agua permanente (1)",
+    "fuente": "hrl_waw2018",
+    "umbral": {
+     "clases": [
+      1
+     ]
+    },
+    "segundos_mascara": 0.3,
+    "agua_ha": 1548.04,
+    "agua_zona_ha": 487.08,
+    "por_margen": {
+     "0": {
+      "sobra_dentro_ha": 3.8,
+      "sobra_dentro_pct": 15.2,
+      "sobra_tras_estricta_dentro_ha": 0.48,
+      "real_zona_dentro_ha": 1.28,
+      "real_caso_dentro_ha": 4.4,
+      "perdida_caso_pct": 0.011
+     },
+     "20": {
+      "sobra_dentro_ha": 7.08,
+      "sobra_dentro_pct": 28.2,
+      "sobra_tras_estricta_dentro_ha": 1.24,
+      "real_zona_dentro_ha": 3.56,
+      "real_caso_dentro_ha": 15.6,
+      "perdida_caso_pct": 0.037
+     },
+     "40": {
+      "sobra_dentro_ha": 10.2,
+      "sobra_dentro_pct": 40.7,
+      "sobra_tras_estricta_dentro_ha": 2.2,
+      "real_zona_dentro_ha": 7.8,
+      "real_caso_dentro_ha": 37.08,
+      "perdida_caso_pct": 0.089
+     },
+     "60": {
+      "sobra_dentro_ha": 13.52,
+      "sobra_dentro_pct": 53.9,
+      "sobra_tras_estricta_dentro_ha": 3.36,
+      "real_zona_dentro_ha": 16.68,
+      "real_caso_dentro_ha": 76.84,
+      "perdida_caso_pct": 0.184
+     }
+    }
+   },
+   {
+    "variante": "OSM agua (todo)",
+    "fuente": "osm",
+    "umbral": {},
+    "segundos_mascara": 0.08,
+    "agua_ha": 2559.44,
+    "agua_zona_ha": 858.4,
+    "por_margen": {
+     "0": {
+      "sobra_dentro_ha": 24.6,
+      "sobra_dentro_pct": 98.1,
+      "sobra_tras_estricta_dentro_ha": 6.84,
+      "real_zona_dentro_ha": 14.08,
+      "real_caso_dentro_ha": 17.92,
+      "perdida_caso_pct": 0.043
+     },
+     "20": {
+      "sobra_dentro_ha": 24.96,
+      "sobra_dentro_pct": 99.5,
+      "sobra_tras_estricta_dentro_ha": 7.0,
+      "real_zona_dentro_ha": 57.76,
+      "real_caso_dentro_ha": 88.72,
+      "perdida_caso_pct": 0.212
+     },
+     "40": {
+      "sobra_dentro_ha": 25.04,
+      "sobra_dentro_pct": 99.8,
+      "sobra_tras_estricta_dentro_ha": 7.04,
+      "real_zona_dentro_ha": 104.6,
+      "real_caso_dentro_ha": 182.92,
+      "perdida_caso_pct": 0.437
+     },
+     "60": {
+      "sobra_dentro_ha": 25.08,
+      "sobra_dentro_pct": 100.0,
+      "sobra_tras_estricta_dentro_ha": 7.08,
+      "real_zona_dentro_ha": 158.28,
+      "real_caso_dentro_ha": 317.08,
+      "perdida_caso_pct": 0.758
+     }
+    }
+   },
+   {
+    "variante": "OSM solo embalses",
+    "fuente": "osm",
+    "umbral": {
+     "solo_embalses": true
+    },
+    "segundos_mascara": 0.03,
+    "agua_ha": 2266.24,
+    "agua_zona_ha": 858.4,
+    "por_margen": {
+     "0": {
+      "sobra_dentro_ha": 24.6,
+      "sobra_dentro_pct": 98.1,
+      "sobra_tras_estricta_dentro_ha": 6.84,
+      "real_zona_dentro_ha": 14.08,
+      "real_caso_dentro_ha": 16.76,
+      "perdida_caso_pct": 0.04
+     },
+     "20": {
+      "sobra_dentro_ha": 24.96,
+      "sobra_dentro_pct": 99.5,
+      "sobra_tras_estricta_dentro_ha": 7.0,
+      "real_zona_dentro_ha": 57.76,
+      "real_caso_dentro_ha": 80.92,
+      "perdida_caso_pct": 0.193
+     },
+     "40": {
+      "sobra_dentro_ha": 25.04,
+      "sobra_dentro_pct": 99.8,
+      "sobra_tras_estricta_dentro_ha": 7.04,
+      "real_zona_dentro_ha": 104.6,
+      "real_caso_dentro_ha": 162.68,
+      "perdida_caso_pct": 0.389
+     },
+     "60": {
+      "sobra_dentro_ha": 25.08,
+      "sobra_dentro_pct": 100.0,
+      "sobra_tras_estricta_dentro_ha": 7.08,
+      "real_zona_dentro_ha": 158.28,
+      "real_caso_dentro_ha": 273.08,
+      "perdida_caso_pct": 0.652
+     }
+    }
+   },
+   {
+    "variante": "HydroLAKES",
+    "fuente": "hydrolakes",
+    "umbral": {},
+    "segundos_mascara": 0.01,
+    "agua_ha": 1544.96,
+    "agua_zona_ha": 586.28,
+    "por_margen": {
+     "0": {
+      "sobra_dentro_ha": 10.44,
+      "sobra_dentro_pct": 41.6,
+      "sobra_tras_estricta_dentro_ha": 0.44,
+      "real_zona_dentro_ha": 2.56,
+      "real_caso_dentro_ha": 2.64,
+      "perdida_caso_pct": 0.006
+     },
+     "20": {
+      "sobra_dentro_ha": 14.48,
+      "sobra_dentro_pct": 57.7,
+      "sobra_tras_estricta_dentro_ha": 0.56,
+      "real_zona_dentro_ha": 5.72,
+      "real_caso_dentro_ha": 6.68,
+      "perdida_caso_pct": 0.016
+     },
+     "40": {
+      "sobra_dentro_ha": 17.2,
+      "sobra_dentro_pct": 68.6,
+      "sobra_tras_estricta_dentro_ha": 0.92,
+      "real_zona_dentro_ha": 13.08,
+      "real_caso_dentro_ha": 16.8,
+      "perdida_caso_pct": 0.04
+     },
+     "60": {
+      "sobra_dentro_ha": 19.04,
+      "sobra_dentro_pct": 75.9,
+      "sobra_tras_estricta_dentro_ha": 1.52,
+      "real_zona_dentro_ha": 27.96,
+      "real_caso_dentro_ha": 37.72,
+      "perdida_caso_pct": 0.09
+     }
+    }
+   },
+   {
+    "variante": "Global Dam Watch",
+    "fuente": "gdw",
+    "umbral": {},
+    "segundos_mascara": 0.01,
+    "agua_ha": 1561.0,
+    "agua_zona_ha": 586.28,
+    "por_margen": {
+     "0": {
+      "sobra_dentro_ha": 10.44,
+      "sobra_dentro_pct": 41.6,
+      "sobra_tras_estricta_dentro_ha": 0.44,
+      "real_zona_dentro_ha": 2.56,
+      "real_caso_dentro_ha": 2.64,
+      "perdida_caso_pct": 0.006
+     },
+     "20": {
+      "sobra_dentro_ha": 14.48,
+      "sobra_dentro_pct": 57.7,
+      "sobra_tras_estricta_dentro_ha": 0.56,
+      "real_zona_dentro_ha": 5.72,
+      "real_caso_dentro_ha": 6.68,
+      "perdida_caso_pct": 0.016
+     },
+     "40": {
+      "sobra_dentro_ha": 17.2,
+      "sobra_dentro_pct": 68.6,
+      "sobra_tras_estricta_dentro_ha": 0.92,
+      "real_zona_dentro_ha": 13.08,
+      "real_caso_dentro_ha": 16.8,
+      "perdida_caso_pct": 0.04
+     },
+     "60": {
+      "sobra_dentro_ha": 19.04,
+      "sobra_dentro_pct": 75.9,
+      "sobra_tras_estricta_dentro_ha": 1.52,
+      "real_zona_dentro_ha": 27.96,
+      "real_caso_dentro_ha": 37.72,
+      "perdida_caso_pct": 0.09
+     }
+    }
+   },
+   {
+    "variante": "GeoDAR v1.1",
+    "fuente": "geodar",
+    "umbral": {},
+    "segundos_mascara": 0.01,
+    "agua_ha": 1586.68,
+    "agua_zona_ha": 586.28,
+    "por_margen": {
+     "0": {
+      "sobra_dentro_ha": 10.44,
+      "sobra_dentro_pct": 41.6,
+      "sobra_tras_estricta_dentro_ha": 0.44,
+      "real_zona_dentro_ha": 2.56,
+      "real_caso_dentro_ha": 2.64,
+      "perdida_caso_pct": 0.006
+     },
+     "20": {
+      "sobra_dentro_ha": 14.48,
+      "sobra_dentro_pct": 57.7,
+      "sobra_tras_estricta_dentro_ha": 0.56,
+      "real_zona_dentro_ha": 5.72,
+      "real_caso_dentro_ha": 6.68,
+      "perdida_caso_pct": 0.016
+     },
+     "40": {
+      "sobra_dentro_ha": 17.2,
+      "sobra_dentro_pct": 68.6,
+      "sobra_tras_estricta_dentro_ha": 0.92,
+      "real_zona_dentro_ha": 13.08,
+      "real_caso_dentro_ha": 16.8,
+      "perdida_caso_pct": 0.04
+     },
+     "60": {
+      "sobra_dentro_ha": 19.04,
+      "sobra_dentro_pct": 75.9,
+      "sobra_tras_estricta_dentro_ha": 1.52,
+      "real_zona_dentro_ha": 27.96,
+      "real_caso_dentro_ha": 37.72,
+      "perdida_caso_pct": 0.09
+     }
+    }
+   },
+   {
+    "variante": "Cualquiera de las anteriores",
+    "fuente": null,
+    "umbral": {},
+    "segundos_mascara": 0.0,
+    "agua_ha": 2708.2,
+    "agua_zona_ha": 872.96,
+    "por_margen": {
+     "0": {
+      "sobra_dentro_ha": 24.68,
+      "sobra_dentro_pct": 98.4,
+      "sobra_tras_estricta_dentro_ha": 6.92,
+      "real_zona_dentro_ha": 18.68,
+      "real_caso_dentro_ha": 28.32,
+      "perdida_caso_pct": 0.068
+     },
+     "20": {
+      "sobra_dentro_ha": 24.96,
+      "sobra_dentro_pct": 99.5,
+      "sobra_tras_estricta_dentro_ha": 7.0,
+      "real_zona_dentro_ha": 62.56,
+      "real_caso_dentro_ha": 104.92,
+      "perdida_caso_pct": 0.251
+     },
+     "40": {
+      "sobra_dentro_ha": 25.08,
+      "sobra_dentro_pct": 100.0,
+      "sobra_tras_estricta_dentro_ha": 7.08,
+      "real_zona_dentro_ha": 109.32,
+      "real_caso_dentro_ha": 205.12,
+      "perdida_caso_pct": 0.49
+     },
+     "60": {
+      "sobra_dentro_ha": 25.08,
+      "sobra_dentro_pct": 100.0,
+      "sobra_tras_estricta_dentro_ha": 7.08,
+      "real_zona_dentro_ha": 162.96,
+      "real_caso_dentro_ha": 346.72,
+      "perdida_caso_pct": 0.828
+     }
+    }
+   }
+  ]
+ }
+]

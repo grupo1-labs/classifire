@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La base común y las piezas que cambian</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Geist', system-ui, sans-serif; background: #f1f1ed; color: #002532; min-height: 100vh; padding: 3rem 2rem; }
+    .frame { max-width: 1320px; margin: 0 auto; }
+    .eyebrow { font-family: 'Geist Mono', ui-monospace, monospace; font-size: 0.66rem; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: #646459; margin-bottom: 0.5rem; }
+    h1 { font-family: 'Instrument Serif', serif; font-size: clamp(1.5rem, 2.4vw + 0.75rem, 2rem); font-weight: 400; letter-spacing: -0.02em; line-height: 1.15; margin-bottom: 1.5rem; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    svg { width: 100%; min-width: 1280px; display: block; }
+    @media print {
+      .diagram-container { overflow-x: visible; }
+      svg { min-width: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">5 · Cómo lo construimos</p>
+    <h1>La base común y las piezas que cambian</h1>
+    <div class="diagram-container">
+      <svg viewBox="0 0 1280 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="base-piezas-title base-piezas-desc">
+        <title id="base-piezas-title">La base común y las piezas que cambian</title>
+        <desc id="base-piezas-desc">Arquitectura de la herramienta: piezas de entrada que dependen del escenario, una base común igual en los cuatro escenarios (escena común, detectores y métricas, API y visor web) y extras que se añaden si el escenario lo permite.</desc>
+        <defs>
+          <marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#646459"/></marker>
+          <marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#006b74"/></marker>
+          <marker id="arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#004254"/></marker>
+        </defs>
+
+        <rect width="100%" height="100%" fill="#f1f1ed"/>
+
+        <!-- Zona de la base (se pinta primero) -->
+        <rect x="272" y="80" width="680" height="376" rx="8" fill="rgba(0,176,189,0.06)" stroke="#006b74" stroke-width="1.2"/>
+        <text x="288" y="104" fill="#006b74" font-size="8" font-weight="600" font-family="'Geist Mono', monospace" letter-spacing="0.18em">LA BASE · SE CONSTRUYE PRIMERO · IGUAL EN LOS 4 ESCENARIOS</text>
+
+        <!-- Cabeceras de columna -->
+        <text x="32" y="104" fill="#646459" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.18em">CAMBIA · ENTRADA</text>
+        <text x="1000" y="104" fill="#646459" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.18em">CAMBIA · EXTRAS</text>
+
+        <!-- Flechas (antes que los nodos) -->
+        <line x1="224" y1="164" x2="288" y2="164" stroke="#646459" stroke-width="1.2" marker-end="url(#arrow)"/>
+        <line x1="224" y1="244" x2="288" y2="244" stroke="#646459" stroke-width="1.2" marker-end="url(#arrow)"/>
+        <line x1="224" y1="324" x2="288" y2="324" stroke="#646459" stroke-width="1.2" marker-end="url(#arrow)"/>
+        <line x1="224" y1="404" x2="288" y2="404" stroke="#646459" stroke-width="1.2" marker-end="url(#arrow)"/>
+        <line x1="432" y1="276" x2="456" y2="276" stroke="#646459" stroke-width="1.2" marker-end="url(#arrow)"/>
+        <line x1="616" y1="276" x2="640" y2="276" stroke="#646459" stroke-width="1.2" marker-end="url(#arrow)"/>
+        <line x1="752" y1="276" x2="776" y2="276" stroke="#646459" stroke-width="1.2" marker-end="url(#arrow)"/>
+        <line x1="936" y1="276" x2="1000" y2="276" stroke="#646459" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#arrow)"/>
+
+        <!-- Entradas -->
+        <rect x="32" y="136" width="192" height="56" rx="6" fill="#ffffff" stroke="#002532" stroke-width="1"/>
+        <rect x="40" y="144" width="48" height="12" rx="2" fill="none" stroke="rgba(0,37,50,0.40)" stroke-width="0.8"/>
+        <text x="64" y="153" fill="#4e6367" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">ESC 1·2</text>
+        <text x="40" y="174" fill="#002532" font-size="12" font-weight="600" font-family="'Geist', sans-serif">Cargar PNG / JPG</text>
+        <text x="40" y="186" fill="#646459" font-size="9" font-family="'Geist Mono', monospace">alinear · detectar render</text>
+
+        <rect x="32" y="216" width="192" height="56" rx="6" fill="#ffffff" stroke="#002532" stroke-width="1"/>
+        <rect x="40" y="224" width="48" height="12" rx="2" fill="none" stroke="rgba(0,37,50,0.40)" stroke-width="0.8"/>
+        <text x="64" y="233" fill="#4e6367" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">ESC 3·4</text>
+        <text x="40" y="254" fill="#002532" font-size="12" font-weight="600" font-family="'Geist', sans-serif">Cargar GeoTIFF / bandas</text>
+        <text x="40" y="266" fill="#646459" font-size="9" font-family="'Geist Mono', monospace">coordenadas · reflectancia</text>
+
+        <rect x="32" y="296" width="192" height="56" rx="6" fill="#ffffff" stroke="#002532" stroke-width="1"/>
+        <rect x="40" y="304" width="40" height="12" rx="2" fill="none" stroke="rgba(0,37,50,0.40)" stroke-width="0.8"/>
+        <text x="60" y="313" fill="#4e6367" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">ESC 2</text>
+        <text x="40" y="334" fill="#002532" font-size="12" font-weight="600" font-family="'Geist', sans-serif">Situar en el mapa</text>
+        <text x="40" y="346" fill="#646459" font-size="9" font-family="'Geist Mono', monospace">casar con nuestras escenas</text>
+
+        <rect x="32" y="376" width="192" height="56" rx="6" fill="#ffffff" stroke="#002532" stroke-width="1"/>
+        <rect x="40" y="384" width="48" height="12" rx="2" fill="none" stroke="rgba(0,37,50,0.40)" stroke-width="0.8"/>
+        <text x="64" y="393" fill="#4e6367" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">ESC 2·4</text>
+        <text x="40" y="414" fill="#002532" font-size="12" font-weight="600" font-family="'Geist', sans-serif">Datos públicos</text>
+        <text x="40" y="426" fill="#646459" font-size="9" font-family="'Geist Mono', monospace">fondo · vegetación · EMS</text>
+
+        <!-- Base: escena común -->
+        <rect x="288" y="128" width="144" height="296" rx="6" fill="#ffffff" stroke="#002532" stroke-width="1"/>
+        <text x="360" y="258" fill="#002532" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Escena común</text>
+        <text x="360" y="278" fill="#646459" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">imágenes alineadas</text>
+        <text x="360" y="292" fill="#646459" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">reflectancia aprox.</text>
+        <text x="360" y="306" fill="#646459" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">coordenadas si hay</text>
+
+        <!-- Base: detectores y métricas -->
+        <rect x="456" y="208" width="160" height="136" rx="6" fill="#ffffff" stroke="#002532" stroke-width="1"/>
+        <text x="536" y="258" fill="#002532" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Detectores y métricas</text>
+        <text x="536" y="278" fill="#646459" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">fuego activo · quemado</text>
+        <text x="536" y="292" fill="#646459" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">humo · zona oculta</text>
+        <text x="536" y="306" fill="#646459" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">superficie · frente</text>
+
+        <!-- Base: API -->
+        <rect x="640" y="236" width="112" height="80" rx="6" fill="#ffffff" stroke="#002532" stroke-width="1"/>
+        <text x="696" y="282" fill="#002532" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">API</text>
+        <text x="696" y="298" fill="#646459" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">FastAPI</text>
+
+        <!-- Base: visor web -->
+        <rect x="776" y="208" width="160" height="136" rx="6" fill="#ffffff" stroke="#002532" stroke-width="1"/>
+        <text x="856" y="258" fill="#002532" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Visor web</text>
+        <text x="856" y="278" fill="#646459" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">comparador TC/SWIR</text>
+        <text x="856" y="292" fill="#646459" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">capas de resultados</text>
+        <text x="856" y="306" fill="#646459" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">React · shadcn</text>
+
+        <!-- Extras -->
+        <rect x="1000" y="168" width="248" height="216" rx="6" fill="#ffffff" stroke="#646459" stroke-width="1" stroke-dasharray="5,4"/>
+        <text x="1016" y="214" fill="#002532" font-size="12" font-weight="600" font-family="'Geist', sans-serif">Extras</text>
+        <text x="1016" y="240" fill="#646459" font-size="9" font-family="'Geist Mono', monospace">mapa 2D/3D · esc. 2, 3 y 4</text>
+        <text x="1016" y="262" fill="#646459" font-size="9" font-family="'Geist Mono', monospace">slider temporal · esc. 2 y 4</text>
+        <text x="1016" y="284" fill="#646459" font-size="9" font-family="'Geist Mono', monospace">contexto y riesgo · esc. 2 y 4</text>
+        <text x="1016" y="306" fill="#646459" font-size="9" font-family="'Geist Mono', monospace">informe y asistente IA · opcional</text>
+        <text x="1016" y="352" fill="#4e6367" font-size="9" font-family="'Geist Mono', monospace">MapLibre · deck.gl · LLM</text>
+
+        <!-- Leyenda -->
+        <line x1="32" y1="480" x2="1248" y2="480" stroke="rgba(0,37,50,0.10)" stroke-width="0.8"/>
+        <rect x="32" y="492" width="16" height="16" rx="3" fill="rgba(0,176,189,0.06)" stroke="#006b74" stroke-width="1"/>
+        <text x="56" y="504" fill="#646459" font-size="8.5" font-family="'Geist', sans-serif">La base: igual en los 4 escenarios</text>
+        <rect x="248" y="492" width="16" height="16" rx="3" fill="#ffffff" stroke="#002532" stroke-width="1"/>
+        <text x="272" y="504" fill="#646459" font-size="8.5" font-family="'Geist', sans-serif">Pieza que depende del escenario</text>
+        <line x1="456" y1="500" x2="488" y2="500" stroke="#646459" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#arrow)"/>
+        <text x="496" y="504" fill="#646459" font-size="8.5" font-family="'Geist', sans-serif">Se añade si el escenario lo permite</text>
+        <text x="696" y="504" fill="#646459" font-size="8.5" font-family="'Geist', sans-serif" font-style="italic">ESC: escenarios que la usan</text>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

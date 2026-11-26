@@ -1,0 +1,2814 @@
+{
+  "consultado_utc": "2026-10-11T13:21:44.242648+00:00",
+  "puntos": {
+    "24jul_oeste": {
+      "fecha": "2026-07-24",
+      "latitud": 40.3854279290661,
+      "longitud": -4.550256131605814,
+      "foco_xy_nativo": [
+        1725.75,
+        1225.453125
+      ]
+    },
+    "24jul_este": {
+      "fecha": "2026-07-24",
+      "latitud": 40.337319322271505,
+      "longitud": -4.316459625457422,
+      "foco_xy_nativo": [
+        2714.033967391304,
+        1508.547554347826
+      ]
+    },
+    "26jul_oeste": {
+      "fecha": "2026-07-26",
+      "latitud": 40.32765320173238,
+      "longitud": -4.646692273959889,
+      "foco_xy_nativo": [
+        1310.4901960784314,
+        1538.71568627451
+      ]
+    },
+    "26jul_este": {
+      "fecha": "2026-07-26",
+      "latitud": 40.392143588306446,
+      "longitud": -4.360765066599558,
+      "foco_xy_nativo": [
+        2530.545540796964,
+        1201.4203036053132
+      ]
+    }
+  },
+  "referencias": {
+    "24jul_oeste": {
+      "ecmwf_ifs025": {
+        "url": "https://historical-forecast-api.open-meteo.com/v1/forecast?latitude=40.38543&longitude=-4.55026&start_date=2026-07-24&end_date=2026-07-24&models=ecmwf_ifs025&hourly=wind_speed_10m%2Cwind_direction_10m%2Cwind_gusts_10m%2Cwind_speed_850hPa%2Cwind_direction_850hPa%2Cgeopotential_height_850hPa%2Cwind_speed_800hPa%2Cwind_direction_800hPa%2Cgeopotential_height_800hPa%2Cwind_speed_700hPa%2Cwind_direction_700hPa%2Cgeopotential_height_700hPa&timezone=GMT&wind_speed_unit=kmh",
+        "latitude": 40.5,
+        "longitude": -4.5,
+        "elevation": 1330.0,
+        "hourly_units": {
+          "time": "iso8601",
+          "wind_speed_10m": "km/h",
+          "wind_direction_10m": "°",
+          "wind_gusts_10m": "km/h",
+          "wind_speed_850hPa": "km/h",
+          "wind_direction_850hPa": "°",
+          "geopotential_height_850hPa": "m",
+          "wind_speed_800hPa": "undefined",
+          "wind_direction_800hPa": "undefined",
+          "geopotential_height_800hPa": "undefined",
+          "wind_speed_700hPa": "km/h",
+          "wind_direction_700hPa": "°",
+          "geopotential_height_700hPa": "m"
+        },
+        "hourly": {
+          "time": [
+            "2026-07-24T09:00",
+            "2026-07-24T10:00",
+            "2026-07-24T11:00",
+            "2026-07-24T12:00",
+            "2026-07-24T13:00",
+            "2026-07-24T14:00"
+          ],
+          "wind_speed_10m": [
+            10.5,
+            13.4,
+            15.6,
+            17.5,
+            19.7,
+            21.6
+          ],
+          "wind_direction_10m": [
+            184,
+            188,
+            195,
+            199,
+            204,
+            208
+          ],
+          "wind_gusts_10m": [
+            28.8,
+            35.6,
+            43.2,
+            49.0,
+            52.6,
+            54.7
+          ],
+          "wind_speed_850hPa": [
+            17.6,
+            18.0,
+            19.7,
+            21.6,
+            24.3,
+            28.1
+          ],
+          "wind_direction_850hPa": [
+            233,
+            234,
+            236,
+            235,
+            232,
+            228
+          ],
+          "geopotential_height_850hPa": [
+            1527.0,
+            1528.0,
+            1529.0,
+            1529.0,
+            1526.0,
+            1522.0
+          ],
+          "wind_speed_800hPa": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "wind_direction_800hPa": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "geopotential_height_800hPa": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "wind_speed_700hPa": [
+            64.2,
+            58.0,
+            51.4,
+            44.0,
+            37.2,
+            31.6
+          ],
+          "wind_direction_700hPa": [
+            221,
+            222,
+            225,
+            228,
+            237,
+            250
+          ],
+          "geopotential_height_700hPa": [
+            3161.0,
+            3161.0,
+            3162.0,
+            3162.0,
+            3161.0,
+            3159.0
+          ]
+        }
+      },
+      "gfs_seamless": {
+        "url": "https://historical-forecast-api.open-meteo.com/v1/forecast?latitude=40.38543&longitude=-4.55026&start_date=2026-07-24&end_date=2026-07-24&models=gfs_seamless&hourly=wind_speed_10m%2Cwind_direction_10m%2Cwind_gusts_10m%2Cwind_speed_850hPa%2Cwind_direction_850hPa%2Cgeopotential_height_850hPa%2Cwind_speed_800hPa%2Cwind_direction_800hPa%2Cgeopotential_height_800hPa%2Cwind_speed_700hPa%2Cwind_direction_700hPa%2Cgeopotential_height_700hPa&timezone=GMT&wind_speed_unit=kmh",
+        "latitude": 40.357956,
+        "longitude": -4.5703125,
+        "elevation": 1330.0,
+        "hourly_units": {
+          "time": "iso8601",
+          "wind_speed_10m": "km/h",
+          "wind_direction_10m": "°",
+          "wind_gusts_10m": "km/h",
+          "wind_speed_850hPa": "km/h",
+          "wind_direction_850hPa": "°",
+          "geopotential_height_850hPa": "m",
+          "wind_speed_800hPa": "km/h",
+          "wind_direction_800hPa": "°",
+          "geopotential_height_800hPa": "m",
+          "wind_speed_700hPa": "km/h",
+          "wind_direction_700hPa": "°",
+          "geopotential_height_700hPa": "m"
+        },
+        "hourly": {
+          "time": [
+            "2026-07-24T09:00",
+            "2026-07-24T10:00",
+            "2026-07-24T11:00",
+            "2026-07-24T12:00",
+            "2026-07-24T13:00",
+            "2026-07-24T14:00"
+          ],
+          "wind_speed_10m": [
+            13.4,
+            16.2,
+            18.2,
+            19.5,
+            19.1,
+            20.8
+          ],
+          "wind_direction_10m": [
+            216,
+            217,
+            218,
+            218,
+            216,
+            214
+          ],
+          "wind_gusts_10m": [
+            16.6,
+            28.8,
+            31.7,
+            30.2,
+            29.5,
+            27.7
+          ],
+          "wind_speed_850hPa": [
+            14.3,
+            18.5,
+            24.8,
+            26.4,
+            26.8,
+            31.8
+          ],
+          "wind_direction_850hPa": [
+            211,
+            213,
+            216,
+            224,
+            223,
+            218
+          ],
+          "geopotential_height_850hPa": [
+            1526.0,
+            1527.0,
+            1525.0,
+            1523.0,
+            1522.0,
+            1520.0
+          ],
+          "wind_speed_800hPa": [
+            33.6,
+            26.5,
+            29.8,
+            29.5,
+            29.0,
+            29.9
+          ],
+          "wind_direction_800hPa": [
+            226,
+            226,
+            229,
+            236,
+            238,
+            232
+          ],
+          "geopotential_height_800hPa": [
+            2043.0,
+            2044.0,
+            2044.0,
+            2043.0,
+            2042.0,
+            2040.0
+          ],
+          "wind_speed_700hPa": [
+            71.3,
+            68.1,
+            61.7,
+            52.1,
+            44.2,
+            34.2
+          ],
+          "wind_direction_700hPa": [
+            221,
+            223,
+            230,
+            239,
+            250,
+            254
+          ],
+          "geopotential_height_700hPa": [
+            3162.0,
+            3161.0,
+            3161.0,
+            3160.0,
+            3159.0,
+            3157.0
+          ]
+        }
+      },
+      "icon_seamless": {
+        "url": "https://historical-forecast-api.open-meteo.com/v1/forecast?latitude=40.38543&longitude=-4.55026&start_date=2026-07-24&end_date=2026-07-24&models=icon_seamless&hourly=wind_speed_10m%2Cwind_direction_10m%2Cwind_gusts_10m%2Cwind_speed_850hPa%2Cwind_direction_850hPa%2Cgeopotential_height_850hPa%2Cwind_speed_800hPa%2Cwind_direction_800hPa%2Cgeopotential_height_800hPa%2Cwind_speed_700hPa%2Cwind_direction_700hPa%2Cgeopotential_height_700hPa&timezone=GMT&wind_speed_unit=kmh",
+        "latitude": 40.375,
+        "longitude": -4.5625,
+        "elevation": 1330.0,
+        "hourly_units": {
+          "time": "iso8601",
+          "wind_speed_10m": "km/h",
+          "wind_direction_10m": "°",
+          "wind_gusts_10m": "km/h",
+          "wind_speed_850hPa": "km/h",
+          "wind_direction_850hPa": "°",
+          "geopotential_height_850hPa": "m",
+          "wind_speed_800hPa": "km/h",
+          "wind_direction_800hPa": "°",
+          "geopotential_height_800hPa": "m",
+          "wind_speed_700hPa": "km/h",
+          "wind_direction_700hPa": "°",
+          "geopotential_height_700hPa": "m"
+        },
+        "hourly": {
+          "time": [
+            "2026-07-24T09:00",
+            "2026-07-24T10:00",
+            "2026-07-24T11:00",
+            "2026-07-24T12:00",
+            "2026-07-24T13:00",
+            "2026-07-24T14:00"
+          ],
+          "wind_speed_10m": [
+            13.0,
+            14.3,
+            17.3,
+            19.4,
+            24.5,
+            25.5
+          ],
+          "wind_direction_10m": [
+            219,
+            221,
+            223,
+            220,
+            223,
+            224
+          ],
+          "wind_gusts_10m": [
+            54.4,
+            65.9,
+            66.2,
+            61.9,
+            70.9,
+            73.4
+          ],
+          "wind_speed_850hPa": [
+            21.2,
+            23.6,
+            29.5,
+            32.9,
+            41.6,
+            45.0
+          ],
+          "wind_direction_850hPa": [
+            235,
+            236,
+            235,
+            227,
+            228,
+            230
+          ],
+          "geopotential_height_850hPa": [
+            1526.0,
+            1528.0,
+            1529.0,
+            1527.0,
+            1524.0,
+            1522.0
+          ],
+          "wind_speed_800hPa": [
+            50.8,
+            55.2,
+            56.6,
+            56.0,
+            52.7,
+            50.7
+          ],
+          "wind_direction_800hPa": [
+            241,
+            250,
+            251,
+            250,
+            250,
+            248
+          ],
+          "geopotential_height_800hPa": [
+            2042.0,
+            2045.0,
+            2046.0,
+            2044.0,
+            2042.0,
+            2040.0
+          ],
+          "wind_speed_700hPa": [
+            66.3,
+            63.6,
+            62.8,
+            60.8,
+            60.8,
+            60.0
+          ],
+          "wind_direction_700hPa": [
+            222,
+            225,
+            227,
+            230,
+            238,
+            240
+          ],
+          "geopotential_height_700hPa": [
+            3162.0,
+            3163.0,
+            3163.0,
+            3160.0,
+            3158.0,
+            3154.0
+          ]
+        }
+      },
+      "ecmwf_ifs": {
+        "origen_local": "data/external/propagacion/meteo_ecmwf_ifs.json",
+        "latitude": 40.386642,
+        "longitude": -4.563385,
+        "elevation": 1016.0,
+        "hourly_units": {
+          "time": "iso8601",
+          "wind_speed_10m": "km/h",
+          "wind_direction_10m": "°",
+          "wind_gusts_10m": "km/h",
+          "temperature_2m": "°C",
+          "relative_humidity_2m": "%",
+          "precipitation": "mm"
+        },
+        "hourly": {
+          "time": [
+            "2026-07-24T09:00",
+            "2026-07-24T10:00",
+            "2026-07-24T11:00",
+            "2026-07-24T12:00",
+            "2026-07-24T13:00",
+            "2026-07-24T14:00"
+          ],
+          "wind_speed_10m": [
+            9.6,
+            12.8,
+            15.3,
+            17.0,
+            18.2,
+            19.0
+          ],
+          "wind_direction_10m": [
+            208,
+            212,
+            216,
+            216,
+            219,
+            225
+          ],
+          "wind_gusts_10m": [
+            37.4,
+            45.4,
+            52.6,
+            57.2,
+            58.0,
+            60.5
+          ],
+          "temperature_2m": [
+            24.7,
+            25.6,
+            26.6,
+            27.9,
+            27.7,
+            28.0
+          ],
+          "relative_humidity_2m": [
+            20,
+            18,
+            17,
+            17,
+            16,
+            16
+          ],
+          "precipitation": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "era5": {
+        "origen_local": "data/external/propagacion/meteo_era5.json",
+        "latitude": 40.5,
+        "longitude": -4.5,
+        "elevation": 1016.0,
+        "hourly_units": {
+          "time": "iso8601",
+          "wind_speed_10m": "km/h",
+          "wind_direction_10m": "°",
+          "wind_gusts_10m": "km/h",
+          "temperature_2m": "°C",
+          "relative_humidity_2m": "%",
+          "precipitation": "mm"
+        },
+        "hourly": {
+          "time": [
+            "2026-07-24T09:00",
+            "2026-07-24T10:00",
+            "2026-07-24T11:00",
+            "2026-07-24T12:00",
+            "2026-07-24T13:00",
+            "2026-07-24T14:00"
+          ],
+          "wind_speed_10m": [
+            10.8,
+            13.0,
+            16.3,
+            18.5,
+            19.4,
+            20.0
+          ],
+          "wind_direction_10m": [
+            216,
+            222,
+            222,
+            225,
+            227,
+            227
+          ],
+          "wind_gusts_10m": [
+            33.8,
+            41.0,
+            47.5,
+            51.5,
+            54.0,
+            54.4
+          ],
+          "temperature_2m": [
+            24.9,
+            26.6,
+            27.7,
+            28.6,
+            29.1,
+            29.3
+          ],
+          "relative_humidity_2m": [
+            25,
+            21,
+            19,
+            17,
+            16,
+            14
+          ],
+          "precipitation": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "meteofrance_arome_france_hd": {
+        "origen_local": "data/external/propagacion/meteo_meteofrance_arome_france_hd.json",
+        "latitude": 40.4,
+        "longitude": -4.55,
+        "elevation": 1289.0,
+        "hourly_units": {
+          "time": "iso8601",
+          "wind_speed_10m": "km/h",
+          "wind_direction_10m": "°",
+          "wind_gusts_10m": "km/h",
+          "temperature_2m": "°C",
+          "relative_humidity_2m": "%",
+          "precipitation": "mm"
+        },
+        "hourly": {
+          "time": [
+            "2026-07-24T09:00",
+            "2026-07-24T10:00",
+            "2026-07-24T11:00",
+            "2026-07-24T12:00",
+            "2026-07-24T13:00",
+            "2026-07-24T14:00"
+          ],
+          "wind_speed_10m": [
+            12.9,
+            16.3,
+            20.8,
+            23.3,
+            24.0,
+            24.7
+          ],
+          "wind_direction_10m": [
+            240,
+            235,
+            233,
+            238,
+            237,
+            233
+          ],
+          "wind_gusts_10m": [
+            36.7,
+            43.6,
+            53.6,
+            57.6,
+            58.7,
+            63.4
+          ],
+          "temperature_2m": [
+            22.9,
+            23.3,
+            23.1,
+            23.2,
+            23.8,
+            24.1
+          ],
+          "relative_humidity_2m": [
+            10,
+            15,
+            22,
+            20,
+            19,
+            17
+          ],
+          "precipitation": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "24jul_este": {
+      "ecmwf_ifs025": {
+        "url": "https://historical-forecast-api.open-meteo.com/v1/forecast?latitude=40.33732&longitude=-4.31646&start_date=2026-07-24&end_date=2026-07-24&models=ecmwf_ifs025&hourly=wind_speed_10m%2Cwind_direction_10m%2Cwind_gusts_10m%2Cwind_speed_850hPa%2Cwind_direction_850hPa%2Cgeopotential_height_850hPa%2Cwind_speed_800hPa%2Cwind_direction_800hPa%2Cgeopotential_height_800hPa%2Cwind_speed_700hPa%2Cwind_direction_700hPa%2Cgeopotential_height_700hPa&timezone=GMT&wind_speed_unit=kmh",
+        "latitude": 40.25,
+        "longitude": -4.25,
+        "elevation": 695.0,
+        "hourly_units": {
+          "time": "iso8601",
+          "wind_speed_10m": "km/h",
+          "wind_direction_10m": "°",
+          "wind_gusts_10m": "km/h",
+          "wind_speed_850hPa": "km/h",
+          "wind_direction_850hPa": "°",
+          "geopotential_height_850hPa": "m",
+          "wind_speed_800hPa": "undefined",
+          "wind_direction_800hPa": "undefined",
+          "geopotential_height_800hPa": "undefined",
+          "wind_speed_700hPa": "km/h",
+          "wind_direction_700hPa": "°",
+          "geopotential_height_700hPa": "m"
+        },
+        "hourly": {
+          "time": [
+            "2026-07-24T09:00",
+            "2026-07-24T10:00",
+            "2026-07-24T11:00",
+            "2026-07-24T12:00",
+            "2026-07-24T13:00",
+            "2026-07-24T14:00"
+          ],
+          "wind_speed_10m": [
+            16.5,
+            18.6,
+            21.1,
+            23.2,
+            24.9,
+            26.3
+          ],
+          "wind_direction_10m": [
+            224,
+            226,
+            227,
+            229,
+            233,
+            237
+          ],
+          "wind_gusts_10m": [
+            37.4,
+            42.1,
+            46.4,
+            50.4,
+            53.6,
+            56.2
+          ],
+          "wind_speed_850hPa": [
+            39.8,
+            40.0,
+            40.2,
+            40.8,
+            42.2,
+            44.4
+          ],
+          "wind_direction_850hPa": [
+            240,
+            241,
+            242,
+            243,
+            244,
+            243
+          ],
+          "geopotential_height_850hPa": [
+            1531.0,
+            1532.0,
+            1534.0,
+            1535.0,
+            1533.0,
+            1529.0
+          ],
+          "wind_speed_800hPa": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "wind_direction_800hPa": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "geopotential_height_800hPa": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "wind_speed_700hPa": [
+            71.2,
+            69.7,
+            68.1,
+            66.3,
+            63.4,
+            61.0
+          ],
+          "wind_direction_700hPa": [
+            218,
+            219,
+            222,
+            225,
+            229,
+            235
+          ],
+          "geopotential_height_700hPa": [
+            3169.0,
+            3168.0,
+            3169.0,
+            3168.0,
+            3165.0,
+            3162.0
+          ]
+        }
+      },
+      "gfs_seamless": {
+        "url": "https://historical-forecast-api.open-meteo.com/v1/forecast?latitude=40.33732&longitude=-4.31646&start_date=2026-07-24&end_date=2026-07-24&models=gfs_seamless&hourly=wind_speed_10m%2Cwind_direction_10m%2Cwind_gusts_10m%2Cwind_speed_850hPa%2Cwind_direction_850hPa%2Cgeopotential_height_850hPa%2Cwind_speed_800hPa%2Cwind_direction_800hPa%2Cgeopotential_height_800hPa%2Cwind_speed_700hPa%2Cwind_direction_700hPa%2Cgeopotential_height_700hPa&timezone=GMT&wind_speed_unit=kmh",
+        "latitude": 40.357956,
+        "longitude": -4.3359375,
+        "elevation": 695.0,
+        "hourly_units": {
+          "time": "iso8601",
+          "wind_speed_10m": "km/h",
+          "wind_direction_10m": "°",
+          "wind_gusts_10m": "km/h",
+          "wind_speed_850hPa": "km/h",
+          "wind_direction_850hPa": "°",
+          "geopotential_height_850hPa": "m",
+          "wind_speed_800hPa": "km/h",
+          "wind_direction_800hPa": "°",
+          "geopotential_height_800hPa": "m",
+          "wind_speed_700hPa": "km/h",
+          "wind_direction_700hPa": "°",
+          "geopotential_height_700hPa": "m"
+        },
+        "hourly": {
+          "time": [
+            "2026-07-24T09:00",
+            "2026-07-24T10:00",
+            "2026-07-24T11:00",
+            "2026-07-24T12:00",
+            "2026-07-24T13:00",
+            "2026-07-24T14:00"
+          ],
+          "wind_speed_10m": [
+            14.3,
+            19.2,
+            21.9,
+            24.9,
+            26.5,
+            26.0
+          ],
+          "wind_direction_10m": [
+            214,
+            210,
+            213,
+            214,
+            217,
+            217
+          ],
+          "wind_gusts_10m": [
+            31.7,
+            33.8,
+            35.3,
+            38.5,
+            40.7,
+            41.0
+          ],
+          "wind_speed_850hPa": [
+            42.8,
+            40.3,
+            41.3,
+            43.7,
+            45.1,
+            46.3
+          ],
+          "wind_direction_850hPa": [
+            239,
+            238,
+            239,
+            240,
+            240,
+            241
+          ],
+          "geopotential_height_850hPa": [
+            1529.0,
+            1531.0,
+            1531.0,
+            1530.0,
+            1529.0,
+            1527.0
+          ],
+          "wind_speed_800hPa": [
+            54.2,
+            53.5,
+            52.4,
+            46.9,
+            46.0,
+            45.9
+          ],
+          "wind_direction_800hPa": [
+            229,
+            233,
+            235,
+            239,
+            239,
+            241
+          ],
+          "geopotential_height_800hPa": [
+            2047.0,
+            2047.0,
+            2046.0,
+            2046.0,
+            2045.0,
+            2044.0
+          ],
+          "wind_speed_700hPa": [
+            76.4,
+            75.7,
+            74.2,
+            70.7,
+            68.9,
+            66.9
+          ],
+          "wind_direction_700hPa": [
+            219,
+            220,
+            223,
+            227,
+            232,
+            233
+          ],
+          "geopotential_height_700hPa": [
+            3170.0,
+            3169.0,
+            3166.0,
+            3164.0,
+            3161.0,
+            3159.0
+          ]
+        }
+      },
+      "icon_seamless": {
+        "url": "https://historical-forecast-api.open-meteo.com/v1/forecast?latitude=40.33732&longitude=-4.31646&start_date=2026-07-24&end_date=2026-07-24&models=icon_seamless&hourly=wind_speed_10m%2Cwind_direction_10m%2Cwind_gusts_10m%2Cwind_speed_850hPa%2Cwind_direction_850hPa%2Cgeopotential_height_850hPa%2Cwind_speed_800hPa%2Cwind_direction_800hPa%2Cgeopotential_height_800hPa%2Cwind_speed_700hPa%2Cwind_direction_700hPa%2Cgeopotential_height_700hPa&timezone=GMT&wind_speed_unit=kmh",
+        "latitude": 40.3125,
+        "longitude": -4.3125,
+        "elevation": 695.0,
+        "hourly_units": {
+          "time": "iso8601",
+          "wind_speed_10m": "km/h",
+          "wind_direction_10m": "°",
+          "wind_gusts_10m": "km/h",
+          "wind_speed_850hPa": "km/h",
+          "wind_direction_850hPa": "°",
+          "geopotential_height_850hPa": "m",
+          "wind_speed_800hPa": "km/h",
+          "wind_direction_800hPa": "°",
+          "geopotential_height_800hPa": "m",
+          "wind_speed_700hPa": "km/h",
+          "wind_direction_700hPa": "°",
+          "geopotential_height_700hPa": "m"
+        },
+        "hourly": {
+          "time": [
+            "2026-07-24T09:00",
+            "2026-07-24T10:00",
+            "2026-07-24T11:00",
+            "2026-07-24T12:00",
+            "2026-07-24T13:00",
+            "2026-07-24T14:00"
+          ],
+          "wind_speed_10m": [
+            18.7,
+            24.0,
+            26.0,
+            28.3,
+            29.7,
+            29.2
+          ],
+          "wind_direction_10m": [
+            214,
+            223,
+            225,
+            226,
+            231,
+            235
+          ],
+          "wind_gusts_10m": [
+            39.6,
+            50.8,
+            55.4,
+            58.7,
+            63.7,
+            63.7
+          ],
+          "wind_speed_850hPa": [
+            51.6,
+            52.9,
+            48.9,
+            44.4,
+            47.7,
+            48.0
+          ],
+          "wind_direction_850hPa": [
+            249,
+            253,
+            249,
+            236,
+            238,
+            240
+          ],
+          "geopotential_height_850hPa": [
+            1526.0,
+            1528.0,
+            1531.0,
+            1530.0,
+            1527.0,
+            1525.0
+          ],
+          "wind_speed_800hPa": [
+            57.8,
+            54.9,
+            52.7,
+            54.8,
+            54.3,
+            56.6
+          ],
+          "wind_direction_800hPa": [
+            230,
+            235,
+            240,
+            242,
+            244,
+            241
+          ],
+          "geopotential_height_800hPa": [
+            2044.0,
+            2046.0,
+            2047.0,
+            2046.0,
+            2044.0,
+            2042.0
+          ],
+          "wind_speed_700hPa": [
+            71.0,
+            69.0,
+            67.2,
+            67.6,
+            64.0,
+            62.3
+          ],
+          "wind_direction_700hPa": [
+            220,
+            222,
+            225,
+            226,
+            231,
+            235
+          ],
+          "geopotential_height_700hPa": [
+            3167.0,
+            3167.0,
+            3167.0,
+            3165.0,
+            3161.0,
+            3158.0
+          ]
+        }
+      },
+      "ecmwf_ifs": {
+        "origen_local": "data/external/propagacion/meteo_ecmwf_ifs.json",
+        "latitude": 40.31634,
+        "longitude": -4.3038025,
+        "elevation": 574.0,
+        "hourly_units": {
+          "time": "iso8601",
+          "wind_speed_10m": "km/h",
+          "wind_direction_10m": "°",
+          "wind_gusts_10m": "km/h",
+          "temperature_2m": "°C",
+          "relative_humidity_2m": "%",
+          "precipitation": "mm"
+        },
+        "hourly": {
+          "time": [
+            "2026-07-24T09:00",
+            "2026-07-24T10:00",
+            "2026-07-24T11:00",
+            "2026-07-24T12:00",
+            "2026-07-24T13:00",
+            "2026-07-24T14:00"
+          ],
+          "wind_speed_10m": [
+            14.0,
+            16.8,
+            18.7,
+            20.4,
+            22.7,
+            23.7
+          ],
+          "wind_direction_10m": [
+            216,
+            223,
+            225,
+            228,
+            229,
+            231
+          ],
+          "wind_gusts_10m": [
+            34.6,
+            40.7,
+            45.0,
+            50.0,
+            53.3,
+            55.1
+          ],
+          "temperature_2m": [
+            27.1,
+            28.7,
+            29.9,
+            31.6,
+            31.5,
+            31.8
+          ],
+          "relative_humidity_2m": [
+            25,
+            21,
+            19,
+            18,
+            16,
+            14
+          ],
+          "precipitation": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "era5": {
+        "origen_local": "data/external/propagacion/meteo_era5.json",
+        "latitude": 40.25,
+        "longitude": -4.25,
+        "elevation": 502.0,
+        "hourly_units": {
+          "time": "iso8601",
+          "wind_speed_10m": "km/h",
+          "wind_direction_10m": "°",
+          "wind_gusts_10m": "km/h",
+          "temperature_2m": "°C",
+          "relative_humidity_2m": "%",
+          "precipitation": "mm"
+        },
+        "hourly": {
+          "time": [
+            "2026-07-24T09:00",
+            "2026-07-24T10:00",
+            "2026-07-24T11:00",
+            "2026-07-24T12:00",
+            "2026-07-24T13:00",
+            "2026-07-24T14:00"
+          ],
+          "wind_speed_10m": [
+            14.8,
+            16.5,
+            19.6,
+            21.9,
+            23.6,
+            24.4
+          ],
+          "wind_direction_10m": [
+            228,
+            232,
+            231,
+            233,
+            234,
+            234
+          ],
+          "wind_gusts_10m": [
+            35.3,
+            41.8,
+            47.2,
+            51.1,
+            53.6,
+            54.4
+          ],
+          "temperature_2m": [
+            27.2,
+            29.2,
+            30.3,
+            31.2,
+            31.8,
+            32.0
+          ],
+          "relative_humidity_2m": [
+            30,
+            23,
+            20,
+            18,
+            16,
+            15
+          ],
+          "precipitation": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "meteofrance_arome_france_hd": {
+        "origen_local": "data/external/propagacion/meteo_meteofrance_arome_france_hd.json",
+        "latitude": 40.33,
+        "longitude": -4.32,
+        "elevation": 829.0,
+        "hourly_units": {
+          "time": "iso8601",
+          "wind_speed_10m": "km/h",
+          "wind_direction_10m": "°",
+          "wind_gusts_10m": "km/h",
+          "temperature_2m": "°C",
+          "relative_humidity_2m": "%",
+          "precipitation": "mm"
+        },
+        "hourly": {
+          "time": [
+            "2026-07-24T09:00",
+            "2026-07-24T10:00",
+            "2026-07-24T11:00",
+            "2026-07-24T12:00",
+            "2026-07-24T13:00",
+            "2026-07-24T14:00"
+          ],
+          "wind_speed_10m": [
+            14.3,
+            15.8,
+            19.1,
+            19.0,
+            18.9,
+            20.9
+          ],
+          "wind_direction_10m": [
+            219,
+            215,
+            226,
+            237,
+            239,
+            238
+          ],
+          "wind_gusts_10m": [
+            32.0,
+            35.3,
+            41.8,
+            42.1,
+            43.6,
+            47.5
+          ],
+          "temperature_2m": [
+            25.1,
+            25.6,
+            26.8,
+            28.3,
+            28.7,
+            28.9
+          ],
+          "relative_humidity_2m": [
+            21,
+            22,
+            20,
+            16,
+            16,
+            16
+          ],
+          "precipitation": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "26jul_oeste": {
+      "ecmwf_ifs025": {
+        "url": "https://historical-forecast-api.open-meteo.com/v1/forecast?latitude=40.32765&longitude=-4.64669&start_date=2026-07-26&end_date=2026-07-26&models=ecmwf_ifs025&hourly=wind_speed_10m%2Cwind_direction_10m%2Cwind_gusts_10m%2Cwind_speed_850hPa%2Cwind_direction_850hPa%2Cgeopotential_height_850hPa%2Cwind_speed_800hPa%2Cwind_direction_800hPa%2Cgeopotential_height_800hPa%2Cwind_speed_700hPa%2Cwind_direction_700hPa%2Cgeopotential_height_700hPa&timezone=GMT&wind_speed_unit=kmh",
+        "latitude": 40.25,
+        "longitude": -4.75,
+        "elevation": 837.0,
+        "hourly_units": {
+          "time": "iso8601",
+          "wind_speed_10m": "km/h",
+          "wind_direction_10m": "°",
+          "wind_gusts_10m": "km/h",
+          "wind_speed_850hPa": "km/h",
+          "wind_direction_850hPa": "°",
+          "geopotential_height_850hPa": "m",
+          "wind_speed_800hPa": "undefined",
+          "wind_direction_800hPa": "undefined",
+          "geopotential_height_800hPa": "undefined",
+          "wind_speed_700hPa": "km/h",
+          "wind_direction_700hPa": "°",
+          "geopotential_height_700hPa": "m"
+        },
+        "hourly": {
+          "time": [
+            "2026-07-26T09:00",
+            "2026-07-26T10:00",
+            "2026-07-26T11:00",
+            "2026-07-26T12:00",
+            "2026-07-26T13:00",
+            "2026-07-26T14:00"
+          ],
+          "wind_speed_10m": [
+            2.5,
+            4.7,
+            6.1,
+            6.9,
+            6.9,
+            6.5
+          ],
+          "wind_direction_10m": [
+            180,
+            184,
+            183,
+            186,
+            186,
+            183
+          ],
+          "wind_gusts_10m": [
+            14.8,
+            17.6,
+            22.3,
+            25.6,
+            25.9,
+            25.2
+          ],
+          "wind_speed_850hPa": [
+            8.2,
+            6.2,
+            3.7,
+            1.9,
+            2.0,
+            2.7
+          ],
+          "wind_direction_850hPa": [
+            341,
+            343,
+            353,
+            14,
+            27,
+            31
+          ],
+          "geopotential_height_850hPa": [
+            1548.0,
+            1550.0,
+            1552.0,
+            1553.0,
+            1553.0,
+            1553.0
+          ],
+          "wind_speed_800hPa": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "wind_direction_800hPa": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "geopotential_height_800hPa": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "wind_speed_700hPa": [
+            26.3,
+            28.3,
+            29.7,
+            29.8,
+            28.0,
+            24.2
+          ],
+          "wind_direction_700hPa": [
+            352,
+            351,
+            349,
+            348,
+            347,
+            347
+          ],
+          "geopotential_height_700hPa": [
+            3158.0,
+            3163.0,
+            3167.0,
+            3171.0,
+            3175.0,
+            3178.0
+          ]
+        }
+      },
+      "gfs_seamless": {
+        "url": "https://historical-forecast-api.open-meteo.com/v1/forecast?latitude=40.32765&longitude=-4.64669&start_date=2026-07-26&end_date=2026-07-26&models=gfs_seamless&hourly=wind_speed_10m%2Cwind_direction_10m%2Cwind_gusts_10m%2Cwind_speed_850hPa%2Cwind_direction_850hPa%2Cgeopotential_height_850hPa%2Cwind_speed_800hPa%2Cwind_direction_800hPa%2Cgeopotential_height_800hPa%2Cwind_speed_700hPa%2Cwind_direction_700hPa%2Cgeopotential_height_700hPa&timezone=GMT&wind_speed_unit=kmh",
+        "latitude": 40.357956,
+        "longitude": -4.6875,
+        "elevation": 837.0,
+        "hourly_units": {
+          "time": "iso8601",
+          "wind_speed_10m": "km/h",
+          "wind_direction_10m": "°",
+          "wind_gusts_10m": "km/h",
+          "wind_speed_850hPa": "km/h",
+          "wind_direction_850hPa": "°",
+          "geopotential_height_850hPa": "m",
+          "wind_speed_800hPa": "km/h",
+          "wind_direction_800hPa": "°",
+          "geopotential_height_800hPa": "m",
+          "wind_speed_700hPa": "km/h",
+          "wind_direction_700hPa": "°",
+          "geopotential_height_700hPa": "m"
+        },
+        "hourly": {
+          "time": [
+            "2026-07-26T09:00",
+            "2026-07-26T10:00",
+            "2026-07-26T11:00",
+            "2026-07-26T12:00",
+            "2026-07-26T13:00",
+            "2026-07-26T14:00"
+          ],
+          "wind_speed_10m": [
+            4.6,
+            5.1,
+            5.8,
+            11.5,
+            15.9,
+            17.8
+          ],
+          "wind_direction_10m": [
+            18,
+            45,
+            60,
+            41,
+            33,
+            32
+          ],
+          "wind_gusts_10m": [
+            5.4,
+            8.6,
+            13.0,
+            15.8,
+            16.2,
+            16.6
+          ],
+          "wind_speed_850hPa": [
+            5.8,
+            4.2,
+            0.9,
+            3.7,
+            5.5,
+            6.5
+          ],
+          "wind_direction_850hPa": [
+            342,
+            347,
+            360,
+            83,
+            99,
+            102
+          ],
+          "geopotential_height_850hPa": [
+            1546.0,
+            1548.0,
+            1548.0,
+            1547.0,
+            1546.0,
+            1546.0
+          ],
+          "wind_speed_800hPa": [
+            9.4,
+            9.0,
+            9.5,
+            9.5,
+            6.5,
+            5.3
+          ],
+          "wind_direction_800hPa": [
+            328,
+            341,
+            342,
+            360,
+            23,
+            49
+          ],
+          "geopotential_height_800hPa": [
+            2054.0,
+            2058.0,
+            2060.0,
+            2062.0,
+            2063.0,
+            2064.0
+          ],
+          "wind_speed_700hPa": [
+            26.1,
+            26.7,
+            29.3,
+            22.4,
+            18.3,
+            13.7
+          ],
+          "wind_direction_700hPa": [
+            359,
+            359,
+            355,
+            346,
+            342,
+            342
+          ],
+          "geopotential_height_700hPa": [
+            3154.0,
+            3158.0,
+            3162.0,
+            3166.0,
+            3171.0,
+            3176.0
+          ]
+        }
+      },
+      "icon_seamless": {
+        "url": "https://historical-forecast-api.open-meteo.com/v1/forecast?latitude=40.32765&longitude=-4.64669&start_date=2026-07-26&end_date=2026-07-26&models=icon_seamless&hourly=wind_speed_10m%2Cwind_direction_10m%2Cwind_gusts_10m%2Cwind_speed_850hPa%2Cwind_direction_850hPa%2Cgeopotential_height_850hPa%2Cwind_speed_800hPa%2Cwind_direction_800hPa%2Cgeopotential_height_800hPa%2Cwind_speed_700hPa%2Cwind_direction_700hPa%2Cgeopotential_height_700hPa&timezone=GMT&wind_speed_unit=kmh",
+        "latitude": 40.3125,
+        "longitude": -4.625,
+        "elevation": 837.0,
+        "hourly_units": {
+          "time": "iso8601",
+          "wind_speed_10m": "km/h",
+          "wind_direction_10m": "°",
+          "wind_gusts_10m": "km/h",
+          "wind_speed_850hPa": "km/h",
+          "wind_direction_850hPa": "°",
+          "geopotential_height_850hPa": "m",
+          "wind_speed_800hPa": "km/h",
+          "wind_direction_800hPa": "°",
+          "geopotential_height_800hPa": "m",
+          "wind_speed_700hPa": "km/h",
+          "wind_direction_700hPa": "°",
+          "geopotential_height_700hPa": "m"
+        },
+        "hourly": {
+          "time": [
+            "2026-07-26T09:00",
+            "2026-07-26T10:00",
+            "2026-07-26T11:00",
+            "2026-07-26T12:00",
+            "2026-07-26T13:00",
+            "2026-07-26T14:00"
+          ],
+          "wind_speed_10m": [
+            3.4,
+            3.5,
+            4.0,
+            3.3,
+            4.3,
+            6.2
+          ],
+          "wind_direction_10m": [
+            212,
+            246,
+            265,
+            319,
+            318,
+            324
+          ],
+          "wind_gusts_10m": [
+            21.6,
+            14.0,
+            15.1,
+            15.8,
+            15.5,
+            19.4
+          ],
+          "wind_speed_850hPa": [
+            2.7,
+            4.3,
+            6.3,
+            7.8,
+            8.8,
+            10.8
+          ],
+          "wind_direction_850hPa": [
+            329,
+            328,
+            330,
+            339,
+            332,
+            332
+          ],
+          "geopotential_height_850hPa": [
+            1544.0,
+            1548.0,
+            1548.0,
+            1550.0,
+            1549.0,
+            1549.0
+          ],
+          "wind_speed_800hPa": [
+            20.2,
+            10.6,
+            10.4,
+            9.7,
+            10.3,
+            11.4
+          ],
+          "wind_direction_800hPa": [
+            337,
+            352,
+            343,
+            339,
+            331,
+            331
+          ],
+          "geopotential_height_800hPa": [
+            2052.0,
+            2058.0,
+            2060.0,
+            2063.0,
+            2064.0,
+            2065.0
+          ],
+          "wind_speed_700hPa": [
+            28.1,
+            27.9,
+            29.7,
+            28.8,
+            26.9,
+            21.7
+          ],
+          "wind_direction_700hPa": [
+            342,
+            343,
+            344,
+            346,
+            341,
+            336
+          ],
+          "geopotential_height_700hPa": [
+            3153.0,
+            3159.0,
+            3162.0,
+            3166.0,
+            3169.0,
+            3173.0
+          ]
+        }
+      },
+      "ecmwf_ifs": {
+        "origen_local": "data/external/propagacion/meteo_ecmwf_ifs.json",
+        "latitude": 40.386642,
+        "longitude": -4.690155,
+        "elevation": 895.0,
+        "hourly_units": {
+          "time": "iso8601",
+          "wind_speed_10m": "km/h",
+          "wind_direction_10m": "°",
+          "wind_gusts_10m": "km/h",
+          "temperature_2m": "°C",
+          "relative_humidity_2m": "%",
+          "precipitation": "mm"
+        },
+        "hourly": {
+          "time": [
+            "2026-07-26T09:00",
+            "2026-07-26T10:00",
+            "2026-07-26T11:00",
+            "2026-07-26T12:00",
+            "2026-07-26T13:00",
+            "2026-07-26T14:00"
+          ],
+          "wind_speed_10m": [
+            3.1,
+            4.8,
+            7.0,
+            8.2,
+            9.2,
+            10.8
+          ],
+          "wind_direction_10m": [
+            10,
+            13,
+            18,
+            19,
+            23,
+            18
+          ],
+          "wind_gusts_10m": [
+            18.4,
+            22.3,
+            28.1,
+            33.5,
+            33.8,
+            38.2
+          ],
+          "temperature_2m": [
+            21.6,
+            23.6,
+            25.3,
+            27.5,
+            27.6,
+            28.4
+          ],
+          "relative_humidity_2m": [
+            41,
+            35,
+            31,
+            26,
+            23,
+            20
+          ],
+          "precipitation": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "era5": {
+        "origen_local": "data/external/propagacion/meteo_era5.json",
+        "latitude": 40.25,
+        "longitude": -4.75,
+        "elevation": 535.0,
+        "hourly_units": {
+          "time": "iso8601",
+          "wind_speed_10m": "km/h",
+          "wind_direction_10m": "°",
+          "wind_gusts_10m": "km/h",
+          "temperature_2m": "°C",
+          "relative_humidity_2m": "%",
+          "precipitation": "mm"
+        },
+        "hourly": {
+          "time": [
+            "2026-07-26T09:00",
+            "2026-07-26T10:00",
+            "2026-07-26T11:00",
+            "2026-07-26T12:00",
+            "2026-07-26T13:00",
+            "2026-07-26T14:00"
+          ],
+          "wind_speed_10m": [
+            4.5,
+            3.3,
+            2.3,
+            2.3,
+            2.3,
+            1.9
+          ],
+          "wind_direction_10m": [
+            76,
+            84,
+            90,
+            119,
+            135,
+            158
+          ],
+          "wind_gusts_10m": [
+            18.7,
+            19.4,
+            19.4,
+            20.2,
+            20.9,
+            20.9
+          ],
+          "temperature_2m": [
+            23.4,
+            25.4,
+            27.0,
+            28.4,
+            29.6,
+            30.9
+          ],
+          "relative_humidity_2m": [
+            41,
+            35,
+            31,
+            28,
+            25,
+            22
+          ],
+          "precipitation": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "meteofrance_arome_france_hd": {
+        "origen_local": "data/external/propagacion/meteo_meteofrance_arome_france_hd.json",
+        "latitude": 40.32,
+        "longitude": -4.65,
+        "elevation": 773.0,
+        "hourly_units": {
+          "time": "iso8601",
+          "wind_speed_10m": "km/h",
+          "wind_direction_10m": "°",
+          "wind_gusts_10m": "km/h",
+          "temperature_2m": "°C",
+          "relative_humidity_2m": "%",
+          "precipitation": "mm"
+        },
+        "hourly": {
+          "time": [
+            "2026-07-26T09:00",
+            "2026-07-26T10:00",
+            "2026-07-26T11:00",
+            "2026-07-26T12:00",
+            "2026-07-26T13:00",
+            "2026-07-26T14:00"
+          ],
+          "wind_speed_10m": [
+            1.8,
+            5.7,
+            2.6,
+            5.8,
+            1.1,
+            5.5
+          ],
+          "wind_direction_10m": [
+            259,
+            215,
+            286,
+            360,
+            342,
+            23
+          ],
+          "wind_gusts_10m": [
+            11.9,
+            16.6,
+            17.6,
+            12.6,
+            9.7,
+            8.3
+          ],
+          "temperature_2m": [
+            22.3,
+            24.3,
+            25.6,
+            26.9,
+            28.3,
+            29.1
+          ],
+          "relative_humidity_2m": [
+            38,
+            33,
+            29,
+            23,
+            20,
+            16
+          ],
+          "precipitation": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "26jul_este": {
+      "ecmwf_ifs025": {
+        "url": "https://historical-forecast-api.open-meteo.com/v1/forecast?latitude=40.39214&longitude=-4.36077&start_date=2026-07-26&end_date=2026-07-26&models=ecmwf_ifs025&hourly=wind_speed_10m%2Cwind_direction_10m%2Cwind_gusts_10m%2Cwind_speed_850hPa%2Cwind_direction_850hPa%2Cgeopotential_height_850hPa%2Cwind_speed_800hPa%2Cwind_direction_800hPa%2Cgeopotential_height_800hPa%2Cwind_speed_700hPa%2Cwind_direction_700hPa%2Cgeopotential_height_700hPa&timezone=GMT&wind_speed_unit=kmh",
+        "latitude": 40.5,
+        "longitude": -4.25,
+        "elevation": 570.0,
+        "hourly_units": {
+          "time": "iso8601",
+          "wind_speed_10m": "km/h",
+          "wind_direction_10m": "°",
+          "wind_gusts_10m": "km/h",
+          "wind_speed_850hPa": "km/h",
+          "wind_direction_850hPa": "°",
+          "geopotential_height_850hPa": "m",
+          "wind_speed_800hPa": "undefined",
+          "wind_direction_800hPa": "undefined",
+          "geopotential_height_800hPa": "undefined",
+          "wind_speed_700hPa": "km/h",
+          "wind_direction_700hPa": "°",
+          "geopotential_height_700hPa": "m"
+        },
+        "hourly": {
+          "time": [
+            "2026-07-26T09:00",
+            "2026-07-26T10:00",
+            "2026-07-26T11:00",
+            "2026-07-26T12:00",
+            "2026-07-26T13:00",
+            "2026-07-26T14:00"
+          ],
+          "wind_speed_10m": [
+            5.4,
+            6.9,
+            9.2,
+            11.2,
+            11.8,
+            11.6
+          ],
+          "wind_direction_10m": [
+            312,
+            317,
+            321,
+            327,
+            333,
+            338
+          ],
+          "wind_gusts_10m": [
+            18.7,
+            22.3,
+            27.4,
+            30.6,
+            31.7,
+            31.0
+          ],
+          "wind_speed_850hPa": [
+            19.8,
+            18.3,
+            17.5,
+            16.5,
+            16.1,
+            16.0
+          ],
+          "wind_direction_850hPa": [
+            337,
+            333,
+            332,
+            332,
+            335,
+            340
+          ],
+          "geopotential_height_850hPa": [
+            1547.0,
+            1549.0,
+            1551.0,
+            1552.0,
+            1552.0,
+            1552.0
+          ],
+          "wind_speed_800hPa": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "wind_direction_800hPa": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "geopotential_height_800hPa": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "wind_speed_700hPa": [
+            30.8,
+            32.1,
+            33.5,
+            33.3,
+            30.7,
+            26.9
+          ],
+          "wind_direction_700hPa": [
+            341,
+            345,
+            349,
+            351,
+            352,
+            352
+          ],
+          "geopotential_height_700hPa": [
+            3155.0,
+            3159.0,
+            3163.0,
+            3167.0,
+            3171.0,
+            3175.0
+          ]
+        }
+      },
+      "gfs_seamless": {
+        "url": "https://historical-forecast-api.open-meteo.com/v1/forecast?latitude=40.39214&longitude=-4.36077&start_date=2026-07-26&end_date=2026-07-26&models=gfs_seamless&hourly=wind_speed_10m%2Cwind_direction_10m%2Cwind_gusts_10m%2Cwind_speed_850hPa%2Cwind_direction_850hPa%2Cgeopotential_height_850hPa%2Cwind_speed_800hPa%2Cwind_direction_800hPa%2Cgeopotential_height_800hPa%2Cwind_speed_700hPa%2Cwind_direction_700hPa%2Cgeopotential_height_700hPa&timezone=GMT&wind_speed_unit=kmh",
+        "latitude": 40.357956,
+        "longitude": -4.3359375,
+        "elevation": 570.0,
+        "hourly_units": {
+          "time": "iso8601",
+          "wind_speed_10m": "km/h",
+          "wind_direction_10m": "°",
+          "wind_gusts_10m": "km/h",
+          "wind_speed_850hPa": "km/h",
+          "wind_direction_850hPa": "°",
+          "geopotential_height_850hPa": "m",
+          "wind_speed_800hPa": "km/h",
+          "wind_direction_800hPa": "°",
+          "geopotential_height_800hPa": "m",
+          "wind_speed_700hPa": "km/h",
+          "wind_direction_700hPa": "°",
+          "geopotential_height_700hPa": "m"
+        },
+        "hourly": {
+          "time": [
+            "2026-07-26T09:00",
+            "2026-07-26T10:00",
+            "2026-07-26T11:00",
+            "2026-07-26T12:00",
+            "2026-07-26T13:00",
+            "2026-07-26T14:00"
+          ],
+          "wind_speed_10m": [
+            6.5,
+            6.6,
+            6.0,
+            11.1,
+            13.9,
+            15.4
+          ],
+          "wind_direction_10m": [
+            341,
+            338,
+            327,
+            331,
+            335,
+            339
+          ],
+          "wind_gusts_10m": [
+            11.9,
+            12.6,
+            12.6,
+            15.1,
+            16.6,
+            18.0
+          ],
+          "wind_speed_850hPa": [
+            13.9,
+            13.7,
+            13.3,
+            16.9,
+            19.7,
+            23.9
+          ],
+          "wind_direction_850hPa": [
+            337,
+            334,
+            329,
+            336,
+            341,
+            342
+          ],
+          "geopotential_height_850hPa": [
+            1545.0,
+            1546.0,
+            1547.0,
+            1548.0,
+            1548.0,
+            1548.0
+          ],
+          "wind_speed_800hPa": [
+            17.6,
+            15.7,
+            14.6,
+            14.9,
+            16.0,
+            19.0
+          ],
+          "wind_direction_800hPa": [
+            340,
+            333,
+            329,
+            340,
+            346,
+            346
+          ],
+          "geopotential_height_800hPa": [
+            2052.0,
+            2056.0,
+            2059.0,
+            2061.0,
+            2062.0,
+            2064.0
+          ],
+          "wind_speed_700hPa": [
+            24.5,
+            26.8,
+            27.1,
+            21.8,
+            18.8,
+            18.5
+          ],
+          "wind_direction_700hPa": [
+            351,
+            347,
+            344,
+            345,
+            343,
+            340
+          ],
+          "geopotential_height_700hPa": [
+            3152.0,
+            3155.0,
+            3160.0,
+            3163.0,
+            3167.0,
+            3171.0
+          ]
+        }
+      },
+      "icon_seamless": {
+        "url": "https://historical-forecast-api.open-meteo.com/v1/forecast?latitude=40.39214&longitude=-4.36077&start_date=2026-07-26&end_date=2026-07-26&models=icon_seamless&hourly=wind_speed_10m%2Cwind_direction_10m%2Cwind_gusts_10m%2Cwind_speed_850hPa%2Cwind_direction_850hPa%2Cgeopotential_height_850hPa%2Cwind_speed_800hPa%2Cwind_direction_800hPa%2Cgeopotential_height_800hPa%2Cwind_speed_700hPa%2Cwind_direction_700hPa%2Cgeopotential_height_700hPa&timezone=GMT&wind_speed_unit=kmh",
+        "latitude": 40.375,
+        "longitude": -4.375,
+        "elevation": 570.0,
+        "hourly_units": {
+          "time": "iso8601",
+          "wind_speed_10m": "km/h",
+          "wind_direction_10m": "°",
+          "wind_gusts_10m": "km/h",
+          "wind_speed_850hPa": "km/h",
+          "wind_direction_850hPa": "°",
+          "geopotential_height_850hPa": "m",
+          "wind_speed_800hPa": "km/h",
+          "wind_direction_800hPa": "°",
+          "geopotential_height_800hPa": "m",
+          "wind_speed_700hPa": "km/h",
+          "wind_direction_700hPa": "°",
+          "geopotential_height_700hPa": "m"
+        },
+        "hourly": {
+          "time": [
+            "2026-07-26T09:00",
+            "2026-07-26T10:00",
+            "2026-07-26T11:00",
+            "2026-07-26T12:00",
+            "2026-07-26T13:00",
+            "2026-07-26T14:00"
+          ],
+          "wind_speed_10m": [
+            9.0,
+            13.0,
+            14.2,
+            13.2,
+            12.6,
+            13.0
+          ],
+          "wind_direction_10m": [
+            323,
+            332,
+            339,
+            343,
+            340,
+            341
+          ],
+          "wind_gusts_10m": [
+            25.2,
+            32.4,
+            35.3,
+            34.9,
+            32.8,
+            32.8
+          ],
+          "wind_speed_850hPa": [
+            22.7,
+            20.8,
+            21.7,
+            20.0,
+            18.9,
+            19.5
+          ],
+          "wind_direction_850hPa": [
+            322,
+            331,
+            338,
+            343,
+            340,
+            339
+          ],
+          "geopotential_height_850hPa": [
+            1545.0,
+            1549.0,
+            1549.0,
+            1551.0,
+            1550.0,
+            1549.0
+          ],
+          "wind_speed_800hPa": [
+            30.5,
+            25.3,
+            23.0,
+            20.2,
+            19.2,
+            19.5
+          ],
+          "wind_direction_800hPa": [
+            337,
+            333,
+            336,
+            337,
+            335,
+            337
+          ],
+          "geopotential_height_800hPa": [
+            2052.0,
+            2057.0,
+            2059.0,
+            2062.0,
+            2063.0,
+            2065.0
+          ],
+          "wind_speed_700hPa": [
+            30.6,
+            30.2,
+            29.9,
+            28.5,
+            25.9,
+            25.5
+          ],
+          "wind_direction_700hPa": [
+            342,
+            341,
+            339,
+            344,
+            343,
+            342
+          ],
+          "geopotential_height_700hPa": [
+            3153.0,
+            3158.0,
+            3161.0,
+            3166.0,
+            3168.0,
+            3172.0
+          ]
+        }
+      },
+      "ecmwf_ifs": {
+        "origen_local": "data/external/propagacion/meteo_ecmwf_ifs.json",
+        "latitude": 40.386642,
+        "longitude": -4.3098755,
+        "elevation": 777.0,
+        "hourly_units": {
+          "time": "iso8601",
+          "wind_speed_10m": "km/h",
+          "wind_direction_10m": "°",
+          "wind_gusts_10m": "km/h",
+          "temperature_2m": "°C",
+          "relative_humidity_2m": "%",
+          "precipitation": "mm"
+        },
+        "hourly": {
+          "time": [
+            "2026-07-26T09:00",
+            "2026-07-26T10:00",
+            "2026-07-26T11:00",
+            "2026-07-26T12:00",
+            "2026-07-26T13:00",
+            "2026-07-26T14:00"
+          ],
+          "wind_speed_10m": [
+            6.5,
+            8.8,
+            10.4,
+            11.2,
+            10.9,
+            9.9
+          ],
+          "wind_direction_10m": [
+            304,
+            314,
+            323,
+            316,
+            320,
+            325
+          ],
+          "wind_gusts_10m": [
+            20.5,
+            25.6,
+            29.2,
+            30.6,
+            31.0,
+            30.2
+          ],
+          "temperature_2m": [
+            22.7,
+            24.8,
+            26.6,
+            28.4,
+            28.7,
+            29.6
+          ],
+          "relative_humidity_2m": [
+            36,
+            31,
+            26,
+            23,
+            20,
+            18
+          ],
+          "precipitation": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "era5": {
+        "origen_local": "data/external/propagacion/meteo_era5.json",
+        "latitude": 40.5,
+        "longitude": -4.25,
+        "elevation": 777.0,
+        "hourly_units": {
+          "time": "iso8601",
+          "wind_speed_10m": "km/h",
+          "wind_direction_10m": "°",
+          "wind_gusts_10m": "km/h",
+          "temperature_2m": "°C",
+          "relative_humidity_2m": "%",
+          "precipitation": "mm"
+        },
+        "hourly": {
+          "time": [
+            "2026-07-26T09:00",
+            "2026-07-26T10:00",
+            "2026-07-26T11:00",
+            "2026-07-26T12:00",
+            "2026-07-26T13:00",
+            "2026-07-26T14:00"
+          ],
+          "wind_speed_10m": [
+            5.3,
+            5.3,
+            5.6,
+            5.3,
+            6.0,
+            7.0
+          ],
+          "wind_direction_10m": [
+            8,
+            350,
+            345,
+            342,
+            335,
+            331
+          ],
+          "wind_gusts_10m": [
+            20.5,
+            21.2,
+            21.2,
+            21.6,
+            22.0,
+            22.7
+          ],
+          "temperature_2m": [
+            21.4,
+            23.3,
+            24.8,
+            26.1,
+            27.3,
+            28.7
+          ],
+          "relative_humidity_2m": [
+            45,
+            38,
+            34,
+            30,
+            27,
+            23
+          ],
+          "precipitation": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "meteofrance_arome_france_hd": {
+        "origen_local": "data/external/propagacion/meteo_meteofrance_arome_france_hd.json",
+        "latitude": 40.4,
+        "longitude": -4.3700004,
+        "elevation": 620.0,
+        "hourly_units": {
+          "time": "iso8601",
+          "wind_speed_10m": "km/h",
+          "wind_direction_10m": "°",
+          "wind_gusts_10m": "km/h",
+          "temperature_2m": "°C",
+          "relative_humidity_2m": "%",
+          "precipitation": "mm"
+        },
+        "hourly": {
+          "time": [
+            "2026-07-26T09:00",
+            "2026-07-26T10:00",
+            "2026-07-26T11:00",
+            "2026-07-26T12:00",
+            "2026-07-26T13:00",
+            "2026-07-26T14:00"
+          ],
+          "wind_speed_10m": [
+            12.6,
+            10.8,
+            10.4,
+            9.7,
+            10.8,
+            8.2
+          ],
+          "wind_direction_10m": [
+            290,
+            274,
+            290,
+            321,
+            307,
+            293
+          ],
+          "wind_gusts_10m": [
+            27.4,
+            29.5,
+            29.5,
+            28.1,
+            31.3,
+            30.6
+          ],
+          "temperature_2m": [
+            22.3,
+            24.1,
+            26.2,
+            27.6,
+            28.7,
+            29.5
+          ],
+          "relative_humidity_2m": [
+            40,
+            35,
+            31,
+            27,
+            23,
+            23
+          ],
+          "precipitation": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    }
+  },
+  "radiosondeo": {
+    "url": "https://www.ncei.noaa.gov/data/integrated-global-radiosonde-archive/access/data-y2d/SPM00008221-data-beg2026.txt.zip",
+    "estacion": "SPM00008221",
+    "latitud": 40.4667,
+    "longitud": -3.5556,
+    "sondeos": {
+      "24jul": {
+        "cabecera_igra": "#SPM00008221 2026 07 24 12 1115   52 ncdc-gts           404667   -35556",
+        "lanzamiento_utc": "1115",
+        "niveles": [
+          {
+            "presion_hpa": 942.7,
+            "altura_m_snm": 632,
+            "direccion_desde_grados": 230,
+            "velocidad_ms": 6.4,
+            "registro_igra": "21     0  94270B  632   317B-9999   340   230    64 "
+          },
+          {
+            "presion_hpa": 940.84,
+            "altura_m_snm": 650,
+            "direccion_desde_grados": 228,
+            "velocidad_ms": 4.7,
+            "registro_igra": "20     3  94084   650B  284B-9999   293   228    47 "
+          },
+          {
+            "presion_hpa": 929.82,
+            "altura_m_snm": 754,
+            "direccion_desde_grados": 229,
+            "velocidad_ms": 7.0,
+            "registro_igra": "20    23  92982   754B  272B-9999   291   229    70 "
+          },
+          {
+            "presion_hpa": 925.0,
+            "altura_m_snm": 800,
+            "direccion_desde_grados": 221,
+            "velocidad_ms": 6.9,
+            "registro_igra": "10    33  92500   800B  267B-9999   286   221    69 "
+          },
+          {
+            "presion_hpa": 913.99,
+            "altura_m_snm": 905,
+            "direccion_desde_grados": 206,
+            "velocidad_ms": 7.5,
+            "registro_igra": "20    51  91399   905B  258B-9999   282   206    75 "
+          },
+          {
+            "presion_hpa": 864.17,
+            "altura_m_snm": 1392,
+            "direccion_desde_grados": 213,
+            "velocidad_ms": 7.9,
+            "registro_igra": "20   153  86417  1392B  213B-9999   239   213    79 "
+          },
+          {
+            "presion_hpa": 850.0,
+            "altura_m_snm": 1535,
+            "direccion_desde_grados": 223,
+            "velocidad_ms": 8.5,
+            "registro_igra": "10   214  85000  1535B  198B-9999   227   223    85 "
+          },
+          {
+            "presion_hpa": 842.05,
+            "altura_m_snm": 1616,
+            "direccion_desde_grados": 227,
+            "velocidad_ms": 8.9,
+            "registro_igra": "20   227  84205  1616B  189B-9999   224   227    89 "
+          },
+          {
+            "presion_hpa": 832.29,
+            "altura_m_snm": 1715,
+            "direccion_desde_grados": 230,
+            "velocidad_ms": 11.4,
+            "registro_igra": "20   247  83229  1715B  180B-9999   220   230   114 "
+          },
+          {
+            "presion_hpa": 819.14,
+            "altura_m_snm": 1851,
+            "direccion_desde_grados": 250,
+            "velocidad_ms": 15.5,
+            "registro_igra": "20   317  81914  1851B  179B-9999   294   250   155 "
+          },
+          {
+            "presion_hpa": 810.2,
+            "altura_m_snm": 1945,
+            "direccion_desde_grados": 246,
+            "velocidad_ms": 17.8,
+            "registro_igra": "20   335  81020  1945B  172B-9999   309   246   178 "
+          },
+          {
+            "presion_hpa": 805.59,
+            "altura_m_snm": 1993,
+            "direccion_desde_grados": 242,
+            "velocidad_ms": 18.8,
+            "registro_igra": "20   346  80559  1993B  176B-9999   300   242   188 "
+          },
+          {
+            "presion_hpa": 798.68,
+            "altura_m_snm": 2067,
+            "direccion_desde_grados": 235,
+            "velocidad_ms": 18.1,
+            "registro_igra": "20   401  79868  2067B  177B-9999   291   235   181 "
+          },
+          {
+            "presion_hpa": 787.04,
+            "altura_m_snm": 2192,
+            "direccion_desde_grados": 226,
+            "velocidad_ms": 16.0,
+            "registro_igra": "20   427  78704  2192B  168B-9999   294   226   160 "
+          },
+          {
+            "presion_hpa": 700.0,
+            "altura_m_snm": 3177,
+            "direccion_desde_grados": 218,
+            "velocidad_ms": 20.7,
+            "registro_igra": "10   730  70000  3177B  106B-9999   234   218   207 "
+          },
+          {
+            "presion_hpa": 667.61,
+            "altura_m_snm": 3569,
+            "direccion_desde_grados": 214,
+            "velocidad_ms": 23.8,
+            "registro_igra": "20   844  66761  3569B   74B-9999   190   214   238 "
+          },
+          {
+            "presion_hpa": 586.43,
+            "altura_m_snm": 4620,
+            "direccion_desde_grados": 229,
+            "velocidad_ms": 28.5,
+            "registro_igra": "20  1217  58643  4620B   -3B-9999   255   229   285 "
+          },
+          {
+            "presion_hpa": 579.53,
+            "altura_m_snm": 4714,
+            "direccion_desde_grados": 230,
+            "velocidad_ms": 28.7,
+            "registro_igra": "20  1238  57953  4714B   -9B-9999   199   230   287 "
+          },
+          {
+            "presion_hpa": 560.12,
+            "altura_m_snm": 4985,
+            "direccion_desde_grados": 226,
+            "velocidad_ms": 29.6,
+            "registro_igra": "20  1341  56012  4985B  -33B-9999   150   226   296 "
+          },
+          {
+            "presion_hpa": 500.0,
+            "altura_m_snm": 5871,
+            "direccion_desde_grados": 225,
+            "velocidad_ms": 34.1,
+            "registro_igra": "10  1711  50000  5871B -102B-9999   160   225   341 "
+          },
+          {
+            "presion_hpa": 498.82,
+            "altura_m_snm": 5890,
+            "direccion_desde_grados": 225,
+            "velocidad_ms": 34.1,
+            "registro_igra": "20  1716  49882  5890B -103B-9999   163   225   341 "
+          },
+          {
+            "presion_hpa": 480.26,
+            "altura_m_snm": 6180,
+            "direccion_desde_grados": 227,
+            "velocidad_ms": 32.4,
+            "registro_igra": "20  1823  48026  6180B -126B-9999   166   227   324 "
+          },
+          {
+            "presion_hpa": 469.19,
+            "altura_m_snm": 6358,
+            "direccion_desde_grados": 227,
+            "velocidad_ms": 31.9,
+            "registro_igra": "20  1907  46919  6358B -136B-9999   177   227   319 "
+          },
+          {
+            "presion_hpa": 458.54,
+            "altura_m_snm": 6532,
+            "direccion_desde_grados": 227,
+            "velocidad_ms": 31.5,
+            "registro_igra": "20  1950  45854  6532B -147B-9999   145   227   315 "
+          },
+          {
+            "presion_hpa": 452.8,
+            "altura_m_snm": 6627,
+            "direccion_desde_grados": 228,
+            "velocidad_ms": 31.6,
+            "registro_igra": "20  2013  45280  6627B -155B-9999   100   228   316 "
+          },
+          {
+            "presion_hpa": 450.78,
+            "altura_m_snm": 6661,
+            "direccion_desde_grados": 228,
+            "velocidad_ms": 31.5,
+            "registro_igra": "20  2021  45078  6661B -158B-9999    46   228   315 "
+          }
+        ]
+      },
+      "26jul": {
+        "cabecera_igra": "#SPM00008221 2026 07 26 12 1115  120 ncdc-gts           404667   -35556",
+        "lanzamiento_utc": "1115",
+        "niveles": [
+          {
+            "presion_hpa": 946.1,
+            "altura_m_snm": 632,
+            "direccion_desde_grados": 41,
+            "velocidad_ms": 1.6,
+            "registro_igra": "21     0  94610B  632   249B-9999   182    41    16 "
+          },
+          {
+            "presion_hpa": 942.22,
+            "altura_m_snm": 668,
+            "direccion_desde_grados": 12,
+            "velocidad_ms": 0.2,
+            "registro_igra": "20     7  94222   668B  226B-9999   154    12     2 "
+          },
+          {
+            "presion_hpa": 925.0,
+            "altura_m_snm": 828,
+            "direccion_desde_grados": 132,
+            "velocidad_ms": 1.3,
+            "registro_igra": "10    45  92500   828B  210B-9999   144   132    13 "
+          },
+          {
+            "presion_hpa": 850.0,
+            "altura_m_snm": 1550,
+            "direccion_desde_grados": 360,
+            "velocidad_ms": 2.9,
+            "registro_igra": "10   322  85000  1550B  143B-9999    90   360    29 "
+          },
+          {
+            "presion_hpa": 787.24,
+            "altura_m_snm": 2192,
+            "direccion_desde_grados": 348,
+            "velocidad_ms": 5.0,
+            "registro_igra": "20   545  78724  2192B   89B-9999    60   348    50 "
+          },
+          {
+            "presion_hpa": 778.35,
+            "altura_m_snm": 2286,
+            "direccion_desde_grados": 347,
+            "velocidad_ms": 7.9,
+            "registro_igra": "20   605  77835  2286B   82B-9999    56   347    79 "
+          },
+          {
+            "presion_hpa": 767.89,
+            "altura_m_snm": 2398,
+            "direccion_desde_grados": 352,
+            "velocidad_ms": 9.4,
+            "registro_igra": "20   630  76789  2398B   87B-9999   108   352    94 "
+          },
+          {
+            "presion_hpa": 765.86,
+            "altura_m_snm": 2420,
+            "direccion_desde_grados": 353,
+            "velocidad_ms": 9.1,
+            "registro_igra": "20   635  76586  2420B   94B-9999   207   353    91 "
+          },
+          {
+            "presion_hpa": 755.21,
+            "altura_m_snm": 2536,
+            "direccion_desde_grados": 347,
+            "velocidad_ms": 9.1,
+            "registro_igra": "20   703  75521  2536B   97B-9999   285   347    91 "
+          },
+          {
+            "presion_hpa": 722.69,
+            "altura_m_snm": 2900,
+            "direccion_desde_grados": 359,
+            "velocidad_ms": 9.1,
+            "registro_igra": "20   831  72269  2900B   76B-9999    97   359    91 "
+          },
+          {
+            "presion_hpa": 716.26,
+            "altura_m_snm": 2973,
+            "direccion_desde_grados": 359,
+            "velocidad_ms": 9.0,
+            "registro_igra": "20   848  71626  2973B   70B-9999    92   359    90 "
+          },
+          {
+            "presion_hpa": 700.0,
+            "altura_m_snm": 3162,
+            "direccion_desde_grados": 356,
+            "velocidad_ms": 9.6,
+            "registro_igra": "10   926  70000  3162B   58B-9999    93   356    96 "
+          },
+          {
+            "presion_hpa": 696.16,
+            "altura_m_snm": 3207,
+            "direccion_desde_grados": 355,
+            "velocidad_ms": 10.3,
+            "registro_igra": "20   935  69616  3207B   56B-9999    87   355   103 "
+          },
+          {
+            "presion_hpa": 650.28,
+            "altura_m_snm": 3760,
+            "direccion_desde_grados": 326,
+            "velocidad_ms": 7.4,
+            "registro_igra": "20  1130  65028  3760B   21B-9999   236   326    74 "
+          },
+          {
+            "presion_hpa": 642.19,
+            "altura_m_snm": 3861,
+            "direccion_desde_grados": 324,
+            "velocidad_ms": 7.7,
+            "registro_igra": "20  1150  64219  3861B   16B-9999   211   324    77 "
+          },
+          {
+            "presion_hpa": 624.3,
+            "altura_m_snm": 4088,
+            "direccion_desde_grados": 337,
+            "velocidad_ms": 8.4,
+            "registro_igra": "20  1236  62430  4088B   -4B-9999   105   337    84 "
+          },
+          {
+            "presion_hpa": 599.76,
+            "altura_m_snm": 4407,
+            "direccion_desde_grados": 345,
+            "velocidad_ms": 8.8,
+            "registro_igra": "20  1345  59976  4407B  -23B-9999   133   345    88 "
+          },
+          {
+            "presion_hpa": 575.08,
+            "altura_m_snm": 4740,
+            "direccion_desde_grados": 356,
+            "velocidad_ms": 10.3,
+            "registro_igra": "20  1503  57508  4740B  -37B-9999   174   356   103 "
+          },
+          {
+            "presion_hpa": 548.36,
+            "altura_m_snm": 5114,
+            "direccion_desde_grados": 342,
+            "velocidad_ms": 10.2,
+            "registro_igra": "20  1629  54836  5114B  -59B-9999   189   342   102 "
+          },
+          {
+            "presion_hpa": 531.08,
+            "altura_m_snm": 5364,
+            "direccion_desde_grados": 347,
+            "velocidad_ms": 12.1,
+            "registro_igra": "20  1720  53108  5364B  -69B-9999   315   347   121 "
+          },
+          {
+            "presion_hpa": 500.0,
+            "altura_m_snm": 5832,
+            "direccion_desde_grados": 355,
+            "velocidad_ms": 13.5,
+            "registro_igra": "10  1856  50000  5832B  -94B-9999   231   355   135 "
+          },
+          {
+            "presion_hpa": 467.37,
+            "altura_m_snm": 6350,
+            "direccion_desde_grados": 13,
+            "velocidad_ms": 13.3,
+            "registro_igra": "20  2038  46737  6350B -124B-9999   255    13   133 "
+          },
+          {
+            "presion_hpa": 454.52,
+            "altura_m_snm": 6562,
+            "direccion_desde_grados": 10,
+            "velocidad_ms": 12.6,
+            "registro_igra": "20  2121  45452  6562B -143B-9999   243    10   126 "
+          }
+        ]
+      }
+    }
+  }
+}

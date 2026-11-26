@@ -1,0 +1,43 @@
+# Biblioteca de referencia: las escenas contra las que se registra una imagen sin coordenadas.
+#
+# El registro las prueba en este orden y se para en la primera que la reconoce, así que la hipótesis va
+# primero: la Sierra Oeste 16 jul. Con La Mierla delante, Ávila-Madrid se registraba contra La Mierla, que
+# toca su borde este (118 inliers y 23,2 m de residuo, frente a 1456 y 10,9 m). `scene` es la carpeta de la
+# escena dentro de data/external/sentinel2/, tal como la deja scripts/descargar_escenas.py, y `resolution_m`,
+# los metros por píxel a los que se bajó, si no son 20. Después de cambiar la lista, hay que preparar la
+# biblioteca otra vez.
+#
+# Añadir una zona (~5 min, docs/preparacion.md §3): poner su caja en ZONAS de descargar_escenas.py, bajar su
+# escena con `--zona`, añadirla al final de esta lista y prepararla.
+
+[[scene]]
+name = "Sierra Oeste 16 jul"
+zone = "sierra-oeste"
+date = "2026-07-16"
+scene = "sierra-oeste-2026/2026-07-16_S2A"  # antes del fuego
+
+[[scene]]
+name = "Sierra Oeste 8 ago"
+zone = "sierra-oeste"
+date = "2026-08-08"
+scene = "sierra-oeste-2026/2026-08-08_S2B"  # después del fuego
+
+[[scene]]
+name = "Tres Cantos 10 ago"
+zone = "tres-cantos"
+date = "2025-08-10"
+scene = "tres-cantos-2025/2025-08-10_S2A"  # antes del fuego; las dos pasadas del día cubren toda la zona
+
+[[scene]]
+name = "La Mierla 6 jul"
+zone = "la-mierla"
+date = "2026-07-06"
+scene = "la-mierla-2026/2026-07-06_S2B"  # antes del fuego; ese día pasan dos, y la S2B sitúa La Mierla
+resolution_m = 60  # como la sonda del triaje del 15 oct; a 20 m no se ha probado
+
+[[scene]]
+name = "Niebla 5 ago"
+zone = "niebla"
+date = "2026-08-05"
+scene = "niebla-2026/2026-08-05_S2A"  # antes del fuego; en el huso 29, pero se baja en la UTM 30N como todas
+resolution_m = 60

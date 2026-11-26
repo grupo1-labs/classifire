@@ -1,0 +1,325 @@
+{
+ "par": "madrid-avila",
+ "px_m": 12.346,
+ "px_ha": 0.015243551,
+ "registro": {
+  "residuo_m": 9.1,
+  "inliers": 1895,
+  "referencia": "data/external/sentinel2/sierra-oeste-2026/2026-07-26_S2A"
+ },
+ "agua_ha": {
+  "scl6": 4587.5,
+  "wc80": 5369.0,
+  "gsw": 5188.3,
+  "union": 6379.2,
+  "conocida": 5827.2,
+  "agua_del_dia": 4035.5,
+  "vaso": 1791.7,
+  "scl6_fuera_de_conocida": 552.1,
+  "scl6_fuera_de_conocida_en_ems": 458.1
+ },
+ "cobertura": {
+  "scl": 1.0,
+  "wc": 1.0,
+  "gsw": 1.0
+ },
+ "real_ha": 29787.9,
+ "escalas": {
+  "sin": {
+   "f1": {
+    "union": {
+     "marcado_ha": 30350.5,
+     "acierta_ha": 23608.16,
+     "recall_pct": 79.25,
+     "cerca_agua_ha": 1541.34,
+     "cerca_agua_pct": 5.08,
+     "en_agua_ha": 452.35,
+     "orilla_sobra_ha": 36.46,
+     "sobra_ha": 1203.48
+    },
+    "conocida": {
+     "marcado_ha": 30350.5,
+     "acierta_ha": 23608.16,
+     "recall_pct": 79.25,
+     "cerca_agua_ha": 174.97,
+     "cerca_agua_pct": 0.58,
+     "en_agua_ha": 69.56,
+     "orilla_sobra_ha": 31.51,
+     "sobra_ha": 1203.48,
+     "en_agua_del_dia_ha": 33.09,
+     "en_vaso_ha": 36.46
+    }
+   },
+   "f1_oe": {
+    "union": {
+     "marcado_ha": 30339.82,
+     "acierta_ha": 23607.41,
+     "recall_pct": 79.25,
+     "cerca_agua_ha": 1531.61,
+     "cerca_agua_pct": 5.05,
+     "en_agua_ha": 443.05,
+     "orilla_sobra_ha": 31.04,
+     "sobra_ha": 1198.04
+    },
+    "conocida": {
+     "marcado_ha": 30339.82,
+     "acierta_ha": 23607.41,
+     "recall_pct": 79.25,
+     "cerca_agua_ha": 165.44,
+     "cerca_agua_pct": 0.55,
+     "en_agua_ha": 60.35,
+     "orilla_sobra_ha": 26.08,
+     "sobra_ha": 1198.04,
+     "en_agua_del_dia_ha": 26.39,
+     "en_vaso_ha": 33.96
+    }
+   },
+   "oe_frente_a_f1": {
+    "perdida_pct": 0.003,
+    "perdida_ha": 0.747,
+    "sobra_quitada_ha": 5.442,
+    "orilla_quitada_ha_union": 5.427,
+    "orilla_quitada_ha_conocida": 5.427,
+    "quitada_ha": 10.686,
+    "anadida_ha": 0.0
+   }
+  },
+  "reg": {
+   "f1": {
+    "union": {
+     "marcado_ha": 32879.46,
+     "acierta_ha": 24709.96,
+     "recall_pct": 82.95,
+     "cerca_agua_ha": 1732.08,
+     "cerca_agua_pct": 5.27,
+     "en_agua_ha": 511.02,
+     "orilla_sobra_ha": 43.87,
+     "sobra_ha": 1342.42
+    },
+    "conocida": {
+     "marcado_ha": 32879.46,
+     "acierta_ha": 24709.96,
+     "recall_pct": 82.95,
+     "cerca_agua_ha": 257.97,
+     "cerca_agua_pct": 0.78,
+     "en_agua_ha": 114.51,
+     "orilla_sobra_ha": 38.34,
+     "sobra_ha": 1342.42,
+     "en_agua_del_dia_ha": 35.56,
+     "en_vaso_ha": 78.95
+    }
+   },
+   "f1_oe": {
+    "union": {
+     "marcado_ha": 32838.54,
+     "acierta_ha": 24708.47,
+     "recall_pct": 82.95,
+     "cerca_agua_ha": 1691.2,
+     "cerca_agua_pct": 5.15,
+     "en_agua_ha": 478.13,
+     "orilla_sobra_ha": 31.69,
+     "sobra_ha": 1330.24
+    },
+    "conocida": {
+     "marcado_ha": 32838.54,
+     "acierta_ha": 24708.47,
+     "recall_pct": 82.95,
+     "cerca_agua_ha": 217.08,
+     "cerca_agua_pct": 0.66,
+     "en_agua_ha": 81.69,
+     "orilla_sobra_ha": 26.16,
+     "sobra_ha": 1330.24,
+     "en_agua_del_dia_ha": 24.56,
+     "en_vaso_ha": 57.13
+    }
+   },
+   "oe_frente_a_f1": {
+    "perdida_pct": 0.006,
+    "perdida_ha": 1.494,
+    "sobra_quitada_ha": 12.18,
+    "orilla_quitada_ha_union": 12.18,
+    "orilla_quitada_ha_conocida": 12.18,
+    "quitada_ha": 40.914,
+    "anadida_ha": 0.0
+   }
+  }
+ },
+ "masas": [
+  {
+   "id": 479,
+   "nombre": "sin nombre en OSM; municipio: El Barraco",
+   "lon": -4.5879,
+   "lat": 40.4203,
+   "punto_px": [
+    2392,
+    3526
+   ],
+   "agua_ha": 779.7,
+   "agua_del_dia_ha": 592.4,
+   "caja_px": [
+    1872,
+    3180,
+    2764,
+    3639
+   ],
+   "f1@sin_ha": 109.0,
+   "f1_oe@sin_ha": 105.6,
+   "f1@reg_ha": 179.7,
+   "f1_oe@reg_ha": 154.1
+  },
+  {
+   "id": 647,
+   "nombre": "sin nombre en OSM; municipio: San Martín de Valdeiglesias",
+   "lon": -4.3599,
+   "lat": 40.3939,
+   "punto_px": [
+    3955,
+    3764
+   ],
+   "agua_ha": 568.4,
+   "agua_del_dia_ha": 503.4,
+   "caja_px": [
+    3384,
+    3558,
+    4289,
+    3987
+   ],
+   "f1@sin_ha": 18.7,
+   "f1_oe@sin_ha": 17.7,
+   "f1@reg_ha": 22.7,
+   "f1_oe@reg_ha": 20.4
+  },
+  {
+   "id": 892,
+   "nombre": "sin nombre en OSM; municipio: Navas del Rey",
+   "lon": -4.2812,
+   "lat": 40.3517,
+   "punto_px": [
+    4494,
+    4144
+   ],
+   "agua_ha": 80.5,
+   "agua_del_dia_ha": 57.6,
+   "caja_px": [
+    4287,
+    3957,
+    4719,
+    4311
+   ],
+   "f1@sin_ha": 14.1,
+   "f1_oe@sin_ha": 13.8,
+   "f1@reg_ha": 15.9,
+   "f1_oe@reg_ha": 14.1
+  },
+  {
+   "id": 86,
+   "nombre": "sin nombre en OSM; municipio: Ávila",
+   "lon": -4.6956,
+   "lat": 40.6922,
+   "punto_px": [
+    1654,
+    1076
+   ],
+   "agua_ha": 360.9,
+   "agua_del_dia_ha": 174.5,
+   "caja_px": [
+    1534,
+    768,
+    1760,
+    1311
+   ],
+   "f1@sin_ha": 0.0,
+   "f1_oe@sin_ha": 0.0,
+   "f1@reg_ha": 11.2,
+   "f1_oe@reg_ha": 2.2
+  },
+  {
+   "id": 177,
+   "nombre": "sin nombre en OSM; municipio: Peguerinos",
+   "lon": -4.2218,
+   "lat": 40.6187,
+   "punto_px": [
+    4901,
+    1738
+   ],
+   "agua_ha": 98.4,
+   "agua_del_dia_ha": 69.7,
+   "caja_px": [
+    4842,
+    1626,
+    4980,
+    1802
+   ],
+   "f1@sin_ha": 8.4,
+   "f1_oe@sin_ha": 5.8,
+   "f1@reg_ha": 0.0,
+   "f1_oe@reg_ha": 0.0
+  },
+  {
+   "id": 264,
+   "nombre": "sin nombre en OSM; municipio: Valdemorillo",
+   "lon": -4.0726,
+   "lat": 40.557,
+   "punto_px": [
+    5924,
+    2294
+   ],
+   "agua_ha": 660.7,
+   "agua_del_dia_ha": 576.8,
+   "caja_px": [
+    5850,
+    2006,
+    6135,
+    2619
+   ],
+   "f1@sin_ha": 6.5,
+   "f1_oe@sin_ha": 4.6,
+   "f1@reg_ha": 0.0,
+   "f1_oe@reg_ha": 0.0
+  },
+  {
+   "id": 573,
+   "nombre": "sin nombre en OSM; municipio: El Tiemblo",
+   "lon": -4.5152,
+   "lat": 40.4247,
+   "punto_px": [
+    2890,
+    3486
+   ],
+   "agua_ha": 30.3,
+   "agua_del_dia_ha": 22.3,
+   "caja_px": [
+    2826,
+    3455,
+    2977,
+    3513
+   ],
+   "f1@sin_ha": 5.1,
+   "f1_oe@sin_ha": 4.7,
+   "f1@reg_ha": 6.4,
+   "f1_oe@reg_ha": 5.1
+  },
+  {
+   "id": 995,
+   "nombre": "sin nombre en OSM; municipio: San Martín de Valdeiglesias",
+   "lon": -4.3113,
+   "lat": 40.3407,
+   "punto_px": [
+    4288,
+    4243
+   ],
+   "agua_ha": 0.4,
+   "agua_del_dia_ha": 0.3,
+   "caja_px": [
+    4285,
+    4243,
+    4290,
+    4250
+   ],
+   "f1@sin_ha": 1.1,
+   "f1_oe@sin_ha": 1.1,
+   "f1@reg_ha": 1.6,
+   "f1_oe@reg_ha": 1.6
+  }
+ ]
+}

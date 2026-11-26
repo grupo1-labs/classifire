@@ -1,0 +1,1575 @@
+{
+ "congelada": "2026-10-15, antes de medir ningún registro",
+ "regla": "(fijada el 15 oct, antes de medir ningún registro):\n- **Incendios**: los de EFFIS ≥ 500 ha de 2026 con activación de Copernicus EMS en España, salvo las de los\n  pares oficiales (EMSR900 Ávila-Madrid, EMSR898 La Mierla, EMSR913 Niebla), más los tres mayores de\n  Portugal. Son los incendios que Indra tiene más a mano: los tres pares oficiales son de EMS.\n- **Encuadre**: el de Copernicus Browser, en Web Mercator (EPSG:3857), de 2500 × 1546 px como Niebla y La\n  Mierla, con el píxel de 16,2 m o de 32,4 m de Mercator (el de los pares oficiales: 16,13–16,24 y 32,26),\n  que en el terreno son ~12 y ~24 m/px. El centro, el del incendio movido al azar (semilla 35) hasta ±6 km\n  en x y ±4 km en y. Las dos escalas, con el mismo centro y la misma fecha.\n- **Fecha**: la primera pasada desde el día del incendio, hasta 20 días después, que cubre ≥ 98 % del\n  encuadre de 24 m con ≤ 60 % de nubes (la de EFFIS es la de detección: el incendio ya arde).\n- **Variante con nubes**: para los cinco primeros incendios por fecha que la tengan, la primera pasada de los\n  30 días siguientes al incendio con 20–70 % de nubes y ≥ 98 % de cobertura, solo a 24 m.\n- **Zonas sin incendio**: de una lista fija de paisajes, las cuatro primeras cuyo encuadre de 24 m no toca la\n  caja de ninguna zona de la biblioteca del camino A, en la primera pasada con ≤ 20 % de nubes desde su\n  fecha. Las dos escalas.",
+ "lado_px": [
+  2500,
+  1546
+ ],
+ "consultas": [
+  {
+   "incendio": "effis-504962",
+   "lugar": "San Bartolomé de la Torre (Huelva, ES)",
+   "ems": "EMSR881",
+   "fecha_incendio": "2026-06-08",
+   "zona": "z08",
+   "centro": [
+    -7.05079,
+    37.47131
+   ],
+   "tipo": "incendio",
+   "id": "effis-504962-12m",
+   "escala": "12m",
+   "pixel_mercator": 16.2,
+   "centro_mercator": [
+    -784890.35,
+    4505006.52
+   ],
+   "caja": [
+    -7.2327,
+    37.38198,
+    -6.86888,
+    37.56054
+   ],
+   "pasada": {
+    "fecha": "2026-06-09",
+    "satelite": "sentinel-2b",
+    "cobertura": 1.0,
+    "nubes": 0.0,
+    "teselas": [
+     "MGRS-29SPB",
+     "MGRS-29SQB"
+    ],
+    "hora": "2026-06-09T11:20:53"
+   }
+  },
+  {
+   "incendio": "effis-504962",
+   "lugar": "San Bartolomé de la Torre (Huelva, ES)",
+   "ems": "EMSR881",
+   "fecha_incendio": "2026-06-08",
+   "zona": "z08",
+   "centro": [
+    -7.05079,
+    37.47131
+   ],
+   "tipo": "incendio",
+   "id": "effis-504962-24m",
+   "escala": "24m",
+   "pixel_mercator": 32.4,
+   "centro_mercator": [
+    -784890.35,
+    4505006.52
+   ],
+   "caja": [
+    -7.41461,
+    37.29254,
+    -6.68697,
+    37.64966
+   ],
+   "pasada": {
+    "fecha": "2026-06-09",
+    "satelite": "sentinel-2b",
+    "cobertura": 1.0,
+    "nubes": 0.0,
+    "teselas": [
+     "MGRS-29SPB",
+     "MGRS-29SQB"
+    ],
+    "hora": "2026-06-09T11:20:53"
+   }
+  },
+  {
+   "incendio": "effis-504962",
+   "lugar": "San Bartolomé de la Torre (Huelva, ES)",
+   "ems": "EMSR881",
+   "fecha_incendio": "2026-06-08",
+   "zona": "z08",
+   "centro": [
+    -7.05079,
+    37.47131
+   ],
+   "tipo": "incendio",
+   "id": "effis-504962-24m-nubes",
+   "escala": "24m",
+   "nubes": true,
+   "pixel_mercator": 32.4,
+   "centro_mercator": [
+    -784890.35,
+    4505006.52
+   ],
+   "caja": [
+    -7.41461,
+    37.29254,
+    -6.68697,
+    37.64966
+   ],
+   "pasada": {
+    "fecha": "2026-06-24",
+    "satelite": "sentinel-2c",
+    "cobertura": 1.0,
+    "nubes": 35.4,
+    "teselas": [
+     "MGRS-29SPB",
+     "MGRS-29SQB"
+    ],
+    "hora": "2026-06-24T11:20:54"
+   }
+  },
+  {
+   "incendio": "effis-534923",
+   "lugar": "Alcampell (Huesca, ES)",
+   "ems": "EMSR885",
+   "fecha_incendio": "2026-06-25",
+   "zona": "z12",
+   "centro": [
+    0.37684,
+    41.97043
+   ],
+   "tipo": "incendio",
+   "id": "effis-534923-12m",
+   "escala": "12m",
+   "pixel_mercator": 16.2,
+   "centro_mercator": [
+    41949.64,
+    5156551.03
+   ],
+   "caja": [
+    0.19493,
+    41.88674,
+    0.55875,
+    42.05401
+   ],
+   "pasada": {
+    "fecha": "2026-06-28",
+    "satelite": "sentinel-2c",
+    "cobertura": 1.0,
+    "nubes": 44.7,
+    "teselas": [
+     "MGRS-30TYM",
+     "MGRS-31TBG",
+     "MGRS-31TCG"
+    ],
+    "hora": "2026-06-28T10:59:26"
+   }
+  },
+  {
+   "incendio": "effis-534923",
+   "lugar": "Alcampell (Huesca, ES)",
+   "ems": "EMSR885",
+   "fecha_incendio": "2026-06-25",
+   "zona": "z12",
+   "centro": [
+    0.37684,
+    41.97043
+   ],
+   "tipo": "incendio",
+   "id": "effis-534923-24m",
+   "escala": "24m",
+   "pixel_mercator": 32.4,
+   "centro_mercator": [
+    41949.64,
+    5156551.03
+   ],
+   "caja": [
+    0.01302,
+    41.80294,
+    0.74066,
+    42.13748
+   ],
+   "pasada": {
+    "fecha": "2026-06-28",
+    "satelite": "sentinel-2c",
+    "cobertura": 1.0,
+    "nubes": 44.7,
+    "teselas": [
+     "MGRS-30TYM",
+     "MGRS-31TBG",
+     "MGRS-31TCG"
+    ],
+    "hora": "2026-06-28T10:59:26"
+   }
+  },
+  {
+   "incendio": "effis-534864",
+   "lugar": "Congosto (León, ES)",
+   "ems": "EMSR887",
+   "fecha_incendio": "2026-06-25",
+   "zona": "z13",
+   "centro": [
+    -6.52607,
+    42.67516
+   ],
+   "tipo": "incendio",
+   "id": "effis-534864-12m",
+   "escala": "12m",
+   "pixel_mercator": 16.2,
+   "centro_mercator": [
+    -726478.79,
+    5262657.87
+   ],
+   "caja": [
+    -6.70798,
+    42.5924,
+    -6.34416,
+    42.75781
+   ],
+   "pasada": {
+    "fecha": "2026-06-27",
+    "satelite": "sentinel-2c",
+    "cobertura": 1.0,
+    "nubes": 13.7,
+    "teselas": [
+     "MGRS-29TPH",
+     "MGRS-29TQH"
+    ],
+    "hora": "2026-06-27T11:29:23"
+   }
+  },
+  {
+   "incendio": "effis-534864",
+   "lugar": "Congosto (León, ES)",
+   "ems": "EMSR887",
+   "fecha_incendio": "2026-06-25",
+   "zona": "z13",
+   "centro": [
+    -6.52607,
+    42.67516
+   ],
+   "tipo": "incendio",
+   "id": "effis-534864-24m",
+   "escala": "24m",
+   "pixel_mercator": 32.4,
+   "centro_mercator": [
+    -726478.79,
+    5262657.87
+   ],
+   "caja": [
+    -6.88989,
+    42.50953,
+    -6.16225,
+    42.84035
+   ],
+   "pasada": {
+    "fecha": "2026-06-27",
+    "satelite": "sentinel-2c",
+    "cobertura": 1.0,
+    "nubes": 13.7,
+    "teselas": [
+     "MGRS-29TPH",
+     "MGRS-29TQH"
+    ],
+    "hora": "2026-06-27T11:29:23"
+   }
+  },
+  {
+   "incendio": "effis-534864",
+   "lugar": "Congosto (León, ES)",
+   "ems": "EMSR887",
+   "fecha_incendio": "2026-06-25",
+   "zona": "z13",
+   "centro": [
+    -6.52607,
+    42.67516
+   ],
+   "tipo": "incendio",
+   "id": "effis-534864-24m-nubes",
+   "escala": "24m",
+   "nubes": true,
+   "pixel_mercator": 32.4,
+   "centro_mercator": [
+    -726478.79,
+    5262657.87
+   ],
+   "caja": [
+    -6.88989,
+    42.50953,
+    -6.16225,
+    42.84035
+   ],
+   "pasada": {
+    "fecha": "2026-06-29",
+    "satelite": "sentinel-2a",
+    "cobertura": 1.0,
+    "nubes": 30.8,
+    "teselas": [
+     "MGRS-29TPH",
+     "MGRS-29TQH"
+    ],
+    "hora": "2026-06-29T11:29:40"
+   }
+  },
+  {
+   "incendio": "effis-549552",
+   "lugar": "Cambra e Carvalhal de Vermilhas (Viseu Dão Lafões, PT)",
+   "ems": null,
+   "fecha_incendio": "2026-07-02",
+   "zona": "z17",
+   "centro": [
+    -8.26532,
+    40.63938
+   ],
+   "tipo": "incendio",
+   "id": "effis-549552-12m",
+   "escala": "12m",
+   "pixel_mercator": 16.2,
+   "centro_mercator": [
+    -920091.21,
+    4959294.93
+   ],
+   "caja": [
+    -8.44723,
+    40.55396,
+    -8.08341,
+    40.72469
+   ],
+   "pasada": {
+    "fecha": "2026-07-02",
+    "satelite": "sentinel-2b",
+    "cobertura": 1.0,
+    "nubes": 0.0,
+    "teselas": [
+     "MGRS-29TNE",
+     "MGRS-29TNF"
+    ],
+    "hora": "2026-07-02T11:29:57"
+   }
+  },
+  {
+   "incendio": "effis-549552",
+   "lugar": "Cambra e Carvalhal de Vermilhas (Viseu Dão Lafões, PT)",
+   "ems": null,
+   "fecha_incendio": "2026-07-02",
+   "zona": "z17",
+   "centro": [
+    -8.26532,
+    40.63938
+   ],
+   "tipo": "incendio",
+   "id": "effis-549552-24m",
+   "escala": "24m",
+   "pixel_mercator": 32.4,
+   "centro_mercator": [
+    -920091.21,
+    4959294.93
+   ],
+   "caja": [
+    -8.62914,
+    40.46844,
+    -7.9015,
+    40.80989
+   ],
+   "pasada": {
+    "fecha": "2026-07-02",
+    "satelite": "sentinel-2b",
+    "cobertura": 1.0,
+    "nubes": 0.0,
+    "teselas": [
+     "MGRS-29TNE",
+     "MGRS-29TNF"
+    ],
+    "hora": "2026-07-02T11:29:57"
+   }
+  },
+  {
+   "incendio": "effis-549552",
+   "lugar": "Cambra e Carvalhal de Vermilhas (Viseu Dão Lafões, PT)",
+   "ems": null,
+   "fecha_incendio": "2026-07-02",
+   "zona": "z17",
+   "centro": [
+    -8.26532,
+    40.63938
+   ],
+   "tipo": "incendio",
+   "id": "effis-549552-24m-nubes",
+   "escala": "24m",
+   "nubes": true,
+   "pixel_mercator": 32.4,
+   "centro_mercator": [
+    -920091.21,
+    4959294.93
+   ],
+   "caja": [
+    -8.62914,
+    40.46844,
+    -7.9015,
+    40.80989
+   ],
+   "pasada": {
+    "fecha": "2026-07-09",
+    "satelite": "sentinel-2a",
+    "cobertura": 1.0,
+    "nubes": 39.1,
+    "teselas": [
+     "MGRS-29TNE",
+     "MGRS-29TNF"
+    ],
+    "hora": "2026-07-09T11:30:15"
+   }
+  },
+  {
+   "incendio": "effis-550037",
+   "lugar": "Cruïlles, Monells i Sant Sadurní de l'Heura (Girona, ES)",
+   "ems": "EMSR888",
+   "fecha_incendio": "2026-07-03",
+   "zona": "z18",
+   "centro": [
+    3.06351,
+    41.92354
+   ],
+   "tipo": "incendio",
+   "id": "effis-550037-12m",
+   "escala": "12m",
+   "pixel_mercator": 16.2,
+   "centro_mercator": [
+    341028.37,
+    5149532.98
+   ],
+   "caja": [
+    2.8816,
+    41.83979,
+    3.24542,
+    42.00718
+   ],
+   "pasada": {
+    "fecha": "2026-07-05",
+    "satelite": "sentinel-2c",
+    "cobertura": 1.0,
+    "nubes": 0.0,
+    "teselas": [
+     "MGRS-31TDG",
+     "MGRS-31TEG"
+    ],
+    "hora": "2026-07-05T10:49:22"
+   }
+  },
+  {
+   "incendio": "effis-550037",
+   "lugar": "Cruïlles, Monells i Sant Sadurní de l'Heura (Girona, ES)",
+   "ems": "EMSR888",
+   "fecha_incendio": "2026-07-03",
+   "zona": "z18",
+   "centro": [
+    3.06351,
+    41.92354
+   ],
+   "tipo": "incendio",
+   "id": "effis-550037-24m",
+   "escala": "24m",
+   "pixel_mercator": 32.4,
+   "centro_mercator": [
+    341028.37,
+    5149532.98
+   ],
+   "caja": [
+    2.69969,
+    41.75592,
+    3.42733,
+    42.09072
+   ],
+   "pasada": {
+    "fecha": "2026-07-05",
+    "satelite": "sentinel-2c",
+    "cobertura": 1.0,
+    "nubes": 0.0,
+    "teselas": [
+     "MGRS-31TDG",
+     "MGRS-31TEG"
+    ],
+    "hora": "2026-07-05T10:49:22"
+   }
+  },
+  {
+   "incendio": "effis-550037",
+   "lugar": "Cruïlles, Monells i Sant Sadurní de l'Heura (Girona, ES)",
+   "ems": "EMSR888",
+   "fecha_incendio": "2026-07-03",
+   "zona": "z18",
+   "centro": [
+    3.06351,
+    41.92354
+   ],
+   "tipo": "incendio",
+   "id": "effis-550037-24m-nubes",
+   "escala": "24m",
+   "nubes": true,
+   "pixel_mercator": 32.4,
+   "centro_mercator": [
+    341028.37,
+    5149532.98
+   ],
+   "caja": [
+    2.69969,
+    41.75592,
+    3.42733,
+    42.09072
+   ],
+   "pasada": {
+    "fecha": "2026-07-10",
+    "satelite": "sentinel-2b",
+    "cobertura": 1.0,
+    "nubes": 29.1,
+    "teselas": [
+     "MGRS-31TDG",
+     "MGRS-31TEG"
+    ],
+    "hora": "2026-07-10T10:49:22"
+   }
+  },
+  {
+   "incendio": "effis-561098",
+   "lugar": "Gallardos, Los (Almería, ES)",
+   "ems": "EMSR892",
+   "fecha_incendio": "2026-07-09",
+   "zona": "z21",
+   "centro": [
+    -2.02856,
+    37.16891
+   ],
+   "tipo": "incendio",
+   "id": "effis-561098-12m",
+   "escala": "12m",
+   "pixel_mercator": 16.2,
+   "centro_mercator": [
+    -225818.27,
+    4462676.89
+   ],
+   "caja": [
+    -2.21047,
+    37.07922,
+    -1.84665,
+    37.2585
+   ],
+   "pasada": {
+    "fecha": "2026-07-10",
+    "satelite": "sentinel-2a",
+    "cobertura": 1.0,
+    "nubes": 0.3,
+    "teselas": [
+     "MGRS-30SWF",
+     "MGRS-30SWG",
+     "MGRS-30SXF",
+     "MGRS-30SXG"
+    ],
+    "hora": "2026-07-10T11:01:02"
+   }
+  },
+  {
+   "incendio": "effis-561098",
+   "lugar": "Gallardos, Los (Almería, ES)",
+   "ems": "EMSR892",
+   "fecha_incendio": "2026-07-09",
+   "zona": "z21",
+   "centro": [
+    -2.02856,
+    37.16891
+   ],
+   "tipo": "incendio",
+   "id": "effis-561098-24m",
+   "escala": "24m",
+   "pixel_mercator": 32.4,
+   "centro_mercator": [
+    -225818.27,
+    4462676.89
+   ],
+   "caja": [
+    -2.39238,
+    36.98942,
+    -1.66474,
+    37.34798
+   ],
+   "pasada": {
+    "fecha": "2026-07-10",
+    "satelite": "sentinel-2a",
+    "cobertura": 1.0,
+    "nubes": 0.3,
+    "teselas": [
+     "MGRS-30SWF",
+     "MGRS-30SWG",
+     "MGRS-30SXF",
+     "MGRS-30SXG"
+    ],
+    "hora": "2026-07-10T11:01:02"
+   }
+  },
+  {
+   "incendio": "effis-561098",
+   "lugar": "Gallardos, Los (Almería, ES)",
+   "ems": "EMSR892",
+   "fecha_incendio": "2026-07-09",
+   "zona": "z21",
+   "centro": [
+    -2.02856,
+    37.16891
+   ],
+   "tipo": "incendio",
+   "id": "effis-561098-24m-nubes",
+   "escala": "24m",
+   "nubes": true,
+   "pixel_mercator": 32.4,
+   "centro_mercator": [
+    -225818.27,
+    4462676.89
+   ],
+   "caja": [
+    -2.39238,
+    36.98942,
+    -1.66474,
+    37.34798
+   ],
+   "pasada": {
+    "fecha": "2026-07-18",
+    "satelite": "sentinel-2c",
+    "cobertura": 1.0,
+    "nubes": 44.4,
+    "teselas": [
+     "MGRS-30SWF",
+     "MGRS-30SWG",
+     "MGRS-30SXF",
+     "MGRS-30SXG"
+    ],
+    "hora": "2026-07-18T11:00:48"
+   }
+  },
+  {
+   "incendio": "effis-561527",
+   "lugar": "Luesia (Zaragoza, ES)",
+   "ems": "EMSR896",
+   "fecha_incendio": "2026-07-15",
+   "zona": "z22",
+   "centro": [
+    -1.05121,
+    42.32983
+   ],
+   "tipo": "incendio",
+   "id": "effis-561527-12m",
+   "escala": "12m",
+   "pixel_mercator": 16.2,
+   "centro_mercator": [
+    -117020.16,
+    5210515.14
+   ],
+   "caja": [
+    -1.23312,
+    42.24661,
+    -0.8693,
+    42.41294
+   ],
+   "pasada": {
+    "fecha": "2026-07-16",
+    "satelite": "sentinel-2b",
+    "cobertura": 1.0,
+    "nubes": 30.2,
+    "teselas": [
+     "MGRS-30TXM",
+     "MGRS-30TXN"
+    ],
+    "hora": "2026-07-16T11:09:16"
+   }
+  },
+  {
+   "incendio": "effis-561527",
+   "lugar": "Luesia (Zaragoza, ES)",
+   "ems": "EMSR896",
+   "fecha_incendio": "2026-07-15",
+   "zona": "z22",
+   "centro": [
+    -1.05121,
+    42.32983
+   ],
+   "tipo": "incendio",
+   "id": "effis-561527-24m",
+   "escala": "24m",
+   "pixel_mercator": 32.4,
+   "centro_mercator": [
+    -117020.16,
+    5210515.14
+   ],
+   "caja": [
+    -1.41503,
+    42.16328,
+    -0.68739,
+    42.49594
+   ],
+   "pasada": {
+    "fecha": "2026-07-16",
+    "satelite": "sentinel-2b",
+    "cobertura": 1.0,
+    "nubes": 30.2,
+    "teselas": [
+     "MGRS-30TXM",
+     "MGRS-30TXN"
+    ],
+    "hora": "2026-07-16T11:09:16"
+   }
+  },
+  {
+   "incendio": "effis-562641",
+   "lugar": "Valdesamario (León, ES)",
+   "ems": "EMSR906",
+   "fecha_incendio": "2026-07-22",
+   "zona": "z30",
+   "centro": [
+    -5.98535,
+    42.72915
+   ],
+   "tipo": "incendio",
+   "id": "effis-562641-12m",
+   "escala": "12m",
+   "pixel_mercator": 16.2,
+   "centro_mercator": [
+    -666286.11,
+    5270836.16
+   ],
+   "caja": [
+    -6.16726,
+    42.64646,
+    -5.80344,
+    42.81173
+   ],
+   "pasada": {
+    "fecha": "2026-07-22",
+    "satelite": "sentinel-2b",
+    "cobertura": 1.0,
+    "nubes": 30.6,
+    "teselas": [
+     "MGRS-29TQH"
+    ],
+    "hora": "2026-07-22T11:29:24"
+   }
+  },
+  {
+   "incendio": "effis-562641",
+   "lugar": "Valdesamario (León, ES)",
+   "ems": "EMSR906",
+   "fecha_incendio": "2026-07-22",
+   "zona": "z30",
+   "centro": [
+    -5.98535,
+    42.72915
+   ],
+   "tipo": "incendio",
+   "id": "effis-562641-24m",
+   "escala": "24m",
+   "pixel_mercator": 32.4,
+   "centro_mercator": [
+    -666286.11,
+    5270836.16
+   ],
+   "caja": [
+    -6.34917,
+    42.56366,
+    -5.62153,
+    42.8942
+   ],
+   "pasada": {
+    "fecha": "2026-07-22",
+    "satelite": "sentinel-2b",
+    "cobertura": 1.0,
+    "nubes": 30.6,
+    "teselas": [
+     "MGRS-29TQH"
+    ],
+    "hora": "2026-07-22T11:29:24"
+   }
+  },
+  {
+   "incendio": "effis-570518",
+   "lugar": "Nules (Castellón/Castelló, ES)",
+   "ems": "EMSR905",
+   "fecha_incendio": "2026-07-25",
+   "zona": "z34",
+   "centro": [
+    -0.19184,
+    39.85618
+   ],
+   "tipo": "incendio",
+   "id": "effis-570518-12m",
+   "escala": "12m",
+   "pixel_mercator": 16.2,
+   "centro_mercator": [
+    -21355.53,
+    4845064.71
+   ],
+   "caja": [
+    -0.37375,
+    39.76977,
+    -0.00993,
+    39.94248
+   ],
+   "pasada": {
+    "fecha": "2026-07-28",
+    "satelite": "sentinel-2c",
+    "cobertura": 1.0,
+    "nubes": 1.5,
+    "teselas": [
+     "MGRS-30SXJ",
+     "MGRS-30SYJ",
+     "MGRS-30TXK",
+     "MGRS-30TYK",
+     "MGRS-31SBD",
+     "MGRS-31TBE"
+    ],
+    "hora": "2026-07-28T11:00:01"
+   }
+  },
+  {
+   "incendio": "effis-570518",
+   "lugar": "Nules (Castellón/Castelló, ES)",
+   "ems": "EMSR905",
+   "fecha_incendio": "2026-07-25",
+   "zona": "z34",
+   "centro": [
+    -0.19184,
+    39.85618
+   ],
+   "tipo": "incendio",
+   "id": "effis-570518-24m",
+   "escala": "24m",
+   "pixel_mercator": 32.4,
+   "centro_mercator": [
+    -21355.53,
+    4845064.71
+   ],
+   "caja": [
+    -0.55566,
+    39.68325,
+    0.17198,
+    40.02867
+   ],
+   "pasada": {
+    "fecha": "2026-07-28",
+    "satelite": "sentinel-2c",
+    "cobertura": 1.0,
+    "nubes": 1.5,
+    "teselas": [
+     "MGRS-30SXJ",
+     "MGRS-30SYJ",
+     "MGRS-30TXK",
+     "MGRS-30TYK",
+     "MGRS-31SBD",
+     "MGRS-31TBE"
+    ],
+    "hora": "2026-07-28T11:00:01"
+   }
+  },
+  {
+   "incendio": "effis-575233",
+   "lugar": "Cerdeira (Beiras e Serra da Estrela, PT)",
+   "ems": null,
+   "fecha_incendio": "2026-07-27",
+   "zona": "z35",
+   "centro": [
+    -7.00484,
+    40.56998
+   ],
+   "tipo": "incendio",
+   "id": "effis-575233-12m",
+   "escala": "12m",
+   "pixel_mercator": 16.2,
+   "centro_mercator": [
+    -779775.22,
+    4949119.23
+   ],
+   "caja": [
+    -7.18675,
+    40.48447,
+    -6.82293,
+    40.65538
+   ],
+   "pasada": {
+    "fecha": "2026-07-27",
+    "satelite": "sentinel-2c",
+    "cobertura": 1.0,
+    "nubes": 0.0,
+    "teselas": [
+     "MGRS-29TPE",
+     "MGRS-29TPF",
+     "MGRS-29TQE"
+    ],
+    "hora": "2026-07-27T11:29:58"
+   }
+  },
+  {
+   "incendio": "effis-575233",
+   "lugar": "Cerdeira (Beiras e Serra da Estrela, PT)",
+   "ems": null,
+   "fecha_incendio": "2026-07-27",
+   "zona": "z35",
+   "centro": [
+    -7.00484,
+    40.56998
+   ],
+   "tipo": "incendio",
+   "id": "effis-575233-24m",
+   "escala": "24m",
+   "pixel_mercator": 32.4,
+   "centro_mercator": [
+    -779775.22,
+    4949119.23
+   ],
+   "caja": [
+    -7.36866,
+    40.39886,
+    -6.64102,
+    40.74066
+   ],
+   "pasada": {
+    "fecha": "2026-07-27",
+    "satelite": "sentinel-2c",
+    "cobertura": 1.0,
+    "nubes": 0.0,
+    "teselas": [
+     "MGRS-29TPE",
+     "MGRS-29TPF",
+     "MGRS-29TQE"
+    ],
+    "hora": "2026-07-27T11:29:58"
+   }
+  },
+  {
+   "incendio": "effis-577007",
+   "lugar": "Vilarandelo (Alto Tâmega, PT)",
+   "ems": null,
+   "fecha_incendio": "2026-07-28",
+   "zona": "z36",
+   "centro": [
+    -7.29481,
+    41.67548
+   ],
+   "tipo": "incendio",
+   "id": "effis-577007-12m",
+   "escala": "12m",
+   "pixel_mercator": 16.2,
+   "centro_mercator": [
+    -812054.53,
+    5112491.2
+   ],
+   "caja": [
+    -7.47672,
+    41.5914,
+    -7.1129,
+    41.75945
+   ],
+   "pasada": {
+    "fecha": "2026-07-29",
+    "satelite": "sentinel-2a",
+    "cobertura": 1.0,
+    "nubes": 0.1,
+    "teselas": [
+     "MGRS-29TPF",
+     "MGRS-29TPG"
+    ],
+    "hora": "2026-07-29T11:30:00"
+   }
+  },
+  {
+   "incendio": "effis-577007",
+   "lugar": "Vilarandelo (Alto Tâmega, PT)",
+   "ems": null,
+   "fecha_incendio": "2026-07-28",
+   "zona": "z36",
+   "centro": [
+    -7.29481,
+    41.67548
+   ],
+   "tipo": "incendio",
+   "id": "effis-577007-24m",
+   "escala": "24m",
+   "pixel_mercator": 32.4,
+   "centro_mercator": [
+    -812054.53,
+    5112491.2
+   ],
+   "caja": [
+    -7.65863,
+    41.50721,
+    -6.93099,
+    41.84331
+   ],
+   "pasada": {
+    "fecha": "2026-07-29",
+    "satelite": "sentinel-2a",
+    "cobertura": 1.0,
+    "nubes": 0.1,
+    "teselas": [
+     "MGRS-29TPF",
+     "MGRS-29TPG"
+    ],
+    "hora": "2026-07-29T11:30:00"
+   }
+  },
+  {
+   "incendio": "effis-577308",
+   "lugar": "Fermoselle (Zamora, ES)",
+   "ems": "EMSR908",
+   "fecha_incendio": "2026-07-29",
+   "zona": "z37",
+   "centro": [
+    -6.36519,
+    41.33313
+   ],
+   "tipo": "incendio",
+   "id": "effis-577308-12m",
+   "escala": "12m",
+   "pixel_mercator": 16.2,
+   "centro_mercator": [
+    -708569.71,
+    5061603.13
+   ],
+   "caja": [
+    -6.5471,
+    41.24861,
+    -6.18328,
+    41.41754
+   ],
+   "pasada": {
+    "fecha": "2026-07-29",
+    "satelite": "sentinel-2a",
+    "cobertura": 1.0,
+    "nubes": 0.0,
+    "teselas": [
+     "MGRS-29TPF",
+     "MGRS-29TPG",
+     "MGRS-29TQF",
+     "MGRS-29TQG",
+     "MGRS-30TTL",
+     "MGRS-30TTM"
+    ],
+    "hora": "2026-07-29T11:29:56"
+   }
+  },
+  {
+   "incendio": "effis-577308",
+   "lugar": "Fermoselle (Zamora, ES)",
+   "ems": "EMSR908",
+   "fecha_incendio": "2026-07-29",
+   "zona": "z37",
+   "centro": [
+    -6.36519,
+    41.33313
+   ],
+   "tipo": "incendio",
+   "id": "effis-577308-24m",
+   "escala": "24m",
+   "pixel_mercator": 32.4,
+   "centro_mercator": [
+    -708569.71,
+    5061603.13
+   ],
+   "caja": [
+    -6.72901,
+    41.16397,
+    -6.00137,
+    41.50185
+   ],
+   "pasada": {
+    "fecha": "2026-07-29",
+    "satelite": "sentinel-2a",
+    "cobertura": 1.0,
+    "nubes": 0.0,
+    "teselas": [
+     "MGRS-29TPF",
+     "MGRS-29TPG",
+     "MGRS-29TQF",
+     "MGRS-29TQG",
+     "MGRS-30TTL",
+     "MGRS-30TTM"
+    ],
+    "hora": "2026-07-29T11:29:56"
+   }
+  },
+  {
+   "incendio": "effis-616227",
+   "lugar": "Peñas de Riglos, Las (Huesca, ES)",
+   "ems": "EMSR921",
+   "fecha_incendio": "2026-08-10",
+   "zona": "z45",
+   "centro": [
+    -0.74278,
+    42.44765
+   ],
+   "tipo": "incendio",
+   "id": "effis-616227-12m",
+   "escala": "12m",
+   "pixel_mercator": 16.2,
+   "centro_mercator": [
+    -82685.89,
+    5228272.91
+   ],
+   "caja": [
+    -0.92469,
+    42.36459,
+    -0.56087,
+    42.5306
+   ],
+   "pasada": {
+    "fecha": "2026-08-10",
+    "satelite": "sentinel-2c",
+    "cobertura": 1.0,
+    "nubes": 20.0,
+    "teselas": [
+     "MGRS-30TXM",
+     "MGRS-30TXN",
+     "MGRS-30TYM",
+     "MGRS-30TYN",
+     "MGRS-31TBG"
+    ],
+    "hora": "2026-08-10T11:09:12"
+   }
+  },
+  {
+   "incendio": "effis-616227",
+   "lugar": "Peñas de Riglos, Las (Huesca, ES)",
+   "ems": "EMSR921",
+   "fecha_incendio": "2026-08-10",
+   "zona": "z45",
+   "centro": [
+    -0.74278,
+    42.44765
+   ],
+   "tipo": "incendio",
+   "id": "effis-616227-24m",
+   "escala": "24m",
+   "pixel_mercator": 32.4,
+   "centro_mercator": [
+    -82685.89,
+    5228272.91
+   ],
+   "caja": [
+    -1.1066,
+    42.28142,
+    -0.37896,
+    42.61345
+   ],
+   "pasada": {
+    "fecha": "2026-08-10",
+    "satelite": "sentinel-2c",
+    "cobertura": 1.0,
+    "nubes": 20.0,
+    "teselas": [
+     "MGRS-30TXM",
+     "MGRS-30TXN",
+     "MGRS-30TYM",
+     "MGRS-30TYN",
+     "MGRS-31TBG"
+    ],
+    "hora": "2026-08-10T11:09:12"
+   }
+  },
+  {
+   "incendio": "effis-636792",
+   "lugar": "Segorbe (Castellón/Castelló, ES)",
+   "ems": "EMSR925",
+   "fecha_incendio": "2026-08-21",
+   "zona": "z49",
+   "centro": [
+    -0.55811,
+    39.74896
+   ],
+   "tipo": "incendio",
+   "id": "effis-636792-12m",
+   "escala": "12m",
+   "pixel_mercator": 16.2,
+   "centro_mercator": [
+    -62128.52,
+    4829528.61
+   ],
+   "caja": [
+    -0.74002,
+    39.66242,
+    -0.3762,
+    39.8354
+   ],
+   "pasada": {
+    "fecha": "2026-08-22",
+    "satelite": "sentinel-2b",
+    "cobertura": 1.0,
+    "nubes": 33.3,
+    "teselas": [
+     "MGRS-30SXJ",
+     "MGRS-30SYJ",
+     "MGRS-30TXK",
+     "MGRS-30TYK",
+     "MGRS-31SBD",
+     "MGRS-31TBE"
+    ],
+    "hora": "2026-08-22T10:59:56"
+   }
+  },
+  {
+   "incendio": "effis-636792",
+   "lugar": "Segorbe (Castellón/Castelló, ES)",
+   "ems": "EMSR925",
+   "fecha_incendio": "2026-08-21",
+   "zona": "z49",
+   "centro": [
+    -0.55811,
+    39.74896
+   ],
+   "tipo": "incendio",
+   "id": "effis-636792-24m",
+   "escala": "24m",
+   "pixel_mercator": 32.4,
+   "centro_mercator": [
+    -62128.52,
+    4829528.61
+   ],
+   "caja": [
+    -0.92193,
+    39.57576,
+    -0.19429,
+    39.92172
+   ],
+   "pasada": {
+    "fecha": "2026-08-22",
+    "satelite": "sentinel-2b",
+    "cobertura": 1.0,
+    "nubes": 33.3,
+    "teselas": [
+     "MGRS-30SXJ",
+     "MGRS-30SYJ",
+     "MGRS-30TXK",
+     "MGRS-30TYK",
+     "MGRS-31SBD",
+     "MGRS-31TBE"
+    ],
+    "hora": "2026-08-22T10:59:56"
+   }
+  },
+  {
+   "incendio": "emsr932",
+   "lugar": "Wildfire in Huelva Province, Spain",
+   "ems": "EMSR932",
+   "fecha_incendio": "2026-09-15",
+   "zona": "z08",
+   "centro": [
+    -7.16629,
+    37.75954
+   ],
+   "tipo": "incendio",
+   "id": "emsr932-12m",
+   "escala": "12m",
+   "pixel_mercator": 16.2,
+   "centro_mercator": [
+    -797747.75,
+    4545512.35
+   ],
+   "caja": [
+    -7.3482,
+    37.67055,
+    -6.98438,
+    37.84842
+   ],
+   "pasada": {
+    "fecha": "2026-09-17",
+    "satelite": "sentinel-2b",
+    "cobertura": 1.0,
+    "nubes": 2.6,
+    "teselas": [
+     "MGRS-29SPB",
+     "MGRS-29SPC"
+    ],
+    "hora": "2026-09-17T11:20:42"
+   }
+  },
+  {
+   "incendio": "emsr932",
+   "lugar": "Wildfire in Huelva Province, Spain",
+   "ems": "EMSR932",
+   "fecha_incendio": "2026-09-15",
+   "zona": "z08",
+   "centro": [
+    -7.16629,
+    37.75954
+   ],
+   "tipo": "incendio",
+   "id": "emsr932-24m",
+   "escala": "24m",
+   "pixel_mercator": 32.4,
+   "centro_mercator": [
+    -797747.75,
+    4545512.35
+   ],
+   "caja": [
+    -7.53011,
+    37.58146,
+    -6.80247,
+    37.9372
+   ],
+   "pasada": {
+    "fecha": "2026-09-17",
+    "satelite": "sentinel-2b",
+    "cobertura": 1.0,
+    "nubes": 2.6,
+    "teselas": [
+     "MGRS-29SPB",
+     "MGRS-29SPC"
+    ],
+    "hora": "2026-09-17T11:20:42"
+   }
+  },
+  {
+   "id": "sin-incendio-tierra-de-campos-12m",
+   "tipo": "sin_incendio",
+   "lugar": "Tierra de Campos (Valladolid)",
+   "centro": [
+    -4.95,
+    41.95
+   ],
+   "escala": "12m",
+   "pixel_mercator": 16.2,
+   "centro_mercator": [
+    -551031.48,
+    5153492.63
+   ],
+   "caja": [
+    -5.13191,
+    41.86628,
+    -4.76809,
+    42.03361
+   ],
+   "pasada": {
+    "fecha": "2026-07-26",
+    "satelite": "sentinel-2a",
+    "cobertura": 1.0,
+    "nubes": 0.0,
+    "teselas": [
+     "MGRS-29TQG",
+     "MGRS-30TTM",
+     "MGRS-30TUM"
+    ],
+    "hora": "2026-07-26T11:19:56"
+   }
+  },
+  {
+   "id": "sin-incendio-tierra-de-campos-24m",
+   "tipo": "sin_incendio",
+   "lugar": "Tierra de Campos (Valladolid)",
+   "centro": [
+    -4.95,
+    41.95
+   ],
+   "escala": "24m",
+   "pixel_mercator": 32.4,
+   "centro_mercator": [
+    -551031.48,
+    5153492.63
+   ],
+   "caja": [
+    -5.31382,
+    41.78245,
+    -4.58618,
+    42.11711
+   ],
+   "pasada": {
+    "fecha": "2026-07-26",
+    "satelite": "sentinel-2a",
+    "cobertura": 1.0,
+    "nubes": 0.0,
+    "teselas": [
+     "MGRS-29TQG",
+     "MGRS-30TTM",
+     "MGRS-30TUM"
+    ],
+    "hora": "2026-07-26T11:19:56"
+   }
+  },
+  {
+   "id": "sin-incendio-la-mancha-12m",
+   "tipo": "sin_incendio",
+   "lugar": "La Mancha (Albacete)",
+   "centro": [
+    -2.1,
+    39.1
+   ],
+   "escala": "12m",
+   "pixel_mercator": 16.2,
+   "centro_mercator": [
+    -233770.93,
+    4736005.85
+   ],
+   "caja": [
+    -2.28191,
+    39.01265,
+    -1.91809,
+    39.18725
+   ],
+   "pasada": {
+    "fecha": "2026-08-10",
+    "satelite": "sentinel-2c",
+    "cobertura": 1.0,
+    "nubes": 0.2,
+    "teselas": [
+     "MGRS-30SWJ",
+     "MGRS-30SXJ"
+    ],
+    "hora": "2026-08-10T11:10:13"
+   }
+  },
+  {
+   "id": "sin-incendio-la-mancha-24m",
+   "tipo": "sin_incendio",
+   "lugar": "La Mancha (Albacete)",
+   "centro": [
+    -2.1,
+    39.1
+   ],
+   "escala": "24m",
+   "pixel_mercator": 32.4,
+   "centro_mercator": [
+    -233770.93,
+    4736005.85
+   ],
+   "caja": [
+    -2.46382,
+    38.92519,
+    -1.73618,
+    39.27438
+   ],
+   "pasada": {
+    "fecha": "2026-08-10",
+    "satelite": "sentinel-2c",
+    "cobertura": 1.0,
+    "nubes": 0.2,
+    "teselas": [
+     "MGRS-30SWJ",
+     "MGRS-30SXJ"
+    ],
+    "hora": "2026-08-10T11:10:13"
+   }
+  },
+  {
+   "id": "sin-incendio-campiña-de-jaen-12m",
+   "tipo": "sin_incendio",
+   "lugar": "Campiña de Jaén",
+   "centro": [
+    -3.75,
+    37.85
+   ],
+   "escala": "12m",
+   "pixel_mercator": 16.2,
+   "centro_mercator": [
+    -417448.09,
+    4558257.46
+   ],
+   "caja": [
+    -3.93191,
+    37.76112,
+    -3.56809,
+    37.93877
+   ],
+   "pasada": {
+    "fecha": "2026-08-25",
+    "satelite": "sentinel-2b",
+    "cobertura": 1.0,
+    "nubes": 1.4,
+    "teselas": [
+     "MGRS-30SUG",
+     "MGRS-30SUH",
+     "MGRS-30SVG",
+     "MGRS-30SVH"
+    ],
+    "hora": "2026-08-25T11:10:32"
+   }
+  },
+  {
+   "id": "sin-incendio-campiña-de-jaen-24m",
+   "tipo": "sin_incendio",
+   "lugar": "Campiña de Jaén",
+   "centro": [
+    -3.75,
+    37.85
+   ],
+   "escala": "24m",
+   "pixel_mercator": 32.4,
+   "centro_mercator": [
+    -417448.09,
+    4558257.46
+   ],
+   "caja": [
+    -4.11382,
+    37.67213,
+    -3.38618,
+    38.02744
+   ],
+   "pasada": {
+    "fecha": "2026-08-25",
+    "satelite": "sentinel-2b",
+    "cobertura": 1.0,
+    "nubes": 1.4,
+    "teselas": [
+     "MGRS-30SUG",
+     "MGRS-30SUH",
+     "MGRS-30SVG",
+     "MGRS-30SVH"
+    ],
+    "hora": "2026-08-25T11:10:32"
+   }
+  },
+  {
+   "id": "sin-incendio-interior-de-lugo-12m",
+   "tipo": "sin_incendio",
+   "lugar": "Interior de Lugo",
+   "centro": [
+    -7.9,
+    42.9
+   ],
+   "escala": "12m",
+   "pixel_mercator": 16.2,
+   "centro_mercator": [
+    -879423.98,
+    5296763.19
+   ],
+   "caja": [
+    -8.08191,
+    42.81754,
+    -7.71809,
+    42.98235
+   ],
+   "pasada": {
+    "fecha": "2026-09-05",
+    "satelite": "sentinel-2c",
+    "cobertura": 1.0,
+    "nubes": 3.9,
+    "teselas": [
+     "MGRS-29TNH",
+     "MGRS-29TPH"
+    ],
+    "hora": "2026-09-05T11:29:25"
+   }
+  },
+  {
+   "id": "sin-incendio-interior-de-lugo-24m",
+   "tipo": "sin_incendio",
+   "lugar": "Interior de Lugo",
+   "centro": [
+    -7.9,
+    42.9
+   ],
+   "escala": "24m",
+   "pixel_mercator": 32.4,
+   "centro_mercator": [
+    -879423.98,
+    5296763.19
+   ],
+   "caja": [
+    -8.26382,
+    42.73497,
+    -7.53618,
+    43.06459
+   ],
+   "pasada": {
+    "fecha": "2026-09-05",
+    "satelite": "sentinel-2c",
+    "cobertura": 1.0,
+    "nubes": 3.9,
+    "teselas": [
+     "MGRS-29TNH",
+     "MGRS-29TPH"
+    ],
+    "hora": "2026-09-05T11:29:25"
+   }
+  }
+ ]
+}

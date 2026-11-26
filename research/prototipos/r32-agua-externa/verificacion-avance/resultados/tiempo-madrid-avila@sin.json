@@ -1,0 +1,59 @@
+{
+ "par": "madrid-avila",
+ "escala": "sin",
+ "carga_par_y_detectores_s": 7.24,
+ "uptime_antes": [
+  "5.34",
+  "4.45",
+  "4.73"
+ ],
+ "f1": [
+  [
+   2.07,
+   2.06,
+   2.16
+  ],
+  2.07
+ ],
+ "gsw_quitar": {
+  "leer_zona_y_ganchos": [
+   [
+    0.58,
+    0.55,
+    0.55
+   ],
+   0.55
+  ],
+  "cadena_con_regla": [
+   [
+    2.42,
+    2.52,
+    2.55
+   ],
+   2.52
+  ]
+ },
+ "osm_quitar": {
+  "leer_zona_y_ganchos": [
+   [
+    0.35,
+    0.35,
+    0.35
+   ],
+   0.35
+  ],
+  "cadena_con_regla": [
+   [
+    2.39,
+    2.44,
+    2.53
+   ],
+   2.44
+  ]
+ },
+ "uptime_despues": [
+  "4.02",
+  "4.22",
+  "4.64"
+ ]
+}

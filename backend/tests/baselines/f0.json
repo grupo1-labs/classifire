@@ -1,0 +1,11 @@
+{
+  "sierra-oeste-2026-07-16/png-lineal": {
+    "area_ha": 3791.2,
+    "seconds": 3.3587
+  },
+  "sierra-oeste-2026-07-24/png-lineal": {
+    "area_err_pct": -6.0231,
+    "iou": 0.7106,
+    "seconds": 5.107
+  }
+}

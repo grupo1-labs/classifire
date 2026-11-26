@@ -1,0 +1,889 @@
+{
+ "forma": [
+  480,
+  465
+ ],
+ "crs": "EPSG:32629",
+ "escala_filtros_m": 60.0,
+ "render_supuesto": true,
+ "carpetas": {
+  "gsw": "data/external/r32-agua/fuentes/odelouca-2018",
+  "osm": "data/external/r32-agua/fuentes/odelouca-2018"
+ },
+ "px_m": 60.0,
+ "cadena_s": 0.02,
+ "identidad": {
+  "cadena_vs_app_px": 0,
+  "identidad_vs_f1_px": 0
+ },
+ "referencia_ha": 27610.92,
+ "f1_acierta_ha": 21587.4,
+ "oe_vs_f1": {
+  "ha_base": 22496.76,
+  "ha": 22496.76,
+  "quitada_ha": 0.0,
+  "anadida_ha": 0.0,
+  "sobra_quitada_ha": 0.0,
+  "orilla_base_ha": 155.52,
+  "orilla_quitada_ha": 0.0,
+  "orilla_por_fuente": {
+   "scl": 0.0,
+   "worldcover": 0.0,
+   "gsw": 0.0
+  },
+  "real_perdido_ha": 0.0,
+  "perdida_pct": 0.0,
+  "acierta_ha": 21587.4
+ },
+ "reglas": {
+  "gsw": {
+   "zona_ha": 1046.52,
+   "quitable_ha": 1046.52,
+   "zona_s": 0.01,
+   "guarda_protege_ha": 0.0,
+   "referencia_en_zona_ha": 81.0,
+   "referencia_en_zona_pct": 0.2934,
+   "local_1km": {
+    "acierta_ha": 5718.96
+   },
+   "sola": {
+    "ha_base": 22496.76,
+    "ha": 22397.4,
+    "quitada_ha": 99.36,
+    "anadida_ha": 0.0,
+    "sobra_quitada_ha": 66.6,
+    "orilla_base_ha": 155.52,
+    "orilla_quitada_ha": 65.88,
+    "orilla_por_fuente": {
+     "scl": 42.84,
+     "worldcover": 65.52,
+     "gsw": 65.88
+    },
+    "real_perdido_ha": 24.12,
+    "perdida_pct": 0.1117,
+    "acierta_ha": 21587.4,
+    "perdida_local_1km_pct": 0.422
+   },
+   "sumada": {
+    "ha_base": 22496.76,
+    "ha": 22397.4,
+    "quitada_ha": 99.36,
+    "anadida_ha": 0.0,
+    "sobra_quitada_ha": 66.6,
+    "orilla_base_ha": 155.52,
+    "orilla_quitada_ha": 65.88,
+    "orilla_por_fuente": {
+     "scl": 42.84,
+     "worldcover": 65.52,
+     "gsw": 65.88
+    },
+    "real_perdido_ha": 24.12,
+    "perdida_pct": 0.1117,
+    "acierta_ha": 21587.4,
+    "perdida_local_1km_pct": 0.422
+   },
+   "congelada": {
+    "zona_px_distintos": 0,
+    "zona_px": 2907,
+    "sola_px_distintos": 0,
+    "sumada_px_distintos": 0
+   },
+   "desplazado": {
+    "peor": {
+     "sola@20": {
+      "perdida_pct": 0.1434,
+      "ang": 120.0
+     },
+     "sola@20_cardinales": {
+      "perdida_pct": 0.1167,
+      "ang": 180.0
+     },
+     "sola@40": {
+      "perdida_pct": 0.1918,
+      "ang": 130.0
+     },
+     "sola@40_cardinales": {
+      "perdida_pct": 0.1651,
+      "ang": 90.0
+     },
+     "sumada@20": {
+      "perdida_pct": 0.1434,
+      "ang": 120.0
+     },
+     "sumada@20_cardinales": {
+      "perdida_pct": 0.1167,
+      "ang": 180.0
+     },
+     "sumada@40": {
+      "perdida_pct": 0.1918,
+      "ang": 130.0
+     },
+     "sumada@40_cardinales": {
+      "perdida_pct": 0.1651,
+      "ang": 90.0
+     }
+    },
+    "mascaras_distintas": 54,
+    "n": 54,
+    "filas": [
+     {
+      "r": 20.0,
+      "ang": 0.0,
+      "sola": 0.0934,
+      "sumada": 0.0934
+     },
+     {
+      "r": 20.0,
+      "ang": 20.0,
+      "sola": 0.0934,
+      "sumada": 0.0934
+     },
+     {
+      "r": 20.0,
+      "ang": 40.0,
+      "sola": 0.0884,
+      "sumada": 0.0884
+     },
+     {
+      "r": 20.0,
+      "ang": 60.0,
+      "sola": 0.1017,
+      "sumada": 0.1017
+     },
+     {
+      "r": 20.0,
+      "ang": 80.0,
+      "sola": 0.1184,
+      "sumada": 0.1184
+     },
+     {
+      "r": 20.0,
+      "ang": 100.0,
+      "sola": 0.1284,
+      "sumada": 0.1284
+     },
+     {
+      "r": 20.0,
+      "ang": 120.0,
+      "sola": 0.1434,
+      "sumada": 0.1434
+     },
+     {
+      "r": 20.0,
+      "ang": 140.0,
+      "sola": 0.1284,
+      "sumada": 0.1284
+     },
+     {
+      "r": 20.0,
+      "ang": 160.0,
+      "sola": 0.1134,
+      "sumada": 0.1134
+     },
+     {
+      "r": 20.0,
+      "ang": 180.0,
+      "sola": 0.1167,
+      "sumada": 0.1167
+     },
+     {
+      "r": 20.0,
+      "ang": 200.0,
+      "sola": 0.1317,
+      "sumada": 0.1317
+     },
+     {
+      "r": 20.0,
+      "ang": 220.0,
+      "sola": 0.1334,
+      "sumada": 0.1334
+     },
+     {
+      "r": 20.0,
+      "ang": 240.0,
+      "sola": 0.1167,
+      "sumada": 0.1167
+     },
+     {
+      "r": 20.0,
+      "ang": 260.0,
+      "sola": 0.1184,
+      "sumada": 0.1184
+     },
+     {
+      "r": 20.0,
+      "ang": 280.0,
+      "sola": 0.1101,
+      "sumada": 0.1101
+     },
+     {
+      "r": 20.0,
+      "ang": 300.0,
+      "sola": 0.0901,
+      "sumada": 0.0901
+     },
+     {
+      "r": 20.0,
+      "ang": 320.0,
+      "sola": 0.1017,
+      "sumada": 0.1017
+     },
+     {
+      "r": 20.0,
+      "ang": 340.0,
+      "sola": 0.0934,
+      "sumada": 0.0934
+     },
+     {
+      "r": 40.0,
+      "ang": 0.0,
+      "sola": 0.0834,
+      "sumada": 0.0834
+     },
+     {
+      "r": 40.0,
+      "ang": 10.0,
+      "sola": 0.1101,
+      "sumada": 0.1101
+     },
+     {
+      "r": 40.0,
+      "ang": 20.0,
+      "sola": 0.0917,
+      "sumada": 0.0917
+     },
+     {
+      "r": 40.0,
+      "ang": 30.0,
+      "sola": 0.1117,
+      "sumada": 0.1117
+     },
+     {
+      "r": 40.0,
+      "ang": 40.0,
+      "sola": 0.1317,
+      "sumada": 0.1317
+     },
+     {
+      "r": 40.0,
+      "ang": 50.0,
+      "sola": 0.1518,
+      "sumada": 0.1518
+     },
+     {
+      "r": 40.0,
+      "ang": 60.0,
+      "sola": 0.1451,
+      "sumada": 0.1451
+     },
+     {
+      "r": 40.0,
+      "ang": 70.0,
+      "sola": 0.1551,
+      "sumada": 0.1551
+     },
+     {
+      "r": 40.0,
+      "ang": 80.0,
+      "sola": 0.1584,
+      "sumada": 0.1584
+     },
+     {
+      "r": 40.0,
+      "ang": 90.0,
+      "sola": 0.1651,
+      "sumada": 0.1651
+     },
+     {
+      "r": 40.0,
+      "ang": 100.0,
+      "sola": 0.1751,
+      "sumada": 0.1751
+     },
+     {
+      "r": 40.0,
+      "ang": 110.0,
+      "sola": 0.1784,
+      "sumada": 0.1784
+     },
+     {
+      "r": 40.0,
+      "ang": 120.0,
+      "sola": 0.1801,
+      "sumada": 0.1801
+     },
+     {
+      "r": 40.0,
+      "ang": 130.0,
+      "sola": 0.1918,
+      "sumada": 0.1918
+     },
+     {
+      "r": 40.0,
+      "ang": 140.0,
+      "sola": 0.1834,
+      "sumada": 0.1834
+     },
+     {
+      "r": 40.0,
+      "ang": 150.0,
+      "sola": 0.1584,
+      "sumada": 0.1584
+     },
+     {
+      "r": 40.0,
+      "ang": 160.0,
+      "sola": 0.1518,
+      "sumada": 0.1518
+     },
+     {
+      "r": 40.0,
+      "ang": 170.0,
+      "sola": 0.1367,
+      "sumada": 0.1367
+     },
+     {
+      "r": 40.0,
+      "ang": 180.0,
+      "sola": 0.1417,
+      "sumada": 0.1417
+     },
+     {
+      "r": 40.0,
+      "ang": 190.0,
+      "sola": 0.1317,
+      "sumada": 0.1317
+     },
+     {
+      "r": 40.0,
+      "ang": 200.0,
+      "sola": 0.1401,
+      "sumada": 0.1401
+     },
+     {
+      "r": 40.0,
+      "ang": 210.0,
+      "sola": 0.1284,
+      "sumada": 0.1284
+     },
+     {
+      "r": 40.0,
+      "ang": 220.0,
+      "sola": 0.1334,
+      "sumada": 0.1334
+     },
+     {
+      "r": 40.0,
+      "ang": 230.0,
+      "sola": 0.1251,
+      "sumada": 0.1251
+     },
+     {
+      "r": 40.0,
+      "ang": 240.0,
+      "sola": 0.1234,
+      "sumada": 0.1234
+     },
+     {
+      "r": 40.0,
+      "ang": 250.0,
+      "sola": 0.1351,
+      "sumada": 0.1351
+     },
+     {
+      "r": 40.0,
+      "ang": 260.0,
+      "sola": 0.1367,
+      "sumada": 0.1367
+     },
+     {
+      "r": 40.0,
+      "ang": 270.0,
+      "sola": 0.1201,
+      "sumada": 0.1201
+     },
+     {
+      "r": 40.0,
+      "ang": 280.0,
+      "sola": 0.1167,
+      "sumada": 0.1167
+     },
+     {
+      "r": 40.0,
+      "ang": 290.0,
+      "sola": 0.0934,
+      "sumada": 0.0934
+     },
+     {
+      "r": 40.0,
+      "ang": 300.0,
+      "sola": 0.0917,
+      "sumada": 0.0917
+     },
+     {
+      "r": 40.0,
+      "ang": 310.0,
+      "sola": 0.0934,
+      "sumada": 0.0934
+     },
+     {
+      "r": 40.0,
+      "ang": 320.0,
+      "sola": 0.0984,
+      "sumada": 0.0984
+     },
+     {
+      "r": 40.0,
+      "ang": 330.0,
+      "sola": 0.0834,
+      "sumada": 0.0834
+     },
+     {
+      "r": 40.0,
+      "ang": 340.0,
+      "sola": 0.0834,
+      "sumada": 0.0834
+     },
+     {
+      "r": 40.0,
+      "ang": 350.0,
+      "sola": 0.0901,
+      "sumada": 0.0901
+     }
+    ]
+   }
+  },
+  "osm": {
+   "zona_ha": 1436.76,
+   "quitable_ha": 1436.76,
+   "zona_s": 0.19,
+   "guarda_protege_ha": 0.0,
+   "referencia_en_zona_ha": 132.48,
+   "referencia_en_zona_pct": 0.4798,
+   "local_1km": {
+    "acierta_ha": 11310.48
+   },
+   "sola": {
+    "ha_base": 22496.76,
+    "ha": 22330.8,
+    "quitada_ha": 165.96,
+    "anadida_ha": 0.0,
+    "sobra_quitada_ha": 88.56,
+    "orilla_base_ha": 155.52,
+    "orilla_quitada_ha": 86.4,
+    "orilla_por_fuente": {
+     "scl": 57.6,
+     "worldcover": 85.68,
+     "gsw": 84.6
+    },
+    "real_perdido_ha": 60.84,
+    "perdida_pct": 0.2818,
+    "acierta_ha": 21587.4,
+    "perdida_local_1km_pct": 0.538
+   },
+   "sumada": {
+    "ha_base": 22496.76,
+    "ha": 22330.8,
+    "quitada_ha": 165.96,
+    "anadida_ha": 0.0,
+    "sobra_quitada_ha": 88.56,
+    "orilla_base_ha": 155.52,
+    "orilla_quitada_ha": 86.4,
+    "orilla_por_fuente": {
+     "scl": 57.6,
+     "worldcover": 85.68,
+     "gsw": 84.6
+    },
+    "real_perdido_ha": 60.84,
+    "perdida_pct": 0.2818,
+    "acierta_ha": 21587.4,
+    "perdida_local_1km_pct": 0.538
+   },
+   "congelada": {
+    "zona_px_distintos": 0,
+    "zona_px": 3991,
+    "sola_px_distintos": 0,
+    "sumada_px_distintos": 0
+   },
+   "desplazado": {
+    "peor": {
+     "sola@20": {
+      "perdida_pct": 0.3319,
+      "ang": 100.0
+     },
+     "sola@20_cardinales": {
+      "perdida_pct": 0.3319,
+      "ang": 180.0
+     },
+     "sola@40": {
+      "perdida_pct": 0.3635,
+      "ang": 100.0
+     },
+     "sola@40_cardinales": {
+      "perdida_pct": 0.3502,
+      "ang": 90.0
+     },
+     "sumada@20": {
+      "perdida_pct": 0.3319,
+      "ang": 100.0
+     },
+     "sumada@20_cardinales": {
+      "perdida_pct": 0.3319,
+      "ang": 180.0
+     },
+     "sumada@40": {
+      "perdida_pct": 0.3635,
+      "ang": 100.0
+     },
+     "sumada@40_cardinales": {
+      "perdida_pct": 0.3502,
+      "ang": 90.0
+     }
+    },
+    "mascaras_distintas": 54,
+    "n": 54,
+    "filas": [
+     {
+      "r": 20.0,
+      "ang": 0.0,
+      "sola": 0.2551,
+      "sumada": 0.2551
+     },
+     {
+      "r": 20.0,
+      "ang": 20.0,
+      "sola": 0.2735,
+      "sumada": 0.2735
+     },
+     {
+      "r": 20.0,
+      "ang": 40.0,
+      "sola": 0.2852,
+      "sumada": 0.2852
+     },
+     {
+      "r": 20.0,
+      "ang": 60.0,
+      "sola": 0.2918,
+      "sumada": 0.2918
+     },
+     {
+      "r": 20.0,
+      "ang": 80.0,
+      "sola": 0.2918,
+      "sumada": 0.2918
+     },
+     {
+      "r": 20.0,
+      "ang": 100.0,
+      "sola": 0.3319,
+      "sumada": 0.3319
+     },
+     {
+      "r": 20.0,
+      "ang": 120.0,
+      "sola": 0.3285,
+      "sumada": 0.3285
+     },
+     {
+      "r": 20.0,
+      "ang": 140.0,
+      "sola": 0.3269,
+      "sumada": 0.3269
+     },
+     {
+      "r": 20.0,
+      "ang": 160.0,
+      "sola": 0.3118,
+      "sumada": 0.3118
+     },
+     {
+      "r": 20.0,
+      "ang": 180.0,
+      "sola": 0.3319,
+      "sumada": 0.3319
+     },
+     {
+      "r": 20.0,
+      "ang": 200.0,
+      "sola": 0.3052,
+      "sumada": 0.3052
+     },
+     {
+      "r": 20.0,
+      "ang": 220.0,
+      "sola": 0.2868,
+      "sumada": 0.2868
+     },
+     {
+      "r": 20.0,
+      "ang": 240.0,
+      "sola": 0.2585,
+      "sumada": 0.2585
+     },
+     {
+      "r": 20.0,
+      "ang": 260.0,
+      "sola": 0.2635,
+      "sumada": 0.2635
+     },
+     {
+      "r": 20.0,
+      "ang": 280.0,
+      "sola": 0.2301,
+      "sumada": 0.2301
+     },
+     {
+      "r": 20.0,
+      "ang": 300.0,
+      "sola": 0.2368,
+      "sumada": 0.2368
+     },
+     {
+      "r": 20.0,
+      "ang": 320.0,
+      "sola": 0.2368,
+      "sumada": 0.2368
+     },
+     {
+      "r": 20.0,
+      "ang": 340.0,
+      "sola": 0.2568,
+      "sumada": 0.2568
+     },
+     {
+      "r": 40.0,
+      "ang": 0.0,
+      "sola": 0.2668,
+      "sumada": 0.2668
+     },
+     {
+      "r": 40.0,
+      "ang": 10.0,
+      "sola": 0.2652,
+      "sumada": 0.2652
+     },
+     {
+      "r": 40.0,
+      "ang": 20.0,
+      "sola": 0.2652,
+      "sumada": 0.2652
+     },
+     {
+      "r": 40.0,
+      "ang": 30.0,
+      "sola": 0.2485,
+      "sumada": 0.2485
+     },
+     {
+      "r": 40.0,
+      "ang": 40.0,
+      "sola": 0.2618,
+      "sumada": 0.2618
+     },
+     {
+      "r": 40.0,
+      "ang": 50.0,
+      "sola": 0.2868,
+      "sumada": 0.2868
+     },
+     {
+      "r": 40.0,
+      "ang": 60.0,
+      "sola": 0.2835,
+      "sumada": 0.2835
+     },
+     {
+      "r": 40.0,
+      "ang": 70.0,
+      "sola": 0.3018,
+      "sumada": 0.3018
+     },
+     {
+      "r": 40.0,
+      "ang": 80.0,
+      "sola": 0.3302,
+      "sumada": 0.3302
+     },
+     {
+      "r": 40.0,
+      "ang": 90.0,
+      "sola": 0.3502,
+      "sumada": 0.3502
+     },
+     {
+      "r": 40.0,
+      "ang": 100.0,
+      "sola": 0.3635,
+      "sumada": 0.3635
+     },
+     {
+      "r": 40.0,
+      "ang": 110.0,
+      "sola": 0.3569,
+      "sumada": 0.3569
+     },
+     {
+      "r": 40.0,
+      "ang": 120.0,
+      "sola": 0.3552,
+      "sumada": 0.3552
+     },
+     {
+      "r": 40.0,
+      "ang": 130.0,
+      "sola": 0.3535,
+      "sumada": 0.3535
+     },
+     {
+      "r": 40.0,
+      "ang": 140.0,
+      "sola": 0.3519,
+      "sumada": 0.3519
+     },
+     {
+      "r": 40.0,
+      "ang": 150.0,
+      "sola": 0.3452,
+      "sumada": 0.3452
+     },
+     {
+      "r": 40.0,
+      "ang": 160.0,
+      "sola": 0.3385,
+      "sumada": 0.3385
+     },
+     {
+      "r": 40.0,
+      "ang": 170.0,
+      "sola": 0.3535,
+      "sumada": 0.3535
+     },
+     {
+      "r": 40.0,
+      "ang": 180.0,
+      "sola": 0.3385,
+      "sumada": 0.3385
+     },
+     {
+      "r": 40.0,
+      "ang": 190.0,
+      "sola": 0.3552,
+      "sumada": 0.3552
+     },
+     {
+      "r": 40.0,
+      "ang": 200.0,
+      "sola": 0.3219,
+      "sumada": 0.3219
+     },
+     {
+      "r": 40.0,
+      "ang": 210.0,
+      "sola": 0.3319,
+      "sumada": 0.3319
+     },
+     {
+      "r": 40.0,
+      "ang": 220.0,
+      "sola": 0.3118,
+      "sumada": 0.3118
+     },
+     {
+      "r": 40.0,
+      "ang": 230.0,
+      "sola": 0.2835,
+      "sumada": 0.2835
+     },
+     {
+      "r": 40.0,
+      "ang": 240.0,
+      "sola": 0.2652,
+      "sumada": 0.2652
+     },
+     {
+      "r": 40.0,
+      "ang": 250.0,
+      "sola": 0.2635,
+      "sumada": 0.2635
+     },
+     {
+      "r": 40.0,
+      "ang": 260.0,
+      "sola": 0.2685,
+      "sumada": 0.2685
+     },
+     {
+      "r": 40.0,
+      "ang": 270.0,
+      "sola": 0.2535,
+      "sumada": 0.2535
+     },
+     {
+      "r": 40.0,
+      "ang": 280.0,
+      "sola": 0.2368,
+      "sumada": 0.2368
+     },
+     {
+      "r": 40.0,
+      "ang": 290.0,
+      "sola": 0.2351,
+      "sumada": 0.2351
+     },
+     {
+      "r": 40.0,
+      "ang": 300.0,
+      "sola": 0.2268,
+      "sumada": 0.2268
+     },
+     {
+      "r": 40.0,
+      "ang": 310.0,
+      "sola": 0.2268,
+      "sumada": 0.2268
+     },
+     {
+      "r": 40.0,
+      "ang": 320.0,
+      "sola": 0.2251,
+      "sumada": 0.2251
+     },
+     {
+      "r": 40.0,
+      "ang": 330.0,
+      "sola": 0.2285,
+      "sumada": 0.2285
+     },
+     {
+      "r": 40.0,
+      "ang": 340.0,
+      "sola": 0.2518,
+      "sumada": 0.2518
+     },
+     {
+      "r": 40.0,
+      "ang": 350.0,
+      "sola": 0.2485,
+      "sumada": 0.2485
+     }
+    ]
+   }
+  }
+ },
+ "bateria": "lagos",
+ "caso": "odelouca-2018/2018-08-18/cb-por-defecto-60m",
+ "escala": "60",
+ "carga_s": 0.17,
+ "cobertura": [
+  [
+   1.0,
+   "data/external/r32-agua/fuentes/odelouca-2018"
+  ]
+ ],
+ "fuentes_cerca": [
+  "scl",
+  "worldcover",
+  "gsw"
+ ]
+}

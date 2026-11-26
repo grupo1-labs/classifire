@@ -1,0 +1,257 @@
+{
+ "24jul_png-lineal_20m": {
+  "segundos_min": 0.429,
+  "px_quitados": 4242,
+  "trozos": [
+   513,
+   95
+  ],
+  "tabla_trozos_antes": 513,
+  "tabla_px_quitados": 4242,
+  "ajenos_quitados_≥1ha": []
+ },
+ "24jul_png-lineal_sin-escala": {
+  "segundos_min": 0.384,
+  "px_quitados": 4797,
+  "trozos": [
+   752,
+   243
+  ],
+  "tabla_trozos_antes": 752,
+  "tabla_px_quitados": 4797,
+  "ajenos_quitados_≥1ha": []
+ },
+ "26jul_png-lineal_20m": {
+  "segundos_min": 0.559,
+  "px_quitados": 2914,
+  "trozos": [
+   1107,
+   313
+  ],
+  "tabla_trozos_antes": 1107,
+  "tabla_px_quitados": 2914,
+  "ajenos_quitados_≥1ha": []
+ },
+ "8ago_png-lineal_20m": {
+  "segundos_min": 0.454,
+  "px_quitados": 16926,
+  "trozos": [
+   2708,
+   334
+  ],
+  "tabla_trozos_antes": 2708,
+  "tabla_px_quitados": 16926,
+  "ajenos_quitados_≥1ha": [
+   {
+    "lat": 40.4366,
+    "lon": -4.7255,
+    "ha": 105.2
+   },
+   {
+    "lat": 40.4431,
+    "lon": -4.727,
+    "ha": 1.1
+   },
+   {
+    "lat": 40.4402,
+    "lon": -4.7268,
+    "ha": 3.4
+   },
+   {
+    "lat": 40.4269,
+    "lon": -4.7214,
+    "ha": 1.1
+   },
+   {
+    "lat": 40.4245,
+    "lon": -4.7203,
+    "ha": 2.1
+   },
+   {
+    "lat": 40.4217,
+    "lon": -4.7452,
+    "ha": 1.6
+   },
+   {
+    "lat": 40.4185,
+    "lon": -4.7427,
+    "ha": 3.4
+   }
+  ]
+ },
+ "8ago_cb-por-defecto-60m_60m": {
+  "segundos_min": 0.05,
+  "px_quitados": 1631,
+  "trozos": [
+   685,
+   235
+  ],
+  "tabla_trozos_antes": 685,
+  "tabla_px_quitados": 1631,
+  "ajenos_quitados_≥1ha": [
+   {
+    "lat": 40.4483,
+    "lon": -4.712,
+    "ha": 1.4
+   },
+   {
+    "lat": 40.4462,
+    "lon": -4.7189,
+    "ha": 18.0
+   },
+   {
+    "lat": 40.4444,
+    "lon": -4.7086,
+    "ha": 13.0
+   },
+   {
+    "lat": 40.443,
+    "lon": -4.7343,
+    "ha": 5.8
+   },
+   {
+    "lat": 40.4417,
+    "lon": -4.7175,
+    "ha": 2.2
+   },
+   {
+    "lat": 40.44,
+    "lon": -4.7212,
+    "ha": 4.0
+   },
+   {
+    "lat": 40.4399,
+    "lon": -4.7261,
+    "ha": 1.1
+   },
+   {
+    "lat": 40.4405,
+    "lon": -4.7056,
+    "ha": 1.1
+   },
+   {
+    "lat": 40.4357,
+    "lon": -4.723,
+    "ha": 65.2
+   },
+   {
+    "lat": 40.4378,
+    "lon": -4.7374,
+    "ha": 2.5
+   },
+   {
+    "lat": 40.4183,
+    "lon": -4.7426,
+    "ha": 1.8
+   }
+  ]
+ },
+ "16jul_cb-por-defecto-jpg_sin-escala": {
+  "segundos_min": 0.434,
+  "px_quitados": 14196,
+  "trozos": [
+   708,
+   124
+  ],
+  "tabla_trozos_antes": 708,
+  "tabla_px_quitados": 14196,
+  "ajenos_quitados_≥1ha": [
+   {
+    "lat": 40.4879,
+    "lon": -4.8471,
+    "ha": 12.9
+   },
+   {
+    "lat": 40.4484,
+    "lon": -4.712,
+    "ha": 1.5
+   },
+   {
+    "lat": 40.4464,
+    "lon": -4.7186,
+    "ha": 18.0
+   },
+   {
+    "lat": 40.4461,
+    "lon": -4.7102,
+    "ha": 1.1
+   },
+   {
+    "lat": 40.4447,
+    "lon": -4.7306,
+    "ha": 2.5
+   },
+   {
+    "lat": 40.444,
+    "lon": -4.7072,
+    "ha": 4.1
+   },
+   {
+    "lat": 40.4439,
+    "lon": -4.7278,
+    "ha": 1.0
+   },
+   {
+    "lat": 40.4429,
+    "lon": -4.7344,
+    "ha": 5.4
+   },
+   {
+    "lat": 40.4428,
+    "lon": -4.7222,
+    "ha": 1.1
+   },
+   {
+    "lat": 40.4405,
+    "lon": -4.7056,
+    "ha": 1.1
+   },
+   {
+    "lat": 40.4362,
+    "lon": -4.731,
+    "ha": 21.2
+   },
+   {
+    "lat": 40.4376,
+    "lon": -4.7377,
+    "ha": 3.2
+   },
+   {
+    "lat": 40.436,
+    "lon": -4.7186,
+    "ha": 6.5
+   },
+   {
+    "lat": 40.4365,
+    "lon": -4.7144,
+    "ha": 3.5
+   },
+   {
+    "lat": 40.4362,
+    "lon": -4.7103,
+    "ha": 5.9
+   },
+   {
+    "lat": 40.4342,
+    "lon": -4.7238,
+    "ha": 9.5
+   },
+   {
+    "lat": 40.4246,
+    "lon": -4.7205,
+    "ha": 1.2
+   }
+  ]
+ },
+ "trescantos_cb-por-defecto_20m": {
+  "segundos_min": 0.049,
+  "px_quitados": 2177,
+  "trozos": [
+   522,
+   78
+  ],
+  "tabla_trozos_antes": 522,
+  "tabla_px_quitados": 2177,
+  "ajenos_quitados_≥1ha": []
+ }
+}

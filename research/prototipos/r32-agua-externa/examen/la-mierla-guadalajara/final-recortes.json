@@ -1,0 +1,56 @@
+[
+ {
+  "nombre": "masa33",
+  "esc": "reg",
+  "caja_px": [
+   1244,
+   931,
+   1428,
+   1167
+  ],
+  "png": "final-recorte-masa33@reg.png",
+  "kb": 83,
+  "ventana_px": [
+   1178,
+   891,
+   1494,
+   1207
+  ]
+ },
+ {
+  "nombre": "masa60",
+  "esc": "sin",
+  "caja_px": [
+   721,
+   1344,
+   786,
+   1508
+  ],
+  "png": "final-recorte-masa60@sin.png",
+  "kb": 50,
+  "ventana_px": [
+   631,
+   1304,
+   875,
+   1546
+  ]
+ },
+ {
+  "nombre": "masa57",
+  "esc": "sin",
+  "caja_px": [
+   755,
+   1289,
+   792,
+   1343
+  ],
+  "png": "final-recorte-masa57@sin.png",
+  "kb": 25,
+  "ventana_px": [
+   706,
+   1249,
+   840,
+   1383
+  ]
+ }
+]

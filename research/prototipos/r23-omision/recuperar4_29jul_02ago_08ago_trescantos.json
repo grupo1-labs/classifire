@@ -1,0 +1,826 @@
+{
+ "29jul": {
+  "png-lineal": {
+   "base": {
+    "ref_ha": 41338.76,
+    "fuera_ha": 15.32,
+    "total_ha": 44094.36
+   },
+   "sin_cierre": {
+    "anade_ha": 0.0,
+    "quita_ha": 7846.2,
+    "anade_ref_ha": 0.0,
+    "anade_fuera_ha": 0.0,
+    "quita_ref_ha": 5969.6,
+    "quita_fuera_ha": 3.4,
+    "ref_base_ha": 41338.76,
+    "fuera_base_ha": 15.32,
+    "segundos": 0.044
+   },
+   "borde_en_vez_del_cierre": {
+    "anade_ha": 258.96,
+    "quita_ha": 7257.04,
+    "anade_ref_ha": 206.48000000000002,
+    "anade_fuera_ha": 0.12,
+    "quita_ref_ha": 5452.4800000000005,
+    "quita_fuera_ha": 3.4,
+    "ref_base_ha": 41338.76,
+    "fuera_base_ha": 15.32,
+    "segundos": 0.373
+   },
+   "borde_antes_del_cierre": {
+    "anade_ha": 585.52,
+    "quita_ha": 0.0,
+    "anade_ref_ha": 405.76,
+    "anade_fuera_ha": 0.12,
+    "quita_ref_ha": 0.0,
+    "quita_fuera_ha": 0.0,
+    "ref_base_ha": 41338.76,
+    "fuera_base_ha": 15.32,
+    "segundos": 0.378
+   },
+   "borde_despues_del_cierre": {
+    "anade_ha": 1287.28,
+    "quita_ha": 0.0,
+    "anade_ref_ha": 1048.2,
+    "anade_fuera_ha": 0.2,
+    "quita_ref_ha": 0.0,
+    "quita_fuera_ha": 0.0,
+    "ref_base_ha": 41338.76,
+    "fuera_base_ha": 15.32,
+    "segundos": 0.377
+   }
+  },
+  "cb-por-defecto": {
+   "base": {
+    "ref_ha": 41515.88,
+    "fuera_ha": 16.48,
+    "total_ha": 44388.76
+   },
+   "sin_cierre": {
+    "anade_ha": 0.0,
+    "quita_ha": 7945.84,
+    "anade_ref_ha": 0.0,
+    "anade_fuera_ha": 0.0,
+    "quita_ref_ha": 6018.76,
+    "quita_fuera_ha": 2.96,
+    "ref_base_ha": 41515.88,
+    "fuera_base_ha": 16.48,
+    "segundos": 0.044
+   },
+   "borde_en_vez_del_cierre": {
+    "anade_ha": 262.6,
+    "quita_ha": 7349.24,
+    "anade_ref_ha": 206.48000000000002,
+    "anade_fuera_ha": 0.04,
+    "quita_ref_ha": 5499.84,
+    "quita_fuera_ha": 2.96,
+    "ref_base_ha": 41515.88,
+    "fuera_base_ha": 16.48,
+    "segundos": 0.39
+   },
+   "borde_antes_del_cierre": {
+    "anade_ha": 589.4,
+    "quita_ha": 0.0,
+    "anade_ref_ha": 405.28000000000003,
+    "anade_fuera_ha": 0.04,
+    "quita_ref_ha": 0.0,
+    "quita_fuera_ha": 0.0,
+    "ref_base_ha": 41515.88,
+    "fuera_base_ha": 16.48,
+    "segundos": 0.395
+   },
+   "borde_despues_del_cierre": {
+    "anade_ha": 1308.6000000000001,
+    "quita_ha": 0.0,
+    "anade_ref_ha": 1058.52,
+    "anade_fuera_ha": 0.28,
+    "quita_ref_ha": 0.0,
+    "quita_fuera_ha": 0.0,
+    "ref_base_ha": 41515.88,
+    "fuera_base_ha": 16.48,
+    "segundos": 0.383
+   }
+  },
+  "jpg": {
+   "base": {
+    "ref_ha": 37585.56,
+    "fuera_ha": 72.0,
+    "total_ha": 39663.04
+   },
+   "sin_cierre": {
+    "anade_ha": 0.0,
+    "quita_ha": 3672.2000000000003,
+    "anade_ref_ha": 0.0,
+    "anade_fuera_ha": 0.0,
+    "quita_ref_ha": 2757.28,
+    "quita_fuera_ha": 14.88,
+    "ref_base_ha": 37585.56,
+    "fuera_base_ha": 72.0,
+    "segundos": 0.054
+   },
+   "borde_en_vez_del_cierre": {
+    "anade_ha": 492.16,
+    "quita_ha": 3387.0,
+    "anade_ref_ha": 425.2,
+    "anade_fuera_ha": 0.0,
+    "quita_ref_ha": 2515.44,
+    "quita_fuera_ha": 14.88,
+    "ref_base_ha": 37585.56,
+    "fuera_base_ha": 72.0,
+    "segundos": 0.412
+   },
+   "borde_antes_del_cierre": {
+    "anade_ha": 831.44,
+    "quita_ha": 0.0,
+    "anade_ref_ha": 677.24,
+    "anade_fuera_ha": 0.0,
+    "quita_ref_ha": 0.0,
+    "quita_fuera_ha": 0.0,
+    "ref_base_ha": 37585.56,
+    "fuera_base_ha": 72.0,
+    "segundos": 0.392
+   },
+   "borde_despues_del_cierre": {
+    "anade_ha": 1219.8,
+    "quita_ha": 0.0,
+    "anade_ref_ha": 1041.64,
+    "anade_fuera_ha": 0.0,
+    "quita_ref_ha": 0.0,
+    "quita_fuera_ha": 0.0,
+    "ref_base_ha": 37585.56,
+    "fuera_base_ha": 72.0,
+    "segundos": 0.391
+   }
+  },
+  "60m": {
+   "base": {
+    "ref_ha": 39255.479999999996,
+    "fuera_ha": 9.719999999999999,
+    "total_ha": 42023.159999999996
+   },
+   "sin_cierre": {
+    "anade_ha": 0.0,
+    "quita_ha": 6084.0,
+    "anade_ref_ha": 0.0,
+    "anade_fuera_ha": 0.0,
+    "quita_ref_ha": 4393.44,
+    "quita_fuera_ha": 0.72,
+    "ref_base_ha": 39255.479999999996,
+    "fuera_base_ha": 9.719999999999999,
+    "segundos": 0.008
+   },
+   "borde_en_vez_del_cierre": {
+    "anade_ha": 330.84,
+    "quita_ha": 5902.92,
+    "anade_ref_ha": 276.48,
+    "anade_fuera_ha": 0.0,
+    "quita_ref_ha": 4243.68,
+    "quita_fuera_ha": 0.72,
+    "ref_base_ha": 39255.479999999996,
+    "fuera_base_ha": 9.719999999999999,
+    "segundos": 0.079
+   },
+   "borde_antes_del_cierre": {
+    "anade_ha": 636.84,
+    "quita_ha": 0.0,
+    "anade_ref_ha": 459.71999999999997,
+    "anade_fuera_ha": 0.0,
+    "quita_ref_ha": 0.0,
+    "quita_fuera_ha": 0.0,
+    "ref_base_ha": 39255.479999999996,
+    "fuera_base_ha": 9.719999999999999,
+    "segundos": 0.061
+   },
+   "borde_despues_del_cierre": {
+    "anade_ha": 1402.2,
+    "quita_ha": 0.0,
+    "anade_ref_ha": 1124.6399999999999,
+    "anade_fuera_ha": 0.36,
+    "quita_ref_ha": 0.0,
+    "quita_fuera_ha": 0.0,
+    "ref_base_ha": 39255.479999999996,
+    "fuera_base_ha": 9.719999999999999,
+    "segundos": 0.07
+   }
+  }
+ },
+ "02ago": {
+  "png-lineal": {
+   "base": {
+    "ref_ha": 20172.04,
+    "fuera_ha": 197.76,
+    "total_ha": 22180.32
+   },
+   "sin_cierre": {
+    "anade_ha": 0.0,
+    "quita_ha": 4751.36,
+    "anade_ref_ha": 0.0,
+    "anade_fuera_ha": 0.0,
+    "quita_ref_ha": 3315.16,
+    "quita_fuera_ha": 57.160000000000004,
+    "ref_base_ha": 20172.04,
+    "fuera_base_ha": 197.76,
+    "segundos": 0.095
+   },
+   "borde_en_vez_del_cierre": {
+    "anade_ha": 124.84,
+    "quita_ha": 4448.84,
+    "anade_ref_ha": 101.4,
+    "anade_fuera_ha": 0.04,
+    "quita_ref_ha": 3051.48,
+    "quita_fuera_ha": 57.160000000000004,
+    "ref_base_ha": 20172.04,
+    "fuera_base_ha": 197.76,
+    "segundos": 0.378
+   },
+   "borde_antes_del_cierre": {
+    "anade_ha": 304.76,
+    "quita_ha": 0.0,
+    "anade_ref_ha": 210.24,
+    "anade_fuera_ha": 0.04,
+    "quita_ref_ha": 0.0,
+    "quita_fuera_ha": 0.0,
+    "ref_base_ha": 20172.04,
+    "fuera_base_ha": 197.76,
+    "segundos": 0.348
+   },
+   "borde_despues_del_cierre": {
+    "anade_ha": 723.6,
+    "quita_ha": 0.0,
+    "anade_ref_ha": 538.8,
+    "anade_fuera_ha": 1.36,
+    "quita_ref_ha": 0.0,
+    "quita_fuera_ha": 0.0,
+    "ref_base_ha": 20172.04,
+    "fuera_base_ha": 197.76,
+    "segundos": 0.473
+   }
+  },
+  "cb-por-defecto": {
+   "base": {
+    "ref_ha": 20174.88,
+    "fuera_ha": 283.28000000000003,
+    "total_ha": 22298.04
+   },
+   "sin_cierre": {
+    "anade_ha": 0.0,
+    "quita_ha": 4794.12,
+    "anade_ref_ha": 0.0,
+    "anade_fuera_ha": 0.0,
+    "quita_ref_ha": 3317.36,
+    "quita_fuera_ha": 86.12,
+    "ref_base_ha": 20174.88,
+    "fuera_base_ha": 283.28000000000003,
+    "segundos": 0.076
+   },
+   "borde_en_vez_del_cierre": {
+    "anade_ha": 125.84,
+    "quita_ha": 4490.76,
+    "anade_ref_ha": 101.76,
+    "anade_fuera_ha": 0.0,
+    "quita_ref_ha": 3053.12,
+    "quita_fuera_ha": 86.12,
+    "ref_base_ha": 20174.88,
+    "fuera_base_ha": 283.28000000000003,
+    "segundos": 0.458
+   },
+   "borde_antes_del_cierre": {
+    "anade_ha": 308.0,
+    "quita_ha": 0.0,
+    "anade_ref_ha": 211.48000000000002,
+    "anade_fuera_ha": 0.0,
+    "quita_ref_ha": 0.0,
+    "quita_fuera_ha": 0.0,
+    "ref_base_ha": 20174.88,
+    "fuera_base_ha": 283.28000000000003,
+    "segundos": 0.489
+   },
+   "borde_despues_del_cierre": {
+    "anade_ha": 739.28,
+    "quita_ha": 0.0,
+    "anade_ref_ha": 540.0,
+    "anade_fuera_ha": 9.6,
+    "quita_ref_ha": 0.0,
+    "quita_fuera_ha": 0.0,
+    "ref_base_ha": 20174.88,
+    "fuera_base_ha": 283.28000000000003,
+    "segundos": 0.457
+   }
+  },
+  "jpg": {
+   "base": {
+    "ref_ha": 18028.2,
+    "fuera_ha": 461.8,
+    "total_ha": 19581.8
+   },
+   "sin_cierre": {
+    "anade_ha": 0.0,
+    "quita_ha": 2097.64,
+    "anade_ref_ha": 0.0,
+    "anade_fuera_ha": 0.0,
+    "quita_ref_ha": 1531.72,
+    "quita_fuera_ha": 20.8,
+    "ref_base_ha": 18028.2,
+    "fuera_base_ha": 461.8,
+    "segundos": 0.074
+   },
+   "borde_en_vez_del_cierre": {
+    "anade_ha": 267.24,
+    "quita_ha": 1940.64,
+    "anade_ref_ha": 210.56,
+    "anade_fuera_ha": 21.96,
+    "quita_ref_ha": 1401.16,
+    "quita_fuera_ha": 16.2,
+    "ref_base_ha": 18028.2,
+    "fuera_base_ha": 461.8,
+    "segundos": 0.483
+   },
+   "borde_antes_del_cierre": {
+    "anade_ha": 446.8,
+    "quita_ha": 0.0,
+    "anade_ref_ha": 333.72,
+    "anade_fuera_ha": 26.080000000000002,
+    "quita_ref_ha": 0.0,
+    "quita_fuera_ha": 0.0,
+    "ref_base_ha": 18028.2,
+    "fuera_base_ha": 461.8,
+    "segundos": 0.477
+   },
+   "borde_despues_del_cierre": {
+    "anade_ha": 634.5600000000001,
+    "quita_ha": 0.0,
+    "anade_ref_ha": 513.5600000000001,
+    "anade_fuera_ha": 24.2,
+    "quita_ref_ha": 0.0,
+    "quita_fuera_ha": 0.0,
+    "ref_base_ha": 18028.2,
+    "fuera_base_ha": 461.8,
+    "segundos": 0.554
+   }
+  },
+  "60m": {
+   "base": {
+    "ref_ha": 18997.2,
+    "fuera_ha": 124.56,
+    "total_ha": 20752.92
+   },
+   "sin_cierre": {
+    "anade_ha": 0.0,
+    "quita_ha": 3583.08,
+    "anade_ref_ha": 0.0,
+    "anade_fuera_ha": 0.0,
+    "quita_ref_ha": 2445.12,
+    "quita_fuera_ha": 12.959999999999999,
+    "ref_base_ha": 18997.2,
+    "fuera_base_ha": 124.56,
+    "segundos": 0.006
+   },
+   "borde_en_vez_del_cierre": {
+    "anade_ha": 155.88,
+    "quita_ha": 3488.04,
+    "anade_ref_ha": 128.16,
+    "anade_fuera_ha": 0.0,
+    "quita_ref_ha": 2366.2799999999997,
+    "quita_fuera_ha": 12.959999999999999,
+    "ref_base_ha": 18997.2,
+    "fuera_base_ha": 124.56,
+    "segundos": 0.034
+   },
+   "borde_antes_del_cierre": {
+    "anade_ha": 313.92,
+    "quita_ha": 0.0,
+    "anade_ref_ha": 227.16,
+    "anade_fuera_ha": 0.0,
+    "quita_ref_ha": 0.0,
+    "quita_fuera_ha": 0.0,
+    "ref_base_ha": 18997.2,
+    "fuera_base_ha": 124.56,
+    "segundos": 0.033
+   },
+   "borde_despues_del_cierre": {
+    "anade_ha": 734.4,
+    "quita_ha": 0.0,
+    "anade_ref_ha": 554.4,
+    "anade_fuera_ha": 0.36,
+    "quita_ref_ha": 0.0,
+    "quita_fuera_ha": 0.0,
+    "ref_base_ha": 18997.2,
+    "fuera_base_ha": 124.56,
+    "segundos": 0.035
+   }
+  }
+ },
+ "08ago": {
+  "png-lineal": {
+   "base": {
+    "ref_ha": 41852.6,
+    "fuera_ha": 803.5600000000001,
+    "total_ha": 46252.32
+   },
+   "sin_cierre": {
+    "anade_ha": 0.0,
+    "quita_ha": 8962.52,
+    "anade_ref_ha": 0.0,
+    "anade_fuera_ha": 0.0,
+    "quita_ref_ha": 6330.52,
+    "quita_fuera_ha": 276.24,
+    "ref_base_ha": 41852.6,
+    "fuera_base_ha": 803.5600000000001,
+    "segundos": 0.077
+   },
+   "borde_en_vez_del_cierre": {
+    "anade_ha": 243.32,
+    "quita_ha": 8397.6,
+    "anade_ref_ha": 191.68,
+    "anade_fuera_ha": 0.24,
+    "quita_ref_ha": 5846.08,
+    "quita_fuera_ha": 276.2,
+    "ref_base_ha": 41852.6,
+    "fuera_base_ha": 803.5600000000001,
+    "segundos": 0.715
+   },
+   "borde_antes_del_cierre": {
+    "anade_ha": 564.32,
+    "quita_ha": 0.0,
+    "anade_ref_ha": 385.96000000000004,
+    "anade_fuera_ha": 0.24,
+    "quita_ref_ha": 0.0,
+    "quita_fuera_ha": 0.0,
+    "ref_base_ha": 41852.6,
+    "fuera_base_ha": 803.5600000000001,
+    "segundos": 0.728
+   },
+   "borde_despues_del_cierre": {
+    "anade_ha": 1514.8,
+    "quita_ha": 0.0,
+    "anade_ref_ha": 1132.48,
+    "anade_fuera_ha": 34.64,
+    "quita_ref_ha": 0.0,
+    "quita_fuera_ha": 0.0,
+    "ref_base_ha": 41852.6,
+    "fuera_base_ha": 803.5600000000001,
+    "segundos": 0.815
+   }
+  },
+  "cb-por-defecto": {
+   "base": {
+    "ref_ha": 41855.24,
+    "fuera_ha": 883.76,
+    "total_ha": 46374.68
+   },
+   "sin_cierre": {
+    "anade_ha": 0.0,
+    "quita_ha": 8995.68,
+    "anade_ref_ha": 0.0,
+    "anade_fuera_ha": 0.0,
+    "quita_ref_ha": 6332.92,
+    "quita_fuera_ha": 299.2,
+    "ref_base_ha": 41855.24,
+    "fuera_base_ha": 883.76,
+    "segundos": 0.076
+   },
+   "borde_en_vez_del_cierre": {
+    "anade_ha": 245.20000000000002,
+    "quita_ha": 8428.6,
+    "anade_ref_ha": 191.96,
+    "anade_fuera_ha": 0.12,
+    "quita_ref_ha": 5847.92,
+    "quita_fuera_ha": 299.08,
+    "ref_base_ha": 41855.24,
+    "fuera_base_ha": 883.76,
+    "segundos": 0.776
+   },
+   "borde_antes_del_cierre": {
+    "anade_ha": 568.16,
+    "quita_ha": 0.0,
+    "anade_ref_ha": 386.32,
+    "anade_fuera_ha": 0.12,
+    "quita_ref_ha": 0.0,
+    "quita_fuera_ha": 0.0,
+    "ref_base_ha": 41855.24,
+    "fuera_base_ha": 883.76,
+    "segundos": 0.689
+   },
+   "borde_despues_del_cierre": {
+    "anade_ha": 1533.3600000000001,
+    "quita_ha": 0.0,
+    "anade_ref_ha": 1132.4,
+    "anade_fuera_ha": 48.36,
+    "quita_ref_ha": 0.0,
+    "quita_fuera_ha": 0.0,
+    "ref_base_ha": 41855.24,
+    "fuera_base_ha": 883.76,
+    "segundos": 0.669
+   }
+  },
+  "jpg": {
+   "base": {
+    "ref_ha": 37469.840000000004,
+    "fuera_ha": 352.76,
+    "total_ha": 39880.88
+   },
+   "sin_cierre": {
+    "anade_ha": 0.0,
+    "quita_ha": 3633.8,
+    "anade_ref_ha": 0.0,
+    "anade_fuera_ha": 0.0,
+    "quita_ref_ha": 2745.2400000000002,
+    "quita_fuera_ha": 19.28,
+    "ref_base_ha": 37469.840000000004,
+    "fuera_base_ha": 352.76,
+    "segundos": 0.066
+   },
+   "borde_en_vez_del_cierre": {
+    "anade_ha": 465.44,
+    "quita_ha": 3371.48,
+    "anade_ref_ha": 381.56,
+    "anade_fuera_ha": 15.200000000000001,
+    "quita_ref_ha": 2521.76,
+    "quita_fuera_ha": 15.88,
+    "ref_base_ha": 37469.840000000004,
+    "fuera_base_ha": 352.76,
+    "segundos": 0.656
+   },
+   "borde_antes_del_cierre": {
+    "anade_ha": 788.4,
+    "quita_ha": 0.0,
+    "anade_ref_ha": 614.64,
+    "anade_fuera_ha": 16.92,
+    "quita_ref_ha": 0.0,
+    "quita_fuera_ha": 0.0,
+    "ref_base_ha": 37469.840000000004,
+    "fuera_base_ha": 352.76,
+    "segundos": 0.889
+   },
+   "borde_despues_del_cierre": {
+    "anade_ha": 1146.96,
+    "quita_ha": 0.0,
+    "anade_ref_ha": 960.88,
+    "anade_fuera_ha": 16.64,
+    "quita_ref_ha": 0.0,
+    "quita_fuera_ha": 0.0,
+    "ref_base_ha": 37469.840000000004,
+    "fuera_base_ha": 352.76,
+    "segundos": 0.775
+   }
+  },
+  "60m": {
+   "base": {
+    "ref_ha": 39387.6,
+    "fuera_ha": 494.64,
+    "total_ha": 43031.52
+   },
+   "sin_cierre": {
+    "anade_ha": 0.0,
+    "quita_ha": 6402.599999999999,
+    "anade_ref_ha": 0.0,
+    "anade_fuera_ha": 0.0,
+    "quita_ref_ha": 4482.36,
+    "quita_fuera_ha": 100.08,
+    "ref_base_ha": 39387.6,
+    "fuera_base_ha": 494.64,
+    "segundos": 0.006
+   },
+   "borde_en_vez_del_cierre": {
+    "anade_ha": 323.64,
+    "quita_ha": 6236.639999999999,
+    "anade_ref_ha": 261.0,
+    "anade_fuera_ha": 0.0,
+    "quita_ref_ha": 4349.5199999999995,
+    "quita_fuera_ha": 100.08,
+    "ref_base_ha": 39387.6,
+    "fuera_base_ha": 494.64,
+    "segundos": 0.075
+   },
+   "borde_antes_del_cierre": {
+    "anade_ha": 597.24,
+    "quita_ha": 0.0,
+    "anade_ref_ha": 412.91999999999996,
+    "anade_fuera_ha": 0.0,
+    "quita_ref_ha": 0.0,
+    "quita_fuera_ha": 0.0,
+    "ref_base_ha": 39387.6,
+    "fuera_base_ha": 494.64,
+    "segundos": 0.083
+   },
+   "borde_despues_del_cierre": {
+    "anade_ha": 1441.08,
+    "quita_ha": 0.0,
+    "anade_ref_ha": 1095.12,
+    "anade_fuera_ha": 21.24,
+    "quita_ref_ha": 0.0,
+    "quita_fuera_ha": 0.0,
+    "ref_base_ha": 39387.6,
+    "fuera_base_ha": 494.64,
+    "segundos": 0.083
+   }
+  }
+ },
+ "trescantos": {
+  "png-lineal": {
+   "base": {
+    "ref_ha": 1877.8,
+    "fuera_ha": 248.28,
+    "total_ha": 2174.7200000000003
+   },
+   "sin_cierre": {
+    "anade_ha": 0.0,
+    "quita_ha": 345.96,
+    "anade_ref_ha": 0.0,
+    "anade_fuera_ha": 0.0,
+    "quita_ref_ha": 247.72,
+    "quita_fuera_ha": 82.96000000000001,
+    "ref_base_ha": 1877.8,
+    "fuera_base_ha": 248.28,
+    "segundos": 0.007
+   },
+   "borde_en_vez_del_cierre": {
+    "anade_ha": 10.84,
+    "quita_ha": 325.2,
+    "anade_ref_ha": 5.36,
+    "anade_fuera_ha": 1.84,
+    "quita_ref_ha": 233.48000000000002,
+    "quita_fuera_ha": 77.4,
+    "ref_base_ha": 1877.8,
+    "fuera_base_ha": 248.28,
+    "segundos": 0.039
+   },
+   "borde_antes_del_cierre": {
+    "anade_ha": 22.72,
+    "quita_ha": 0.0,
+    "anade_ref_ha": 14.040000000000001,
+    "anade_fuera_ha": 2.8000000000000003,
+    "quita_ref_ha": 0.0,
+    "quita_fuera_ha": 0.0,
+    "ref_base_ha": 1877.8,
+    "fuera_base_ha": 248.28,
+    "segundos": 0.045
+   },
+   "borde_despues_del_cierre": {
+    "anade_ha": 36.72,
+    "quita_ha": 0.0,
+    "anade_ref_ha": 19.64,
+    "anade_fuera_ha": 5.2,
+    "quita_ref_ha": 0.0,
+    "quita_fuera_ha": 0.0,
+    "ref_base_ha": 1877.8,
+    "fuera_base_ha": 248.28,
+    "segundos": 0.045
+   }
+  },
+  "cb-por-defecto": {
+   "base": {
+    "ref_ha": 1877.76,
+    "fuera_ha": 303.2,
+    "total_ha": 2230.12
+   },
+   "sin_cierre": {
+    "anade_ha": 0.0,
+    "quita_ha": 361.6,
+    "anade_ref_ha": 0.0,
+    "anade_fuera_ha": 0.0,
+    "quita_ref_ha": 247.64000000000001,
+    "quita_fuera_ha": 98.44,
+    "ref_base_ha": 1877.76,
+    "fuera_base_ha": 303.2,
+    "segundos": 0.008
+   },
+   "borde_en_vez_del_cierre": {
+    "anade_ha": 11.0,
+    "quita_ha": 340.64,
+    "anade_ref_ha": 5.36,
+    "anade_fuera_ha": 2.0,
+    "quita_ref_ha": 233.4,
+    "quita_fuera_ha": 92.76,
+    "ref_base_ha": 1877.76,
+    "fuera_base_ha": 303.2,
+    "segundos": 0.045
+   },
+   "borde_antes_del_cierre": {
+    "anade_ha": 23.32,
+    "quita_ha": 0.0,
+    "anade_ref_ha": 14.040000000000001,
+    "anade_fuera_ha": 3.3200000000000003,
+    "quita_ref_ha": 0.0,
+    "quita_fuera_ha": 0.0,
+    "ref_base_ha": 1877.76,
+    "fuera_base_ha": 303.2,
+    "segundos": 0.045
+   },
+   "borde_despues_del_cierre": {
+    "anade_ha": 36.92,
+    "quita_ha": 0.0,
+    "anade_ref_ha": 19.64,
+    "anade_fuera_ha": 5.24,
+    "quita_ref_ha": 0.0,
+    "quita_fuera_ha": 0.0,
+    "ref_base_ha": 1877.76,
+    "fuera_base_ha": 303.2,
+    "segundos": 0.04
+   }
+  },
+  "jpg": {
+   "base": {
+    "ref_ha": 1790.44,
+    "fuera_ha": 58.56,
+    "total_ha": 1881.2
+   },
+   "sin_cierre": {
+    "anade_ha": 0.0,
+    "quita_ha": 141.8,
+    "anade_ref_ha": 0.0,
+    "anade_fuera_ha": 0.0,
+    "quita_ref_ha": 125.72,
+    "quita_fuera_ha": 10.4,
+    "ref_base_ha": 1790.44,
+    "fuera_base_ha": 58.56,
+    "segundos": 0.009
+   },
+   "borde_en_vez_del_cierre": {
+    "anade_ha": 18.28,
+    "quita_ha": 131.48,
+    "anade_ref_ha": 11.84,
+    "anade_fuera_ha": 2.72,
+    "quita_ref_ha": 118.8,
+    "quita_fuera_ha": 7.28,
+    "ref_base_ha": 1790.44,
+    "fuera_base_ha": 58.56,
+    "segundos": 0.061
+   },
+   "borde_antes_del_cierre": {
+    "anade_ha": 31.52,
+    "quita_ha": 0.0,
+    "anade_ref_ha": 21.84,
+    "anade_fuera_ha": 4.76,
+    "quita_ref_ha": 0.0,
+    "quita_fuera_ha": 0.0,
+    "ref_base_ha": 1790.44,
+    "fuera_base_ha": 58.56,
+    "segundos": 0.068
+   },
+   "borde_despues_del_cierre": {
+    "anade_ha": 37.480000000000004,
+    "quita_ha": 0.0,
+    "anade_ref_ha": 24.560000000000002,
+    "anade_fuera_ha": 4.08,
+    "quita_ref_ha": 0.0,
+    "quita_fuera_ha": 0.0,
+    "ref_base_ha": 1790.44,
+    "fuera_base_ha": 58.56,
+    "segundos": 0.06
+   }
+  },
+  "60m": {
+   "base": {
+    "ref_ha": 1866.6,
+    "fuera_ha": 140.04,
+    "total_ha": 2062.44
+   },
+   "sin_cierre": {
+    "anade_ha": 0.0,
+    "quita_ha": 263.15999999999997,
+    "anade_ref_ha": 0.0,
+    "anade_fuera_ha": 0.0,
+    "quita_ref_ha": 211.67999999999998,
+    "quita_fuera_ha": 28.08,
+    "ref_base_ha": 1866.6,
+    "fuera_base_ha": 140.04,
+    "segundos": 0.001
+   },
+   "borde_en_vez_del_cierre": {
+    "anade_ha": 14.399999999999999,
+    "quita_ha": 255.23999999999998,
+    "anade_ref_ha": 8.64,
+    "anade_fuera_ha": 0.72,
+    "quita_ref_ha": 205.56,
+    "quita_fuera_ha": 27.36,
+    "ref_base_ha": 1866.6,
+    "fuera_base_ha": 140.04,
+    "segundos": 0.004
+   },
+   "borde_antes_del_cierre": {
+    "anade_ha": 28.799999999999997,
+    "quita_ha": 0.0,
+    "anade_ref_ha": 16.2,
+    "anade_fuera_ha": 2.16,
+    "quita_ref_ha": 0.0,
+    "quita_fuera_ha": 0.0,
+    "ref_base_ha": 1866.6,
+    "fuera_base_ha": 140.04,
+    "segundos": 0.005
+   },
+   "borde_despues_del_cierre": {
+    "anade_ha": 57.96,
+    "quita_ha": 0.0,
+    "anade_ref_ha": 30.959999999999997,
+    "anade_fuera_ha": 8.64,
+    "quita_ref_ha": 0.0,
+    "quita_fuera_ha": 0.0,
+    "ref_base_ha": 1866.6,
+    "fuera_base_ha": 140.04,
+    "segundos": 0.004
+   }
+  }
+ }
+}

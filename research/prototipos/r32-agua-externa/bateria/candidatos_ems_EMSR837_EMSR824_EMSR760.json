@@ -1,0 +1,554 @@
+[
+ {
+  "id": "EMSR837-AOI01_DEL_M9",
+  "ems": "EMSR837",
+  "producto": "AOI01_DEL_M9",
+  "aoi": "Ourense Province",
+  "evento": "2025-08-15",
+  "nombre": "Wildfires in West Spain",
+  "pais": [
+   "Spain"
+  ],
+  "imagen": "2025-08-30",
+  "sensor": "WorldView-2",
+  "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR837/AOI01/DEL_MONIT09/EMSR837_AOI01_DEL_MONIT09_observedEventA_v2.json",
+  "zip": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR837/AOI01/DEL_MONIT09/EMSR837_AOI01_DEL_MONIT09_v2.zip",
+  "d_min": 0.0,
+  "ha_60": 32.8,
+  "ha_dentro": 0.7,
+  "ha_300": 275.9,
+  "ha_quemado": 54827.4,
+  "vaso_ha": 119.6,
+  "vaso_caja": [
+   -7.1737,
+   42.381,
+   -7.091,
+   42.393
+  ],
+  "contacto": [
+   -7.1408,
+   42.3874
+  ],
+  "caja": [
+   -7.323,
+   42.252,
+   -6.958,
+   42.523
+  ],
+  "cortes": []
+ },
+ {
+  "id": "EMSR837-AOI03_DEL_M10",
+  "ems": "EMSR837",
+  "producto": "AOI03_DEL_M10",
+  "aoi": "Portilla de la Reina",
+  "evento": "2025-08-15",
+  "nombre": "Wildfires in West Spain",
+  "pais": [
+   "Spain"
+  ],
+  "imagen": "2025-08-28",
+  "sensor": "Sentinel-2",
+  "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR837/AOI03/DEL_MONIT10/EMSR837_AOI03_DEL_MONIT10_observedEventA_v1.json",
+  "zip": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR837/AOI03/DEL_MONIT10/EMSR837_AOI03_DEL_MONIT10_v1.zip",
+  "d_min": 883.8,
+  "ha_60": 0.0,
+  "ha_dentro": 0.0,
+  "ha_300": 0.0,
+  "ha_quemado": 18105.7,
+  "vaso_ha": 1857.1,
+  "vaso_caja": [
+   -5.0864,
+   42.9332,
+   -4.9361,
+   43.0297
+  ],
+  "contacto": [
+   -4.931,
+   42.9766
+  ],
+  "caja": [
+   -5.115,
+   42.841,
+   -4.747,
+   43.112
+  ],
+  "cortes": []
+ },
+ {
+  "id": "EMSR837-AOI04_DEL_M8",
+  "ems": "EMSR837",
+  "producto": "AOI04_DEL_M8",
+  "aoi": "Villablino",
+  "evento": "2025-08-15",
+  "nombre": "Wildfires in West Spain",
+  "pais": [
+   "Spain"
+  ],
+  "imagen": "2025-08-30",
+  "sensor": "WorldView-2",
+  "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR837/AOI04/DEL_MONIT08/EMSR837_AOI04_DEL_MONIT08_observedEventA_v1.json",
+  "zip": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR837/AOI04/DEL_MONIT08/EMSR837_AOI04_DEL_MONIT08_v2.zip",
+  "d_min": 5040.7,
+  "ha_60": 0.0,
+  "ha_dentro": 0.0,
+  "ha_300": 0.0,
+  "ha_quemado": 16334.6,
+  "vaso_ha": 147.1,
+  "vaso_caja": [
+   -6.4542,
+   42.8311,
+   -6.411,
+   42.8403
+  ],
+  "contacto": [
+   -6.5159,
+   42.8379
+  ],
+  "caja": [
+   -6.7,
+   42.702,
+   -6.332,
+   42.974
+  ],
+  "cortes": []
+ },
+ {
+  "id": "EMSR837-AOI05_DEL_M0",
+  "ems": "EMSR837",
+  "producto": "AOI05_DEL_M0",
+  "aoi": "Jimenez de Jamuz",
+  "evento": "2025-08-15",
+  "nombre": "Wildfires in West Spain",
+  "pais": [
+   "Spain"
+  ],
+  "imagen": "2025-08-16",
+  "sensor": "Sentinel-2",
+  "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR837/AOI05/DEL_PRODUCT/EMSR837_AOI05_DEL_PRODUCT_observedEventA_v1.json",
+  "zip": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR837/AOI05/DEL_PRODUCT/EMSR837_AOI05_DEL_PRODUCT_v1.zip",
+  "d_min": null
+ },
+ {
+  "id": "EMSR837-AOI06_DEL_M0",
+  "ems": "EMSR837",
+  "producto": "AOI06_DEL_M0",
+  "aoi": "Ferreruela",
+  "evento": "2025-08-15",
+  "nombre": "Wildfires in West Spain",
+  "pais": [
+   "Spain"
+  ],
+  "imagen": "2025-08-16",
+  "sensor": "Sentinel-2",
+  "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR837/AOI06/DEL_PRODUCT/EMSR837_AOI06_DEL_PRODUCT_observedEventA_v2.json",
+  "zip": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR837/AOI06/DEL_PRODUCT/EMSR837_AOI06_DEL_PRODUCT_v2.zip",
+  "d_min": null
+ },
+ {
+  "id": "EMSR837-AOI07_DEL_M2",
+  "ems": "EMSR837",
+  "producto": "AOI07_DEL_M2",
+  "aoi": "Plasencia",
+  "evento": "2025-08-15",
+  "nombre": "Wildfires in West Spain",
+  "pais": [
+   "Spain"
+  ],
+  "imagen": "2025-08-20",
+  "sensor": "Sentinel-2",
+  "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR837/AOI07/DEL_MONIT02/EMSR837_AOI07_DEL_MONIT02_observedEventA_v1.json",
+  "zip": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR837/AOI07/DEL_MONIT02/EMSR837_AOI07_DEL_MONIT02_v1.zip",
+  "d_min": 782.7,
+  "ha_60": 0.0,
+  "ha_dentro": 0.0,
+  "ha_300": 0.0,
+  "ha_quemado": 12679.4,
+  "vaso_ha": 399.3,
+  "vaso_caja": [
+   -6.0437,
+   40.0585,
+   -5.9652,
+   40.1015
+  ],
+  "contacto": [
+   -6.0279,
+   40.0824
+  ],
+  "caja": [
+   -6.204,
+   39.949,
+   -5.852,
+   40.216
+  ],
+  "cortes": []
+ },
+ {
+  "id": "EMSR837-AOI08_DEL_M0",
+  "ems": "EMSR837",
+  "producto": "AOI08_DEL_M0",
+  "aoi": "Llerena",
+  "evento": "2025-08-15",
+  "nombre": "Wildfires in West Spain",
+  "pais": [
+   "Spain"
+  ],
+  "imagen": "2025-08-16",
+  "sensor": "PlanetScope",
+  "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR837/AOI08/DEL_PRODUCT/EMSR837_AOI08_DEL_PRODUCT_observedEventA_v1.json",
+  "zip": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR837/AOI08/DEL_PRODUCT/EMSR837_AOI08_DEL_PRODUCT_v1.zip",
+  "d_min": null
+ },
+ {
+  "id": "EMSR837-AOI14_DEL_M0",
+  "ems": "EMSR837",
+  "producto": "AOI14_DEL_M0",
+  "aoi": "Monforte De Lemos",
+  "evento": "2025-08-15",
+  "nombre": "Wildfires in West Spain",
+  "pais": [
+   "Spain"
+  ],
+  "imagen": "2025-08-26",
+  "sensor": "Sentinel-2",
+  "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR837/AOI14/DEL_PRODUCT/EMSR837_AOI14_DEL_PRODUCT_observedEventA_v1.json",
+  "zip": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR837/AOI14/DEL_PRODUCT/EMSR837_AOI14_DEL_PRODUCT_v1.zip",
+  "d_min": 59.0,
+  "ha_60": 0.1,
+  "ha_dentro": 0.0,
+  "ha_300": 13.2,
+  "ha_quemado": 709.4,
+  "vaso_ha": 80.1,
+  "vaso_caja": [
+   -7.3961,
+   42.45,
+   -7.3011,
+   42.4743
+  ],
+  "contacto": [
+   -7.3333,
+   42.4615
+  ],
+  "caja": [
+   -7.47,
+   42.383,
+   -7.227,
+   42.564
+  ],
+  "cortes": []
+ },
+ {
+  "id": "EMSR837-AOI15_DEL_M0",
+  "ems": "EMSR837",
+  "producto": "AOI15_DEL_M0",
+  "aoi": "Garano",
+  "evento": "2025-08-15",
+  "nombre": "Wildfires in West Spain",
+  "pais": [
+   "Spain"
+  ],
+  "imagen": "2025-08-26",
+  "sensor": "Sentinel-2",
+  "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR837/AOI15/DEL_PRODUCT/EMSR837_AOI15_DEL_PRODUCT_observedEventA_v1.json",
+  "zip": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR837/AOI15/DEL_PRODUCT/EMSR837_AOI15_DEL_PRODUCT_v1.zip",
+  "d_min": null
+ },
+ {
+  "id": "EMSR837-AOI16_DEL_M0",
+  "ems": "EMSR837",
+  "producto": "AOI16_DEL_M0",
+  "aoi": "Canalejas",
+  "evento": "2025-08-15",
+  "nombre": "Wildfires in West Spain",
+  "pais": [
+   "Spain"
+  ],
+  "imagen": "2025-08-23",
+  "sensor": "Sentinel-2",
+  "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR837/AOI16/DEL_PRODUCT/EMSR837_AOI16_DEL_PRODUCT_observedEventA_v1.json",
+  "zip": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR837/AOI16/DEL_PRODUCT/EMSR837_AOI16_DEL_PRODUCT_v1.zip",
+  "d_min": null
+ },
+ {
+  "id": "EMSR837-AOI17_DEL_M0",
+  "ems": "EMSR837",
+  "producto": "AOI17_DEL_M0",
+  "aoi": "San Cristobal de los Mochuelos",
+  "evento": "2025-08-15",
+  "nombre": "Wildfires in West Spain",
+  "pais": [
+   "Spain"
+  ],
+  "imagen": "2025-08-26",
+  "sensor": "Sentinel-2",
+  "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR837/AOI17/DEL_PRODUCT/EMSR837_AOI17_DEL_PRODUCT_observedEventA_v1.json",
+  "zip": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR837/AOI17/DEL_PRODUCT/EMSR837_AOI17_DEL_PRODUCT_v1.zip",
+  "d_min": 21.0,
+  "ha_60": 5.7,
+  "ha_dentro": 0.0,
+  "ha_300": 51.6,
+  "ha_quemado": 9658.5,
+  "vaso_ha": 528.0,
+  "vaso_caja": [
+   -6.1529,
+   41.1507,
+   -6.1127,
+   41.2007
+  ],
+  "contacto": [
+   -6.137,
+   41.1728
+  ],
+  "caja": [
+   -6.316,
+   41.037,
+   -5.958,
+   41.308
+  ],
+  "cortes": []
+ },
+ {
+  "id": "EMSR824-AOI01_DEL_M2",
+  "ems": "EMSR824",
+  "producto": "AOI01_DEL_M2",
+  "aoi": "Arouca",
+  "evento": "2025-07-26",
+  "nombre": "Wildfire in Portugal",
+  "pais": [
+   "Portugal"
+  ],
+  "imagen": "2025-08-01",
+  "sensor": "SPOT-6-7",
+  "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR824/AOI01/DEL_MONIT02/EMSR824_AOI01_DEL_MONIT02_observedEventA_v1.json",
+  "zip": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR824/AOI01/DEL_MONIT02/EMSR824_AOI01_DEL_MONIT02_v1.zip",
+  "d_min": 138.9,
+  "ha_60": 0.0,
+  "ha_dentro": 0.0,
+  "ha_300": 2.3,
+  "ha_quemado": 7331.8,
+  "vaso_ha": 512.6,
+  "vaso_caja": [
+   -8.3568,
+   41.0383,
+   -8.1123,
+   41.0938
+  ],
+  "contacto": [
+   -8.3331,
+   41.0577
+  ],
+  "caja": [
+   -8.381,
+   40.923,
+   -8.101,
+   41.112
+  ],
+  "cortes": []
+ },
+ {
+  "id": "EMSR824-AOI02_DEL_M6",
+  "ems": "EMSR824",
+  "producto": "AOI02_DEL_M6",
+  "aoi": "Ponte da Barca",
+  "evento": "2025-07-26",
+  "nombre": "Wildfire in Portugal",
+  "pais": [
+   "Portugal"
+  ],
+  "imagen": "2025-08-05",
+  "sensor": "SPOT-6-7",
+  "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR824/AOI02/DEL_MONIT06/EMSR824_AOI02_DEL_MONIT06_observedEventA_v1.json",
+  "zip": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR824/AOI02/DEL_MONIT06/EMSR824_AOI02_DEL_MONIT06_v1.zip",
+  "d_min": 27.6,
+  "ha_60": 2.9,
+  "ha_dentro": 0.0,
+  "ha_300": 85.4,
+  "ha_quemado": 6902.5,
+  "vaso_ha": 101.9,
+  "vaso_caja": [
+   -8.3535,
+   41.8117,
+   -8.2885,
+   41.847
+  ],
+  "contacto": [
+   -8.2689,
+   41.7968
+  ],
+  "caja": [
+   -8.401,
+   41.726,
+   -8.16,
+   41.907
+  ],
+  "cortes": []
+ },
+ {
+  "id": "EMSR824-AOI03_DEL_M2",
+  "ems": "EMSR824",
+  "producto": "AOI03_DEL_M2",
+  "aoi": "Vila Real",
+  "evento": "2025-07-26",
+  "nombre": "Wildfire in Portugal",
+  "pais": [
+   "Portugal"
+  ],
+  "imagen": "2025-08-07",
+  "sensor": "SPOT-6-7",
+  "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR824/AOI03/DEL_MONIT02/EMSR824_AOI03_DEL_MONIT02_observedEventA_v1.json",
+  "zip": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR824/AOI03/DEL_MONIT02/EMSR824_AOI03_DEL_MONIT02_v1.zip",
+  "d_min": null
+ },
+ {
+  "id": "EMSR760-AOI01_DEL_M3",
+  "ems": "EMSR760",
+  "producto": "AOI01_DEL_M3",
+  "aoi": "Sever do Vouga",
+  "evento": "2024-09-15",
+  "nombre": "Wildfire in Portugal",
+  "pais": [
+   "Portugal"
+  ],
+  "imagen": "2024-09-23",
+  "sensor": "WorldView-2",
+  "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR760/AOI01/DEL_MONIT03/EMSR760_AOI01_DEL_MONIT03_observedEventA_v1.json",
+  "zip": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR760/AOI01/DEL_MONIT03/EMSR760_AOI01_DEL_MONIT03_v1.zip",
+  "d_min": 127.4,
+  "ha_60": 0.0,
+  "ha_dentro": 0.0,
+  "ha_300": 5.4,
+  "ha_quemado": 21157.1,
+  "vaso_ha": 30.2,
+  "vaso_caja": [
+   -8.5575,
+   40.6564,
+   -8.5465,
+   40.6649
+  ],
+  "contacto": [
+   -8.5519,
+   40.6662
+  ],
+  "caja": [
+   -8.703,
+   40.531,
+   -8.401,
+   40.802
+  ],
+  "cortes": []
+ },
+ {
+  "id": "EMSR760-AOI02_DEL_M2",
+  "ems": "EMSR760",
+  "producto": "AOI02_DEL_M2",
+  "aoi": "Regiao Norte e Centro",
+  "evento": "2024-09-15",
+  "nombre": "Wildfire in Portugal",
+  "pais": [
+   "Portugal"
+  ],
+  "imagen": "2024-09-29",
+  "sensor": "SPOT-6-7",
+  "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR760/AOI02/DEL_MONIT02/EMSR760_AOI02_DEL_MONIT02_observedEventA_v1.json",
+  "zip": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR760/AOI02/DEL_MONIT02/EMSR760_AOI02_DEL_MONIT02_v1.zip",
+  "d_min": 0.0,
+  "ha_60": 6.7,
+  "ha_dentro": 0.2,
+  "ha_300": 159.2,
+  "ha_quemado": 55645.4,
+  "vaso_ha": 2218.1,
+  "vaso_caja": [
+   -8.6121,
+   41.0267,
+   -7.7801,
+   41.1624
+  ],
+  "contacto": [
+   -8.0916,
+   41.1072
+  ],
+  "caja": [
+   -8.27,
+   40.972,
+   -7.913,
+   41.243
+  ],
+  "cortes": []
+ },
+ {
+  "id": "EMSR760-AOI03_DEL_M1",
+  "ems": "EMSR760",
+  "producto": "AOI03_DEL_M1",
+  "aoi": "Regiao Centro",
+  "evento": "2024-09-15",
+  "nombre": "Wildfire in Portugal",
+  "pais": [
+   "Portugal"
+  ],
+  "imagen": "2024-09-23",
+  "sensor": "WorldView-2",
+  "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR760/AOI03/DEL_MONIT01/EMSR760_AOI03_DEL_MONIT01_observedEventA_v1.json",
+  "zip": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR760/AOI03/DEL_MONIT01/EMSR760_AOI03_DEL_MONIT01_v1.zip",
+  "d_min": 27.6,
+  "ha_60": 4.4,
+  "ha_dentro": 0.0,
+  "ha_300": 95.8,
+  "ha_quemado": 13276.2,
+  "vaso_ha": 111.0,
+  "vaso_caja": [
+   -8.0724,
+   40.366,
+   -7.9876,
+   40.402
+  ],
+  "contacto": [
+   -8.0012,
+   40.3943
+  ],
+  "caja": [
+   -8.178,
+   40.259,
+   -7.824,
+   40.53
+  ],
+  "cortes": []
+ },
+ {
+  "id": "EMSR760-AOI04_DEL_M1",
+  "ems": "EMSR760",
+  "producto": "AOI04_DEL_M1",
+  "aoi": "Regiao Norte",
+  "evento": "2024-09-15",
+  "nombre": "Wildfire in Portugal",
+  "pais": [
+   "Portugal"
+  ],
+  "imagen": "2024-09-23",
+  "sensor": "WorldView-2",
+  "json": "https://rapidmapping-viewer.s3.eu-west-1.amazonaws.com/EMSR760/AOI04/DEL_MONIT01/EMSR760_AOI04_DEL_MONIT01_observedEventA_v1.json",
+  "zip": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR760/AOI04/DEL_MONIT01/EMSR760_AOI04_DEL_MONIT01_v1.zip",
+  "d_min": 248.8,
+  "ha_60": 0.0,
+  "ha_dentro": 0.0,
+  "ha_300": 1.1,
+  "ha_quemado": 20626.9,
+  "vaso_ha": 217.6,
+  "vaso_caja": [
+   -7.8646,
+   41.5237,
+   -7.7564,
+   41.5547
+  ],
+  "contacto": [
+   -7.8632,
+   41.529
+  ],
+  "caja": [
+   -8.043,
+   41.393,
+   -7.683,
+   41.665
+  ],
+  "cortes": []
+ }
+]

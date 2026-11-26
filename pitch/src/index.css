@@ -1,0 +1,144 @@
+@import 'tailwindcss';
+
+/* La paleta Grafito de mando y las fuentes de la maqueta del cliente final, las mismas de la app: la presentación y la app parecen
+   la misma herramienta, y en la transición la app se funde encima de la escena. Las fuentes van en local
+   (@fontsource, importadas en main.tsx): la presentación no puede depender de Google Fonts.
+   - Barlow, el texto;
+   - Barlow Semi Condensed, títulos y etiquetas: `font-label` y también `font-serif`, el de los títulos;
+   - IBM Plex Mono, cifras, horas y coordenadas: `font-mono` y la clase `num`.
+   Sin redondeos ni sombras blandas: filos rectos y reglas finas, como la maqueta. */
+@theme {
+  --font-sans: 'Barlow', system-ui, sans-serif;
+  --font-label: 'Barlow Semi Condensed', 'Barlow', system-ui, sans-serif;
+  --font-serif: var(--font-label);
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+
+  --color-ink: #e8eaec;
+  --color-muted: #9ca5ae;
+  --color-dim: #6b747d;
+  --color-accent: #2fc4cf;
+  --color-accent-fill: #00b0bd;
+  --color-on-accent: #0b0d0f;
+  --color-paper: #121417;
+  --color-card: #1c2024;
+  --color-rule: rgb(232 234 236 / 0.09);
+  --color-rule-2: rgb(232 234 236 / 0.28);
+  --color-glass: rgb(13 15 17 / 0.88);
+  /* El tinte del acento de la maqueta (`--accent-tint`) sobre `paper`: el tono más cercano al petróleo de antes. */
+  --color-petrol: #0f2a2e;
+  /* Los de las capas, por si una capa de texto los nombra. */
+  --color-fuego: rgb(255 170 0);
+  --color-quemado: rgb(200 30 110);
+  --color-carretera: #ffd400;
+
+  --radius: 0;
+  --radius-xs: 0;
+  --radius-sm: 0;
+  --radius-md: 0;
+  --radius-lg: 0;
+  --radius-xl: 0;
+  --radius-2xl: 0;
+  --radius-3xl: 0;
+}
+
+/* Como unas diapositivas: el texto escala con el ancho de la pantalla (16 px a 1280, 24 px a 1920). */
+html {
+  font-size: max(12px, 1.25vw);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  background: #000;
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Las clases de la maqueta, escaladas a diapositiva: 1rem hace de los 14 px del texto de la maqueta, así que la
+   proporción entre tamaños es la suya. Van en `components` para que una utilidad (`text-lg`, `text-ink`) mande. */
+@layer components {
+  /* Cifras: mono y tabulares. */
+  .num {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.01em;
+  }
+
+  /* La línea sobre el título y el nombre de un bloque. */
+  .eyebrow {
+    font-family: var(--font-label);
+    font-size: 0.857rem;
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: 0.02em;
+    color: var(--color-muted);
+  }
+
+  /* Etiqueta en mayúsculas, espaciada. */
+  .caps {
+    font-family: var(--font-label);
+    font-size: 0.75rem;
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--color-muted);
+  }
+
+  /* Rótulo con filo, del color del texto. */
+  .tag {
+    display: inline-flex;
+    align-items: center;
+    height: 1.715em;
+    padding: 0 0.57em;
+    font-family: var(--font-label);
+    font-size: 0.75rem;
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    border: 1px solid currentColor;
+  }
+
+  /* Panel de cristal oscuro con dos esquinas en el acento, arriba a la derecha y abajo a la izquierda. */
+  .hud {
+    position: relative;
+    background: var(--color-glass);
+    border: 1px solid var(--color-rule);
+  }
+  .hud::before,
+  .hud::after {
+    content: '';
+    position: absolute;
+    width: 0.715rem;
+    height: 0.715rem;
+    border: 0 solid color-mix(in srgb, var(--color-accent) 85%, transparent);
+    pointer-events: none;
+  }
+  .hud::before {
+    top: 0;
+    right: 0;
+    border-width: 0.107rem 0.107rem 0 0;
+  }
+  .hud::after {
+    bottom: 0;
+    left: 0;
+    border-width: 0 0 0.107rem 0.107rem;
+  }
+}
+
+/* Entrada de la capa HTML de cada diapositiva. La sombra deja leer el texto sobre el terreno claro. */
+@keyframes slide-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.5rem);
+  }
+}
+.slide-in {
+  animation: slide-in 0.8s ease-out both;
+  text-shadow: 0 1px 12px rgb(0 0 0 / 0.6);
+}
